@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="کتابخانه مجازی سه‌زبانه روانکاوی">
+  <title>کتابخانه مجازی روانکاوی</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>کتابخانه مجازی روانکاوی</h1>
+    <div class="toolbar" aria-label="تنظیمات کتاب‌خوان">
+      <label>اثر و فصل
+        <select id="work-select">
+          <option value="">انتخاب اثر، جلد و فصل</option>
+          <option disabled>— آثار در حال آماده‌سازی —</option>
+        </select>
+      </label>
+      <label>فونت فارسی
+        <select id="fa-font">
+          <option value="Vazirmatn">Vazirmatn</option>
+          <option value="B Nazanin">B Nazanin</option>
+          <option value="IRANSans">IRANSans</option>
+        </select>
+      </label>
+      <label>فونت لاتین
+        <select id="latin-font">
+          <option value="Garamond">Garamond</option>
+          <option value="Georgia">Georgia</option>
+          <option value="Times New Roman">Times New Roman</option>
+        </select>
+      </label>
+      <label class="size-control">اندازه قلم
+        <input id="font-size" type="range" min="14" max="26" value="18">
+        <output id="font-size-value">۱۸</output>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section class="reader" aria-label="کتاب‌خوان سه‌زبانه">
+      <div class="column-headings" aria-hidden="true">
+        <h2>German · متن اصلی</h2>
+        <h2>فارسی · ترجمه</h2>
+        <h2>English · Strachey–Solms</h2>
+      </div>
+      <div class="empty-state">
+        <p>کتاب‌خوان آماده است.</p>
+        <p>پس از افزودن متن‌های متناظر، پاراگراف‌های هر سه زبان در ردیف‌های مشترک نمایش داده خواهند شد.</p>
+      </div>
+    </section>
+  </main>
+  <footer>نسخه آزمایشی کتابخانه مجازی روانکاوی</footer>
+  <script src="app.js"></script>
+</body>
+</html>
