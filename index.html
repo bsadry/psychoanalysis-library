@@ -11,44 +11,19 @@
   <header class="site-header">
     <h1>کتابخانه مجازی روانکاوی</h1>
     <div class="toolbar" aria-label="تنظیمات کتاب‌خوان">
-      <label>اثر و فصل
-        <select id="work-select">
-          <option value="">انتخاب اثر، جلد و فصل</option>
-          <option disabled>— آثار در حال آماده‌سازی —</option>
-        </select>
-      </label>
-      <label>فونت فارسی
-        <select id="fa-font">
-          <option value="Vazirmatn">Vazirmatn</option>
-          <option value="B Nazanin">B Nazanin</option>
-          <option value="IRANSans">IRANSans</option>
-        </select>
-      </label>
-      <label>فونت لاتین
-        <select id="latin-font">
-          <option value="Garamond">Garamond</option>
-          <option value="Georgia">Georgia</option>
-          <option value="Times New Roman">Times New Roman</option>
-        </select>
-      </label>
-      <label class="size-control">اندازه قلم
-        <input id="font-size" type="range" min="14" max="26" value="18">
-        <output id="font-size-value">۱۸</output>
-      </label>
+      <label>اثر و فصل<select id="work-select"><option value="">در حال بارگذاری…</option></select></label>
+      <label>فونت فارسی<select id="fa-font"><option>Vazirmatn</option><option>B Nazanin</option><option>IRANSans</option></select></label>
+      <label>فونت لاتین<select id="latin-font"><option>Garamond</option><option>Georgia</option><option>Times New Roman</option></select></label>
+      <label class="size-control">اندازه قلم<input id="font-size" type="range" min="14" max="26" value="18"><output id="font-size-value">۱۸</output></label>
     </div>
   </header>
-
   <main>
     <section class="reader" aria-label="کتاب‌خوان سه‌زبانه">
-      <div class="column-headings" aria-hidden="true">
-        <h2>German · متن اصلی</h2>
-        <h2>فارسی · ترجمه</h2>
-        <h2>English · Strachey–Solms</h2>
-      </div>
-      <div class="empty-state">
-        <p>کتاب‌خوان آماده است.</p>
-        <p>پس از افزودن متن‌های متناظر، پاراگراف‌های هر سه زبان در ردیف‌های مشترک نمایش داده خواهند شد.</p>
-      </div>
+      <h2 id="article-title" class="article-title">گزارش سفر مطالعاتی من به پاریس و برلین</h2>
+      <p id="article-status" class="article-status"></p>
+      <div class="column-headings"><h3>Deutsch · متن اصلی</h3><h3>فارسی · ترجمه</h3><h3>English · Strachey–Solms</h3></div>
+      <div id="article-content"></div>
+      <p class="source-note">متن آلمانی: <a href="https://www.freudedition.net/werke/bericht-uber-meine-mit-universitat-jubilaums-reisestipendium-unternommene-studienreise-nach" target="_blank" rel="noopener">Sigmund Freud Edition</a>. ارجاع انگلیسی: Revised Standard Edition, Vol. 1, pp. 5–15.</p>
     </section>
   </main>
   <footer>نسخه آزمایشی کتابخانه مجازی روانکاوی</footer>
