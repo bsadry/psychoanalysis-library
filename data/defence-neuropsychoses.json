@@ -1,0 +1,90 @@
+{
+  "title_fa": "روان‌نژندی‌های دفاعی",
+  "title": "Die Abwehr-Neuropsychosen",
+  "title_en": "The Neuro-Psychoses of Defence",
+  "year": 1894,
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
+  "status": "در دستِ تکمیل؛ مقدمه، بندهای ۱ تا ۲",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "de": "Bei eingehendem Studium mehrerer mit Phobien und Zwangsvorstellungen behafteter Nervöser hat sich mir ein Erklärungsversuch dieser Symptome aufgedrängt, der mir dann gestattete, die Herkunft solcher krankhafter Vorstellungen in neuen, anderen Fällen glücklich zu erraten, und den ich darum der Mitteilung und weiteren Prüfung würdig erachte. Gleichzeitig mit dieser „psychologischen Theorie der Phobien und Zwangsvorstellungen“ ergab sich aus der Beobachtung der Kranken ein Beitrag zur Theorie der Hysterie oder vielmehr eine Abänderung derselben, welche einem wichtigen, der Hysterie wie den genannten Neurosen gemeinsamen Charakter Rechnung zu tragen scheint. Ferner hatte ich Gelegenheit, in den psychologischen Mechanismus einer Form von unzweifelhaft psychischer Erkrankung Einsicht zu nehmen, und fand dabei, daß die von mir versuchte Betrachtungsweise eine einsichtliche Verknüpfung zwischen diesen Psychosen und den beiden angeführten Neurosen herstellt.",
+      "fa": "در مطالعه‌ی دقیقِ چندین بیمارِ عصبیِ مبتلا به فوبیاها و تصوراتِ وسواسی، کوششی برای تبیینِ این نشانه‌ها بر من تحمیل شد که سپس به من امکان داد منشأ چنین تصوراتِ مرضی‌ای را در مواردِ تازه و دیگر به‌درستی حدس بزنم؛ ازاین‌رو آن را شایسته‌ی طرح و بررسیِ بیشتر می‌دانم. هم‌زمان با این «نظریه‌ی روان‌شناختیِ فوبیاها و تصوراتِ وسواسی»، از مشاهده‌ی بیماران سهمی در نظریه‌ی هیستری، یا به‌عبارتِ دقیق‌تر، اصلاحی در آن حاصل شد که به نظر می‌رسد ویژگیِ مهم و مشترکِ هیستری و روان‌نژندی‌های یادشده را لحاظ می‌کند. افزون بر این، فرصتی یافتم تا به سازوکارِ روان‌شناختیِ نوعی بیماریِ بی‌تردید روانی پی ببرم و دریافتم که شیوه‌ی نگرشِ پیشنهادیِ من پیوندی فهم‌پذیر میانِ این روان‌پریشی‌ها و دو روان‌نژندیِ یادشده برقرار می‌کند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "eingehendem Studium",
+          "fa": "مطالعه‌ی دقیقِ"
+        },
+        {
+          "de": "Phobien und Zwangsvorstellungen",
+          "fa": "فوبیاها و تصوراتِ وسواسی"
+        },
+        {
+          "de": "Nervöser",
+          "fa": "بیمارِ عصبیِ"
+        },
+        {
+          "de": "dieser Symptome",
+          "fa": "این نشانه‌ها"
+        },
+        {
+          "de": "Herkunft",
+          "fa": "منشأ"
+        },
+        {
+          "de": "krankhafter Vorstellungen",
+          "fa": "تصوراتِ مرضی‌ای"
+        },
+        {
+          "de": "weiteren Prüfung",
+          "fa": "بررسیِ بیشتر"
+        },
+        {
+          "de": "Beobachtung der Kranken",
+          "fa": "مشاهده‌ی بیماران"
+        },
+        {
+          "de": "Theorie der Hysterie",
+          "fa": "نظریه‌ی هیستری"
+        },
+        {
+          "de": "Abänderung",
+          "fa": "اصلاحی"
+        },
+        {
+          "de": "psychologischen Mechanismus",
+          "fa": "سازوکارِ روان‌شناختیِ"
+        },
+        {
+          "de": "psychischer Erkrankung",
+          "fa": "بیماریِ بی‌تردید روانی"
+        },
+        {
+          "de": "Psychosen",
+          "fa": "روان‌پریشی‌ها"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "de": "Eine Hilfshypothese, deren ich mich in allen drei Fällen bedient habe, werde ich zum Schlusse dieses Aufsatzes hervorheben.",
+      "fa": "فرضیه‌ای کمکی را که در هر سه مورد به کار گرفته‌ام، در پایانِ این نوشتار برجسته خواهم کرد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Hilfshypothese",
+          "fa": "فرضیه‌ای کمکی"
+        },
+        {
+          "de": "in allen drei Fällen",
+          "fa": "در هر سه مورد"
+        },
+        {
+          "de": "zum Schlusse dieses Aufsatzes",
+          "fa": "در پایانِ این نوشتار"
+        }
+      ]
+    }
+  ]
+}
