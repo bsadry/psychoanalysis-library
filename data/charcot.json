@@ -3,8 +3,8 @@
   "title_fa": "شارکو",
   "title_en": "Charcot",
   "year": 1893,
-  "status": "بندهای ۱ تا ۱۸؛ متن انگلیسی هنوز افزوده نشده است.",
-  "source": "Gesammelte Werke, Bd. I, S. 21–33",
+  "status": "متن آلمانی و ترجمه‌ی فارسی کامل؛ متن انگلیسی هنوز افزوده نشده است.",
+  "source": "Gesammelte Werke, Bd. I, S. 21–35",
   "paragraphs": [
     {
       "id": "charcot-1",
@@ -1591,6 +1591,298 @@
         {
           "de": "Diagnose der Hysterie",
           "fa": "تشخیص هیستری"
+        }
+      ]
+    },
+    {
+      "id": "charcot-19",
+      "de": "An einer Stelle seiner Arbeit ging Charcot noch über das Niveau seiner sonstigen Behandlung der Hysterie hinaus und tat einen Schritt, der ihm für alle Zeiten auch den Ruhm des ersten Erklärers der Hysterie sichert. Mit dem Studium der hysterischen Lähmungen beschäftigt, die nach Traumen entstehen, kam er auf den Einfall, diese Lähmungen, die er vorher sorgfältig von den organischen differenziert hatte, künstlich zu reproduzieren, und bediente sich hiezu hysterischer Patienten, die er durch Hypnotisieren in den Zustand des Somnambulismus versetzte. Es gelang ihm durch lückenlose Schlußfolge nachzuweisen, daß diese Lähmungen Erfolge von Vorstellungen seien, die in Momenten besonderer Disposition das Gehirn des Kranken beherrscht hatten. Damit war zum ersten Male der Mechanismus eines hysterischen Phänomens aufgeklärt, und an dieses unvergleichlich schöne Stück klinischer Forschung knüpfte dann sein eigener Schüler P. Janet, knüpften Breuer u. a. an, um eine Theorie der Neurose zu entwerfen, welche sich mit der Auffassung des Mittelalters deckt, nachdem sie den „Dämon\" der priesterlichen Phantasie durch eine psychologische Formel ersetzt hat.",
+      "fa": "شارکو در بخشی از کارش از سطح شیوه‌ی معمول خود در بررسی هیستری فراتر رفت و گامی برداشت که افتخار نخستین تبیین‌کننده‌ی هیستری را نیز برای همیشه برایش تضمین می‌کند. در جریان مطالعه‌ی فلج‌های هیستریک که پس از ضربه‌ها پدید می‌آیند، این اندیشه به ذهنش رسید که این فلج‌ها را، که پیش‌تر با دقت از فلج‌های عضوی متمایز کرده بود، به‌طور مصنوعی بازتولید کند؛ برای این منظور از بیماران هیستریکی بهره گرفت که با هیپنوتیزم کردن آنان را به حالت خواب‌گردی می‌برد. او موفق شد با زنجیره‌ای بی‌گسست از استنتاج‌ها نشان دهد که این فلج‌ها پیامد بازنمایی‌هایی هستند که در لحظه‌های آمادگی خاص بر مغز بیمار چیره شده بودند. بدین‌ترتیب برای نخستین بار سازوکار یک پدیده‌ی هیستریک روشن شد و سپس شاگرد خود او، پ. ژانه، و بروئر و دیگران به این نمونه‌ی بی‌همتای زیبای پژوهش بالینی تکیه کردند تا نظریه‌ای درباره‌ی روان‌نژندی طرح کنند که با برداشت قرون وسطی مطابقت دارد، پس از آنکه «دیو» خیال‌پردازی روحانیان را با فرمولی روان‌شناختی جایگزین کرده است.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "An einer Stelle seiner Arbeit",
+          "fa": "در بخشی از کارش"
+        },
+        {
+          "de": "Behandlung der Hysterie",
+          "fa": "بررسی هیستری"
+        },
+        {
+          "de": "für alle Zeiten",
+          "fa": "برای همیشه"
+        },
+        {
+          "de": "Ruhm des ersten Erklärers der Hysterie",
+          "fa": "افتخار نخستین تبیین‌کننده‌ی هیستری"
+        },
+        {
+          "de": "Studium der hysterischen Lähmungen",
+          "fa": "مطالعه‌ی فلج‌های هیستریک"
+        },
+        {
+          "de": "nach Traumen",
+          "fa": "پس از ضربه‌ها"
+        },
+        {
+          "de": "sorgfältig",
+          "fa": "با دقت"
+        },
+        {
+          "de": "künstlich zu reproduzieren",
+          "fa": "به‌طور مصنوعی بازتولید کند"
+        },
+        {
+          "de": "hysterischer Patienten",
+          "fa": "بیماران هیستریکی"
+        },
+        {
+          "de": "durch Hypnotisieren",
+          "fa": "با هیپنوتیزم کردن"
+        },
+        {
+          "de": "Zustand des Somnambulismus",
+          "fa": "حالت خواب‌گردی"
+        },
+        {
+          "de": "lückenlose Schlußfolge",
+          "fa": "زنجیره‌ای بی‌گسست از استنتاج‌ها"
+        },
+        {
+          "de": "Erfolge von Vorstellungen",
+          "fa": "پیامد بازنمایی‌هایی"
+        },
+        {
+          "de": "Momenten besonderer Disposition",
+          "fa": "لحظه‌های آمادگی خاص"
+        },
+        {
+          "de": "Gehirn des Kranken",
+          "fa": "مغز بیمار"
+        },
+        {
+          "de": "zum ersten Male",
+          "fa": "برای نخستین بار"
+        },
+        {
+          "de": "Mechanismus eines hysterischen Phänomens",
+          "fa": "سازوکار یک پدیده‌ی هیستریک"
+        },
+        {
+          "de": "klinischer Forschung",
+          "fa": "پژوهش بالینی"
+        },
+        {
+          "de": "sein eigener Schüler",
+          "fa": "شاگرد خود او"
+        },
+        {
+          "de": "Theorie der Neurose",
+          "fa": "نظریه‌ای درباره‌ی روان‌نژندی"
+        },
+        {
+          "de": "Auffassung des Mittelalters",
+          "fa": "برداشت قرون وسطی"
+        },
+        {
+          "de": "priesterlichen Phantasie",
+          "fa": "خیال‌پردازی روحانیان"
+        },
+        {
+          "de": "psychologische Formel",
+          "fa": "فرمولی روان‌شناختی"
+        }
+      ]
+    },
+    {
+      "id": "charcot-20",
+      "de": "Charcots Beschäftigung mit den hypnotischen Phänomenen bei Hysterischen gereichte diesem bedeutungsvollen Gebiet von bisher vernachlässigten und verachteten Tatsachen zur größten Förderung, indem das Gewicht seines Namens dem Zweifel an der Realität der hypnotischen Erscheinungen ein für allemal ein Ende machte. Allein der rein psychologische Gegenstand vertrug die ausschließlich nosographische Behandlung nicht, die er bei der Schule der Salpêtrière fand. Die Beschränkung des Studiums der Hypnose auf die Hysterischen, die Unterscheidung von großem und kleinem Hypnotismus, die Aufstellung dreier Stadien der „großen Hypnose\" und deren Kennzeichnung durch somatische Phänomene, dies alles unterlag in der Schätzung der Zeitgenossen, als Liébaults Schüler Bernheim es unternahm, die Lehre vom Hypnotismus auf einer umfassenderen psychologischen Grundlage aufzubauen und die Suggestion zum Kernpunkt der Hypnose zu machen. Nur die Gegner des Hypnotismus, die sich damit zufrieden geben, ihren Mangel an eigener Erfahrung durch Berufung auf eine Autorität zu verdecken, halten noch an den Aufstellungen Charcots fest und lieben es, eine aus seinen letzten Jahren stammende Äußerung zu verwerten, die der Hypnose eine jede Bedeutung als Heilmittel abspricht.",
+      "fa": "پرداختن شارکو به پدیده‌های هیپنوتیزمی در بیماران هیستریک، به پیشرفت بسیار این حوزه‌ی مهم از واقعیت‌های تاکنون مغفول و خوارشمرده‌شده یاری رساند؛ زیرا اعتبار نامش برای همیشه به تردید درباره‌ی واقعیت پدیده‌های هیپنوتیزمی پایان داد. اما این موضوع صرفاً روان‌شناختی تاب شیوه‌ی بررسی منحصراً بیماری‌نگارانه‌ای را که در مکتب سالپتری‌یر یافته بود، نداشت. محدود کردن مطالعه‌ی هیپنوز به بیماران هیستریک، تمایز میان هیپنوتیزم بزرگ و کوچک، تعیین سه مرحله‌ی «هیپنوز بزرگ» و مشخص کردن آن‌ها به‌وسیله‌ی پدیده‌های بدنی، همه‌ی این‌ها در ارزیابی معاصران اعتبار خود را از دست دادند، هنگامی که برنهایم، شاگرد لیبو، بر آن شد آموزه‌ی هیپنوتیزم را بر بنیادی روان‌شناختی و گسترده‌تر بنا کند و تلقین را به نقطه‌ی مرکزی هیپنوز بدل سازد. تنها مخالفان هیپنوتیزم که به پوشاندن فقدان تجربه‌ی شخصی خود با استناد به یک مرجع صاحب‌اقتدار بسنده می‌کنند، هنوز به نظریات شارکو پایبندند و دوست دارند از گفته‌ای متعلق به سال‌های پایانی زندگی او بهره ببرند که هرگونه اهمیتی را برای هیپنوز به‌عنوان وسیله‌ی درمانی انکار می‌کند.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "hypnotischen Phänomenen",
+          "fa": "پدیده‌های هیپنوتیزمی"
+        },
+        {
+          "de": "bedeutungsvollen Gebiet",
+          "fa": "حوزه‌ی مهم"
+        },
+        {
+          "de": "bisher vernachlässigten und verachteten Tatsachen",
+          "fa": "واقعیت‌های تاکنون مغفول و خوارشمرده‌شده"
+        },
+        {
+          "de": "Gewicht seines Namens",
+          "fa": "اعتبار نامش"
+        },
+        {
+          "de": "Zweifel",
+          "fa": "تردید"
+        },
+        {
+          "de": "Realität der hypnotischen Erscheinungen",
+          "fa": "واقعیت پدیده‌های هیپنوتیزمی"
+        },
+        {
+          "de": "ein für allemal",
+          "fa": "برای همیشه"
+        },
+        {
+          "de": "rein psychologische Gegenstand",
+          "fa": "موضوع صرفاً روان‌شناختی"
+        },
+        {
+          "de": "ausschließlich nosographische Behandlung",
+          "fa": "بررسی منحصراً بیماری‌نگارانه‌ای"
+        },
+        {
+          "de": "Schule der Salpêtrière",
+          "fa": "مکتب سالپتری‌یر"
+        },
+        {
+          "de": "Beschränkung des Studiums der Hypnose",
+          "fa": "محدود کردن مطالعه‌ی هیپنوز"
+        },
+        {
+          "de": "großem und kleinem Hypnotismus",
+          "fa": "هیپنوتیزم بزرگ و کوچک"
+        },
+        {
+          "de": "dreier Stadien",
+          "fa": "سه مرحله‌ی"
+        },
+        {
+          "de": "großen Hypnose",
+          "fa": "هیپنوز بزرگ"
+        },
+        {
+          "de": "somatische Phänomene",
+          "fa": "پدیده‌های بدنی"
+        },
+        {
+          "de": "Schätzung der Zeitgenossen",
+          "fa": "ارزیابی معاصران"
+        },
+        {
+          "de": "Lehre vom Hypnotismus",
+          "fa": "آموزه‌ی هیپنوتیزم"
+        },
+        {
+          "de": "umfassenderen psychologischen Grundlage",
+          "fa": "بنیادی روان‌شناختی و گسترده‌تر"
+        },
+        {
+          "de": "Suggestion",
+          "fa": "تلقین"
+        },
+        {
+          "de": "Kernpunkt der Hypnose",
+          "fa": "نقطه‌ی مرکزی هیپنوز"
+        },
+        {
+          "de": "Gegner des Hypnotismus",
+          "fa": "مخالفان هیپنوتیزم"
+        },
+        {
+          "de": "Mangel an eigener Erfahrung",
+          "fa": "فقدان تجربه‌ی شخصی"
+        },
+        {
+          "de": "Berufung auf eine Autorität",
+          "fa": "استناد به یک مرجع صاحب‌اقتدار"
+        },
+        {
+          "de": "Aufstellungen Charcots",
+          "fa": "نظریات شارکو"
+        },
+        {
+          "de": "letzten Jahren",
+          "fa": "سال‌های پایانی"
+        },
+        {
+          "de": "als Heilmittel",
+          "fa": "به‌عنوان وسیله‌ی درمانی"
+        }
+      ]
+    },
+    {
+      "id": "charcot-21",
+      "de": "Auch an den ätiologischen Theorien, die Charcot in seiner Lehre von der famille névropathique vertrat, und die er zur Grundlage seiner gesamten Auffassung der Nervenkrankheiten gemacht hatte, wird wohl bald zu rütteln und zu korrigieren sein. Charcot überschätzte die Heredität als Ursache so sehr, daß kein Raum für die Erwerbung von Neuropathien übrig blieb, er wies der Syphilis nur einen bescheidenen Platz unter den agents provocateurs an, und er trennte weder für die Ätiologie, noch sonst hinreichend scharf die organischen Nervenaffektionen von den Neurosen. Es ist unausbleiblich, daß der Fortschritt unserer Wissenschaft, indem er unsere Kenntnisse vermehrt, auch manches von dem entwertet, was uns Charcot gelehrt hat, aber kein Wechsel der Zeiten oder der Meinungen wird den Nachruhm des Mannes zu schmälern vermögen, um den wir jetzt — in Frankreich und anderwärts — alle trauern.\n\nWien, im August 1893.",
+      "fa": "نظریه‌های سبب‌شناختی‌ای نیز که شارکو در آموزه‌اش درباره‌ی خانواده‌ی بیماری‌های عصبی از آن‌ها دفاع می‌کرد و آن‌ها را بنیاد تمامی برداشت خود از بیماری‌های عصبی قرار داده بود، احتمالاً به‌زودی باید مورد بازنگری و اصلاح قرار گیرند. شارکو وراثت را به‌عنوان علت چنان بیش‌ازحد ارزیابی می‌کرد که دیگر جایی برای اکتساب بیماری‌های عصبی باقی نمی‌ماند؛ او برای سیفلیس تنها جایگاهی محدود در میان عوامل برانگیزاننده قائل بود و نه در سبب‌شناسی و نه در دیگر جنبه‌ها، عارضه‌های عضوی عصبی را با وضوح کافی از روان‌نژندی‌ها متمایز نمی‌کرد. ناگزیر پیشرفت علم ما، با افزایش شناخت‌هایمان، از اعتبار برخی از آنچه شارکو به ما آموخته است نیز خواهد کاست؛ اما هیچ دگرگونی‌ای در زمانه یا عقاید نخواهد توانست از آوازه‌ی پس از مرگ مردی بکاهد که اکنون همگی ما ــ در فرانسه و جاهای دیگر ــ سوگوار او هستیم.\n\nوین، اوت ۱۸۹۳.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "ätiologischen Theorien",
+          "fa": "نظریه‌های سبب‌شناختی‌ای"
+        },
+        {
+          "de": "famille névropathique",
+          "fa": "خانواده‌ی بیماری‌های عصبی"
+        },
+        {
+          "de": "gesamten Auffassung der Nervenkrankheiten",
+          "fa": "تمامی برداشت خود از بیماری‌های عصبی"
+        },
+        {
+          "de": "zu rütteln und zu korrigieren",
+          "fa": "بازنگری و اصلاح"
+        },
+        {
+          "de": "Heredität als Ursache",
+          "fa": "وراثت را به‌عنوان علت"
+        },
+        {
+          "de": "Erwerbung von Neuropathien",
+          "fa": "اکتساب بیماری‌های عصبی"
+        },
+        {
+          "de": "Syphilis",
+          "fa": "سیفلیس"
+        },
+        {
+          "de": "bescheidenen Platz",
+          "fa": "جایگاهی محدود"
+        },
+        {
+          "de": "agents provocateurs",
+          "fa": "عوامل برانگیزاننده"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسی"
+        },
+        {
+          "de": "organischen Nervenaffektionen",
+          "fa": "عارضه‌های عضوی عصبی"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها"
+        },
+        {
+          "de": "Fortschritt unserer Wissenschaft",
+          "fa": "پیشرفت علم ما"
+        },
+        {
+          "de": "unsere Kenntnisse vermehrt",
+          "fa": "افزایش شناخت‌هایمان"
+        },
+        {
+          "de": "Wechsel der Zeiten oder der Meinungen",
+          "fa": "دگرگونی‌ای در زمانه یا عقاید"
+        },
+        {
+          "de": "Nachruhm",
+          "fa": "آوازه‌ی پس از مرگ"
+        },
+        {
+          "de": "in Frankreich und anderwärts",
+          "fa": "در فرانسه و جاهای دیگر"
+        },
+        {
+          "de": "alle trauern",
+          "fa": "همگی ما"
         }
       ]
     }
