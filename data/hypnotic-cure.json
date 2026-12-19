@@ -1,8 +1,8 @@
 {
   "title": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
   "title_fa": "موردی از درمان هیپنوتیزمی، همراه با ملاحظاتی درباره‌ی پیدایش نشانه‌های هیستریک بر اثر «ضداراده»",
-  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–16 (PDF ارسالی کاربر).",
-  "status": "بندهای ۱ تا ۳۰؛ ترجمه‌ی فارسی از متن آلمانی.",
+  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–17 (PDF ارسالی کاربر).",
+  "status": "متن آلمانی و ترجمه‌ی فارسی کامل؛ بندهای ۱ تا ۳۶ (بند پایانی: پانویس فروید).",
   "paragraphs": [
     {
       "id": "hh-001",
@@ -585,6 +585,178 @@
         {
           "de": "Objektivierung der Kontrastvorstellung",
           "fa": "عینیت‌یابی بازنمایی متضاد"
+        }
+      ]
+    },
+    {
+      "id": "hh-031",
+      "de": "Diese Kranken geben an, sie hätten bei einer bestimmten Gelegenheit einen ähnlichen Tic oder einen Komiker, der seine Mienen absichtlich so verzerrte, gesehen und dabei die Furcht empfunden, diese häßlichen Bewegungen nachahmen zu müssen. Von da an hätten sie auch wirklich mit der Nachahmung begonnen. Gewiß entsteht nur ein kleiner Teil der unwillkürlichen Bewegungen bei den tiqueurs auf diese Weise.",
+      "fa": "این بیماران اظهار می‌کنند که در موقعیتی معین تیکی مشابه یا کمدینی را دیده‌اند که عمداً چهره‌ی خود را به آن صورت درمی‌آورده است و در همان حال ترسیده‌اند که ناچار به تقلید از این حرکات زشت شوند. از آن پس نیز به‌راستی تقلید را آغاز کرده‌اند. مسلماً تنها بخش کوچکی از حرکات غیرارادی مبتلایان به تیک به این شیوه پدید می‌آید.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Tic",
+          "fa": "تیک"
+        },
+        {
+          "de": "Furcht",
+          "fa": "ترسیده‌اند"
+        },
+        {
+          "de": "Nachahmung",
+          "fa": "تقلید"
+        },
+        {
+          "de": "unwillkürlichen Bewegungen",
+          "fa": "حرکات غیرارادی"
+        }
+      ]
+    },
+    {
+      "id": "hh-032",
+      "de": "Dagegen könnte man versucht sein, diesen Mechanismus der Entstehung der Koprolalie unterzulegen, mit welchem Terminus bekanntlich das unwillkürliche, besser widerwillige Hervorstoßen der unflätigsten Worte bei den tiqueurs bezeichnet wird. Die Wurzel der Koprolalie wäre die Wahrnehmung des Kranken, daß er es nicht unterlassen kann, gewisse Laute, meist ein hm, hm, hervorzustoßen. Daran würde sich die Furcht schließen, auch die Herrschaft über andere Laute, besonders über jene Worte zu verlieren, die der wohlerzogene Mensch auszusprechen sich hütet, und diese Furcht würde zur Verwirklichung des Gefürchteten führen.",
+      "fa": "در مقابل، ممکن است وسوسه شویم که همین سازوکار را مبنای پیدایش کوپرولالی بدانیم؛ اصطلاحی که چنان‌که می‌دانیم، به بر زبان راندن غیرارادی، یا بهتر بگوییم برخلاف میل، رکیک‌ترین واژه‌ها در مبتلایان به تیک اطلاق می‌شود. در این صورت، ریشه‌ی کوپرولالی در این ادراک بیمار خواهد بود که نمی‌تواند از برآوردن برخی صداها، غالباً صدای «هوم، هوم»، خودداری کند. در پی آن، ترس از دست دادن تسلط بر صداهای دیگر، به‌ویژه واژه‌هایی که انسان خوش‌تربیت از بر زبان آوردن آنها پرهیز می‌کند، پدید خواهد آمد و این ترس به تحقق همان امر هراس‌آور خواهد انجامید.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکار"
+        },
+        {
+          "de": "Koprolalie",
+          "fa": "کوپرولالی"
+        },
+        {
+          "de": "Wahrnehmung",
+          "fa": "ادراک"
+        },
+        {
+          "de": "widerwillige",
+          "fa": "برخلاف میل"
+        },
+        {
+          "de": "Furcht",
+          "fa": "ترس"
+        },
+        {
+          "de": "Verwirklichung des Gefürchteten",
+          "fa": "تحقق همان امر هراس‌آور"
+        }
+      ]
+    },
+    {
+      "id": "hh-033",
+      "de": "Ich finde bei Guinon keine Anamnese, welche diese Vermutung bestätigt und habe selbst nie Gelegenheit gehabt, einen Kranken mit Koprolalie auszufragen. Dagegen finde ich bei demselben Autor den Bericht über einen anderen Fall von Tic, bei dem das unwillkürlich ausgesprochene Wort ausnahmsweise nicht dem Sprachschatz der Koprolalie angehörte.",
+      "fa": "در نوشته‌های گینون هیچ شرح‌حالی نمی‌یابم که این حدس را تأیید کند و خود نیز هرگز فرصت نیافته‌ام از بیماری مبتلا به کوپرولالی پرس‌وجو کنم. در مقابل، نزد همین نویسنده گزارشی از مورد دیگری از تیک می‌یابم که در آن واژه‌ی به‌طور غیرارادی بر زبان آمده، استثنائاً به مجموعه‌ی واژگان کوپرولالی تعلق نداشت.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Anamnese",
+          "fa": "شرح‌حال"
+        },
+        {
+          "de": "Vermutung",
+          "fa": "حدس"
+        },
+        {
+          "de": "Koprolalie",
+          "fa": "کوپرولالی"
+        },
+        {
+          "de": "Tic",
+          "fa": "تیک"
+        },
+        {
+          "de": "Sprachschatz",
+          "fa": "مجموعه‌ی واژگان"
+        }
+      ]
+    },
+    {
+      "id": "hh-034",
+      "de": "Dieser Fall betrifft einen erwachsenen Mann, der mit dem Ausruf „Maria“ behaftet war. Er hatte als Schüler eine Schwärmerei für ein Mädchen dieses Namens gehabt, die ihn damals ganz in Anspruch nahm, wie wir annehmen wollen, zur Neurose disponierte. Damals begann er den Namen seiner Angebeteten mitten in den Schulstunden laut zu rufen, und dieser Name verblieb ihm als Tic, nachdem seine Liebschaft seit einem halben Menschenleben überwunden war. Ich denke, es kann kaum anders zugegangen sein, als daß das ernsthafteste Bemühen, den Namen geheim zu halten, in einem Moment besonderer Erregung in den Gegenwillen umschlug, und daß von da ab der Tic verblieb, ähnlich wie im Falle meiner zweiten Kranken.",
+      "fa": "این مورد به مردی بالغ مربوط می‌شود که گرفتار فریاد زدن نام «ماریا» بود. او در دوران دانش‌آموزی شیفتگی‌ای نسبت به دختری به این نام داشت که در آن زمان تمامی وجودش را به خود مشغول کرده بود و، چنان‌که می‌خواهیم فرض کنیم، او را مستعد روان‌نژندی می‌ساخت. در همان دوران شروع کرد به بلند صدا زدن نام معشوقش در میانه‌ی ساعات درس، و این نام همچون تیکی برایش باقی ماند، حتی پس از آنکه نیمی از عمر آدمی از پشت سر گذاشتن آن دلباختگی گذشته بود. گمان می‌کنم به‌سختی بتوان تصور کرد که ماجرا جز این بوده باشد که جدی‌ترین تلاش برای پنهان نگه داشتن آن نام، در لحظه‌ای از برانگیختگی خاص به ضداراده بدل شد و از آن پس تیک باقی ماند، همانند مورد بیمار دوم من.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Schwärmerei",
+          "fa": "شیفتگی‌ای"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی"
+        },
+        {
+          "de": "Angebeteten",
+          "fa": "معشوقش"
+        },
+        {
+          "de": "Erregung",
+          "fa": "برانگیختگی"
+        },
+        {
+          "de": "Gegenwillen",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "Tic",
+          "fa": "تیک"
+        }
+      ]
+    },
+    {
+      "id": "hh-035",
+      "de": "Ist die Erklärung dieses Beispiels richtig, so liegt die Versuchung nahe, den eigentlich koprolalischen Tic auf denselben Mechanismus zurückzuführen, denn die unflätigen Worte sind Geheimnisse, die wir alle kennen, und deren Kenntnis wir stets voreinander zu verbergen streben.¹",
+      "fa": "اگر تبیین این نمونه درست باشد، وسوسه‌انگیز است که تیک کوپرولالیک به معنای خاص را نیز به همین سازوکار بازگردانیم؛ زیرا واژه‌های رکیک رازهایی هستند که همه‌ی ما آنها را می‌شناسیم و همواره می‌کوشیم آگاهی از آنها را از یکدیگر پنهان کنیم.¹",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Erklärung",
+          "fa": "تبیین"
+        },
+        {
+          "de": "koprolalischen Tic",
+          "fa": "تیک کوپرولالیک"
+        },
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکار"
+        },
+        {
+          "de": "unflätigen Worte",
+          "fa": "واژه‌های رکیک"
+        },
+        {
+          "de": "Geheimnisse",
+          "fa": "رازهایی"
+        }
+      ]
+    },
+    {
+      "id": "hh-036",
+      "de": "¹ Ich deute hier nur an, daß es lohnend sein dürfte, der Objektivierung des Gegenwillens auch außerhalb der Hysterie und des Tic nachzuspüren, wo sie im Rahmen der Norm so häufig vorkommt.",
+      "fa": "¹ پانویس فروید: در اینجا تنها اشاره می‌کنم که شاید ارزشمند باشد عینیت‌یابی ضداراده را در خارج از قلمرو هیستری و تیک نیز پیگیری کنیم، یعنی آنجا که در محدوده‌ی بهنجار چنین به‌کرات رخ می‌دهد.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Objektivierung",
+          "fa": "عینیت‌یابی"
+        },
+        {
+          "de": "Gegenwillens",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری"
+        },
+        {
+          "de": "Tic",
+          "fa": "تیک"
+        },
+        {
+          "de": "Norm",
+          "fa": "بهنجار"
         }
       ]
     }
