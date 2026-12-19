@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–51 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–196",
-  "status": "بندهای ۱ تا ۳۲؛ پایان بخش III",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–53 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–197",
+  "status": "بندهای ۱ تا ۳۸",
   "paragraphs": [
     {
       "id": "p1",
@@ -700,6 +700,152 @@
         {
           "de": "symptômes psychiques",
           "fa": "نشانه‌های روانی"
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "section": "IV",
+      "de": "IV\n\nJe tâcherai enfin de développer comment pourrait être la lésion qui est la cause des paralysies hystériques. Je ne dis pas que je montrerai comment elle est en fait; il s'agit seulement d'indiquer la ligne de pensée qui peut conduire à une conception qui ne contredit pas aux propriétés de la paralysie hystérique, en tant qu'elle diffère de la paralysie organique cérébrale.",
+      "fa": "IV\n\nسرانجام خواهم کوشید شرح دهم ضایعه‌ای که علتِ فلج‌های هیستریک است، چگونه می‌تواند باشد. نمی‌گویم که نشان خواهم داد این ضایعه در واقع چگونه است؛ صرفاً سخن بر سرِ نشان‌دادنِ مسیرِ اندیشه‌ای است که می‌تواند به تصوری بینجامد که با ویژگی‌های فلجِ هیستریک، از آن حیث که با فلجِ ارگانیکِ مغزی تفاوت دارد، در تعارض نباشد.",
+      "en": "IV\n\nI will attempt to indicate, finally, what the lesion that is the cause of hysterical paralyses might be like. I do not say that I will show what it is like; it is merely a question of indicating a line of thought that might lead to a conception which does not contradict the properties of hysterical paralysis insofar as it differs from organic cerebral paralysis.",
+      "alignments": [
+        {
+          "de": "conception",
+          "fa": "تصور"
+        },
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "section": "IV",
+      "de": "Je prendrai le mot «lésion fonctionnelle ou dynamique» dans son sens propre: «altération de fonction ou de dynamisme», altération d'une propriété fonctionnelle. Une telle altération serait par exemple une diminution de l'excitabilité ou d'une qualité physiologique qui dans l'état normal reste constante ou varie dans des limites déterminés.",
+      "fa": "عبارتِ «ضایعه‌ی کارکردی یا پویشی» را به معنای خاصِ آن خواهم گرفت: «دگرگونیِ کارکرد یا پویایی»، یعنی دگرگونیِ یک ویژگیِ کارکردی. چنین دگرگونی‌ای، برای مثال، می‌تواند کاهشِ تحریک‌پذیری یا کاهشِ کیفیتی فیزیولوژیک باشد که در حالتِ طبیعی ثابت می‌ماند یا در حدودی معین تغییر می‌کند.",
+      "en": "I shall take the phrase ‘functional or dynamic lesion’ in its proper sense of ‘alteration in function or dynamics’ – alteration of a functional property. Examples of an alteration of this kind would be a diminution in excitability [l’excitabilité] or in a physiological quality which normally remains constant or varies within fixed limits.",
+      "alignments": [
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        },
+        {
+          "de": "altération",
+          "fa": "دگرگونی"
+        },
+        {
+          "de": "excitabilité",
+          "fa": "تحریک‌پذیری"
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "section": "IV",
+      "de": "Mais dira-t-on, l'altération fonctionnelle n'est pas autre chose, elle n'est qu'un autre côté de l'altération organique. Supposons que le tissu nerveux soit dans un état d'anémie passagère, son excitabilité sera diminuée par cette circonstance, il n'est pas possible d'éviter d'envisager les lésions organiques par ce moyen.",
+      "fa": "اما خواهند گفت که دگرگونیِ کارکردی چیزی دیگر نیست، بلکه صرفاً جنبه‌ی دیگری از دگرگونیِ ارگانیک است. فرض کنیم بافتِ عصبی در وضعیتِ کم‌خونیِ گذرا باشد؛ تحریک‌پذیریِ آن بر اثرِ این وضعیت کاهش خواهد یافت. از این راه نمی‌توان از درنظرگرفتنِ ضایعاتِ ارگانیک اجتناب کرد.",
+      "en": "But, it will be objected, functional alteration is not a different thing from organic alteration, it is merely another side of it. Let us suppose that nervous tissue is in a state of transitory anaemia; then its excitability will be diminished by this circumstance. It is impossible by this expedient to avoid taking organic lesions into account.",
+      "alignments": [
+        {
+          "de": "altération",
+          "fa": "دگرگونی"
+        },
+        {
+          "de": "excitabilité",
+          "fa": "تحریک‌پذیری"
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "section": "IV",
+      "de": "J'essaierai de montrer qu'il peut y avoir altération fonctionnelle sans lésion organique concomitante, sans lésion grossière palpable du moins, même au moyen de l'analyse la plus délicate. En d'autres termes, je donnerai un exemple approprié d'une altération de fonction primitive; je ne demande pour cela que la permission de passer sur le terrain de la psychologie, qu'on ne saurait éviter quand on traite de l'hystérie.",
+      "fa": "خواهم کوشید نشان دهم که دگرگونیِ کارکردی می‌تواند بدونِ ضایعه‌ی ارگانیکِ همراه رخ دهد، دست‌کم بدونِ ضایعه‌ی آشکاری که حتی با ظریف‌ترین تحلیل نیز قابلِ تشخیص باشد. به بیانِ دیگر، نمونه‌ای مناسب از دگرگونیِ یک کارکردِ ابتدایی ارائه خواهم کرد؛ برای این منظور تنها اجازه می‌خواهم به قلمروِ روان‌شناسی گام بگذارم، قلمرویی که هنگامِ پرداختن به هیستری نمی‌توان از آن اجتناب کرد.",
+      "en": "I will try to show that there can be a functional alteration without a concomitant organic lesion – or at least without one that is grossly palpable even by the most delicate analysis. In other terms, I will give a suitable example of an alteration of a primitive function; and for that purpose I only ask permission to move on to psychological ground – which can scarcely be avoided in dealing with hysteria.",
+      "alignments": [
+        {
+          "de": "moi",
+          "fa": "من"
+        },
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        },
+        {
+          "de": "altération",
+          "fa": "دگرگونی"
+        },
+        {
+          "de": "psychologie",
+          "fa": "روان‌شناسی"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "section": "IV",
+      "de": "Je dis, avec M. Janet, que c'est la conception banale, populaire des organes et du corps en général, qui est en jeu dans les paralysies hystériques comme dans les anesthésies, etc. Cette conception n'est pas fondée sur une connaissance approfondie de l'anatomie nerveuse mais sur nos perceptions tactiles et surtout visuelles. Si elle détermine les caractères de la paralysie hystérique, celle-là doit bien se montrer ignorante et indépendante de toute notion de l'anatomie du système nerveux. La lésion de la paralysie hystérique sera donc une altération de la conception, de l'idée de bras, par exemple. Mais de quelle sorte est cette altération pour produire la paralysie?",
+      "fa": "هم‌داستان با آقای ژانه می‌گویم که آنچه در فلج‌های هیستریک، همچون بی‌حسی‌ها و غیره، دخیل است، تصورِ معمول و عامیانه از اندام‌ها و بدن به‌طورِ کلی است. این تصورْ نه بر شناختی ژرف از کالبدشناسیِ عصبی، بلکه بر ادراکاتِ لمسی و به‌ویژه دیداریِ ما استوار است. اگر این تصورْ ویژگی‌های فلجِ هیستریک را تعیین می‌کند، فلجِ هیستریک نیز ناگزیر باید از هرگونه شناختِ کالبدشناسیِ دستگاهِ عصبی بی‌خبر و مستقل باشد. بنابراین، ضایعه‌ی فلجِ هیستریک برای مثال دگرگونیِ تصور، یا ایده‌ی بازو خواهد بود. اما این دگرگونی از چه نوعی است که فلج ایجاد می‌کند؟",
+      "en": "I follow M. Janet in saying that what is in question in hysterical paralysis, just as in anaesthesia, etc., is the everyday, popular conception of the organs and of the body in general. That conception is not founded on a deep knowledge of neuroanatomy but on our tactile and above all our visual perceptions. If it is what determines the characteristics of hysterical paralysis, the latter must naturally show itself ignorant and independent of any notion of the anatomy of the nervous system. The lesion in hysterical paralysis will therefore be an alteration of the conception, the idea, of the arm, for instance. But what kind of alteration must this be in order to produce paralysis?",
+      "alignments": [
+        {
+          "de": "conception",
+          "fa": "تصور"
+        },
+        {
+          "de": "idée",
+          "fa": "ایده"
+        },
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        },
+        {
+          "de": "altération",
+          "fa": "دگرگونی"
+        }
+      ]
+    },
+    {
+      "id": "p38",
+      "section": "IV",
+      "de": "Considérée psychologiquement, la paralysie du bras consiste dans le fait que la conception du bras ne peut pas entrer en association avec les autres idées qui constituent le moi dont le corps de l'individu forme une partie importante. La lésion serait donc l'abolition de l'accessibilité associative de la conception du bras. Le bras se comporte comme s'il n'existait pas pour le jeu des associations. Assurément si les conditions matérielles, qui correspondent à la conception du bras, se trouvent profondément altérées, cette conception sera perdue aussi, mais j'ai à montrer qu'elle peut être inaccessible sans qu'elle soit détruite et sans que son substratum matériel (le tissu nerveux de la région correspondante de l'écorce) soit endommagé.",
+      "fa": "از دیدگاهِ روان‌شناختی، فلجِ بازو عبارت است از این واقعیت که تصورِ بازو نمی‌تواند با دیگر ایده‌هایی که من [moi] را تشکیل می‌دهند، به تداعی درآید؛ بدنی که فرد دارد بخشِ مهمی از این من را تشکیل می‌دهد. بنابراین، ضایعه عبارت خواهد بود از زوالِ دسترس‌پذیریِ تداعی‌گرانه‌ی تصورِ بازو. بازو چنان رفتار می‌کند که گویی برای بازیِ تداعی‌ها وجود ندارد. بی‌گمان اگر شرایطِ مادیِ متناظر با تصورِ بازو عمیقاً دگرگون شوند، این تصور نیز از دست خواهد رفت؛ اما باید نشان دهم که این تصور می‌تواند بدونِ نابودشدن و بدونِ آسیب‌دیدنِ زیرلایه‌ی مادی‌اش (بافتِ عصبیِ ناحیه‌ی متناظرِ قشر) دسترس‌ناپذیر باشد.",
+      "en": "Considered psychologically, the paralysis of the arm consists in the fact that the conception of the arm cannot enter into association with the other ideas constituting the ego [moi] of which the subject’s body forms an important part. The lesion would therefore be the abolition of the associative accessibility of the conception of the arm. The arm behaves as though it did not exist for the play of associations. There is no doubt that, if the material conditions corresponding to the conception of the arm are profoundly altered, the conception will also be lost. But I have to show that it can be inaccessible without being destroyed and without its material substratum (the nervous tissue of the corresponding region of the cortex) being damaged.",
+      "alignments": [
+        {
+          "de": "conception",
+          "fa": "تصور"
+        },
+        {
+          "de": "idée",
+          "fa": "ایده"
+        },
+        {
+          "de": "moi",
+          "fa": "من"
+        },
+        {
+          "de": "association",
+          "fa": "تداعی"
+        },
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        },
+        {
+          "de": "accessibilité associative",
+          "fa": "دسترس‌پذیریِ تداعی‌گرانه"
+        },
+        {
+          "de": "substratum matériel",
+          "fa": "زیرلایه‌ی مادی"
         }
       ]
     }
