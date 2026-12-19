@@ -8,73 +8,433 @@
       "id": "hh-001",
       "de": "Ich entschließe mich hier, einen einzelnen Fall von Heilung durch hypnotische Suggestion zu veröffentlichen, weil derselbe durch eine Reihe von Nebenumständen beweiskräftiger und durchsichtiger geworden ist, als die Mehrzahl unserer Heilerfolge zu sein pflegt.",
       "fa": "در اینجا بر آن شده‌ام که موردی منفرد از درمان به‌وسیله‌ی تلقین هیپنوتیزمی را منتشر کنم؛ زیرا مجموعه‌ای از شرایط جانبی آن را از بیشتر موفقیت‌های درمانی معمول ما روشن‌تر و از حیث اثباتی معتبرتر ساخته است.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "einzelnen Fall",
+          "fa": "موردی منفرد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Nebenumständen",
+          "fa": "شرایط جانبی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-002",
       "de": "Die Frau, welcher ich in einem für sie bedeutsamen Moment ihrer Existenz Hilfe leisten konnte, war mir seit Jahren bekannt und blieb mehrere Jahre später unter meiner Beobachtung; die Störung, von welcher sie die hypnotische Suggestion befreite, war einige Zeit vorher zum erstenmal aufgetreten, erfolglos bekämpft worden und hatte der Kranken einen Verzicht abgenötigt, dessen sie das zweitemal durch meine Hilfe enthoben war, während ein Jahr später dieselbe Störung sich neuerdings einstellte, und auf dieselbe Weise neuerdings überwunden wurde. Der Erfolg der Therapie war ein für die Kranke wertvoller, der auch so lange anhielt, als die Kranke die der Störung unterworfene Funktion ausüben wollte; und endlich dürfte es für diesen Fall gelungen sein, den einfachen psychischen Mechanismus der Störung nachzuweisen und ihn mit ähnlichen Vorgängen auf dem Gebiete der Nervenpathologie in Beziehung zu setzen.",
       "fa": "زنی که توانستم در لحظه‌ای مهم از زندگی‌اش به او یاری رسانم، سال‌ها بود که برایم آشنا بود و چندین سال پس از آن نیز تحت مشاهده‌ی من باقی ماند. اختلالی که تلقین هیپنوتیزمی او را از آن رهانید، مدتی پیش برای نخستین بار بروز کرده بود؛ مقابله با آن بی‌نتیجه مانده و بیمار را ناگزیر به چشم‌پوشی از چیزی کرده بود که بار دوم به یاری من از آن چشم‌پوشی معاف شد. یک سال بعد همان اختلال دوباره پدید آمد و به همان شیوه دوباره برطرف شد. موفقیت درمان برای بیمار ارزشمند بود و تا زمانی دوام آورد که او می‌خواست کارکردِ دستخوش اختلال را به انجام رساند. سرانجام، به نظر می‌رسد در این مورد توانسته‌ایم سازوکار روانی ساده‌ی اختلال را نشان دهیم و آن را با فرایندهای مشابه در حوزه‌ی آسیب‌شناسی عصبی مرتبط سازیم.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "ähnlichen Vorgängen",
+          "fa": "فرایندهای مشابه",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "ein Jahr später",
+          "fa": "یک سال بعد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "mehrere Jahre",
+          "fa": "چندین سال",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "seit Jahren",
+          "fa": "سال‌ها",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Beobachtung",
+          "fa": "مشاهده‌ی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Funktion",
+          "fa": "کارکردِ",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kranke",
+          "fa": "بیمار",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kranke",
+          "fa": "بیمار",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        }
+      ]
     },
     {
       "id": "hh-003",
       "de": "Es handelt sich, um nicht länger in Rätseln sprechen zu müssen, um einen Fall, in dem eine Mutter ihr Neugeborenes nicht zu nähren vermochte, ehe sich die hypnotische Suggestion eingemengt hatte, und in dem die Vorgänge bei einem früheren und einem späteren Kinde eine nur selten mögliche Kontrolle des therapeutischen Erfolges gestatteten.",
       "fa": "برای آنکه دیگر معماگونه سخن نگوییم، موضوع موردی است که در آن مادری پیش از مداخله‌ی تلقین هیپنوتیزمی قادر به شیر دادن به نوزاد خود نبود و رویدادهای مربوط به فرزند پیشین و فرزند بعدی امکان بررسی موفقیت درمان را به شیوه‌ای فراهم کردند که به‌ندرت میسر می‌شود.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Neugeborenes",
+          "fa": "نوزاد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-004",
       "de": "Das Objekt der nachstehenden Krankengeschichte ist eine junge Frau zwischen zwanzig und dreißig Jahren, mit der ich zufällig seit den Kinderjahren in Verkehr gestanden hatte, und die infolge ihrer Tüchtigkeit, ruhigen Besonnenheit und Natürlichkeit bei niemandem, auch nicht bei ihrem Hausarzte, im Rufe einer Nervösen stand. Mit Rücksicht auf die hier erzählten Begebenheiten muß ich sie als eine hystérique d'occasion nach Charcots glücklichem Ausdruck bezeichnen. Man weiß, daß diese Kategorie der vortrefflichsten Mischung von Eigenschaften und einer sonst ungestörten nervösen Gesundheit nicht widerspricht. Von ihrer Familie kenne ich die in keiner Weise nervöse Mutter und eine ähnlich geartete, gesunde, jüngere Schwester. Ein Bruder hat eine typische Jugendneurasthenie durchgemacht, die ihn auch zum Scheitern in seinen Lebensplänen gebracht hat. Ich kenne die Ätiologie und den Verlauf dieser Erkrankung, die sich in meiner ärztlichen Erfahrung alljährlich mehrmals in der nämlichen Weise wiederholt. Bei ursprünglich guter Anlage die gewöhnliche sexuelle Verirrung der Pubertätszeit, dann die Überarbeitung der Studentenjahre, das Prüfungsstudium, eine Gonorrhoe und im Anschluß an diese der plötzliche Ausbruch einer Dyspepsie in Begleitung jener hartnäckigen, fast unbegreiflichen Stuhlverstopfung. Nach Monaten Ablösung dieser Verstopfung durch Kopfdruck, Verstimmung, Arbeitsunfähigkeit, und von da an entwickelt sich jene Charaktereinschränkung und egoistische Verkümmerung, welche den Kranken zur Geißel seiner Familie machen. Es ist mir nicht sicher, ob diese Form von Neurasthenie nicht in allen Stücken erworben werden kann, und ich lasse daher, zumal da ich die anderen Verwandten meiner Patientin nicht kenne, die Frage offen, ob in ihrer Familie eine hereditäre Disposition für Neurosen anzunehmen ist.",
       "fa": "موضوع شرح‌حال بالینی زیر زنی جوان، میان بیست تا سی سال، است که از قضا از دوران کودکی با او معاشرت داشتم و به‌سبب کاردانی، خویشتن‌داری آرام و رفتار طبیعی‌اش، نزد هیچ‌کس، حتی پزشک خانوادگی‌اش، به عصبی بودن شهرت نداشت. با توجه به رویدادهایی که در اینجا روایت می‌شوند، باید او را به تعبیر رسای شارکو «هیستریکِ موقعیتی» بنامم. می‌دانیم که این مقوله با عالی‌ترین ترکیب صفات و سلامت عصبیِ در سایر موارد بی‌اختلال منافاتی ندارد. از خانواده‌اش مادرش را که به‌هیچ‌وجه عصبی نیست و خواهر کوچک‌تر و سالمش را که سرشتی مشابه دارد، می‌شناسم. یکی از برادرانش دوره‌ای از نوراستنیِ معمولِ جوانی را پشت سر گذاشته که موجب ناکامی او در برنامه‌های زندگی‌اش نیز شده است. سبب‌شناسی و سیر این بیماری را می‌شناسم که در تجربه‌ی پزشکی من هر سال چندین بار به همین شیوه تکرار می‌شود: با وجود سرشت مساعد اولیه، انحراف جنسی معمول دوران بلوغ، سپس کار مفرط سال‌های دانشجویی، مطالعه برای امتحانات، سوزاک و به دنبال آن بروز ناگهانی سوءهاضمه همراه با آن یبوست سرسخت و تقریباً فهم‌ناپذیر. پس از چند ماه، احساس فشار در سر، بدخلقی و ناتوانی در کار جای یبوست را می‌گیرند و از آن پس محدودشدگی منش و تحلیل‌رفتگی خودخواهانه‌ای شکل می‌گیرد که بیمار را به بلای جان خانواده‌اش بدل می‌کند. برایم مسلم نیست که این شکل از نوراستنی نتواند از هر جهت اکتسابی باشد؛ ازاین‌رو، به‌ویژه چون دیگر خویشاوندان بیمارم را نمی‌شناسم، این پرسش را باز می‌گذارم که آیا باید در خانواده‌ی او آمادگی ارثی برای روان‌نژندی‌ها فرض کرد یا نه.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Arbeitsunfähigkeit",
+          "fa": "ناتوانی در کار",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Pubertätszeit",
+          "fa": "دوران بلوغ",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Überarbeitung",
+          "fa": "کار مفرط",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kinderjahren",
+          "fa": "دوران کودکی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Verstimmung",
+          "fa": "بدخلقی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "junge Frau",
+          "fa": "زنی جوان",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Gesundheit",
+          "fa": "سلامت",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hausarzte",
+          "fa": "پزشک خانوادگی‌اش",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kopfdruck",
+          "fa": "احساس فشار در سر",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-005",
       "de": "Die Patientin hatte, als die Geburt des ersten Kindes aus ihrer glücklichen Ehe herannahte, die Absicht, dasselbe selbst zu nähren. Der Geburtsakt verlief nicht schwieriger, als es bei älteren Erstgebärenden zu sein pflegt, wurde durch Forceps beendigt. Der Wöchnerin gelang es aber nicht, trotz ihres günstigen Körperbaues, dem Kinde eine gute Nährmutter zu sein. Die Milch kam nicht reichlich, das Anlegen verursachte Schmerzen, der Appetit mangelte, ein bedenklicher Widerwille gegen die Nahrungsaufnahme stellte sich ein, die Nächte waren erregt und schlaflos, und um Mutter und Kind nicht weiter zu gefährden, wurde der Versuch nach vierzehn Tagen als mißglückt abgebrochen und das Kind einer Amme übergeben, wonach alle Beschwerden der Mutter rasch verschwanden. Ich bemerke, daß ich von diesem ersten Laktationsversuch nicht als Arzt und Augenzeuge berichten kann.",
       "fa": "هنگامی که تولد نخستین فرزند بیمار از ازدواج سعادتمندانه‌اش نزدیک می‌شد، قصد داشت خود به او شیر بدهد. زایمان دشوارتر از آنچه معمولاً در زنان مسن‌ترِ نخست‌زا رخ می‌دهد نبود و با فورسپس پایان یافت. بااین‌حال، زن تازه‌زا با وجود ساختمان بدنی مساعدش نتوانست مادر شیرده خوبی برای کودک باشد. شیر فراوان نبود، گذاشتن کودک بر پستان درد ایجاد می‌کرد، اشتها وجود نداشت، بیزاری نگران‌کننده‌ای از خوردن غذا پدید آمد و شب‌ها با بی‌قراری و بی‌خوابی می‌گذشت. برای آنکه مادر و کودک بیش از این به خطر نیفتند، پس از چهارده روز کوشش ناموفق را متوقف کردند و کودک را به دایه سپردند؛ پس از آن تمامی ناراحتی‌های مادر به‌سرعت ناپدید شد. یادآور می‌شوم که نمی‌توانم درباره‌ی این نخستین کوشش برای شیردهی در مقام پزشک و شاهد عینی گزارش دهم.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "glücklichen Ehe",
+          "fa": "ازدواج سعادتمندانه‌اش",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "vierzehn Tagen",
+          "fa": "چهارده روز",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Augenzeuge",
+          "fa": "شاهد عینی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Schmerzen",
+          "fa": "درد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "schlaflos",
+          "fa": "بی‌خوابی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Absicht",
+          "fa": "قصد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-006",
       "de": "Drei Jahre später erfolgte die Geburt eines zweiten Kindes und diesmal ließen auch äußere Umstände es wünschenswert erscheinen, eine Amme zu umgehen. Die Bemühungen der Mutter, selbst zu nähren, schienen aber weniger Erfolg zu haben und peinlichere Erscheinungen hervorzurufen als das erstemal. Die junge Mutter erbrach alle Nahrung, geriet in Aufregung, wenn sie dieselbe an ihr Bett bringen sah, war absolut schlaflos und so verstimmt über ihre Unfähigkeit, daß die beiden Ärzte der Familie, die in dieser Stadt so allgemein bekannten Ärzte Dr. Breuer und Dr. Lott, diesmal von einer längeren Fortsetzung des Versuches nichts wissen wollten. Sie rieten nur noch zu einem Versuch mit hypnotischer Suggestion und setzten durch, daß ich am Abend des vierten Tages als Arzt zu der mir befreundeten Frau geholt wurde.",
       "fa": "سه سال بعد فرزند دوم به دنیا آمد و این بار شرایط بیرونی نیز پرهیز از گرفتن دایه را مطلوب می‌ساخت. اما کوشش مادر برای آنکه خود شیر بدهد، ظاهراً موفقیت کمتری داشت و پدیده‌های رنج‌آورتری نسبت به بار نخست ایجاد می‌کرد. مادر جوان تمامی غذا را استفراغ می‌کرد، با دیدن آوردن غذا به کنار بسترش دچار بی‌قراری می‌شد، مطلقاً نمی‌خوابید و از ناتوانی خود چنان ناخشنود بود که دو پزشک خانواده، دکتر بروئر و دکتر لوت، که در این شهر بسیار شناخته‌شده بودند، این بار به هیچ روی خواهان ادامه‌ی طولانی‌تر این کوشش نبودند. تنها آزمودن تلقین هیپنوتیزمی را توصیه کردند و ترتیبی دادند که شامگاه روز چهارم، در مقام پزشک، بر بالین این زن که با او دوستی داشتم فراخوانده شوم.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Drei Jahre später",
+          "fa": "سه سال بعد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "äußere Umstände",
+          "fa": "شرایط بیرونی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "vierten Tages",
+          "fa": "روز چهارم",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "erbrach",
+          "fa": "استفراغ می‌کرد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Mutter",
+          "fa": "مادر",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Mutter",
+          "fa": "مادر",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Ärzte",
+          "fa": "پزشک",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Ärzte",
+          "fa": "پزشک",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        }
+      ]
     },
     {
       "id": "hh-007",
       "de": "Ich fand sie mit hochgeröteten Wangen zu Bette liegend, wütend über ihre Unfähigkeit, das Kind zu nähren, die sich bei jedem Versuch steigerte und der sie doch mit allen Kräften widerstrebte. Um das Erbrechen zu vermeiden, hatte sie diesen Tag über nichts zu sich genommen. Das Epigastrium war vorgewölbt, auf Druck empfindlich, die aufgelegte Hand fühlte den Magen unruhig, von Zeit zu Zeit erfolgte geruchloses Aufstoßen, die Kranke klagte über beständigen üblen Geschmack im Munde. Die Ära des hochtympanitischen Magenschalles war erheblich vergrößert. Ich wurde nicht als willkommener Retter aus der Not begrüßt, sondern offenbar nur widerwillig angenommen und durfte auf nicht viel Zutrauen rechnen.",
       "fa": "او را در بستر، با گونه‌هایی به‌شدت برافروخته یافتم؛ از ناتوانی خود در شیر دادن به کودک خشمگین بود، ناتوانی‌ای که با هر کوشش شدت می‌یافت و بااین‌حال با تمام توان در برابر آن مقاومت می‌کرد. برای جلوگیری از استفراغ، در تمام آن روز چیزی نخورده بود. ناحیه‌ی بالای شکم برآمده و به فشار حساس بود؛ با گذاشتن دست بر آن، بی‌قراری معده احساس می‌شد. گهگاه آروغ‌های بی‌بو می‌زد و از مزه‌ی ناخوشایند دائمی در دهان شکایت داشت. گستره‌ی صدای طبل‌مانندِ زیرِ معده در دق به‌طور چشمگیری افزایش یافته بود. نه همچون نجات‌دهنده‌ای که آمدنش مایه‌ی خرسندی باشد، بلکه آشکارا با بی‌میلی پذیرفته شدم و نمی‌توانستم انتظار اعتماد چندانی داشته باشم.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "üblen Geschmack",
+          "fa": "مزه‌ی ناخوشایند",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Zutrauen",
+          "fa": "اعتماد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "wütend",
+          "fa": "خشمگین",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-008",
       "de": "Ich versuchte sofort, die Hypnose durch Fixierenlassen bei beständigem Einreden der Symptome des Schlafes herbeizuführen. Nach drei Minuten lag die Kranke mit dem ruhigen Gesichtsausdruck einer tief Schlafenden da. Ich weiß mich nicht zu erinnern, ob ich auf Katalepsie und andere Erscheinungen von Folgsamkeit geprüft habe. Ich bediente mich der Suggestion, um allen ihren Befürchtungen und den Empfindungen, auf welche sich die Befürchtungen stützten, zu widersprechen. „Haben Sie keine Angst, Sie werden eine ausgezeichnete Amme sein, bei der das Kind prächtig gedeihen wird. Ihr Magen ist ganz ruhig, Ihr Appetit ausgezeichnet, Sie sehnen sich nach einer Mahlzeit u. dgl.“ Die Kranke schlief weiter, als ich sie für einige Minuten verließ, und zeigte sich amnestisch, nachdem ich sie erweckt hatte. Ehe ich fortging, mußte ich noch einer besorgten Bemerkung des Mannes widersprechen, daß die Hypnose wohl die Nerven einer Frau gründlich ruinieren könne.",
       "fa": "بی‌درنگ کوشیدم با واداشتن او به خیره شدن و تلقین مداوم نشانه‌های خواب، هیپنوز را القا کنم. پس از سه دقیقه، بیمار با حالت آرام چهره‌ی کسی که به خوابی عمیق فرو رفته است، دراز کشیده بود. به یاد نمی‌آورم که آیا کاتالپسی و دیگر پدیده‌های فرمان‌پذیری را آزمودم یا نه. از تلقین بهره گرفتم تا با تمامی بیم‌های او و احساس‌هایی که این بیم‌ها بر آن‌ها استوار بودند، مخالفت کنم. «نترسید، شما مادر شیرده بسیار خوبی خواهید بود که کودک نزد او به‌خوبی رشد خواهد کرد. معده‌تان کاملاً آرام است، اشتهایتان عالی است، مشتاق خوردن یک وعده غذا هستید و مانند این‌ها.» هنگامی که بیمار را برای چند دقیقه ترک کردم، همچنان خوابید و پس از آنکه بیدارش کردم، دچار فراموشی بود. پیش از رفتن، هنوز می‌بایست با اظهار نگرانی شوهرش مخالفت کنم که هیپنوز ممکن است اعصاب یک زن را به‌کلی تباه کند.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Fixierenlassen",
+          "fa": "خیره شدن",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "drei Minuten",
+          "fa": "سه دقیقه",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Folgsamkeit",
+          "fa": "فرمان‌پذیری",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Mahlzeit",
+          "fa": "وعده غذا",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Kranke",
+          "fa": "بیمار",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kranke",
+          "fa": "بیمار",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        }
+      ]
     },
     {
       "id": "hh-009",
       "de": "Am nächsten Abend erfuhr ich, was mir als ein Unterpfand des Erfolges galt, den Angehörigen und der Kranken aber merkwürdigerweise keinen Eindruck gemacht hatte. Die Wöchnerin hatte ohne Beschwerde zu Abend gegessen, ruhig geschlafen und auch am Vormittag sich wie das Kind tadellos ernährt. Die etwas reichliche Mittagsmahlzeit war aber zuviel für sie gewesen. Kaum daß dieselbe aufgetragen war, erwachte in ihr der frühere Widerwille, es trat Erbrechen ein, noch ehe sie etwas berührt hatte, das Kind anzulegen war unmöglich geworden, und alle objektiven Zeichen waren bei meinem Erscheinen wieder wie am Vorabend. Mein Argument, daß jetzt alles gewonnen sei, nachdem sie sich überzeugt hätte, daß die Störung weichen könne und auch für einen halben Tag gewichen sei, blieb wirkungslos.",
       "fa": "شامگاه روز بعد از چیزی آگاه شدم که آن را نوید موفقیت می‌دانستم، اما شگفت آنکه بر نزدیکان و خود بیمار تأثیری نگذاشته بود. زن تازه‌زا بدون ناراحتی شام خورده، آرام خوابیده و پیش از ظهر نیز هم خود به‌خوبی غذا خورده و هم کودک را به‌خوبی تغذیه کرده بود. اما ناهار نسبتاً مفصل برایش بیش از اندازه بود. همین که غذا را آوردند، بیزاری پیشین در او بیدار شد؛ پیش از آنکه به چیزی دست بزند، استفراغ آغاز شد، گذاشتن کودک بر پستان ناممکن شده بود و هنگام ورودم تمامی نشانه‌های عینی دوباره همانند شب پیش بودند. استدلالم که اکنون همه‌چیز به دست آمده است، زیرا خود دریافته که اختلال می‌تواند برطرف شود و برای نیم‌روز نیز برطرف شده بود، بی‌اثر ماند.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "wirkungslos",
+          "fa": "بی‌اثر",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "halben Tag",
+          "fa": "نیم‌روز",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kind",
+          "fa": "کودک",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Kind",
+          "fa": "کودک",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        }
+      ]
     },
     {
       "id": "hh-010",
       "de": "Ich war nun bei der zweiten Hypnose, die ebenso rasch zum Somnambulismus führte, energischer und zuversichtlicher. Die Kranke werde fünf Minuten nach meinem Fortgehen die Ihrigen etwas unwillig anfahren: wo denn das Essen bleibe, ob man denn die Absicht habe, sie auszuhungern, woher sie denn das Kind nähren solle, wenn sie nichts bekäme u. dgl. Als ich am dritten Abend wiederkehrte, ließ die Wöchnerin keine weitere Behandlung zu. Es fehle ihr nichts mehr, sie habe ausgezeichneten Appetit und reichlich Milch für das Kind, das Anlegen des Kindes mache ihr nicht die geringsten Schwierigkeiten u. dgl. Dem Manne war es etwas unheimlich erschienen, daß sie gestern Abend bald nach meinem Fortgehen so ungestüm nach Nahrung verlangt und der Mutter Vorwürfe gemacht habe, wie es niemals ihre Art gewesen. Seither gehe aber alles gut.",
       "fa": "این بار در هیپنوز دوم، که به همان سرعت به خواب‌گردی هیپنوتیزمی انجامید، قاطع‌تر و مطمئن‌تر بودم. بیمار پنج دقیقه پس از رفتنم با اندکی ناخشنودی به نزدیکانش پرخاش خواهد کرد: پس غذا کجاست؟ آیا قصد دارند او را از گرسنگی از پا درآورند؟ اگر چیزی به او ندهند، چگونه باید کودک را تغذیه کند؟ و مانند این‌ها. هنگامی که شامگاه سوم بازگشتم، زن تازه‌زا دیگر اجازه‌ی ادامه‌ی درمان را نداد. می‌گفت دیگر مشکلی ندارد، اشتهایش عالی است و برای کودک شیر فراوان دارد، گذاشتن کودک بر پستان کوچک‌ترین دشواری‌ای برایش ایجاد نمی‌کند و مانند این‌ها. برای شوهرش اندکی وهم‌آور بود که او شب گذشته، اندکی پس از رفتنم، با چنان بی‌تابی‌ای غذا خواسته و مادرش را سرزنش کرده بود که هرگز از عادت‌هایش نبود. اما از آن هنگام همه‌چیز به‌خوبی پیش می‌رفت.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "fünf Minuten",
+          "fa": "پنج دقیقه",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Absicht",
+          "fa": "قصد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-011",
       "de": "Ich hatte nichts mehr dabei zu tun. Die Frau nährte das Kind acht Monate lang, und ich hatte häufig Gelegenheit, mich freundschaftlich von dem Wohlbefinden beider Personen zu überzeugen. Nur fand ich es unverständlich und verdrießlich, daß von jener merkwürdigen Leistung niemals zwischen uns die Rede war.",
       "fa": "دیگر کاری در این میان نداشتم. زن هشت ماه به کودک شیر داد و من بارها فرصت یافتم در دیدارهای دوستانه از سلامت و آسایش هر دو اطمینان حاصل کنم. تنها برایم فهم‌ناپذیر و ناخوشایند بود که هرگز میان ما سخنی از آن دستاورد شگفت‌انگیز به میان نیامد.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "acht Monate",
+          "fa": "هشت ماه",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        }
+      ]
     },
     {
       "id": "hh-012",
       "de": "Indessen kam meine Zeit ein Jahr später, als ein drittes Kind dieselben Ansprüche an die Mutter stellte, welche sie ebenso wenig wie die vorigen Male zu befriedigen vermochte. Ich traf die Frau in demselben Zustande wie voriges Jahr, und geradezu erbittert gegen sich, daß sie gegen die Eßabneigung und die anderen Symptome mit ihrem Willen nichts vermochte. Die Hypnose des ersten Abends hatte auch nur den Erfolg, die Kranke noch hoffnungsloser zu machen. Nach der zweiten Hypnose war der Symptomkomplex wiederum so vollständig abgeschnitten, daß es einer dritten nicht bedurfte. Die Frau hat auch dieses Kind, das heute eineinhalb Jahre alt ist, ohne alle Beschwerde genährt und sich des ungestörtesten Wohlbefindens erfreut.",
       "fa": "بااین‌حال، یک سال بعد نوبت من فرا رسید؛ هنگامی که فرزند سوم همان مطالبات را از مادر داشت که او، همچون دفعات پیشین، قادر به برآوردنشان نبود. زن را در همان وضعیت سال گذشته یافتم؛ از خود به‌راستی خشمگین بود که با اراده‌اش نمی‌توانست در برابر بیزاری از خوردن و دیگر نشانه‌ها کاری از پیش ببرد. هیپنوز شب نخست نیز تنها این نتیجه را داشت که بیمار را نومیدتر کند. پس از هیپنوز دوم، مجموعه‌ی نشانه‌ها بار دیگر چنان به‌طور کامل قطع شد که نیازی به هیپنوز سوم نبود. زن به این کودک نیز، که اکنون یک‌سال‌ونیم دارد، بدون هیچ ناراحتی شیر داده و از آسایشی کاملاً بی‌اختلال برخوردار بوده است.",
-      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "ein Jahr später",
+          "fa": "یک سال بعد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "drittes Kind",
+          "fa": "فرزند سوم",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        }
+      ]
     },
     {
       "id": "hh-013",
@@ -85,6 +445,18 @@
         {
           "de": "Hypnose",
           "fa": "هیپنوز"
+        },
+        {
+          "de": "Wiederholung des Erfolges",
+          "fa": "تکرار موفقیت",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Motiv",
+          "fa": "انگیزه‌ای",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -165,6 +537,18 @@
         {
           "de": "Neurosen",
           "fa": "روان‌نژندی‌ها"
+        },
+        {
+          "de": "Gegenerwartung",
+          "fa": "ضدانتظار",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Vorstellungen",
+          "fa": "بازنمایی‌ها",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -201,6 +585,54 @@
         {
           "de": "Hysterie",
           "fa": "هیستری"
+        },
+        {
+          "de": "Kontrastvorstellung",
+          "fa": "بازنمایی متضاد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Status nervosus",
+          "fa": "وضعیت عصبی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Verstimmung",
+          "fa": "بدخلقی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Gesundheit",
+          "fa": "سلامت",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "deOccurrence": 3,
+          "faOccurrence": 3
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد",
+          "deOccurrence": 3,
+          "faOccurrence": 3
         }
       ]
     },
@@ -237,6 +669,18 @@
         {
           "de": "folie de doute",
           "fa": "جنون شک"
+        },
+        {
+          "de": "pessimistische Neigung",
+          "fa": "گرایشی عموماً بدبینانه",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Status nervosus",
+          "fa": "وضعیت عصبی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -281,6 +725,18 @@
         {
           "de": "Vorsatz",
           "fa": "قصد"
+        },
+        {
+          "de": "Willensvorstellung",
+          "fa": "بازنمایی اراده",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Bewußtseinsakt",
+          "fa": "کنش آگاهی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -329,6 +785,30 @@
         {
           "de": "Verdauungstrakt",
           "fa": "دستگاه گوارش"
+        },
+        {
+          "de": "Säuggeschäft",
+          "fa": "شیردهی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Schmerzen",
+          "fa": "درد",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hysterica",
+          "fa": "زن هیستریک",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Furcht",
+          "fa": "ترس",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -345,6 +825,12 @@
         {
           "de": "Gelegenheitsursache",
           "fa": "علت موقعیتی"
+        },
+        {
+          "de": "Erschöpfung",
+          "fa": "فرسودگی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -361,6 +847,12 @@
         {
           "de": "psychischen Mechanismus",
           "fa": "سازوکار روانی"
+        },
+        {
+          "de": "Säuggeschäft",
+          "fa": "شیردهی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -385,6 +877,12 @@
         {
           "de": "Tic",
           "fa": "تیک"
+        },
+        {
+          "de": "hysterische Dame",
+          "fa": "بانویی هیستریک",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -421,6 +919,18 @@
         {
           "de": "Vorsatz",
           "fa": "قصد"
+        },
+        {
+          "de": "echter Tic",
+          "fa": "تیکی واقعی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Schnalzen",
+          "fa": "صدای تق‌تق زبان",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -457,6 +967,24 @@
         {
           "de": "hysterischen Disposition",
           "fa": "آمادگی هیستریک"
+        },
+        {
+          "de": "materiellen Grundlagen",
+          "fa": "مبانی مادی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Erschöpfung",
+          "fa": "فرسودگی",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "partielle",
+          "fa": "جزئی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -489,6 +1017,48 @@
         {
           "de": "hysterischen Erschöpfung",
           "fa": "فرسودگی هیستریک"
+        },
+        {
+          "de": "ungezügelter Erotik",
+          "fa": "شهوت‌ورزی مهارگسیخته",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "hysterische Anfälle",
+          "fa": "حمله‌های هیستریکی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Gotteslästerungen",
+          "fa": "کفرگویی‌های شدید",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Mittelalters",
+          "fa": "قرون وسطی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Nonnen",
+          "fa": "راهبه‌ها",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -517,6 +1087,18 @@
         {
           "de": "Kontrastvorstellungen",
           "fa": "بازنمایی‌های متضاد"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 2,
+          "faOccurrence": 2
         }
       ]
     },
@@ -545,6 +1127,12 @@
         {
           "de": "Ichbewußtsein",
           "fa": "آگاهیِ منِ حاکم"
+        },
+        {
+          "de": "Spuk",
+          "fa": "اشباح",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -585,6 +1173,54 @@
         {
           "de": "Objektivierung der Kontrastvorstellung",
           "fa": "عینیت‌یابی بازنمایی متضاد"
+        },
+        {
+          "de": "tic convulsif",
+          "fa": "تیک تشنجی",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "deOccurrence": 3,
+          "faOccurrence": 3
+        },
+        {
+          "de": "Charcot",
+          "fa": "شارکو",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Charcot",
+          "fa": "شارکو",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Guinon",
+          "fa": "گینون",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Guinon",
+          "fa": "گینون",
+          "deOccurrence": 2,
+          "faOccurrence": 2
         }
       ]
     },
@@ -609,6 +1245,18 @@
         {
           "de": "unwillkürlichen Bewegungen",
           "fa": "حرکات غیرارادی"
+        },
+        {
+          "de": "häßlichen Bewegungen",
+          "fa": "حرکات زشت",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Komiker",
+          "fa": "کمدینی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -641,6 +1289,24 @@
         {
           "de": "Verwirklichung des Gefürchteten",
           "fa": "تحقق همان امر هراس‌آور"
+        },
+        {
+          "de": "Koprolalie",
+          "fa": "کوپرولالی",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Furcht",
+          "fa": "ترس",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Wurzel",
+          "fa": "ریشه‌ی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -669,6 +1335,24 @@
         {
           "de": "Sprachschatz",
           "fa": "مجموعه‌ی واژگان"
+        },
+        {
+          "de": "Koprolalie",
+          "fa": "کوپرولالی",
+          "deOccurrence": 2,
+          "faOccurrence": 2
+        },
+        {
+          "de": "Anamnese",
+          "fa": "شرح‌حالی",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Guinon",
+          "fa": "گینون",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
@@ -701,6 +1385,24 @@
         {
           "de": "Tic",
           "fa": "تیک"
+        },
+        {
+          "de": "erwachsenen Mann",
+          "fa": "مردی بالغ",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Schulstunden",
+          "fa": "ساعات درس",
+          "deOccurrence": 1,
+          "faOccurrence": 1
+        },
+        {
+          "de": "Maria",
+          "fa": "ماریا",
+          "deOccurrence": 1,
+          "faOccurrence": 1
         }
       ]
     },
