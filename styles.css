@@ -6,3 +6,7 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
 
 /* Compact German reading lines */
 .text-row .language.german{line-height:1.35;}
+
+/* Equal Latin reading line spacing */
+.text-row .language.english{line-height:1.35;}
+.article-title span[lang=fr],.library-home span[lang=fr]{text-align:left!important;font-family:var(--latin-font)}
