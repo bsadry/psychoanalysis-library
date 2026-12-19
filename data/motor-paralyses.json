@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–53 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–197",
-  "status": "بندهای ۱ تا ۳۸",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–55 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–199",
+  "status": "متن کامل؛ بندهای ۱ تا ۴۲",
   "paragraphs": [
     {
       "id": "p1",
@@ -846,6 +846,138 @@
         {
           "de": "substratum matériel",
           "fa": "زیرلایه‌ی مادی"
+        }
+      ]
+    },
+    {
+      "id": "p39",
+      "section": "IV",
+      "de": "Je commencerai par des exemples tirés de la vie sociale. On raconte l'histoire comique d'un sujet loyal qui ne voulut plus laver sa main, parce que son souverain l'avait touchée. La relation de cette main avec l'idée du roi semble si importante à la vie psychique de l'individu qu'il se refuse à faire entrer cette main en d'autres relations. Nous obéissons à la même impulsion si nous cassons le verre dans lequel nous avons bu à la santé de jeunes mariés; les anciennes tribus sauvages brûlant le cheval, les armes et même les femmes du chef mort, avec son cadavre, obéissaient à cette idée que nul ne devait plus les toucher après lui. Le motif de toutes ces actions est bien clair. La valeur affective que nous attribuons à la première association d'un objet répugne à le faire entrer en association nouvelle avec un autre objet et par suite rend l'idée de cet objet inaccessible à l'association.",
+      "fa": "با نمونه‌هایی برگرفته از زندگیِ اجتماعی آغاز خواهم کرد. حکایتِ مضحکی از رعیتی وفادار نقل می‌کنند که دیگر نمی‌خواست دستش را بشوید، زیرا فرمانروایش آن را لمس کرده بود. رابطه‌ی این دست با ایده‌ی پادشاه چنان برای زندگیِ روانیِ فرد مهم به نظر می‌رسد که از واردکردنِ این دست به روابطِ دیگر امتناع می‌ورزد. هنگامی که جامی را که به سلامتیِ زوجی تازه‌ازدواج‌کرده از آن نوشیده‌ایم می‌شکنیم، از همان تکانه پیروی می‌کنیم؛ قبایلِ وحشیِ دورانِ باستان که اسب، سلاح‌ها و حتی زنانِ رئیسِ درگذشته را همراه با جسدش می‌سوزاندند، از این ایده پیروی می‌کردند که پس از او هیچ‌کس نباید آن‌ها را لمس کند. انگیزه‌ی تمامیِ این اعمال کاملاً روشن است. ارزشِ عاطفی‌ای که به نخستین تداعیِ یک ابژه نسبت می‌دهیم، در برابرِ ورودِ آن به تداعیِ تازه‌ای با ابژه‌ای دیگر مقاومت می‌کند و در نتیجه ایده‌ی آن ابژه را برای تداعی دسترس‌ناپذیر می‌سازد.",
+      "en": "I will begin with some examples drawn from social life. A comic story is told of a loyal subject who would not wash his hand because his sovereign had touched it. The relation of this hand to the idea of the king seemed so important to the man’s psychical life that he refused to let the hand enter into any other relation. We are obeying the same impulse when we break the glass in which we have drunk the health of a young married couple. Savage tribes in antiquity, who burnt their dead chief’s horse, his weapons and even his wives along with his dead body, were obeying this idea that no-one should ever touch them after him. The force of all these actions is clear. The quota of affect which we attribute to the first association of an object has a repugnance to letting it enter into a new association with another object and consequently makes the idea of the [first] object inaccessible to association.",
+      "alignments": [
+        {
+          "de": "valeur affective",
+          "fa": "ارزشِ عاطفی"
+        },
+        {
+          "de": "association",
+          "fa": "تداعی"
+        },
+        {
+          "de": "objet",
+          "fa": "ابژه"
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "section": "IV",
+      "de": "Ce n'est pas une simple comparaison, c'est presque la chose identique, si nous passons dans le domaine de la psychologie des conceptions. Si la conception du bras se trouve engagée dans une association d'une grande valeur affective, elle sera inaccessible au jeu libre des autres associations. Le bras sera paralysé en proportion de la persistance de cette valeur affective ou de sa diminution par des moyens psychiques appropriés. C'est la solution du problème que nous avons posé, car, dans tous les cas de paralysie hystérique, on trouve que l'organe paralysé ou la fonction abolie est engagé dans une association subconsciente qui est munie d'une grande valeur affective, et l'on peut montrer que le bras devient libre aussitôt que cette valeur affective est effacée. Alors la conception du bras existe dans le substratum matériel, mais elle n'est pas accessible aux associations et impulsions conscientes parce que toute son affinité associative, pour ainsi dire, est saturée dans une association subconsciente avec le souvenir de l'événement, du trauma, qui a produit cette paralysie.",
+      "fa": "اگر به قلمروِ روان‌شناسیِ تصورات وارد شویم، این صرفاً یک مقایسه نیست، بلکه تقریباً همان پدیده است. اگر تصورِ بازو درگیرِ تداعی‌ای با ارزشِ عاطفیِ زیاد باشد، برای بازیِ آزادِ دیگر تداعی‌ها دسترس‌ناپذیر خواهد بود. بازو به تناسبِ پایداریِ این ارزشِ عاطفی یا کاهشِ آن به‌واسطه‌ی وسایلِ روانیِ مناسب، فلج خواهد بود. این راه‌حلِ مسئله‌ای است که طرح کردیم؛ زیرا در تمامیِ مواردِ فلجِ هیستریک درمی‌یابیم که اندامِ فلج‌شده یا کارکردِ زایل‌شده درگیرِ تداعی‌ای نیمه‌آگاه است که ارزشِ عاطفیِ زیادی دارد، و می‌توان نشان داد که به‌محضِ محوشدنِ این ارزشِ عاطفی، بازو آزاد می‌شود. در این صورت، تصورِ بازو در زیرلایه‌ی مادی وجود دارد، اما برای تداعی‌ها و تکانه‌های آگاهانه دسترس‌پذیر نیست، زیرا تمامیِ میلِ تداعی‌گرانه‌ی آن، به‌اصطلاح، در تداعی‌ای نیمه‌آگاه با خاطره‌ی رویداد، یعنی تروما، که این فلج را پدید آورده است، اشباع شده است.",
+      "en": "It is not a mere comparison, it is almost the identical thing, when we move into the sphere of the psychology of conceptions. If the conception of the arm is involved in an association with a large quota of affect, it will be inaccessible to the free play of other associations. The arm will be paralysed in proportion to the persistence of this quota of affect or to its diminution by appropriate psychical means. This is the solution to the problem we have raised, for, in every case of hysterical paralysis, we find that the paralysed organ or the lost function is involved in a subconscious association which is provided with a large quota of affect and it can be shown that the arm is liberated as soon as this quota is wiped out. Accordingly, the conception of the arm exists in the material substratum, but it is not accessible to conscious associations and impulses because the whole of its associative affinity, so to say, is saturated in a subconscious association with the memory of the event, the trauma, which produced the paralysis.",
+      "alignments": [
+        {
+          "de": "valeur affective",
+          "fa": "ارزشِ عاطفی"
+        },
+        {
+          "de": "conception",
+          "fa": "تصور"
+        },
+        {
+          "de": "association",
+          "fa": "تداعی"
+        },
+        {
+          "de": "subconsciente",
+          "fa": "نیمه‌آگاه"
+        },
+        {
+          "de": "trauma",
+          "fa": "تروما"
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "section": "IV",
+      "de": "C'est M. Charcot qui nous a enseigné le premier qu'il faut s'adresser à la psychologie pour l'explication de la névrose hystérique. Nous avons suivi son exemple, Breuer et moi, dans un mémoire préliminaire (Über den psychischen Mechanismus hysterischer Phänomene, Neurolog. Zentralblatt, No. 1 und 2, 1893). Nous démontrons dans ce mémoire que les symptômes permanents de l'hystérie dite non traumatique s'expliquent (à part les stigmates) par le même mécanisme que Charcot a reconnu dans les paralysies traumatiques. Mais nous donnons aussi la raison pour laquelle ces symptômes persistent et peuvent être guéris par un procédé spécial de psychothérapie hypnotique. Chaque événement, chaque impression psychique est munie d'une certaine valeur affective (Affektbetrag), dont le moi se délivre ou par la voie de réaction motrice ou par un travail psychique associatif. Si l'individu ne peut ou ne veut s'acquitter du surcroît, le souvenir de cette impression acquiert l'importance d'un trauma et devient la cause de symptômes permanents d'hystérie. L'impossibilité de l'élimination s'impose quand l'impression reste dans le subconscient. Nous avons appelé cette théorie: Das Abreagieren der Reizzuwächse.",
+      "fa": "آقای شارکو نخستین کسی بود که به ما آموخت برای تبیینِ روان‌رنجوریِ هیستریک باید به روان‌شناسی رجوع کنیم. بروئر و من در گزارشی مقدماتی (درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک، Neurolog. Zentralblatt، شماره‌های ۱ و ۲، ۱۸۹۳) از سرمشقِ او پیروی کردیم. در این گزارش نشان می‌دهیم که نشانه‌های پایدارِ هیستریِ موسوم به غیرتروماتیک (به‌استثنای انگ‌ها) با همان سازوکاری تبیین می‌شوند که شارکو در فلج‌های تروماتیک تشخیص داده بود. اما همچنین دلیلِ پایداریِ این نشانه‌ها و امکانِ درمانِ آن‌ها با روشی ویژه از روان‌درمانیِ هیپنوتیزمی را ارائه می‌کنیم. هر رویداد، هر تأثرِ روانی، واجدِ ارزشِ عاطفیِ معینی (Affektbetrag) است که منْ خود را از آن، یا از راهِ واکنشِ حرکتی یا از طریقِ کارِ روانیِ تداعی‌گرانه، رها می‌کند. اگر فرد نتواند یا نخواهد خود را از این افزوده خلاص کند، خاطره‌ی این تأثرْ اهمیتِ یک تروما را کسب می‌کند و علتِ نشانه‌های پایدارِ هیستری می‌شود. هنگامی که تأثر در نیمه‌آگاه باقی می‌ماند، حذفِ آن ناممکن می‌شود. این نظریه را «واکنش‌زداییِ افزوده‌های تحریک» (Das Abreagieren der Reizzuwächse) نامیده‌ایم.",
+      "en": "M. Charcot was the first to teach us that to explain the hysterical neurosis we must apply to psychology. Breuer and I have followed his example in a preliminary communication (1893a) ‘On the Psychical Mechanism of Hysterical Phenomena’. We show in that paper that the permanent symptoms of hysteria which are described as ‘non-traumatic’ are explained (apart from the stigmata) by the same mechanism which Charcot recognized in traumatic paralyses. But we also give the reason for the persistence of these symptoms and show why they can be cured by a special procedure of hypnotic psychotherapy. Every event, every psychical impression is provided with a certain quota of affect (Affektbetrag) of which the ego divests itself either by means of a motor reaction or by associative psychical activity. If the subject is unable or unwilling to get rid of this surplus, the memory of the impression attains the importance of a trauma and becomes the cause of permanent hysterical symptoms. The impossibility of elimination becomes evident when the impression remains in the subconscious. We have called this theory ‘Das Abreagieren der Reizzuwächse’.",
+      "alignments": [
+        {
+          "de": "valeur affective",
+          "fa": "ارزشِ عاطفی"
+        },
+        {
+          "de": "trauma",
+          "fa": "تروما"
+        },
+        {
+          "de": "moi",
+          "fa": "من"
+        },
+        {
+          "de": "réaction motrice",
+          "fa": "واکنشِ حرکتی"
+        },
+        {
+          "de": "travail psychique",
+          "fa": "کارِ روانی"
+        },
+        {
+          "de": "Affektbetrag",
+          "fa": "Affektbetrag"
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "section": "IV",
+      "de": "En résumé, je pense qu'il est bien en accord avec notre vue générale sur l'hystérie, telle que nous l'avons pu former d'après l'enseignement de M. Charcot, que la lésion dans les paralysies hystériques ne consiste pas en autre chose que dans l'inaccessibilité de la conception de l'organe ou de la fonction pour les associations du moi conscient, que cette altération purement fonctionnelle (avec intégrité de la conception même) est causée par la fixation de cette conception dans une association subconsciente avec le souvenir du trauma et que cette conception ne devient pas libre et accessible tant que la valeur affective du trauma psychique n'a pas été éliminée par la réaction motrice adéquate ou par le travail psychique conscient. Mais même si ce mécanisme n'a pas lieu, s'il faut pour la paralysie hystérique toujours une idée autosuggestive directe comme dans les cas traumatiques de M. Charcot, nous avons réussi à montrer de quelle nature la lésion ou plutôt l'altération dans la paralysie hystérique devrait être, pour expliquer ses différences avec la paralysie organique cérébrale.",
+      "fa": "خلاصه آنکه، گمان می‌کنم با دیدگاهِ کلیِ ما درباره‌ی هیستری، آن‌گونه که توانسته‌ایم بر پایه‌ی آموزه‌های آقای شارکو شکل دهیم، کاملاً سازگار است که ضایعه در فلج‌های هیستریک چیزی جز دسترس‌ناپذیریِ تصورِ اندام یا کارکرد برای تداعی‌های منِ آگاه نباشد؛ اینکه این دگرگونیِ صرفاً کارکردی (با حفظِ تمامیتِ خودِ تصور) معلولِ تثبیتِ این تصور در تداعی‌ای نیمه‌آگاه با خاطره‌ی تروما باشد؛ و اینکه این تصور تا زمانی که ارزشِ عاطفیِ ترومای روانی از طریقِ واکنشِ حرکتیِ متناسب یا کارِ روانیِ آگاهانه حذف نشده است، آزاد و دسترس‌پذیر نشود. اما حتی اگر این سازوکار رخ ندهد و برای فلجِ هیستریک همواره ایده‌ای مستقیم و خودتلقینی، همچون مواردِ تروماتیکِ آقای شارکو، ضروری باشد، موفق شده‌ایم نشان دهیم که ضایعه، یا به بیانِ دقیق‌تر دگرگونیِ فلجِ هیستریک، باید چه ماهیتی داشته باشد تا تفاوت‌های آن با فلجِ ارگانیکِ مغزی تبیین شوند.",
+      "en": "To sum up, I think that it is in complete agreement with our general view of hysteria, as we have been able to shape it under M. Charcot’s instruction, to suppose that the lesion in hysterical paralyses consists in nothing other than the inaccessibility of the organ or function concerned to the associations of the conscious ego; that this purely functional alteration (even the conception remaining unimpaired) is caused by the fixation of this conception in a subconscious association with the memory of the trauma; and that this conception does not become liberated and accessible so long as the quota of affect of the psychical trauma has not been eliminated by an adequate motor reaction or by conscious psychical activity. But even if this mechanism does not occur, if a direct autosuggestive idea is always necessary for hysterical paralysis, as it is in M. Charcot’s traumatic cases, we have succeeded in showing what the nature of the lesion, or rather of the alteration, in hysterical paralysis would have to be in order to explain the differences between it and organic cerebral paralysis.",
+      "alignments": [
+        {
+          "de": "valeur affective",
+          "fa": "ارزشِ عاطفی"
+        },
+        {
+          "de": "conception",
+          "fa": "تصور"
+        },
+        {
+          "de": "association",
+          "fa": "تداعی"
+        },
+        {
+          "de": "subconsciente",
+          "fa": "نیمه‌آگاه"
+        },
+        {
+          "de": "trauma",
+          "fa": "تروما"
+        },
+        {
+          "de": "fixation",
+          "fa": "تثبیت"
+        },
+        {
+          "de": "moi",
+          "fa": "من"
+        },
+        {
+          "de": "réaction motrice",
+          "fa": "واکنشِ حرکتی"
+        },
+        {
+          "de": "travail psychique",
+          "fa": "کارِ روانی"
+        },
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
         }
       ]
     }
