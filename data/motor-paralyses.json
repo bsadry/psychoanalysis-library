@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–41 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–189",
-  "status": "بندهای ۱ تا ۶",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–43 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–190",
+  "status": "بندهای ۱ تا ۱۲",
   "paragraphs": [
     {
       "id": "p1",
@@ -121,6 +121,138 @@
         {
           "de": "reproduction",
           "fa": "بازتولید"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "de": "Naturellement, quand la paralysie de projection est totale et d'une grande étendue, elle est aussi une paralysie en masse, et son grand caractère distinctif est effacé. D'autre part, la paralysie corticale, qui se distingue parmi les paralysies cérébrales par sa plus grande aptitude à la dissociation, présente cependant toujours le caractère d'une paralysie par représentation.",
+      "fa": "طبیعتاً هنگامی که فلجِ فرافکنی کامل و بسیار گسترده باشد، آن نیز فلجی توده‌ای است و ویژگیِ متمایزکننده‌ی اصلیِ آن محو می‌شود. از سوی دیگر، فلجِ قشری که در میانِ فلج‌های مغزی با قابلیتِ بیشترِ خود برای گسست متمایز می‌شود، بااین‌حال همواره ویژگیِ فلجِ بازنمایی را دارد.",
+      "en": "When projection paralysis is total and very extensive, it too, of course, is paralysis en masse and its main distinctive characteristic is obliterated. On the other hand, cortical paralysis, which is distinguished among cerebral paralyses by its greater tendency to dissociation, nevertheless always presents the character of a representation paralysis.",
+      "alignments": [
+        {
+          "de": "paralysie de projection",
+          "fa": "فلجِ فرافکنی"
+        },
+        {
+          "de": "paralysie corticale",
+          "fa": "فلجِ قشری"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
+        },
+        {
+          "de": "paralysie en masse",
+          "fa": "فلجی توده‌ای"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "de": "Les autres différences entre les paralysies de projection et de représentation sont bien connues; je cite parmi elles l'intégrité de la nutrition et de la réaction électrique qui se rattache à la dernière. Bien que très importants dans la clinique, ces signes n'ont pas la portée théorique qu'il faut attribuer au premier caractère différentiel que nous avons relevé, à savoir: paralysie détaillée ou en masse.",
+      "fa": "دیگر تفاوت‌های میانِ فلج‌های فرافکنی و بازنمایی به‌خوبی شناخته شده‌اند؛ از میانِ آن‌ها سالم‌ماندنِ تغذیه و واکنشِ الکتریکی را ذکر می‌کنم که با نوعِ اخیر همراه است. این نشانه‌ها، اگرچه از نظرِ بالینی بسیار مهم‌اند، اهمیتِ نظری‌ای را ندارند که باید به نخستین ویژگیِ افتراقیِ یادشده نسبت داد، یعنی فلجِ جزءبه‌جزء یا توده‌ای.",
+      "en": "The other differences between projection and representation paralyses are well known. I may instance among them the normal nutrition and the integrity of the electrical reactions [of the parts affected] which are associated with the latter. Although they are very important clinically, these signs do not possess the theoretical importance which is to be attributed to the first differential characteristic that we mentioned – paralysis détaillée and paralysis en masse.",
+      "alignments": [
+        {
+          "de": "nutrition",
+          "fa": "تغذیه"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "de": "On a assez souvent attribué à l'hystérie la faculté de simuler les affections nerveuses organiques les plus diverses. Il s'agit de savoir si d'une façon plus précise elle simule les caractères des deux sortes de paralysies organiques, s'il y a des paralysies hystériques de projection et des paralysies hystériques de représentation, comme dans la symptomatologie organique. Ici, un premier fait important se détache: l'hystérie ne simule jamais les paralysies périphéro-spinales ou de projection; les paralysies hystériques partagent seulement les caractères des paralysies organiques de représentation. C'est là un fait bien intéressant, puisque la paralysie de Bell, la paralysie radiale, etc., sont parmi les affections les plus communes du système nerveux.",
+      "fa": "اغلب تواناییِ تقلید از متنوع‌ترین عارضه‌های عصبیِ ارگانیک را به هیستری نسبت داده‌اند. مسئله این است که بدانیم آیا هیستری، به‌طورِ دقیق‌تر، ویژگی‌های هر دو گونه‌ی فلجِ ارگانیک را تقلید می‌کند؛ آیا همانندِ نشانه‌شناسیِ ارگانیک، فلج‌های هیستریکِ فرافکنی و فلج‌های هیستریکِ بازنمایی وجود دارند؟ در اینجا نخستین واقعیتِ مهم آشکار می‌شود: هیستری هرگز فلج‌های محیطی‌ـ‌نخاعی یا فرافکنی را تقلید نمی‌کند؛ فلج‌های هیستریک تنها در ویژگی‌های فلج‌های ارگانیکِ بازنمایی سهیم‌اند. این واقعیت بسیار جالب است، زیرا فلجِ بل، فلجِ عصبِ رادیال و جز آن از شایع‌ترین عارضه‌های دستگاهِ عصبی‌اند.",
+      "en": "Hysteria has fairly often been credited with a faculty for simulating the most various organic nervous disorders. The question arises whether, more precisely, it simulates the characteristics of the two sorts of organic paralyses, whether there are hysterical projection paralyses and hysterical representation paralyses like those in organic symptomatology. Here a first fact of importance emerges. Hysteria never simulates periphero-spinal or projection paralyses; hysterical paralyses only share the characteristics of organic representation paralyses. This is a most interesting fact, since Bell’s palsy, radial paralysis, etc., are among the commonest disorders of the nervous system.",
+      "alignments": [
+        {
+          "de": "l'hystérie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "de": "Il est bon de faire observer ici, de manière à éviter toute confusion, que je ne traite que de la paralysie hystérique flasque et non de la contracture hystérique. Il me paraît impossible de soumettre la paralysie et la contracture hystériques aux mêmes règles. Ce n'est que des paralysies hystériques flasques qu'on peut soutenir qu'elles n'affectent jamais un seul muscle, excepté le cas où ce muscle est l'instrument unique d'une fonction, qu'elles sont toujours des paralysies en masse, et qu'elles correspondent sous ce rapport à la paralysie de représentation, ou cérébrale organique. En outre, en ce qui concerne la nutrition des parties paralysées et leurs réactions électriques, la paralysie hystérique présente les mêmes caractères que la paralysie cérébrale organique.",
+      "fa": "برای پرهیز از هرگونه اشتباه، بهتر است در اینجا خاطرنشان کنم که تنها به فلجِ شلِ هیستریک می‌پردازم، نه به انقباضِ پایدارِ هیستریک. به نظرم ناممکن است که فلج و انقباضِ پایدارِ هیستریک را تابعِ قواعدِ یکسانی بدانیم. تنها درباره‌ی فلج‌های شلِ هیستریک می‌توان گفت که هرگز عضله‌ای منفرد را درگیر نمی‌کنند، مگر آنکه آن عضلهْ یگانه ابزارِ یک کارکرد باشد؛ همواره فلج‌هایی توده‌ای‌اند و از این حیث با فلجِ بازنمایی یا فلجِ مغزیِ ارگانیک متناظرند. افزون بر این، از حیثِ تغذیه‌ی بخش‌های فلج‌شده و واکنش‌های الکتریکیِ آن‌ها، فلجِ هیستریک همان ویژگی‌های فلجِ مغزیِ ارگانیک را نشان می‌دهد.",
+      "en": "It is desirable to point out here, in order to avoid any confusion, that I am only dealing with flaccid hysterical paralyses and not with hysterical contractures. It appears to me impossible to apply the same rules to hysterical paralyses and contractures. It is only of flaccid hysterical paralyses that it can be maintained that they never affect single muscles (except where the muscle concerned is the sole instrument of a function), that they are always paralyses en masse and that in this respect they correspond to representation paralyses or organic cerebral paralyses. Furthermore, in the matter of the nutrition of the paralysed parts and their electrical reactions, hysterical paralyses present the same characteristics as organic cerebral paralyses.",
+      "alignments": [
+        {
+          "de": "paralysie de représentation",
+          "fa": "فلجِ بازنمایی"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "nutrition",
+          "fa": "تغذیه"
+        },
+        {
+          "de": "contracture hystérique",
+          "fa": "انقباضِ پایدارِ هیستریک"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "de": "Si la paralysie hystérique se rattache ainsi à la paralysie cérébrale et particulièrement à la paralysie corticale, qui présente une plus grande facilité de dissociation, elle ne manque pas de s'en distinguer par des caractères importants. D'abord elle n'est pas soumise à cette règle, constante dans les paralysies cérébrales organiques, à savoir que le segment périphérique est toujours plus affecté que le segment central. Dans l'hystérie, l'épaule ou la cuisse peuvent être plus paralysées que la main ou le pied. Les mouvements peuvent venir dans les doigts tandis que le segment central est encore absolument inerte. On n'a pas la moindre difficulté de produire artificiellement une paralysie isolée de la cuisse, de la jambe etc., et on peut assez souvent retrouver, en clinique, ces paralysies isolées, en contradiction avec les règles de la paralysie organique cérébrale.",
+      "fa": "اگر فلجِ هیستریک بدین‌سان به فلجِ مغزی و به‌ویژه فلجِ قشری، که سهولتِ بیشتری برای گسست نشان می‌دهد، مرتبط است، با ویژگی‌های مهمی نیز از آن‌ها متمایز می‌شود. نخست آنکه تابعِ این قاعده‌ی ثابتِ فلج‌های مغزیِ ارگانیک نیست که بخشِ دورتر از مرکز همواره بیش از بخشِ نزدیک‌تر به مرکز درگیر می‌شود. در هیستری، شانه یا ران ممکن است بیش از دست یا پا فلج شوند. ممکن است حرکت در انگشتان پدیدار شود، درحالی‌که بخشِ نزدیک‌تر به مرکز هنوز کاملاً بی‌حرکت است. ایجادِ مصنوعیِ فلجِ مجزای ران، ساقِ پا و جز آن هیچ دشواری‌ای ندارد و در بالین نیز اغلب می‌توان این فلج‌های مجزا را برخلافِ قواعدِ فلجِ مغزیِ ارگانیک مشاهده کرد.",
+      "en": "If hysterical paralysis is thus associated with cerebral paralysis and in particular with cortical paralysis, which presents a greater aptitude for dissociation, it is no less distinguished from them by important characteristics. In the first place, it is not bound by the rule, which applies regularly to organic cerebral paralyses, that the distal segment is always more affected than the proximal one. In hysteria, the shoulder or the thigh may be more paralysed than the hand or the foot. Movements may appear in the fingers while the proximal segment is still absolutely inert. There is not the slightest difficulty in artificially producing an isolated paralysis of the thigh, the leg, etc., and clinically one can quite often come across these isolated paralyses, in contradiction to the rules of organic cerebral paralysis.",
+      "alignments": [
+        {
+          "de": "paralysie corticale",
+          "fa": "فلجِ قشری"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
+        },
+        {
+          "de": "l'hystérie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "de": "Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermédiaire entre la paralysie de projection et la paralysie de représentation organique. Si elle ne possède pas tous les caractères de dissociation et d'isolement propres à la première, elle n'est pas, tant s'en faut, sujette aux strictes lois qui régissent la dernière, la paralysie cérébrale. Ces restrictions faites, on peut soutenir que la paralysie hystérique est aussi une paralysie de représentation, mais d'une représentation spéciale dont la caractéristique reste à trouver.",
+      "fa": "از این حیثِ مهم، فلجِ هیستریک به‌اصطلاح حدِ واسطِ فلجِ فرافکنی و فلجِ بازنماییِ ارگانیک است. اگرچه همه‌ی ویژگی‌های گسست و جداییِ مختصِ نوعِ نخست را ندارد، به‌هیچ‌روی تابعِ قوانینِ سخت‌گیرانه‌ای نیست که بر نوعِ اخیر، یعنی فلجِ مغزی، حاکم‌اند. با درنظرگرفتنِ این قیود، می‌توان گفت که فلجِ هیستریک نیز فلجِ بازنمایی است، اما بازنمایی‌ای خاص که ویژگیِ آن هنوز باید کشف شود.",
+      "en": "In this important respect hysterical paralysis is, so to say, intermediate between organic projection paralysis and representation paralysis. If it does not possess all the characteristics of dissociation and isolation proper to the former, it is far from being submitted to the strict laws that govern the latter – cerebral paralysis. Subject to these qualifications, it may be maintained that hysterical paralysis is also a representation paralysis, but with a special kind of representation whose characteristics remain to be discovered.",
+      "alignments": [
+        {
+          "de": "paralysie de projection",
+          "fa": "فلجِ فرافکنی"
+        },
+        {
+          "de": "paralysie de représentation",
+          "fa": "فلجِ بازنمایی"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
         }
       ]
     }
