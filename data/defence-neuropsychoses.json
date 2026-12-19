@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "در دستِ تکمیل؛ مقدمه، بندهای ۱ تا ۲",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۸",
   "paragraphs": [
     {
       "id": "p1",
@@ -83,6 +83,208 @@
         {
           "de": "zum Schlusse dieses Aufsatzes",
           "fa": "در پایانِ این نوشتار"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "section": "I",
+      "de": "Ich beginne mit jener Abänderung, die mir an der Theorie der hysterischen Neurose erforderlich scheint:",
+      "fa": "با آن اصلاحی آغاز می‌کنم که در نظریه‌ی روان‌نژندیِ هیستریک ضروری به نظرم می‌رسد:",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Abänderung",
+          "fa": "اصلاحی"
+        },
+        {
+          "de": "Theorie der hysterischen Neurose",
+          "fa": "نظریه‌ی روان‌نژندیِ هیستریک"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "section": "I",
+      "de": "Daß der Symptomkomplex der Hysterie, soweit er bis jetzt ein Verständnis zuläßt, die Annahme einer Spaltung des Bewußtseins mit Bildung separater psychischer Gruppen rechtfertigt, dürfte seit den schönen Arbeiten von P. Janet, J. Breuer u. a. bereits zur allgemeinen Anerkennung gelangt sein. Weniger geklärt sind die Meinungen über die Herkunft dieser Bewußtseinsspaltung und über die Rolle, welche dieser Charakter im Gefüge der hysterischen Neurose spielt.",
+      "fa": "این‌که مجموعه‌ی نشانه‌های هیستری، تا آنجا که تاکنون فهم‌پذیر بوده است، فرضِ شکافتگیِ آگاهی همراه با تشکیلِ گروه‌های روانیِ مجزا را موجه می‌سازد، احتمالاً از زمانِ پژوهش‌های ارزشمندِ پ. ژانه، ی. بروئر و دیگران موردِ پذیرشِ عمومی قرار گرفته است. آنچه کمتر روشن شده، دیدگاه‌ها درباره‌ی منشأ این شکافتگیِ آگاهی و نقشی است که این ویژگی در ساختارِ روان‌نژندیِ هیستریک ایفا می‌کند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Symptomkomplex der Hysterie",
+          "fa": "مجموعه‌ی نشانه‌های هیستری"
+        },
+        {
+          "de": "Spaltung des Bewußtseins",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "separater psychischer Gruppen",
+          "fa": "گروه‌های روانیِ مجزا"
+        },
+        {
+          "de": "allgemeinen Anerkennung",
+          "fa": "پذیرشِ عمومی"
+        },
+        {
+          "de": "Herkunft",
+          "fa": "منشأ"
+        },
+        {
+          "de": "Gefüge der hysterischen Neurose",
+          "fa": "ساختارِ روان‌نژندیِ هیستریک"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "section": "I",
+      "de": "Nach der Lehre von Janet ist die Bewußtseinsspaltung ein primärer Zug der hysterischen Veränderung. Sie beruht auf einer angeborenen Schwäche der Fähigkeit zur psychischen Synthese, auf der Enge des „Bewußtseinsfeldes“ (champ de conscience), welche als psychisches Stigma die Degeneration der hysterischen Individuen bezeugt.",
+      "fa": "بنا بر آموزه‌ی ژانه، شکافتگیِ آگاهی ویژگیِ اولیه‌ی دگرگونیِ هیستریک است. این شکافتگی بر ضعفِ مادرزادِ تواناییِ ترکیبِ روانی و بر تنگیِ «میدانِ آگاهی» (champ de conscience) مبتنی است؛ تنگی‌ای که همچون داغِ ننگی روانی، گواهِ انحطاطِ افرادِ هیستریک است.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Lehre von Janet",
+          "fa": "آموزه‌ی ژانه"
+        },
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "primärer Zug",
+          "fa": "ویژگیِ اولیه‌ی"
+        },
+        {
+          "de": "angeborenen Schwäche",
+          "fa": "ضعفِ مادرزادِ"
+        },
+        {
+          "de": "psychischen Synthese",
+          "fa": "ترکیبِ روانی"
+        },
+        {
+          "de": "Bewußtseinsfeldes",
+          "fa": "میدانِ آگاهی"
+        },
+        {
+          "de": "Degeneration",
+          "fa": "انحطاطِ"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "section": "I",
+      "de": "Im Gegensatz zur Anschauung Janets, welche mir die mannigfaltigsten Einwände zuzulassen scheint, steht jene, die J. Breuer in unserer gemeinsamen Mitteilung vertreten hat. Nach Breuer ist „Grundlage und Bedingung“ der Hysterie das Vorkommen von eigentümlichen traumartigen Bewußtseinszuständen mit eingeschränkter Assoziationsfähigkeit, für welche er den Namen „hypnoide Zustände“ vorschlägt. Die Bewußtseinsspaltung ist dann eine sekundäre, erworbene; sie kommt dadurch zustande, daß die in hypnoiden Zuständen aufgetauchten Vorstellungen vom assoziativen Verkehr mit dem übrigen Bewußtseinsinhalte abgeschnitten sind.",
+      "fa": "در برابرِ دیدگاهِ ژانه، که به نظرم پذیرای ایرادهای بسیار گوناگون است، دیدگاهی قرار دارد که ی. بروئر در گزارشِ مشترکمان از آن دفاع کرده است. به نظرِ بروئر، «مبنا و شرطِ» هیستری، وقوعِ حالاتِ خاصِ رؤیاگونِ آگاهی با تواناییِ محدودِ تداعی است که او نامِ «حالاتِ هیپنوئید» را برایشان پیشنهاد می‌کند. در این صورت، شکافتگیِ آگاهی ثانویه و اکتسابی است؛ بدین‌سان پدید می‌آید که تصوراتی که در حالاتِ هیپنوئید سر برآورده‌اند، از مراوده‌ی تداعی‌گرانه با باقیِ محتوای آگاهی جدا شده‌اند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Anschauung Janets",
+          "fa": "دیدگاهِ ژانه"
+        },
+        {
+          "de": "gemeinsamen Mitteilung",
+          "fa": "گزارشِ مشترکمان"
+        },
+        {
+          "de": "Grundlage und Bedingung",
+          "fa": "مبنا و شرطِ"
+        },
+        {
+          "de": "traumartigen Bewußtseinszuständen",
+          "fa": "حالاتِ خاصِ رؤیاگونِ آگاهی"
+        },
+        {
+          "de": "eingeschränkter Assoziationsfähigkeit",
+          "fa": "تواناییِ محدودِ تداعی"
+        },
+        {
+          "de": "hypnoide Zustände",
+          "fa": "حالاتِ هیپنوئید"
+        },
+        {
+          "de": "sekundäre, erworbene",
+          "fa": "ثانویه و اکتسابی"
+        },
+        {
+          "de": "assoziativen Verkehr",
+          "fa": "مراوده‌ی تداعی‌گرانه"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "section": "I",
+      "de": "Ich kann nun den Nachweis zweier weiterer extremer Formen von Hysterie erbringen, bei welchen die Bewußtseinsspaltung unmöglich als eine primäre im Sinne von Janet gedeutet werden kann. Bei der ersteren dieser Formen gelang es mir wiederholt, zu zeigen, daß die Spaltung des Bewußtseinsinhaltes die Folge eines Willensaktes des Kranken ist, d. h. durch eine Willensanstrengung eingeleitet wird, deren Motiv man angeben kann. Ich behaupte damit natürlich nicht, daß der Kranke eine Spaltung seines Bewußtseins herbeizuführen beabsichtigt; die Absicht des Kranken ist eine andere, sie erreicht aber nicht ihr Ziel, sondern ruft eine Spaltung des Bewußtseins hervor.",
+      "fa": "اکنون می‌توانم وجودِ دو صورتِ حدّیِ دیگر از هیستری را اثبات کنم که در آن‌ها به‌هیچ‌روی نمی‌توان شکافتگیِ آگاهی را به معنای موردِ نظرِ ژانه، اولیه تفسیر کرد. در نخستینِ این صورت‌ها بارها موفق شدم نشان دهم که شکافتگیِ محتوای آگاهی پیامدِ کنشی ارادی از سوی بیمار است؛ یعنی با کوششی ارادی آغاز می‌شود که انگیزه‌اش را می‌توان مشخص کرد. البته با این سخن مدعی نیستم که بیمار قصد دارد شکافتگیِ آگاهیِ خویش را پدید آورد؛ قصدِ بیمار چیزِ دیگری است، اما به هدفش نمی‌رسد و در عوض شکافتگیِ آگاهی را برمی‌انگیزد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "extremer Formen",
+          "fa": "صورتِ حدّیِ"
+        },
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "Spaltung des Bewußtseinsinhaltes",
+          "fa": "شکافتگیِ محتوای آگاهی"
+        },
+        {
+          "de": "Willensaktes",
+          "fa": "کنشی ارادی"
+        },
+        {
+          "de": "Willensanstrengung",
+          "fa": "کوششی ارادی"
+        },
+        {
+          "de": "Motiv",
+          "fa": "انگیزه‌اش"
+        },
+        {
+          "de": "Absicht des Kranken",
+          "fa": "قصدِ بیمار"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "section": "I",
+      "de": "Bei der dritten Form der Hysterie, die wir durch psychische Analyse von intelligenten Kranken erwiesen haben, spielt die Bewußtseinsspaltung eine geringfügige, vielleicht überhaupt keine Rolle. Es sind dies jene Fälle, in denen bloß die Reaktion auf traumatische Reize unterblieben ist, die dann auch durch „Abreagieren“ erledigt und geheilt werden, die reinen Retentionshysterien.",
+      "fa": "در سومین صورتِ هیستری، که آن را از طریقِ تحلیلِ روانیِ بیمارانِ باهوش اثبات کرده‌ایم، شکافتگیِ آگاهی نقشی ناچیز دارد، یا شاید اصلاً نقشی ندارد. این‌ها همان مواردی‌اند که در آن‌ها صرفاً واکنش به محرک‌های تروماتیک صورت نگرفته است و سپس از طریقِ «واکنش‌زدایی» رفع و درمان می‌شوند؛ یعنی هیستری‌های احتباسیِ محض.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "dritten Form der Hysterie",
+          "fa": "سومین صورتِ هیستری"
+        },
+        {
+          "de": "psychische Analyse",
+          "fa": "تحلیلِ روانیِ"
+        },
+        {
+          "de": "intelligenten Kranken",
+          "fa": "بیمارانِ باهوش"
+        },
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "traumatische Reize",
+          "fa": "محرک‌های تروماتیک"
+        },
+        {
+          "de": "Abreagieren",
+          "fa": "واکنش‌زدایی"
+        },
+        {
+          "de": "Retentionshysterien",
+          "fa": "هیستری‌های احتباسیِ"
         }
       ]
     }
