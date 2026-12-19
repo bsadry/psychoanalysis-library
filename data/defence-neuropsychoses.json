@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "متن آلمانی و ترجمه فارسی کامل؛ ۴۴ بند؛ انگلیسی و پانویس‌ها در دست تکمیل",
+  "status": "متن آلمانی، ترجمه فارسی و ۸ پانویس کامل؛ ستون انگلیسی باقی است",
   "paragraphs": [
     {
       "id": "p1",
@@ -171,6 +171,9 @@
           "de": "Degeneration",
           "fa": "انحطاطِ"
         }
+      ],
+      "notes": [
+        "۱ (ص. ۶۰)\nÉtat mental des hystériques. Paris 1893 und 1894. — Quelques définitions récentes de l’hystérie. Arch. de Neurol. 1895. XXXV—VI.\nوضعیتِ روانیِ افرادِ هیستریک. پاریس، ۱۸۹۳ و ۱۸۹۴. ــ چند تعریفِ اخیر از هیستری. آرشیوِ نورولوژی، ۱۸۹۵، XXXV–VI."
       ]
     },
     {
@@ -212,6 +215,9 @@
           "de": "assoziativen Verkehr",
           "fa": "مراوده‌ی تداعی‌گرانه"
         }
+      ],
+      "notes": [
+        "۲ (ص. ۶۰)\nÜber den psychischen Mechanismus hysterischer Phänomene. Neurologisches Zentralblatt, 1893, Nr. 1 und 2. [Als einleitender Teil der „Studien über Hysterie“ enthalten in diesem Bande der Gesamtausgabe.]\nدرباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک. نشریه‌ی مرکزیِ نورولوژی، ۱۸۹۳، شماره‌های ۱ و ۲. [به‌عنوانِ بخشِ مقدماتیِ «مطالعاتی درباره‌ی هیستری» در همین جلد از مجموعه‌ی آثار گنجانده شده است.]"
       ]
     },
     {
@@ -286,6 +292,9 @@
           "de": "Retentionshysterien",
           "fa": "هیستری‌های احتباسیِ"
         }
+      ],
+      "notes": [
+        "۱ (ص. ۶۱)\nVgl. unsere gemeinsame Mitteilung.\nبنگرید به گزارشِ مشترکِ ما."
       ]
     },
     {
@@ -385,6 +394,9 @@
           "de": "Stolze",
           "fa": "غرورش"
         }
+      ],
+      "notes": [
+        "۱ (ص. ۶۲)\nDiese Beispiele sind der noch nicht veröffentlichten ausführlichen Arbeit von Breuer und mir über den psychischen Mechanismus der Hysterie entnommen. [„Studien über Hysterie“.]\nاین نمونه‌ها از اثرِ مفصلِ هنوز منتشرنشده‌ی بروئر و من درباره‌ی سازوکارِ روانیِ هیستری برگرفته شده‌اند. [«مطالعاتی درباره‌ی هیستری».]"
       ]
     },
     {
@@ -509,8 +521,8 @@
     {
       "id": "p15",
       "section": "I",
-      "de": "Die Konversion kann eine totale oder partielle sein und erfolgt auf jene motorische oder sensorische Innervation hin, die in einem innigen oder mehr lockeren Zusammenhang mit dem traumatischen Erlebnis steht. Das Ich hat damit erreicht, daß es widerspruchsfrei geworden ist, es hat sich aber dafür mit einem Erinnerungssymbol belastet, welches als unlösbare motorische Innervation oder als stets wiederkehrende halluzinatorische Sensation nach Art eines Parasiten im Bewußtsein haust, und welches bestehen bleibt, bis eine Konversion in umgekehrter Richtung stattfindet. Die Gedächtnisspur der verdrängten Vorstellung ist darum doch nicht untergegangen, sondern bildet von nun an den Kern einer zweiten psychischen Gruppe.",
-      "fa": "تبدیل می‌تواند کامل یا جزئی باشد و به‌سوی آن عصب‌دهیِ حرکتی یا حسی صورت می‌گیرد که با تجربه‌ی تروماتیک پیوندی نزدیک یا کمابیش سست دارد. منْ بدین‌وسیله به رهایی از تعارض دست یافته است، اما در عوض خود را به نمادی یادمانی گرانبار کرده است که همچون عصب‌دهیِ حرکتیِ رفع‌ناشدنی یا احساسِ توهمیِ پیوسته بازگشت‌کننده، به‌سانِ انگلی در آگاهی مأوا می‌گزیند و تا زمانی که تبدیلی در جهتِ معکوس رخ دهد، باقی می‌ماند. بااین‌حال، ردِّ حافظه‌ایِ تصورِ واپس‌رانده‌شده از میان نرفته است، بلکه از این پس هسته‌ی گروهِ روانیِ دومی را تشکیل می‌دهد.",
+      "de": "Die Konversion kann eine totale oder partielle sein und erfolgt auf jene motorische oder sensorische Intervention hin, die in einem innigen oder mehr lockeren Zusammenhang mit dem traumatischen Erlebnis steht. Das Ich hat damit erreicht, daß es widerspruchsfrei geworden ist, es hat sich aber dafür mit einem Erinnerungssymbol belastet, welches als unlösbare motorische Innervation oder als stets wiederkehrende halluzinatorische Sensation nach Art eines Parasiten im Bewußtsein haust, und welches bestehen bleibt, bis eine Konversion in umgekehrter Richtung stattfindet. Die Gedächtnisspur der verdrängten Vorstellung ist darum doch nicht untergegangen, sondern bildet von nun an den Kern einer zweiten psychischen Gruppe.",
+      "fa": "تبدیل می‌تواند کامل یا جزئی باشد و به‌سوی آن مداخله‌ی حرکتی یا حسی صورت می‌گیرد که با تجربه‌ی تروماتیک پیوندی نزدیک یا کمابیش سست دارد. منْ بدین‌وسیله به رهایی از تعارض دست یافته است، اما در عوض خود را به نمادی یادمانی گرانبار کرده است که همچون عصب‌دهیِ حرکتیِ رفع‌ناشدنی یا احساسِ توهمیِ پیوسته بازگشت‌کننده، به‌سانِ انگلی در آگاهی مأوا می‌گزیند و تا زمانی که تبدیلی در جهتِ معکوس رخ دهد، باقی می‌ماند. بااین‌حال، ردِّ حافظه‌ایِ تصورِ واپس‌رانده‌شده از میان نرفته است، بلکه از این پس هسته‌ی گروهِ روانیِ دومی را تشکیل می‌دهد.",
       "en": "",
       "alignments": [
         {
@@ -522,8 +534,8 @@
           "fa": "کامل یا جزئی"
         },
         {
-          "de": "motorische oder sensorische Innervation",
-          "fa": "عصب‌دهیِ حرکتی یا حسی"
+          "de": "motorische oder sensorische Intervention",
+          "fa": "مداخله‌ی حرکتی یا حسی"
         },
         {
           "de": "traumatischen Erlebnis",
@@ -729,6 +741,11 @@
           "de": "Bewußtseinsspaltung",
           "fa": "شکافتگیِ آگاهی"
         }
+      ],
+      "notes": [
+        "۱ (ص. ۶۵)\nOppenheim: Die Hysterie ist ein gesteigerter Ausdruck der Gemütsbewegung. Der „Ausdruck der Gemütsbewegung“ stellt aber jenen Betrag psychischer Erregung dar, der normalerweise eine Konversion erfährt.\nاوپنهایم: هیستری بیانِ تشدیدشده‌ی هیجان است. اما «بیانِ هیجان» نمایانگرِ آن مقدار از برانگیختگیِ روانی است که در حالتِ عادی دستخوشِ تبدیل می‌شود.",
+        "۲ (ص. ۶۵)\nStrümpell: Die Störung der Hysterie liegt im Psychophysischen, dort, wo Körperliches und Seelisches miteinander zusammenhängen.\nاشترومپل: اختلالِ هیستری در ساحتِ روانی‌ـ‌جسمانی جای دارد، آنجا که امرِ جسمانی و امرِ روانی با یکدیگر پیوند دارند.",
+        "۳ (ص. ۶۵)\nJanet hat im zweiten Abschnitt seines geistvollen Aufsatzes „Quelques définitions etc.“ den Einwand, daß die Bewußtseinsspaltung auch den Psychosen und der sogenannten Psychasthenie zukommt, selbst behandelt, aber nach meinem Ermessen nicht befriedigend gelöst. Dieser Einwand ist es wesentlich, der ihn dazu drängt, die Hysterie für eine Degenerationsform zu erklären. Er kann aber die hysterische Bewußtseinsspaltung durch keine Charakteristik genügend von der psychotischen u. dgl. sondern.\nژانه در بخشِ دومِ مقاله‌ی هوشمندانه‌ی خود «چند تعریف و غیره» شخصاً به این ایراد پرداخته است که شکافتگیِ آگاهی در روان‌پریشی‌ها و آنچه پسیکاستنی نامیده می‌شود نیز وجود دارد، اما به داوریِ من آن را به‌نحوی رضایت‌بخش حل نکرده است. اساساً همین ایراد است که او را به اعلامِ هیستری به‌عنوانِ صورتی از تباهی سوق می‌دهد. اما او نمی‌تواند با هیچ مشخصه‌ای شکافتگیِ هیستریکِ آگاهی را به‌قدرِ کافی از نوعِ روان‌پریشانه و مانندِ آن متمایز کند."
       ]
     },
     {
@@ -1351,6 +1368,9 @@
           "de": "Neurasthenie",
           "fa": "نوراستنی"
         }
+      ],
+      "notes": [
+        "۱ (ص. ۷۱)\nDie Gruppe von typischen Phobien, für welche die Agoraphobie Vorbild ist, läßt sich nicht auf den oben entwickelten psychischen Mechanismus zurückführen, vielmehr weicht der Mechanismus der Agoraphobie von dem der echten Zwangsvorstellungen und der auf solche reduzierbaren Phobien in einem entscheidenden Punkte ab. Es findet sich hier keine verdrängte Vorstellung, von welcher der Angstaffekt abgetrennt wäre. Die Angst dieser Phobien hat einen anderen Ursprung.\nگروهِ فوبیاهای نمونه‌وار که آگورافوبیا الگوی آن‌هاست، به سازوکارِ روانیِ بسط‌یافته در بالا فروکاستنی نیست؛ بلکه سازوکارِ آگورافوبیا در نکته‌ای تعیین‌کننده از سازوکارِ تصوراتِ وسواسیِ حقیقی و فوبیاهای فروکاستنی به آن‌ها متمایز است. در اینجا هیچ تصورِ واپس‌رانده‌شده‌ای یافت نمی‌شود که عاطفه‌ی اضطراب از آن جدا شده باشد. اضطرابِ این فوبیاها منشأ دیگری دارد."
       ]
     },
     {
