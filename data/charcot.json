@@ -3,8 +3,8 @@
   "title_fa": "شارکو",
   "title_en": "Charcot",
   "year": 1893,
-  "status": "بندهای ۱ تا ۱۲؛ متن انگلیسی هنوز افزوده نشده است.",
-  "source": "Gesammelte Werke, Bd. I, S. 21–29",
+  "status": "بندهای ۱ تا ۱۸؛ متن انگلیسی هنوز افزوده نشده است.",
+  "source": "Gesammelte Werke, Bd. I, S. 21–33",
   "paragraphs": [
     {
       "id": "charcot-1",
@@ -951,6 +951,646 @@
         {
           "de": "ärztlichen Publikum",
           "fa": "جامعه‌ی پزشکان"
+        }
+      ]
+    },
+    {
+      "id": "charcot-13",
+      "de": "Ungefähr gleichzeitig mit der Errichtung der Klinik und dem Zurücktreten der pathologischen Anatomie vollzog sich eine Wandlung in Charcots wissenschaftlichen Neigungen, der wir die schönsten seiner Arbeiten danken. Er erklärte nun, die Lehre von den organischen Nervenkrankheiten sei vorderhand ziemlich abgeschlossen, und begann sein Interesse fast ausschließlich der Hysterie zuzuwenden, die so mit einem Schlage in den Brennpunkt der allgemeinen Aufmerksamkeit gelangte. Diese rätselhafteste aller Nervenkrankheiten, für deren Beurteilung die Ärzte noch keinen tauglichen Gesichtspunkt gefunden hatten, war gerade damals recht in Mißkredit geraten, der sich sowohl auf die Kranken als auf die Ärzte erstreckte, die sich mit der Neurose beschäftigten. Es hieß, bei der Hysterie ist alles möglich, und den Hysterischen wollte man nichts glauben. Die Arbeit Charcots gab dem Thema zunächst seine Würde wieder; man gewöhnte sich allmählich das höhnische Lächeln ab, auf das die Kranke damals sicher rechnen konnte; sie mußte nicht mehr eine Simulantin sein, da Charcot mit seiner vollen Autorität für die Echtheit und Objektivität der hysterischen Phänomene eintrat. Charcot hatte im kleinen die Tat der Befreiung wiederholt, wegen welcher das Bild Pinels den Hörsaal der Salpêtrière zierte.",
+      "fa": "تقریباً هم‌زمان با تأسیس درمانگاه و به حاشیه رفتن آسیب‌شناسی تشریحی، دگرگونی‌ای در علایق علمی شارکو رخ داد که زیباترین آثارش را مدیون آن هستیم. او اکنون اعلام کرد که آموزه‌ی بیماری‌های عضوی عصبی فعلاً تقریباً به پایان رسیده است و علاقه‌ی خود را تقریباً منحصراً به هیستری معطوف کرد که بدین‌سان به‌یکباره در کانون توجه عمومی قرار گرفت. این معماوارترینِ تمامی بیماری‌های عصبی، که پزشکان هنوز دیدگاه مناسبی برای ارزیابی آن نیافته بودند، درست در آن زمان سخت بی‌اعتبار شده بود؛ بی‌اعتباری‌ای که هم بیماران و هم پزشکانی را در بر می‌گرفت که به این روان‌نژندی می‌پرداختند. گفته می‌شد در هیستری همه‌چیز ممکن است و نمی‌خواستند هیچ سخنی از بیماران هیستریک را باور کنند. کار شارکو نخست شأن این موضوع را به آن بازگرداند؛ رفته‌رفته لبخند تمسخرآمیزی که بیمار در آن زمان یقیناً می‌توانست انتظارش را داشته باشد، کنار گذاشته شد؛ دیگر لازم نبود او تمارض‌کننده باشد، زیرا شارکو با تمامی اقتدارش از اصالت و عینیت پدیده‌های هیستریک دفاع می‌کرد. شارکو در مقیاسی کوچک عمل رهایی‌بخشی را تکرار کرده بود که به پاس آن تصویر پینل تالار درس سالپتری‌یر را می‌آراست.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Errichtung der Klinik",
+          "fa": "تأسیس درمانگاه"
+        },
+        {
+          "de": "Zurücktreten der pathologischen Anatomie",
+          "fa": "به حاشیه رفتن آسیب‌شناسی تشریحی"
+        },
+        {
+          "de": "Wandlung",
+          "fa": "دگرگونی‌ای"
+        },
+        {
+          "de": "wissenschaftlichen Neigungen",
+          "fa": "علایق علمی"
+        },
+        {
+          "de": "schönsten seiner Arbeiten",
+          "fa": "زیباترین آثارش"
+        },
+        {
+          "de": "organischen Nervenkrankheiten",
+          "fa": "بیماری‌های عضوی عصبی"
+        },
+        {
+          "de": "fast ausschließlich",
+          "fa": "تقریباً منحصراً"
+        },
+        {
+          "de": "mit einem Schlage",
+          "fa": "به‌یکباره"
+        },
+        {
+          "de": "Brennpunkt der allgemeinen Aufmerksamkeit",
+          "fa": "کانون توجه عمومی"
+        },
+        {
+          "de": "rätselhafteste aller Nervenkrankheiten",
+          "fa": "معماوارترینِ تمامی بیماری‌های عصبی"
+        },
+        {
+          "de": "tauglichen Gesichtspunkt",
+          "fa": "دیدگاه مناسبی"
+        },
+        {
+          "de": "Beurteilung",
+          "fa": "ارزیابی"
+        },
+        {
+          "de": "Mißkredit",
+          "fa": "بی‌اعتباری‌ای"
+        },
+        {
+          "de": "Kranken",
+          "fa": "بیماران"
+        },
+        {
+          "de": "Ärzte",
+          "fa": "پزشکانی"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی"
+        },
+        {
+          "de": "bei der Hysterie ist alles möglich",
+          "fa": "در هیستری همه‌چیز ممکن است"
+        },
+        {
+          "de": "höhnische Lächeln",
+          "fa": "لبخند تمسخرآمیزی"
+        },
+        {
+          "de": "Simulantin",
+          "fa": "تمارض‌کننده"
+        },
+        {
+          "de": "vollen Autorität",
+          "fa": "تمامی اقتدارش"
+        },
+        {
+          "de": "Echtheit und Objektivität",
+          "fa": "اصالت و عینیت"
+        },
+        {
+          "de": "hysterischen Phänomene",
+          "fa": "پدیده‌های هیستریک"
+        },
+        {
+          "de": "im kleinen",
+          "fa": "در مقیاسی کوچک"
+        },
+        {
+          "de": "Tat der Befreiung",
+          "fa": "عمل رهایی‌بخشی"
+        },
+        {
+          "de": "Bild Pinels",
+          "fa": "تصویر پینل"
+        },
+        {
+          "de": "Hörsaal der Salpêtrière",
+          "fa": "تالار درس سالپتری‌یر"
+        }
+      ]
+    },
+    {
+      "id": "charcot-14",
+      "de": "Nachdem man nun der blinden Furcht entsagt hatte, von den armen Kranken genarrt zu werden, welche einer ernsthaften Beschäftigung mit der Neurose bisher im Wege gestanden war, konnte es sich fragen, welche Art der Bearbeitung auf dem kürzesten Wege zur Lösung des Problems führen würde. Für einen ganz unbefangenen Beobachter hätte sich folgende Anknüpfung dargeboten: Wenn ich einen Menschen in einem Zustande finde, der alle Zeichen eines schmerzhaften Affekts an sich trägt, im Weinen, Schreien, Toben, so liegt mir der Schluß nahe, einen seelischen Vorgang in diesem Menschen zu vermuten, dessen berechtigte Äußerung jene körperlichen Phänomene sind. Der Gesunde wäre dann imstande mitzuteilen, welcher Eindruck ihn peinigt, der Hysterische würde antworten, er wisse es nicht, und das Problem wäre sofort gegeben, woher es komme, daß der Hysterische einem Affekt unterliegt, von dessen Veranlassung er nichts zu wissen behauptet. Hält man nun an seinem Schlüsse fest, daß ein entsprechender psychischer Vorgang vorhanden sein müsse, und schenkt dabei doch der Behauptung des Kranken Glauben, der denselben verleugnet, sammelt man die vielfachen Anzeichen, aus denen hervorgeht, daß der Kranke sich so benimmt, als wüßte er doch darum, forscht man in der Lebensgeschichte des Kranken nach und findet in derselben einen Anlaß, ein Trauma, welches geeignet ist, gerade solche Affektäußerungen zu erzeugen, so drängt dies alles zur Lösung, daß der Kranke sich in einem besonderen Seelenzustande befinde, in dem das Band des Zusammenhanges nicht mehr alle Eindrücke oder Erinnerungen an solche umschlinge, in dem es einer Erinnerung möglich sei, ihren Affekt durch körperliche Phänomene zu äußern, ohne daß die Gruppe der anderen seelischen Vorgänge, das Ich, darum wisse oder hindernd eingreifen könne, und die Erinnerung an die allbekannte psychologische Verschiedenheit von Schlaf und Wachen hätte das Fremdartige dieser Annahme verringern können.",
+      "fa": "اکنون که از ترس کورکورانه‌ی فریب خوردن از بیماران بینوا، که تا آن هنگام مانع پرداختن جدی به روان‌نژندی بود، دست کشیده بودند، این پرسش مطرح می‌شد که چه شیوه‌ای از بررسی از کوتاه‌ترین راه به حل مسئله خواهد انجامید. برای مشاهده‌گری کاملاً بی‌پیش‌داوری نقطه‌ی عزیمت زیر فراهم می‌شد: اگر انسانی را در حالتی بیابم که تمامی نشانه‌های عاطفه‌ای دردناک را در خود دارد، در گریستن، فریاد زدن و خروشیدن، این استنتاج به ذهنم نزدیک است که فرایندی روانی را در این انسان فرض کنم که آن پدیده‌های بدنی بیان موجه آن هستند. فرد سالم آنگاه می‌توانست بگوید کدام تأثر او را می‌آزارد؛ فرد هیستریک پاسخ می‌داد که نمی‌داند، و مسئله بلافاصله مطرح می‌شد که چگونه فرد هیستریک دستخوش عاطفه‌ای است که مدعی است از علت برانگیختن آن چیزی نمی‌داند. اگر بر استنتاج خود پای بفشاریم که باید فرایند روانی متناظری وجود داشته باشد و بااین‌حال ادعای بیمار را که آن را انکار می‌کند باور کنیم، اگر نشانه‌های متعدد حاکی از آن را گرد آوریم که بیمار چنان رفتار می‌کند که گویی از آن آگاه است، اگر در تاریخچه‌ی زندگی بیمار پژوهش کنیم و در آن مناسبتی، ضربه‌ای روانی، بیابیم که قادر به ایجاد درست چنین نمودهای عاطفی باشد، همه‌ی این‌ها ما را به این راه‌حل سوق می‌دهند که بیمار در حالت روانی خاصی به سر می‌برد که در آن رشته‌ی پیوستگی دیگر تمامی تأثرات یا خاطرات آن‌ها را در بر نمی‌گیرد؛ حالتی که در آن یک خاطره می‌تواند عاطفه‌ی خود را از طریق پدیده‌های بدنی بیان کند، بی‌آنکه مجموعه‌ی دیگر فرایندهای روانی، یعنی من، از آن آگاه باشد یا بتواند مداخله‌ای بازدارنده کند. یادآوری تفاوت روان‌شناختیِ شناخته‌شده‌ی خواب و بیداری نیز می‌توانست از غرابت این فرض بکاهد.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "blinden Furcht",
+          "fa": "ترس کورکورانه‌ی"
+        },
+        {
+          "de": "armen Kranken",
+          "fa": "بیماران بینوا"
+        },
+        {
+          "de": "ernsthaften Beschäftigung",
+          "fa": "پرداختن جدی"
+        },
+        {
+          "de": "mit der Neurose",
+          "fa": "به روان‌نژندی"
+        },
+        {
+          "de": "auf dem kürzesten Wege",
+          "fa": "از کوتاه‌ترین راه"
+        },
+        {
+          "de": "Lösung des Problems",
+          "fa": "حل مسئله"
+        },
+        {
+          "de": "unbefangenen Beobachter",
+          "fa": "مشاهده‌گری کاملاً بی‌پیش‌داوری"
+        },
+        {
+          "de": "alle Zeichen",
+          "fa": "تمامی نشانه‌های"
+        },
+        {
+          "de": "schmerzhaften Affekts",
+          "fa": "عاطفه‌ای دردناک"
+        },
+        {
+          "de": "Weinen, Schreien, Toben",
+          "fa": "گریستن، فریاد زدن و خروشیدن"
+        },
+        {
+          "de": "seelischen Vorgang",
+          "fa": "فرایندی روانی"
+        },
+        {
+          "de": "in diesem Menschen",
+          "fa": "در این انسان"
+        },
+        {
+          "de": "berechtigte Äußerung",
+          "fa": "بیان موجه"
+        },
+        {
+          "de": "körperlichen Phänomene",
+          "fa": "پدیده‌های بدنی"
+        },
+        {
+          "de": "Der Gesunde",
+          "fa": "فرد سالم"
+        },
+        {
+          "de": "welcher Eindruck",
+          "fa": "کدام تأثر"
+        },
+        {
+          "de": "der Hysterische",
+          "fa": "فرد هیستریک"
+        },
+        {
+          "de": "er wisse es nicht",
+          "fa": "نمی‌داند"
+        },
+        {
+          "de": "sofort",
+          "fa": "بلافاصله"
+        },
+        {
+          "de": "entsprechender psychischer Vorgang",
+          "fa": "فرایند روانی متناظری"
+        },
+        {
+          "de": "Behauptung des Kranken",
+          "fa": "ادعای بیمار"
+        },
+        {
+          "de": "vielfachen Anzeichen",
+          "fa": "نشانه‌های متعدد"
+        },
+        {
+          "de": "Lebensgeschichte des Kranken",
+          "fa": "تاریخچه‌ی زندگی بیمار"
+        },
+        {
+          "de": "Trauma",
+          "fa": "ضربه‌ای روانی"
+        },
+        {
+          "de": "Affektäußerungen",
+          "fa": "نمودهای عاطفی"
+        },
+        {
+          "de": "besonderen Seelenzustande",
+          "fa": "حالت روانی خاصی"
+        },
+        {
+          "de": "Band des Zusammenhanges",
+          "fa": "رشته‌ی پیوستگی"
+        },
+        {
+          "de": "alle Eindrücke oder Erinnerungen",
+          "fa": "تمامی تأثرات یا خاطرات"
+        },
+        {
+          "de": "einer Erinnerung",
+          "fa": "یک خاطره"
+        },
+        {
+          "de": "ihren Affekt",
+          "fa": "عاطفه‌ی خود"
+        },
+        {
+          "de": "Gruppe der anderen seelischen Vorgänge",
+          "fa": "مجموعه‌ی دیگر فرایندهای روانی"
+        },
+        {
+          "de": "das Ich",
+          "fa": "من"
+        },
+        {
+          "de": "hindernd eingreifen",
+          "fa": "مداخله‌ای بازدارنده"
+        },
+        {
+          "de": "Schlaf und Wachen",
+          "fa": "خواب و بیداری"
+        },
+        {
+          "de": "Fremdartige dieser Annahme",
+          "fa": "غرابت این فرض"
+        }
+      ]
+    },
+    {
+      "id": "charcot-15",
+      "de": "Man wende nicht ein, daß die Theorie einer Spaltung des Bewußtseins als Lösung des Rätsels der Hysterie viel zu ferne liegt, als daß sie sich dem unbefangenen und ungeschulten Beobachter aufdrängen könnte. Tatsächlich hatte das Mittelalter doch diese Lösung gewählt, indem es die Besessenheit durch einen Dämon für die Ursache der hysterischen Phänomene erklärte; es hätte sich nur darum gehandelt, für die religiöse Terminologie jener dunkeln und abergläubischen Zeit die wissenschaftliche der Gegenwart einzusetzen.",
+      "fa": "نباید ایراد گرفت که نظریه‌ی شکافت آگاهی به‌عنوان راه‌حل معمای هیستری چنان دور از ذهن است که نمی‌تواند خود را بر مشاهده‌گر بی‌پیش‌داوری و آموزش‌ندیده تحمیل کند. در واقع قرون وسطی همین راه‌حل را برگزیده بود، بدین‌سان که تسخیرشدگی به‌وسیله‌ی دیوی را علت پدیده‌های هیستریک می‌دانست؛ تنها کافی بود اصطلاح‌شناسی علمی زمان حاضر را جایگزین اصطلاح‌شناسی دینی آن روزگار تاریک و خرافه‌زده کنیم.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Man wende nicht ein",
+          "fa": "نباید ایراد گرفت"
+        },
+        {
+          "de": "Theorie einer Spaltung des Bewußtseins",
+          "fa": "نظریه‌ی شکافت آگاهی"
+        },
+        {
+          "de": "Lösung des Rätsels der Hysterie",
+          "fa": "راه‌حل معمای هیستری"
+        },
+        {
+          "de": "viel zu ferne",
+          "fa": "دور از ذهن"
+        },
+        {
+          "de": "unbefangenen und ungeschulten Beobachter",
+          "fa": "مشاهده‌گر بی‌پیش‌داوری و آموزش‌ندیده"
+        },
+        {
+          "de": "Mittelalter",
+          "fa": "قرون وسطی"
+        },
+        {
+          "de": "diese Lösung gewählt",
+          "fa": "همین راه‌حل را برگزیده"
+        },
+        {
+          "de": "Besessenheit durch einen Dämon",
+          "fa": "تسخیرشدگی به‌وسیله‌ی دیوی"
+        },
+        {
+          "de": "Ursache der hysterischen Phänomene",
+          "fa": "علت پدیده‌های هیستریک"
+        },
+        {
+          "de": "religiöse Terminologie",
+          "fa": "اصطلاح‌شناسی دینی"
+        },
+        {
+          "de": "dunkeln und abergläubischen Zeit",
+          "fa": "روزگار تاریک و خرافه‌زده"
+        }
+      ]
+    },
+    {
+      "id": "charcot-16",
+      "de": "Charcot betrat nicht diesen Weg zur Aufklärung der Hysterie, obwohl er aus den erhaltenen Berichten der Hexenprozesse und der Besessenheit reichlich schöpfte, um zu erweisen, daß die Erscheinungen der Neurose damals dieselben gewesen seien wie heute. Er behandelte die Hysterie wie ein anderes Thema der Neuropathologie, gab die vollständige Beschreibung ihrer Erscheinungen, wies Gesetz und Regel in denselben nach, lehrte die Symptome kennen, welche eine Diagnose der Hysterie ermöglichen. Die sorgfältigsten Untersuchungen, die von ihm und seinen Schülern ausgingen, verbreiteten sich über die Sensibilitätsstörungen der Hysterie an der Haut und den tiefen Teilen, das Verhalten der Sinnesorgane, die Eigentümlichkeiten der hysterischen Kontrakturen und Lähmungen, der trophischen Störungen und der Veränderungen des Stoffwechsels. Die mannigfachen Formen des hysterischen Anfalls wurden beschrieben, ein Schema aufgestellt, welches die typische Gestaltung des großen hysterischen Anfalls in vier Stadien schilderte und die Zurückführung der gemeinhin beobachteten „kleinen\" Anfälle auf den Typus gestattete, ebenso die Lage und Häufigkeit der sogenannten hysterogenen Zonen, deren Beziehung zu den Anfällen studiert usw. Mit all diesen Kenntnissen über die Erscheinung der Hysterie ausgestattet, machte man nun eine Reihe überraschender Entdeckungen; man fand die Hysterie beim männlichen Geschlechte und besonders bei den Männern der Arbeiterklasse mit einer Häufigkeit, die man nicht vermutet hatte, man überzeugte sich, daß gewisse Zufälle, die man der Alkohol-, der Blei-Intoxikation zugeschrieben hatte, der Hysterie angehörten, man war imstande, eine ganze Anzahl von bisher unverstanden und isoliert dastehenden Affektionen unter die Hysterie zu subsumieren und den Anteil der Hysterie auszuscheiden, wo sich die Neurose mit anderen Affektionen zu komplexen Bildern vereinigt hatte. Am weittragendsten waren wohl die Forschungen über die Nervenerkrankungen nach schweren Traumen, die „traumatischen Neurosen\", deren Auffassung jetzt noch in Diskussion steht, und bei welchen Charcot das Recht der Hysterie erfolgreich vertreten hat.",
+      "fa": "شارکو برای روشن ساختن هیستری به این راه گام ننهاد، هرچند از گزارش‌های به‌جامانده‌ی محاکمات جادوگران و تسخیرشدگی بهره‌ی فراوان گرفت تا نشان دهد که پدیده‌های روان‌نژندی در آن زمان همان پدیده‌های امروز بوده‌اند. او هیستری را همچون موضوع دیگری از آسیب‌شناسی عصبی بررسی کرد، توصیف کاملی از پدیده‌های آن به دست داد، قانون و قاعده را در آن‌ها نشان داد و شناخت نشانه‌هایی را آموخت که تشخیص هیستری را ممکن می‌سازند. دقیق‌ترین پژوهش‌هایی که از او و شاگردانش سرچشمه می‌گرفتند، اختلالات حسی هیستری در پوست و بخش‌های عمقی، وضعیت اندام‌های حسی، ویژگی‌های انقباض‌های پایدار و فلج‌های هیستریک، اختلالات تغذیه‌ای بافت‌ها و تغییرات سوخت‌وساز را در بر می‌گرفتند. صورت‌های گوناگون حمله‌ی هیستریک توصیف شدند و طرحی تدوین شد که شکل نوعی حمله‌ی بزرگ هیستریک را در چهار مرحله شرح می‌داد و بازگرداندن حمله‌های «کوچک» معمولاً مشاهده‌شده به آن نوع را ممکن می‌ساخت؛ همچنین محل و فراوانی نواحی موسوم به هیستری‌زا و رابطه‌ی آن‌ها با حمله‌ها بررسی شد و جز آن. اکنون با برخورداری از تمامی این شناخت‌ها درباره‌ی نمود هیستری، مجموعه‌ای از کشفیات شگفت‌آور صورت گرفت: هیستری در جنس مذکر و به‌ویژه در مردان طبقه‌ی کارگر با فراوانی‌ای یافت شد که پیش‌تر گمان نمی‌رفت؛ یقین حاصل شد که برخی عوارض که به مسمومیت با الکل یا سرب نسبت داده می‌شدند، به هیستری تعلق دارند؛ امکان یافتند شمار بسیاری از عارضه‌های تاکنون نامفهوم و منفرد را ذیل هیستری جای دهند و سهم هیستری را در مواردی مشخص کنند که روان‌نژندی با عارضه‌های دیگر در تصویرهای پیچیده‌ای درآمیخته بود. احتمالاً پردامنه‌ترین پژوهش‌ها درباره‌ی بیماری‌های عصبی پس از ضربه‌های شدید، یعنی «روان‌نژندی‌های ضربه‌ای»، بودند که برداشت از آن‌ها هنوز محل بحث است و شارکو در آن‌ها با موفقیت از حق هیستری دفاع کرد.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Aufklärung der Hysterie",
+          "fa": "روشن ساختن هیستری"
+        },
+        {
+          "de": "erhaltenen Berichten",
+          "fa": "گزارش‌های به‌جامانده‌ی"
+        },
+        {
+          "de": "Hexenprozesse",
+          "fa": "محاکمات جادوگران"
+        },
+        {
+          "de": "Besessenheit",
+          "fa": "تسخیرشدگی"
+        },
+        {
+          "de": "Erscheinungen der Neurose",
+          "fa": "پدیده‌های روان‌نژندی"
+        },
+        {
+          "de": "anderes Thema der Neuropathologie",
+          "fa": "موضوع دیگری از آسیب‌شناسی عصبی"
+        },
+        {
+          "de": "vollständige Beschreibung",
+          "fa": "توصیف کاملی"
+        },
+        {
+          "de": "Gesetz und Regel",
+          "fa": "قانون و قاعده"
+        },
+        {
+          "de": "Diagnose der Hysterie",
+          "fa": "تشخیص هیستری"
+        },
+        {
+          "de": "sorgfältigsten Untersuchungen",
+          "fa": "دقیق‌ترین پژوهش‌هایی"
+        },
+        {
+          "de": "Sensibilitätsstörungen",
+          "fa": "اختلالات حسی"
+        },
+        {
+          "de": "Haut und den tiefen Teilen",
+          "fa": "پوست و بخش‌های عمقی"
+        },
+        {
+          "de": "Verhalten der Sinnesorgane",
+          "fa": "وضعیت اندام‌های حسی"
+        },
+        {
+          "de": "hysterischen Kontrakturen und Lähmungen",
+          "fa": "انقباض‌های پایدار و فلج‌های هیستریک"
+        },
+        {
+          "de": "trophischen Störungen",
+          "fa": "اختلالات تغذیه‌ای بافت‌ها"
+        },
+        {
+          "de": "Veränderungen des Stoffwechsels",
+          "fa": "تغییرات سوخت‌وساز"
+        },
+        {
+          "de": "mannigfachen Formen",
+          "fa": "صورت‌های گوناگون"
+        },
+        {
+          "de": "hysterischen Anfalls",
+          "fa": "حمله‌ی هیستریک"
+        },
+        {
+          "de": "Schema",
+          "fa": "طرحی"
+        },
+        {
+          "de": "typische Gestaltung",
+          "fa": "شکل نوعی"
+        },
+        {
+          "de": "großen hysterischen Anfalls",
+          "fa": "حمله‌ی بزرگ هیستریک"
+        },
+        {
+          "de": "vier Stadien",
+          "fa": "چهار مرحله"
+        },
+        {
+          "de": "gemeinhin beobachteten",
+          "fa": "معمولاً مشاهده‌شده"
+        },
+        {
+          "de": "Lage und Häufigkeit",
+          "fa": "محل و فراوانی"
+        },
+        {
+          "de": "hysterogenen Zonen",
+          "fa": "نواحی موسوم به هیستری‌زا"
+        },
+        {
+          "de": "Beziehung zu den Anfällen",
+          "fa": "رابطه‌ی آن‌ها با حمله‌ها"
+        },
+        {
+          "de": "überraschender Entdeckungen",
+          "fa": "کشفیات شگفت‌آور"
+        },
+        {
+          "de": "männlichen Geschlechte",
+          "fa": "جنس مذکر"
+        },
+        {
+          "de": "Männern der Arbeiterklasse",
+          "fa": "مردان طبقه‌ی کارگر"
+        },
+        {
+          "de": "gewisse Zufälle",
+          "fa": "برخی عوارض"
+        },
+        {
+          "de": "Alkohol-, der Blei-Intoxikation",
+          "fa": "مسمومیت با الکل یا سرب"
+        },
+        {
+          "de": "bisher unverstanden und isoliert dastehenden Affektionen",
+          "fa": "عارضه‌های تاکنون نامفهوم و منفرد"
+        },
+        {
+          "de": "Anteil der Hysterie",
+          "fa": "سهم هیستری"
+        },
+        {
+          "de": "komplexen Bildern",
+          "fa": "تصویرهای پیچیده‌ای"
+        },
+        {
+          "de": "Nervenerkrankungen nach schweren Traumen",
+          "fa": "بیماری‌های عصبی پس از ضربه‌های شدید"
+        },
+        {
+          "de": "traumatischen Neurosen",
+          "fa": "روان‌نژندی‌های ضربه‌ای"
+        },
+        {
+          "de": "in Diskussion",
+          "fa": "محل بحث"
+        },
+        {
+          "de": "Recht der Hysterie",
+          "fa": "حق هیستری"
+        }
+      ]
+    },
+    {
+      "id": "charcot-17",
+      "de": "Nachdem die letzten Ausdehnungen des Begriffes der Hysterie so häufig zur Verwerfung ätiologischer Diagnosen geführt hatten, ergab sich die Notwendigkeit, auf die Ätiologie der Hysterie einzugehen. Charcot stellte eine einfache Formel für diese auf: als einzige Ursache hat die Heredität zu gelten, die Hysterie ist demnach eine Form der Entartung, ein Mitglied der famille neuropathique; alle anderen ätiologischen Momente spielen die Rolle von Gelegenheitsursachen, von agents provocateurs.",
+      "fa": "پس از آنکه گسترش‌های اخیر مفهوم هیستری چنین مکرر به رد تشخیص‌های سبب‌شناختی انجامیده بود، ضرورت پرداختن به سبب‌شناسی هیستری پدید آمد. شارکو فرمول ساده‌ای برای آن وضع کرد: وراثت باید یگانه علت به شمار آید؛ بنابراین هیستری صورتی از تباهی و عضوی از خانواده‌ی بیماری‌های عصبی است؛ تمامی عوامل سبب‌شناختی دیگر نقش علل موقعیتی، یعنی عوامل برانگیزاننده، را ایفا می‌کنند.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "letzten Ausdehnungen",
+          "fa": "گسترش‌های اخیر"
+        },
+        {
+          "de": "Begriffes der Hysterie",
+          "fa": "مفهوم هیستری"
+        },
+        {
+          "de": "Verwerfung ätiologischer Diagnosen",
+          "fa": "رد تشخیص‌های سبب‌شناختی"
+        },
+        {
+          "de": "Notwendigkeit",
+          "fa": "ضرورت"
+        },
+        {
+          "de": "Ätiologie der Hysterie",
+          "fa": "سبب‌شناسی هیستری"
+        },
+        {
+          "de": "einfache Formel",
+          "fa": "فرمول ساده‌ای"
+        },
+        {
+          "de": "einzige Ursache",
+          "fa": "یگانه علت"
+        },
+        {
+          "de": "Heredität",
+          "fa": "وراثت"
+        },
+        {
+          "de": "Form der Entartung",
+          "fa": "صورتی از تباهی"
+        },
+        {
+          "de": "famille neuropathique",
+          "fa": "خانواده‌ی بیماری‌های عصبی"
+        },
+        {
+          "de": "alle anderen ätiologischen Momente",
+          "fa": "تمامی عوامل سبب‌شناختی دیگر"
+        },
+        {
+          "de": "Gelegenheitsursachen",
+          "fa": "علل موقعیتی"
+        },
+        {
+          "de": "agents provocateurs",
+          "fa": "عوامل برانگیزاننده"
+        }
+      ]
+    },
+    {
+      "id": "charcot-18",
+      "de": "Der Aufbau dieses großen Gebäudes fand natürlich nicht ohne heftigen Widerspruch statt, allein es war der unfruchtbare Widerspruch einer alten Generation, die ihre Anschauungen nicht verändert wissen wollte; die Jüngeren unter den Neuropathologen, auch Deutschlands, nahmen Charcots Lehren in größerem oder geringerem Ausmaße an. Charcot selbst war des Sieges seiner Lehren von der Hysterie vollkommen sicher; wollte man ihm einwenden, daß die vier Stadien des Anfalls, die Hysterie bei Männern usw., anderswo als in Frankreich nicht zu beobachten seien, so wies er darauf hin, wie lange er diese Dinge selbst übersehen habe, und wiederholte, die Hysterie sei allerorten und zu allen Zeiten die nämliche. Gegen den Vorwurf, daß die Franzosen eine weit nervösere Nation seien als andere, die Hysterie gleichsam eine nationale Unart, war er sehr empfindlich und konnte sich sehr freuen, wenn eine Publikation „über einen Fall von Reflexepilepsie\" bei einem preußischen Grenadier ihm auf Distanz die Diagnose der Hysterie ermöglichte.",
+      "fa": "برپایی این بنای بزرگ طبعاً بدون مخالفت شدید صورت نگرفت، اما این مخالفت بی‌ثمرِ نسلی کهن بود که نمی‌خواست دیدگاه‌هایش تغییر کنند؛ جوان‌ترهای میان آسیب‌شناسان عصبی، از جمله در آلمان، آموزه‌های شارکو را به میزان بیشتر یا کمتر پذیرفتند. خود شارکو به پیروزی آموزه‌هایش درباره‌ی هیستری کاملاً یقین داشت؛ اگر کسی ایراد می‌گرفت که چهار مرحله‌ی حمله، هیستری در مردان و مانند آن در جایی جز فرانسه مشاهده نمی‌شوند، او یادآور می‌شد که خود تا چه مدت این امور را نادیده گرفته بود و تکرار می‌کرد که هیستری در همه‌جا و در همه‌ی زمان‌ها یکسان است. او نسبت به این اتهام که فرانسویان ملتی بسیار عصبی‌تر از دیگران‌اند و هیستری گویی عیبی ملی است، بسیار حساس بود و می‌توانست بسیار شادمان شود هنگامی که انتشار نوشته‌ای «درباره‌ی موردی از صرع بازتابی» در یک سرباز نارنجک‌انداز پروسی، تشخیص هیستری را از راه دور برایش ممکن می‌ساخت.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Aufbau dieses großen Gebäudes",
+          "fa": "برپایی این بنای بزرگ"
+        },
+        {
+          "de": "heftigen Widerspruch",
+          "fa": "مخالفت شدید"
+        },
+        {
+          "de": "unfruchtbare Widerspruch",
+          "fa": "مخالفت بی‌ثمرِ"
+        },
+        {
+          "de": "alten Generation",
+          "fa": "نسلی کهن"
+        },
+        {
+          "de": "ihre Anschauungen",
+          "fa": "دیدگاه‌هایش"
+        },
+        {
+          "de": "Jüngeren unter den Neuropathologen",
+          "fa": "جوان‌ترهای میان آسیب‌شناسان عصبی"
+        },
+        {
+          "de": "auch Deutschlands",
+          "fa": "از جمله در آلمان"
+        },
+        {
+          "de": "Charcots Lehren",
+          "fa": "آموزه‌های شارکو"
+        },
+        {
+          "de": "in größerem oder geringerem Ausmaße",
+          "fa": "به میزان بیشتر یا کمتر"
+        },
+        {
+          "de": "des Sieges",
+          "fa": "به پیروزی"
+        },
+        {
+          "de": "vollkommen sicher",
+          "fa": "کاملاً یقین"
+        },
+        {
+          "de": "vier Stadien des Anfalls",
+          "fa": "چهار مرحله‌ی حمله"
+        },
+        {
+          "de": "Hysterie bei Männern",
+          "fa": "هیستری در مردان"
+        },
+        {
+          "de": "anderswo als in Frankreich",
+          "fa": "در جایی جز فرانسه"
+        },
+        {
+          "de": "wie lange",
+          "fa": "تا چه مدت"
+        },
+        {
+          "de": "allerorten und zu allen Zeiten",
+          "fa": "در همه‌جا و در همه‌ی زمان‌ها"
+        },
+        {
+          "de": "weit nervösere Nation",
+          "fa": "ملتی بسیار عصبی‌تر"
+        },
+        {
+          "de": "nationale Unart",
+          "fa": "عیبی ملی"
+        },
+        {
+          "de": "sehr empfindlich",
+          "fa": "بسیار حساس"
+        },
+        {
+          "de": "sehr freuen",
+          "fa": "بسیار شادمان"
+        },
+        {
+          "de": "Publikation",
+          "fa": "انتشار نوشته‌ای"
+        },
+        {
+          "de": "Fall von Reflexepilepsie",
+          "fa": "موردی از صرع بازتابی"
+        },
+        {
+          "de": "preußischen Grenadier",
+          "fa": "سرباز نارنجک‌انداز پروسی"
+        },
+        {
+          "de": "auf Distanz",
+          "fa": "از راه دور"
+        },
+        {
+          "de": "Diagnose der Hysterie",
+          "fa": "تشخیص هیستری"
         }
       ]
     }
