@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۱۴",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۰؛ پایان بخش I",
   "paragraphs": [
     {
       "id": "p1",
@@ -503,6 +503,256 @@
         {
           "de": "Konversion",
           "fa": "تبدیل"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "section": "I",
+      "de": "Die Konversion kann eine totale oder partielle sein und erfolgt auf jene motorische oder sensorische Innervation hin, die in einem innigen oder mehr lockeren Zusammenhang mit dem traumatischen Erlebnis steht. Das Ich hat damit erreicht, daß es widerspruchsfrei geworden ist, es hat sich aber dafür mit einem Erinnerungssymbol belastet, welches als unlösbare motorische Innervation oder als stets wiederkehrende halluzinatorische Sensation nach Art eines Parasiten im Bewußtsein haust, und welches bestehen bleibt, bis eine Konversion in umgekehrter Richtung stattfindet. Die Gedächtnisspur der verdrängten Vorstellung ist darum doch nicht untergegangen, sondern bildet von nun an den Kern einer zweiten psychischen Gruppe.",
+      "fa": "تبدیل می‌تواند کامل یا جزئی باشد و به‌سوی آن عصب‌دهیِ حرکتی یا حسی صورت می‌گیرد که با تجربه‌ی تروماتیک پیوندی نزدیک یا کمابیش سست دارد. منْ بدین‌وسیله به رهایی از تعارض دست یافته است، اما در عوض خود را به نمادی یادمانی گرانبار کرده است که همچون عصب‌دهیِ حرکتیِ رفع‌ناشدنی یا احساسِ توهمیِ پیوسته بازگشت‌کننده، به‌سانِ انگلی در آگاهی مأوا می‌گزیند و تا زمانی که تبدیلی در جهتِ معکوس رخ دهد، باقی می‌ماند. بااین‌حال، ردِّ حافظه‌ایِ تصورِ واپس‌رانده‌شده از میان نرفته است، بلکه از این پس هسته‌ی گروهِ روانیِ دومی را تشکیل می‌دهد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Konversion",
+          "fa": "تبدیل"
+        },
+        {
+          "de": "totale oder partielle",
+          "fa": "کامل یا جزئی"
+        },
+        {
+          "de": "motorische oder sensorische Innervation",
+          "fa": "عصب‌دهیِ حرکتی یا حسی"
+        },
+        {
+          "de": "traumatischen Erlebnis",
+          "fa": "تجربه‌ی تروماتیک"
+        },
+        {
+          "de": "Erinnerungssymbol",
+          "fa": "نمادی یادمانی"
+        },
+        {
+          "de": "halluzinatorische Sensation",
+          "fa": "احساسِ توهمیِ"
+        },
+        {
+          "de": "Gedächtnisspur",
+          "fa": "ردِّ حافظه‌ایِ"
+        },
+        {
+          "de": "verdrängten Vorstellung",
+          "fa": "تصورِ واپس‌رانده‌شده"
+        },
+        {
+          "de": "zweiten psychischen Gruppe",
+          "fa": "گروهِ روانیِ دومی"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "section": "I",
+      "de": "Ich will diese Anschauung von den psycho-physischen Vorgängen bei der Hysterie nur noch mit wenigen Worten ausführen: Wenn einmal ein solcher Kern für eine hysterische Abspaltung in einem „traumatischen Moment“ gebildet worden ist, so erfolgt dessen Vergrößerung in anderen Momenten, die man „auxiliär traumatische“ nennen könnte, sobald es einem neu anlangenden Eindruck gleicher Art gelingt, die vom Willen hergestellte Schranke zu durchbrechen, der geschwächten Vorstellung neuen Affekt zuzuführen und für eine Weile die assoziative Verknüpfung beider psychischer Gruppen zu erzwingen, bis eine neuerliche Konversion Abwehr schafft. — Der so bei der Hysterie erzielte Zustand in der Verteilung der Erregung stellt sich dann zumeist als ein labiler heraus; die auf einen falschen Weg (in die Körperinnervation) gedrängte Erregung gelangt mitunter zur Vorstellung zurück, von der sie abgelöst wurde, und nötigt dann die Person zur assoziativen Verarbeitung oder zur Erledigung in hysterischen Anfällen, wie der bekannte Gegensatz der Anfälle und der Dauersymptome beweist. Die Wirkung der kathartischen Methode Breuers besteht darin, daß sie eine solche Zurückleitung der Erregung aus dem Körperlichen ins Psychische zielbewußt erzeugt, um dann den Ausgleich des Widerspruches durch Denkarbeit und die Abfuhr der Erregung durch Sprechen zu erzwingen.",
+      "fa": "می‌خواهم این دیدگاه درباره‌ی فرایندهای روانی‌ـ‌جسمانی در هیستری را تنها با چند کلمه بسط دهم: هنگامی که چنین هسته‌ای برای جدایشِ هیستریک در یک «لحظه‌ی تروماتیک» تشکیل شده باشد، بزرگ‌شدنِ آن در لحظاتِ دیگری رخ می‌دهد که می‌توان آن‌ها را «تروماتیکِ کمکی» نامید؛ به‌محضِ آنکه تأثیرِ تازه‌ای از همان نوع موفق شود مانعِ برپاشده به‌وسیله‌ی اراده را درهم بشکند، عاطفه‌ی تازه‌ای به تصورِ تضعیف‌شده برساند و برای مدتی پیوندِ تداعی‌گرانه‌ی هر دو گروهِ روانی را تحمیل کند، تا آنکه تبدیلی تازه دفاع را برقرار سازد. ــ وضعیتِ حاصل از این طریق در توزیعِ برانگیختگی در هیستری غالباً ناپایدار از کار درمی‌آید؛ برانگیختگی‌ای که به مسیری نادرست (عصب‌دهیِ جسمانی) رانده شده است، گاه به تصوری بازمی‌گردد که از آن جدا شده بود و آنگاه شخص را به پردازشِ تداعی‌گرانه یا رفعِ آن در حملاتِ هیستریک وامی‌دارد، چنان‌که تقابلِ شناخته‌شده‌ی حملات و نشانه‌های پایدار گواهِ آن است. اثرِ روشِ پالایشیِ بروئر در این است که عامدانه چنین بازگرداندنِ برانگیختگی‌ای را از ساحتِ جسمانی به ساحتِ روانی ایجاد می‌کند تا سپس رفعِ تعارض را از طریقِ کارِ اندیشه و تخلیه‌ی برانگیختگی را از طریقِ سخن‌گفتن میسر سازد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "psycho-physischen Vorgängen",
+          "fa": "فرایندهای روانی‌ـ‌جسمانی"
+        },
+        {
+          "de": "hysterische Abspaltung",
+          "fa": "جدایشِ هیستریک"
+        },
+        {
+          "de": "traumatischen Moment",
+          "fa": "لحظه‌ی تروماتیک"
+        },
+        {
+          "de": "auxiliär traumatische",
+          "fa": "تروماتیکِ کمکی"
+        },
+        {
+          "de": "geschwächten Vorstellung",
+          "fa": "تصورِ تضعیف‌شده"
+        },
+        {
+          "de": "neuen Affekt",
+          "fa": "عاطفه‌ی تازه‌ای"
+        },
+        {
+          "de": "assoziative Verknüpfung",
+          "fa": "پیوندِ تداعی‌گرانه‌ی"
+        },
+        {
+          "de": "Verteilung der Erregung",
+          "fa": "توزیعِ برانگیختگی"
+        },
+        {
+          "de": "Körperinnervation",
+          "fa": "عصب‌دهیِ جسمانی"
+        },
+        {
+          "de": "assoziativen Verarbeitung",
+          "fa": "پردازشِ تداعی‌گرانه"
+        },
+        {
+          "de": "hysterischen Anfällen",
+          "fa": "حملاتِ هیستریک"
+        },
+        {
+          "de": "Dauersymptome",
+          "fa": "نشانه‌های پایدار"
+        },
+        {
+          "de": "kathartischen Methode Breuers",
+          "fa": "روشِ پالایشیِ بروئر"
+        },
+        {
+          "de": "Denkarbeit",
+          "fa": "کارِ اندیشه"
+        },
+        {
+          "de": "Abfuhr der Erregung",
+          "fa": "تخلیه‌ی برانگیختگی"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "section": "I",
+      "de": "Wenn die Bewußtseinsspaltung der akquirierten Hysterie auf einem Willensakt beruht, so erklärt sich überraschend leicht die merkwürdige Tatsache, daß die Hypnose regelmäßig das eingeengte Bewußtsein der Hysterischen erweitert und die abgespaltene psychische Gruppe zugänglich macht. Wir kennen es ja als Eigentümlichkeit aller schlafähnlichen Zustände, daß sie jene Verteilung der Erregung aufheben, auf welcher der „Wille“ der bewußten Persönlichkeit beruht.",
+      "fa": "اگر شکافتگیِ آگاهی در هیستریِ اکتسابی بر کنشی ارادی مبتنی باشد، آنگاه این واقعیتِ شگفت‌انگیز به‌طرزی غیرمنتظره آسان تبیین می‌شود که هیپنوز به‌طورِ منظم آگاهیِ تنگ‌شده‌ی افرادِ هیستریک را گسترش می‌دهد و گروهِ روانیِ جداشده را دسترس‌پذیر می‌سازد. می‌دانیم که از ویژگی‌های تمامیِ حالاتِ خواب‌مانند این است که آن توزیعِ برانگیختگی را برمی‌اندازند که «اراده‌ی» شخصیتِ آگاه بر آن استوار است.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "akquirierten Hysterie",
+          "fa": "هیستریِ اکتسابی"
+        },
+        {
+          "de": "Willensakt",
+          "fa": "کنشی ارادی"
+        },
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز"
+        },
+        {
+          "de": "eingeengte Bewußtsein",
+          "fa": "آگاهیِ تنگ‌شده‌ی"
+        },
+        {
+          "de": "abgespaltene psychische Gruppe",
+          "fa": "گروهِ روانیِ جداشده"
+        },
+        {
+          "de": "schlafähnlichen Zustände",
+          "fa": "حالاتِ خواب‌مانند"
+        },
+        {
+          "de": "Verteilung der Erregung",
+          "fa": "توزیعِ برانگیختگی"
+        },
+        {
+          "de": "bewußten Persönlichkeit",
+          "fa": "شخصیتِ آگاه"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "section": "I",
+      "de": "Wir erkennen demnach das für die Hysterie charakteristische Moment nicht in der Bewußtseinsspaltung, sondern in der Fähigkeit zur Konversion und dürfen als ein wichtiges Stück der sonst noch unbekannten Disposition zur Hysterie die psychophysische Eignung zur Verlegung so großer Erregungssummen in die Körperinnervation anführen.",
+      "fa": "بنابراین، عاملِ شاخصِ هیستری را نه در شکافتگیِ آگاهی، بلکه در تواناییِ تبدیل تشخیص می‌دهیم و می‌توانیم قابلیتِ روانی‌ـ‌جسمانیِ انتقالِ چنین مقادیرِ بزرگی از برانگیختگی به عصب‌دهیِ جسمانی را جزئی مهم از آمادگیِ هنوز ناشناخته‌ی ابتلا به هیستری برشماریم.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "charakteristische Moment",
+          "fa": "عاملِ شاخصِ"
+        },
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "Fähigkeit zur Konversion",
+          "fa": "تواناییِ تبدیل"
+        },
+        {
+          "de": "Disposition zur Hysterie",
+          "fa": "آمادگیِ هنوز ناشناخته‌ی ابتلا به هیستری"
+        },
+        {
+          "de": "psychophysische Eignung",
+          "fa": "قابلیتِ روانی‌ـ‌جسمانیِ"
+        },
+        {
+          "de": "Körperinnervation",
+          "fa": "عصب‌دهیِ جسمانی"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "section": "I",
+      "de": "Diese Eignung schließt an und für sich psychische Gesundheit nicht aus und führt zur Hysterie nur im Falle einer psychischen Unverträglichkeit oder einer Aufspeicherung der Erregung. Mit dieser Wendung nähern wir, Breuer und ich, uns den bekannten Definitionen der Hysterie von Oppenheim und Strümpell und sind von Janet abgewichen, welcher der Bewußtseinsspaltung eine übergroße Rolle in der Charakteristik der Hysterie zuweist.",
+      "fa": "این قابلیت فی‌نفسه سلامتِ روانی را منتفی نمی‌سازد و تنها در صورتِ ناسازگاریِ روانی یا انباشتِ برانگیختگی به هیستری می‌انجامد. با این چرخش، بروئر و من به تعاریفِ شناخته‌شده‌ی هیستری نزدِ اوپنهایم و اشترومپل نزدیک می‌شویم و از ژانه فاصله می‌گیریم که در تعیینِ ویژگی‌های هیستری، نقشی بیش‌ازاندازه بزرگ به شکافتگیِ آگاهی اختصاص می‌دهد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Eignung",
+          "fa": "قابلیت"
+        },
+        {
+          "de": "psychische Gesundheit",
+          "fa": "سلامتِ روانی"
+        },
+        {
+          "de": "psychischen Unverträglichkeit",
+          "fa": "ناسازگاریِ روانی"
+        },
+        {
+          "de": "Aufspeicherung der Erregung",
+          "fa": "انباشتِ برانگیختگی"
+        },
+        {
+          "de": "Definitionen der Hysterie",
+          "fa": "تعاریفِ شناخته‌شده‌ی هیستری"
+        },
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "section": "I",
+      "de": "Die hier gegebene Darstellung darf den Anspruch erheben, daß sie den Zusammenhang der Konversion mit der hysterischen Bewußtseinsspaltung verstehen läßt.",
+      "fa": "شرحِ ارائه‌شده در اینجا می‌تواند مدعی باشد که فهمِ پیوندِ تبدیل با شکافتگیِ هیستریکِ آگاهی را امکان‌پذیر می‌سازد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Darstellung",
+          "fa": "شرحِ"
+        },
+        {
+          "de": "Zusammenhang",
+          "fa": "پیوندِ"
+        },
+        {
+          "de": "Konversion",
+          "fa": "تبدیل"
+        },
+        {
+          "de": "hysterischen Bewußtseinsspaltung",
+          "fa": "شکافتگیِ هیستریکِ آگاهی"
         }
       ]
     }
