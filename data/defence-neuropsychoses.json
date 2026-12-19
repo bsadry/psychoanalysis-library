@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۸",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۱۴",
   "paragraphs": [
     {
       "id": "p1",
@@ -285,6 +285,224 @@
         {
           "de": "Retentionshysterien",
           "fa": "هیستری‌های احتباسیِ"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "section": "I",
+      "de": "Für die Anknüpfung an die Phobien und Zwangsvorstellungen habe ich es hier nur mit der zweiten Form der Hysterie zu tun, die ich aus bald ersichtlichen Gründen als Abwehrhysterie bezeichnen und durch diesen Namen von den Hypnoid- und Retentionshysterien sondern will. Ich kann meine Fälle von Abwehrhysterie auch vorläufig als „akquirierte“ Hysterie aufführen, weil bei ihnen weder von schwerer hereditärer Belastung, noch von eigener degenerativer Verkümmerung die Rede war.",
+      "fa": "برای برقراریِ پیوند با فوبیاها و تصوراتِ وسواسی، در اینجا تنها با صورتِ دومِ هیستری سروکار دارم که به دلایلی که به‌زودی روشن خواهند شد، می‌خواهم آن را هیستریِ دفاعی بنامم و با این نام از هیستری‌های هیپنوئید و احتباسی متمایز کنم. همچنین می‌توانم مواردِ هیستریِ دفاعیِ خود را موقتاً تحتِ عنوانِ هیستریِ «اکتسابی» بیاورم، زیرا در آن‌ها نه سخن از بارِ وراثتیِ سنگین بود و نه از رشدِ ناقصِ ناشی از انحطاطِ فردی.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Phobien und Zwangsvorstellungen",
+          "fa": "فوبیاها و تصوراتِ وسواسی"
+        },
+        {
+          "de": "Abwehrhysterie",
+          "fa": "هیستریِ دفاعی"
+        },
+        {
+          "de": "akquirierte",
+          "fa": "اکتسابی"
+        },
+        {
+          "de": "hereditärer Belastung",
+          "fa": "بارِ وراثتیِ"
+        },
+        {
+          "de": "degenerativer Verkümmerung",
+          "fa": "رشدِ ناقصِ ناشی از انحطاطِ فردی"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "section": "I",
+      "de": "Bei den von mir analysierten Patienten hatte nämlich psychische Gesundheit bis zu dem Moment bestanden, in dem ein Fall von Unverträglichkeit in ihrem Vorstellungsleben vorfiel, d. h. bis ein Erlebnis, eine Vorstellung, Empfindung an ihr Ich herantrat, welches einen so peinlichen Affekt erweckte, daß die Person beschloß, daran zu vergessen, weil sie sich nicht die Kraft zutraute, den Widerspruch dieser unverträglichen Vorstellung mit ihrem Ich durch Denkarbeit zu lösen.",
+      "fa": "در واقع، در بیمارانی که تحلیل کرده بودم، سلامتِ روانی تا لحظه‌ای برقرار بود که موردی از ناسازگاری در حیاتِ تصوریِ آنان رخ داد؛ یعنی تا زمانی که تجربه‌ای، تصوری یا احساسی به منِ آنان راه یافت که چنان عاطفه‌ی دردناکی برانگیخت که شخص تصمیم گرفت آن را فراموش کند، زیرا خود را قادر نمی‌دانست تعارضِ این تصورِ ناسازگار با منِ خویش را از طریقِ کارِ اندیشه حل کند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "psychische Gesundheit",
+          "fa": "سلامتِ روانی"
+        },
+        {
+          "de": "Unverträglichkeit",
+          "fa": "ناسازگاری"
+        },
+        {
+          "de": "Vorstellungsleben",
+          "fa": "حیاتِ تصوریِ"
+        },
+        {
+          "de": "Erlebnis",
+          "fa": "تجربه‌ای"
+        },
+        {
+          "de": "peinlichen Affekt",
+          "fa": "عاطفه‌ی دردناکی"
+        },
+        {
+          "de": "Denkarbeit",
+          "fa": "کارِ اندیشه"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "section": "I",
+      "de": "Solche unverträgliche Vorstellungen erwachsen bei weiblichen Personen zumeist auf dem Boden des sexualen Erlebens und Empfindens, und die Erkrankten erinnern sich auch mit aller wünschenswerten Bestimmtheit ihrer Bemühungen zur Abwehr, ihrer Absicht, das Ding „fortzuschieben“, nicht daran zu denken, es zu unterdrücken. Hieher gehörige Beispiele aus meiner Erfahrung, deren Anzahl ich mühelos vermehren könnte, sind etwa: Der Fall eines jungen Mädchens, welches es sich verübelt, während der Pflege ihres kranken Vaters an den jungen Mann zu denken, der ihr einen leisen erotischen Eindruck gemacht hat; der Fall einer Erzieherin, die sich in ihren Herrn verliebt hatte, und die beschloß, sich diese Neigung aus dem Sinne zu schlagen, weil sie ihr mit ihrem Stolze unverträglich schien u. dgl. m.",
+      "fa": "چنین تصوراتِ ناسازگاری در زنان غالباً بر زمینه‌ی تجربه و احساسِ جنسی پدید می‌آیند و بیماران نیز با تمامِ صراحتِ مطلوب، کوشش‌های خود برای دفاع و قصدشان را برای «پس‌راندنِ» آن چیز، نیندیشیدن به آن و فرونشاندنش به یاد می‌آورند. از جمله نمونه‌های مربوط به این موضوع در تجربه‌ی من، که به‌آسانی می‌توانم بر شمارشان بیفزایم، این مواردند: دخترِ جوانی که خود را سرزنش می‌کند که چرا هنگامِ پرستاری از پدرِ بیمارش به مردِ جوانی می‌اندیشد که تأثیری خفیف و اروتیک بر او گذاشته است؛ مربیِ سرخانه‌ای که عاشقِ کارفرمایش شده بود و تصمیم گرفت این میل را از ذهنِ خود بیرون کند، زیرا آن را با غرورش ناسازگار می‌دید؛ و مواردی از این دست.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "unverträgliche Vorstellungen",
+          "fa": "تصوراتِ ناسازگاری"
+        },
+        {
+          "de": "sexualen Erlebens und Empfindens",
+          "fa": "تجربه و احساسِ جنسی"
+        },
+        {
+          "de": "Bemühungen zur Abwehr",
+          "fa": "کوشش‌های خود برای دفاع"
+        },
+        {
+          "de": "fortzuschieben",
+          "fa": "پس‌راندنِ"
+        },
+        {
+          "de": "Pflege ihres kranken Vaters",
+          "fa": "پرستاری از پدرِ بیمارش"
+        },
+        {
+          "de": "erotischen Eindruck",
+          "fa": "تأثیری خفیف و اروتیک"
+        },
+        {
+          "de": "Stolze",
+          "fa": "غرورش"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "section": "I",
+      "de": "Ich kann nun nicht behaupten, daß die Willensanstrengung, etwas Derartiges aus seinen Gedanken zu drängen, ein pathologischer Akt ist, auch weiß ich nicht zu sagen, ob und auf welche Weise das beabsichtigte Vergessen jenen Personen gelingt, welche unter denselben psychischen Einwirkungen gesund bleiben. Ich weiß nur, daß ein solches „Vergessen“ den von mir analysierten Patienten nicht gelungen ist, sondern zu verschiedenen pathologischen Reaktionen geführt hat, die entweder eine Hysterie oder eine Zwangsvorstellung, oder eine halluzinatorische Psychose erzeugten. In der Fähigkeit, durch jene Willensanstrengung einen dieser Zustände hervorzurufen, die sämtlich mit Bewußtseinsspaltung verbunden sind, ist der Ausdruck einer pathologischen Disposition zu sehen, die aber nicht notwendig mit persönlicher oder hereditärer „Degeneration“ identisch zu sein braucht.",
+      "fa": "اکنون نمی‌توانم مدعی شوم که کوششِ ارادی برای بیرون‌راندنِ چنین چیزی از اندیشه‌ها، کنشی مرضی است؛ همچنین نمی‌توانم بگویم که آیا و به چه شیوه‌ای فراموشیِ مقصود برای کسانی حاصل می‌شود که تحتِ همان تأثیراتِ روانی سالم می‌مانند. تنها می‌دانم که چنین «فراموشی‌ای» برای بیمارانِ تحلیل‌شده‌ی من حاصل نشده، بلکه به واکنش‌های مرضیِ گوناگونی انجامیده است که یا هیستری، یا تصوری وسواسی، یا روان‌پریشیِ توهمی پدید آورده‌اند. در تواناییِ برانگیختنِ یکی از این حالات، که همگی با شکافتگیِ آگاهی همراه‌اند، از طریقِ آن کوششِ ارادی، باید تجلیِ آمادگیِ مرضی‌ای را دید که لزوماً با «انحطاطِ» فردی یا وراثتی یکسان نیست.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Willensanstrengung",
+          "fa": "کوششِ ارادی"
+        },
+        {
+          "de": "pathologischer Akt",
+          "fa": "کنشی مرضی"
+        },
+        {
+          "de": "beabsichtigte Vergessen",
+          "fa": "فراموشیِ مقصود"
+        },
+        {
+          "de": "psychischen Einwirkungen",
+          "fa": "تأثیراتِ روانی"
+        },
+        {
+          "de": "pathologischen Reaktionen",
+          "fa": "واکنش‌های مرضیِ"
+        },
+        {
+          "de": "halluzinatorische Psychose",
+          "fa": "روان‌پریشیِ توهمی"
+        },
+        {
+          "de": "Bewußtseinsspaltung",
+          "fa": "شکافتگیِ آگاهی"
+        },
+        {
+          "de": "pathologischen Disposition",
+          "fa": "آمادگیِ مرضی‌ای"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "section": "I",
+      "de": "Über den Weg, der von der Willensanstrengung des Patienten bis zur Entstehung des neurotischen Symptoms führt, habe ich mir eine Meinung gebildet, die sich in den gebräuchlichen psychologischen Abstraktionen etwa so ausdrücken läßt: Die Aufgabe, welche sich das abwehrende Ich stellt, die unverträgliche Vorstellung als „non arrivée“ zu behandeln, ist für dasselbe direkt unlösbar; sowohl die Gedächtnisspur als auch der der Vorstellung anhaftende Affekt sind einmal da und nicht mehr auszutilgen. Es kommt aber einer ungefähren Lösung dieser Aufgabe gleich, wenn es gelingt, aus dieser starken Vorstellung eine schwache zu machen, ihr den Affekt, die Erregungssumme, mit der sie behaftet ist, zu entreißen. Die schwache Vorstellung wird dann so gut wie keine Ansprüche an die Assoziationsarbeit zu stellen haben; die von ihr abgetrennte Erregungssumme muß aber einer andern Verwendung zugeführt werden.",
+      "fa": "درباره‌ی مسیری که از کوششِ ارادیِ بیمار تا پیدایشِ نشانه‌ی روان‌نژندانه امتداد می‌یابد، دیدگاهی شکل داده‌ام که با انتزاعاتِ متداولِ روان‌شناختی تقریباً چنین بیان می‌شود: تکلیفی که منِ دفاع‌کننده برای خود تعیین می‌کند، یعنی رفتار با تصورِ ناسازگار همچون چیزی که «رخ نداده است» [non arrivée]، مستقیماً برای آن حل‌ناشدنی است؛ هم ردِّ حافظه‌ای و هم عاطفه‌ی چسبیده به تصورْ دیگر وجود دارند و محوشدنی نیستند. اما اگر بتوان از این تصورِ نیرومند تصوری ضعیف ساخت و عاطفه، یعنی مجموعِ برانگیختگی‌ای را که به آن وابسته است، از آن جدا کرد، تقریباً معادلِ حلِّ این تکلیف خواهد بود. تصورِ ضعیف آنگاه تقریباً هیچ مطالبه‌ای از کارِ تداعی نخواهد داشت؛ اما مجموعِ برانگیختگیِ جداشده از آن باید به مصرفِ دیگری برسد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Willensanstrengung des Patienten",
+          "fa": "کوششِ ارادیِ بیمار"
+        },
+        {
+          "de": "neurotischen Symptoms",
+          "fa": "نشانه‌ی روان‌نژندانه"
+        },
+        {
+          "de": "abwehrende Ich",
+          "fa": "منِ دفاع‌کننده"
+        },
+        {
+          "de": "unverträgliche Vorstellung",
+          "fa": "تصورِ ناسازگار"
+        },
+        {
+          "de": "Gedächtnisspur",
+          "fa": "ردِّ حافظه‌ای"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه"
+        },
+        {
+          "de": "Erregungssumme",
+          "fa": "مجموعِ برانگیختگی"
+        },
+        {
+          "de": "Assoziationsarbeit",
+          "fa": "کارِ تداعی"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "section": "I",
+      "de": "Soweit sind die Vorgänge bei der Hysterie und bei den Phobien und Zwangsvorstellungen die gleichen; von nun an scheiden sich die Wege. Bei der Hysterie erfolgt die Unschädlichmachung der unverträglichen Vorstellung dadurch, daß deren Erregungssumme ins Körperliche umgesetzt wird, wofür ich den Namen der Konversion vorschlagen möchte.",
+      "fa": "تا اینجا فرایندها در هیستری و در فوبیاها و تصوراتِ وسواسی یکسان‌اند؛ از اینجا به بعد مسیرها از هم جدا می‌شوند. در هیستری، بی‌ضررکردنِ تصورِ ناسازگار بدین‌سان صورت می‌گیرد که مجموعِ برانگیختگیِ آن به ساحتِ جسمانی تبدیل می‌شود؛ فرایندی که می‌خواهم نامِ تبدیل [Konversion] را برای آن پیشنهاد کنم.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Vorgänge",
+          "fa": "فرایندها"
+        },
+        {
+          "de": "Phobien und Zwangsvorstellungen",
+          "fa": "فوبیاها و تصوراتِ وسواسی"
+        },
+        {
+          "de": "Unschädlichmachung",
+          "fa": "بی‌ضررکردنِ"
+        },
+        {
+          "de": "unverträglichen Vorstellung",
+          "fa": "تصورِ ناسازگار"
+        },
+        {
+          "de": "Erregungssumme",
+          "fa": "مجموعِ برانگیختگیِ"
+        },
+        {
+          "de": "Körperliche",
+          "fa": "ساحتِ جسمانی"
+        },
+        {
+          "de": "Konversion",
+          "fa": "تبدیل"
         }
       ]
     }
