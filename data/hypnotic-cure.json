@@ -1,8 +1,8 @@
 {
   "title": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
   "title_fa": "موردی از درمان هیپنوتیزمی، همراه با ملاحظاتی دربارهٔ پیدایش نشانه‌های هیستریک بر اثر «ضداراده»",
-  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–5 (PDF ارسالی کاربر).",
-  "status": "بندهای ۱ تا ۶؛ ترجمهٔ فارسی از متن آلمانی.",
+  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–8 (PDF ارسالی کاربر).",
+  "status": "بندهای ۱ تا ۱۲؛ ترجمهٔ فارسی از متن آلمانی.",
   "paragraphs": [
     {
       "id": "hh-001",
@@ -38,6 +38,42 @@
       "id": "hh-006",
       "de": "Drei Jahre später erfolgte die Geburt eines zweiten Kindes und diesmal ließen auch äußere Umstände es wünschenswert erscheinen, eine Amme zu umgehen. Die Bemühungen der Mutter, selbst zu nähren, schienen aber weniger Erfolg zu haben und peinlichere Erscheinungen hervorzurufen als das erstemal. Die junge Mutter erbrach alle Nahrung, geriet in Aufregung, wenn sie dieselbe an ihr Bett bringen sah, war absolut schlaflos und so verstimmt über ihre Unfähigkeit, daß die beiden Ärzte der Familie, die in dieser Stadt so allgemein bekannten Ärzte Dr. Breuer und Dr. Lott, diesmal von einer längeren Fortsetzung des Versuches nichts wissen wollten. Sie rieten nur noch zu einem Versuch mit hypnotischer Suggestion und setzten durch, daß ich am Abend des vierten Tages als Arzt zu der mir befreundeten Frau geholt wurde.",
       "fa": "سه سال بعد فرزند دوم به دنیا آمد و این بار شرایط بیرونی نیز پرهیز از گرفتن دایه را مطلوب می‌ساخت. اما کوشش مادر برای آنکه خود شیر بدهد، ظاهراً موفقیت کمتری داشت و پدیده‌های رنج‌آورتری نسبت به بار نخست ایجاد می‌کرد. مادر جوان تمامی غذا را استفراغ می‌کرد، با دیدن آوردن غذا به کنار بسترش دچار بی‌قراری می‌شد، مطلقاً نمی‌خوابید و از ناتوانی خود چنان ناخشنود بود که دو پزشک خانواده، دکتر بروئر و دکتر لوت، که در این شهر بسیار شناخته‌شده بودند، این بار به هیچ روی خواهان ادامهٔ طولانی‌تر این کوشش نبودند. تنها آزمودن تلقین هیپنوتیزمی را توصیه کردند و ترتیبی دادند که شامگاه روز چهارم، در مقام پزشک، بر بالین این زن که با او دوستی داشتم فراخوانده شوم.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-007",
+      "de": "Ich fand sie mit hochgeröteten Wangen zu Bette liegend, wütend über ihre Unfähigkeit, das Kind zu nähren, die sich bei jedem Versuch steigerte und der sie doch mit allen Kräften widerstrebte. Um das Erbrechen zu vermeiden, hatte sie diesen Tag über nichts zu sich genommen. Das Epigastrium war vorgewölbt, auf Druck empfindlich, die aufgelegte Hand fühlte den Magen unruhig, von Zeit zu Zeit erfolgte geruchloses Aufstoßen, die Kranke klagte über beständigen üblen Geschmack im Munde. Die Ära des hochtympanitischen Magenschalles war erheblich vergrößert. Ich wurde nicht als willkommener Retter aus der Not begrüßt, sondern offenbar nur widerwillig angenommen und durfte auf nicht viel Zutrauen rechnen.",
+      "fa": "او را در بستر، با گونه‌هایی به‌شدت برافروخته یافتم؛ از ناتوانی خود در شیر دادن به کودک خشمگین بود، ناتوانی‌ای که با هر کوشش شدت می‌یافت و بااین‌حال با تمام توان در برابر آن مقاومت می‌کرد. برای جلوگیری از استفراغ، در تمام آن روز چیزی نخورده بود. ناحیهٔ بالای شکم برآمده و به فشار حساس بود؛ با گذاشتن دست بر آن، بی‌قراری معده احساس می‌شد. گهگاه آروغ‌های بی‌بو می‌زد و از مزهٔ ناخوشایند دائمی در دهان شکایت داشت. گسترهٔ صدای طبل‌مانندِ زیرِ معده در دق به‌طور چشمگیری افزایش یافته بود. نه همچون نجات‌دهنده‌ای که آمدنش مایهٔ خرسندی باشد، بلکه آشکارا با بی‌میلی پذیرفته شدم و نمی‌توانستم انتظار اعتماد چندانی داشته باشم.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-008",
+      "de": "Ich versuchte sofort, die Hypnose durch Fixierenlassen bei beständigem Einreden der Symptome des Schlafes herbeizuführen. Nach drei Minuten lag die Kranke mit dem ruhigen Gesichtsausdruck einer tief Schlafenden da. Ich weiß mich nicht zu erinnern, ob ich auf Katalepsie und andere Erscheinungen von Folgsamkeit geprüft habe. Ich bediente mich der Suggestion, um allen ihren Befürchtungen und den Empfindungen, auf welche sich die Befürchtungen stützten, zu widersprechen. „Haben Sie keine Angst, Sie werden eine ausgezeichnete Amme sein, bei der das Kind prächtig gedeihen wird. Ihr Magen ist ganz ruhig, Ihr Appetit ausgezeichnet, Sie sehnen sich nach einer Mahlzeit u. dgl.“ Die Kranke schlief weiter, als ich sie für einige Minuten verließ, und zeigte sich amnestisch, nachdem ich sie erweckt hatte. Ehe ich fortging, mußte ich noch einer besorgten Bemerkung des Mannes widersprechen, daß die Hypnose wohl die Nerven einer Frau gründlich ruinieren könne.",
+      "fa": "بی‌درنگ کوشیدم با واداشتن او به خیره شدن و تلقین مداوم نشانه‌های خواب، هیپنوز را القا کنم. پس از سه دقیقه، بیمار با حالت آرام چهرهٔ کسی که به خوابی عمیق فرو رفته است، دراز کشیده بود. به یاد نمی‌آورم که آیا کاتالپسی و دیگر پدیده‌های فرمان‌پذیری را آزمودم یا نه. از تلقین بهره گرفتم تا با تمامی بیم‌های او و احساس‌هایی که این بیم‌ها بر آن‌ها استوار بودند، مخالفت کنم. «نترسید، شما مادر شیرده بسیار خوبی خواهید بود که کودک نزد او به‌خوبی رشد خواهد کرد. معده‌تان کاملاً آرام است، اشتهایتان عالی است، مشتاق خوردن یک وعده غذا هستید و مانند این‌ها.» هنگامی که بیمار را برای چند دقیقه ترک کردم، همچنان خوابید و پس از آنکه بیدارش کردم، دچار فراموشی بود. پیش از رفتن، هنوز می‌بایست با اظهار نگرانی شوهرش مخالفت کنم که هیپنوز ممکن است اعصاب یک زن را به‌کلی تباه کند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-009",
+      "de": "Am nächsten Abend erfuhr ich, was mir als ein Unterpfand des Erfolges galt, den Angehörigen und der Kranken aber merkwürdigerweise keinen Eindruck gemacht hatte. Die Wöchnerin hatte ohne Beschwerde zu Abend gegessen, ruhig geschlafen und auch am Vormittag sich wie das Kind tadellos ernährt. Die etwas reichliche Mittagsmahlzeit war aber zuviel für sie gewesen. Kaum daß dieselbe aufgetragen war, erwachte in ihr der frühere Widerwille, es trat Erbrechen ein, noch ehe sie etwas berührt hatte, das Kind anzulegen war unmöglich geworden, und alle objektiven Zeichen waren bei meinem Erscheinen wieder wie am Vorabend. Mein Argument, daß jetzt alles gewonnen sei, nachdem sie sich überzeugt hätte, daß die Störung weichen könne und auch für einen halben Tag gewichen sei, blieb wirkungslos.",
+      "fa": "شامگاه روز بعد از چیزی آگاه شدم که آن را نوید موفقیت می‌دانستم، اما شگفت آنکه بر نزدیکان و خود بیمار تأثیری نگذاشته بود. زن تازه‌زا بدون ناراحتی شام خورده، آرام خوابیده و پیش از ظهر نیز هم خود به‌خوبی غذا خورده و هم کودک را به‌خوبی تغذیه کرده بود. اما ناهار نسبتاً مفصل برایش بیش از اندازه بود. همین که غذا را آوردند، بیزاری پیشین در او بیدار شد؛ پیش از آنکه به چیزی دست بزند، استفراغ آغاز شد، گذاشتن کودک بر پستان ناممکن شده بود و هنگام ورودم تمامی نشانه‌های عینی دوباره همانند شب پیش بودند. استدلالم که اکنون همه‌چیز به دست آمده است، زیرا خود دریافته که اختلال می‌تواند برطرف شود و برای نیم‌روز نیز برطرف شده بود، بی‌اثر ماند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-010",
+      "de": "Ich war nun bei der zweiten Hypnose, die ebenso rasch zum Somnambulismus führte, energischer und zuversichtlicher. Die Kranke werde fünf Minuten nach meinem Fortgehen die Ihrigen etwas unwillig anfahren: wo denn das Essen bleibe, ob man denn die Absicht habe, sie auszuhungern, woher sie denn das Kind nähren solle, wenn sie nichts bekäme u. dgl. Als ich am dritten Abend wiederkehrte, ließ die Wöchnerin keine weitere Behandlung zu. Es fehle ihr nichts mehr, sie habe ausgezeichneten Appetit und reichlich Milch für das Kind, das Anlegen des Kindes mache ihr nicht die geringsten Schwierigkeiten u. dgl. Dem Manne war es etwas unheimlich erschienen, daß sie gestern Abend bald nach meinem Fortgehen so ungestüm nach Nahrung verlangt und der Mutter Vorwürfe gemacht habe, wie es niemals ihre Art gewesen. Seither gehe aber alles gut.",
+      "fa": "این بار در هیپنوز دوم، که به همان سرعت به خواب‌گردی هیپنوتیزمی انجامید، قاطع‌تر و مطمئن‌تر بودم. بیمار پنج دقیقه پس از رفتنم با اندکی ناخشنودی به نزدیکانش پرخاش خواهد کرد: پس غذا کجاست؟ آیا قصد دارند او را از گرسنگی از پا درآورند؟ اگر چیزی به او ندهند، چگونه باید کودک را تغذیه کند؟ و مانند این‌ها. هنگامی که شامگاه سوم بازگشتم، زن تازه‌زا دیگر اجازهٔ ادامهٔ درمان را نداد. می‌گفت دیگر مشکلی ندارد، اشتهایش عالی است و برای کودک شیر فراوان دارد، گذاشتن کودک بر پستان کوچک‌ترین دشواری‌ای برایش ایجاد نمی‌کند و مانند این‌ها. برای شوهرش اندکی وهم‌آور بود که او شب گذشته، اندکی پس از رفتنم، با چنان بی‌تابی‌ای غذا خواسته و مادرش را سرزنش کرده بود که هرگز از عادت‌هایش نبود. اما از آن هنگام همه‌چیز به‌خوبی پیش می‌رفت.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-011",
+      "de": "Ich hatte nichts mehr dabei zu tun. Die Frau nährte das Kind acht Monate lang, und ich hatte häufig Gelegenheit, mich freundschaftlich von dem Wohlbefinden beider Personen zu überzeugen. Nur fand ich es unverständlich und verdrießlich, daß von jener merkwürdigen Leistung niemals zwischen uns die Rede war.",
+      "fa": "دیگر کاری در این میان نداشتم. زن هشت ماه به کودک شیر داد و من بارها فرصت یافتم در دیدارهای دوستانه از سلامت و آسایش هر دو اطمینان حاصل کنم. تنها برایم فهم‌ناپذیر و ناخوشایند بود که هرگز میان ما سخنی از آن دستاورد شگفت‌انگیز به میان نیامد.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-012",
+      "de": "Indessen kam meine Zeit ein Jahr später, als ein drittes Kind dieselben Ansprüche an die Mutter stellte, welche sie ebenso wenig wie die vorigen Male zu befriedigen vermochte. Ich traf die Frau in demselben Zustande wie voriges Jahr, und geradezu erbittert gegen sich, daß sie gegen die Eßabneigung und die anderen Symptome mit ihrem Willen nichts vermochte. Die Hypnose des ersten Abends hatte auch nur den Erfolg, die Kranke noch hoffnungsloser zu machen. Nach der zweiten Hypnose war der Symptomkomplex wiederum so vollständig abgeschnitten, daß es einer dritten nicht bedurfte. Die Frau hat auch dieses Kind, das heute eineinhalb Jahre alt ist, ohne alle Beschwerde genährt und sich des ungestörtesten Wohlbefindens erfreut.",
+      "fa": "بااین‌حال، یک سال بعد نوبت من فرا رسید؛ هنگامی که فرزند سوم همان مطالبات را از مادر داشت که او، همچون دفعات پیشین، قادر به برآوردنشان نبود. زن را در همان وضعیت سال گذشته یافتم؛ از خود به‌راستی خشمگین بود که با اراده‌اش نمی‌توانست در برابر بیزاری از خوردن و دیگر نشانه‌ها کاری از پیش ببرد. هیپنوز شب نخست نیز تنها این نتیجه را داشت که بیمار را نومیدتر کند. پس از هیپنوز دوم، مجموعهٔ نشانه‌ها بار دیگر چنان به‌طور کامل قطع شد که نیازی به هیپنوز سوم نبود. زن به این کودک نیز، که اکنون یک‌سال‌ونیم دارد، بدون هیچ ناراحتی شیر داده و از آسایشی کاملاً بی‌اختلال برخوردار بوده است.",
       "en_note": "متن انگلیسی فعلاً منتشر نشده است."
     }
   ]
