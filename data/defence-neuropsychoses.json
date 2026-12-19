@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۰؛ پایان بخش I",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۶",
   "paragraphs": [
     {
       "id": "p1",
@@ -753,6 +753,248 @@
         {
           "de": "hysterischen Bewußtseinsspaltung",
           "fa": "شکافتگیِ هیستریکِ آگاهی"
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "section": "II",
+      "de": "Wenn bei einer disponierten Person die Eignung zur Konversion nicht vorhanden ist und doch zur Abwehr einer unerträglichen Vorstellung die Trennung derselben von ihrem Affekt vorgenommen wird, dann muß dieser Affekt auf psychischem Gebiet verbleiben. Die nun geschwächte Vorstellung bleibt abseits von aller Assoziation im Bewußtsein übrig, ihr frei gewordener Affekt aber hängt sich an andere, an sich nicht unverträgliche Vorstellungen an, die durch diese „falsche Verknüpfung“ zu Zwangsvorstellungen werden.",
+      "fa": "اگر در شخصی مستعد، قابلیتِ تبدیل وجود نداشته باشد و بااین‌حال برای دفاع در برابرِ تصوری تحمل‌ناپذیر، آن تصور از عاطفه‌اش جدا شود، آنگاه این عاطفه باید در ساحتِ روانی باقی بماند. تصورِ اکنون تضعیف‌شده، به‌دور از هرگونه تداعی، در آگاهی باقی می‌ماند؛ اما عاطفه‌ی آزادشده‌ی آن به تصوراتِ دیگری می‌پیوندد که فی‌نفسه ناسازگار نیستند و از طریقِ این «پیوندِ نادرست» به تصوراتِ وسواسی بدل می‌شوند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "disponierten Person",
+          "fa": "شخصی مستعد"
+        },
+        {
+          "de": "Eignung zur Konversion",
+          "fa": "قابلیتِ تبدیل"
+        },
+        {
+          "de": "unerträglichen Vorstellung",
+          "fa": "تصوری تحمل‌ناپذیر"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه"
+        },
+        {
+          "de": "psychischem Gebiet",
+          "fa": "ساحتِ روانی"
+        },
+        {
+          "de": "geschwächte Vorstellung",
+          "fa": "تصورِ اکنون تضعیف‌شده"
+        },
+        {
+          "de": "Assoziation",
+          "fa": "تداعی"
+        },
+        {
+          "de": "frei gewordener Affekt",
+          "fa": "عاطفه‌ی آزادشده‌ی"
+        },
+        {
+          "de": "falsche Verknüpfung",
+          "fa": "پیوندِ نادرست"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی"
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "section": "II",
+      "de": "Dies ist in wenig Worten die psychologische Theorie der Zwangsvorstellungen und Phobien, von der ich eingangs gesprochen habe.",
+      "fa": "این، به‌اختصار، همان نظریه‌ی روان‌شناختیِ تصوراتِ وسواسی و فوبیاهاست که در آغاز از آن سخن گفتم.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "in wenig Worten",
+          "fa": "به‌اختصار"
+        },
+        {
+          "de": "psychologische Theorie",
+          "fa": "نظریه‌ی روان‌شناختیِ"
+        },
+        {
+          "de": "Zwangsvorstellungen und Phobien",
+          "fa": "تصوراتِ وسواسی و فوبیاهاست"
+        },
+        {
+          "de": "eingangs",
+          "fa": "در آغاز"
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "section": "II",
+      "de": "Ich werde nun angeben, welche von den Stücken, die in dieser Theorie gefordert sind, sich direkt nachweisen lassen, welche andere ich ergänzt habe. Direkt nachweisbar ist außer dem Endpunkt des Vorganges, eben der Zwangsvorstellung, zunächst die Quelle, aus welcher der in falscher Verknüpfung befindliche Affekt stammt. In allen von mir analysierten Fällen war es das Sexualleben, welches einen peinlichen Affekt von genau der nämlichen Beschaffenheit geliefert hatte, wie er der Zwangsvorstellung anhing. Es ist theoretisch nicht ausgeschlossen, daß dieser Affekt nicht gelegentlich auf anderem Gebiete entstehen könnte; ich habe bloß mitzuteilen, daß eine andere Herkunft sich mir bisher nicht ergeben hat. Übrigens versteht man es leicht, daß gerade das Sexualleben die reichlichsten Anlässe zum Auftauchen unverträglicher Vorstellungen mit sich bringt.",
+      "fa": "اکنون مشخص خواهم کرد که کدام‌یک از اجزای لازم برای این نظریه مستقیماً اثبات‌پذیرند و کدام اجزای دیگر را خود افزوده‌ام. افزون بر نقطه‌ی پایانیِ فرایند، یعنی همان تصورِ وسواسی، نخست آن سرچشمه‌ای مستقیماً اثبات‌پذیر است که عاطفه‌ی قرارگرفته در پیوندِ نادرست از آن نشئت می‌گیرد. در تمامیِ مواردی که تحلیل کرده‌ام، حیاتِ جنسی بود که عاطفه‌ای دردناک با دقیقاً همان کیفیتِ عاطفه‌ی وابسته به تصورِ وسواسی فراهم آورده بود. از لحاظِ نظری منتفی نیست که این عاطفه گهگاه در ساحتی دیگر پدید آید؛ تنها باید گزارش کنم که تاکنون منشأ دیگری برایم آشکار نشده است. گذشته از این، به‌آسانی می‌توان دریافت که درست حیاتِ جنسی است که بیشترین زمینه‌ها را برای سربرآوردنِ تصوراتِ ناسازگار فراهم می‌آورد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Theorie",
+          "fa": "نظریه"
+        },
+        {
+          "de": "direkt nachweisen",
+          "fa": "مستقیماً اثبات‌پذیرند"
+        },
+        {
+          "de": "Endpunkt des Vorganges",
+          "fa": "نقطه‌ی پایانیِ فرایند"
+        },
+        {
+          "de": "Quelle",
+          "fa": "سرچشمه‌ای"
+        },
+        {
+          "de": "falscher Verknüpfung",
+          "fa": "پیوندِ نادرست"
+        },
+        {
+          "de": "Sexualleben",
+          "fa": "حیاتِ جنسی"
+        },
+        {
+          "de": "peinlichen Affekt",
+          "fa": "عاطفه‌ای دردناک"
+        },
+        {
+          "de": "Herkunft",
+          "fa": "منشأ"
+        },
+        {
+          "de": "unverträglicher Vorstellungen",
+          "fa": "تصوراتِ ناسازگار"
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "section": "II",
+      "de": "Nachweisbar ist ferner durch die unzweideutigsten Äußerungen der Kranken die Willensanstrengung, der Versuch zur Abwehr, auf den die Theorie Gewicht legt, und wenigstens in einer Reihe von Fällen geben die Kranken selbst darüber Aufschluß, daß die Phobie oder Zwangsvorstellung erst dann auftrat, nachdem die Willensanstrengung scheinbar ihre Absicht erreicht hatte. „Mir ist einmal etwas sehr Unangenehmes passiert, ich habe mich mit Macht bemüht, es fortzuschieben, nicht mehr daran zu denken. Endlich ist es mir gelungen, da bekam ich das andere, das ich seither nicht losgeworden bin.“ Mit diesen Worten bestätigte mir eine Patientin die Hauptpunkte der hier entwickelten Theorie.",
+      "fa": "علاوه بر این، از طریقِ صریح‌ترین اظهاراتِ بیماران، کوششِ ارادی، یعنی تلاش برای دفاع که نظریه بر آن تأکید دارد، اثبات‌پذیر است؛ و دست‌کم در شماری از موارد، خودِ بیماران روشن می‌کنند که فوبیا یا تصورِ وسواسی تنها پس از آن پدیدار شد که کوششِ ارادی ظاهراً به مقصودِ خود رسیده بود. «یک‌بار اتفاقِ بسیار ناخوشایندی برایم افتاد؛ با تمامِ توان کوشیدم آن را پس برانم و دیگر به آن نیندیشم. سرانجام موفق شدم، اما آن‌وقت گرفتارِ آن چیزِ دیگر شدم که از آن زمان تاکنون از شرّش خلاص نشده‌ام.» بیماری با این سخنان، نکاتِ اصلیِ نظریه‌ی بسط‌یافته در اینجا را برایم تأیید کرد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Äußerungen der Kranken",
+          "fa": "اظهاراتِ بیماران"
+        },
+        {
+          "de": "Willensanstrengung",
+          "fa": "کوششِ ارادی"
+        },
+        {
+          "de": "Versuch zur Abwehr",
+          "fa": "تلاش برای دفاع"
+        },
+        {
+          "de": "Phobie oder Zwangsvorstellung",
+          "fa": "فوبیا یا تصورِ وسواسی"
+        },
+        {
+          "de": "scheinbar",
+          "fa": "ظاهراً"
+        },
+        {
+          "de": "fortzuschieben",
+          "fa": "پس برانم"
+        },
+        {
+          "de": "Hauptpunkte",
+          "fa": "نکاتِ اصلیِ"
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "section": "II",
+      "de": "Nicht alle, die an Zwangsvorstellungen leiden, machen sich die Herkunft derselben so klar. In der Regel bekommt man, wenn man den Kranken auf die ursprüngliche Vorstellung sexueller Natur aufmerksam macht, die Antwort: „Davon kann es ja doch nicht kommen. Ich habe ja gar nicht viel daran gedacht. Einen Moment war ich erschrocken, dann habe ich mich abgelenkt und seither Ruhe davor gehabt.“ In dieser so häufigen Einwendung liegt ein Beweis, daß die Zwangsvorstellung einen Ersatz oder ein Surrogat der unverträglichen sexuellen Vorstellung darstellt und sie im Bewußtsein abgelöst hat.",
+      "fa": "همه‌ی کسانی که از تصوراتِ وسواسی رنج می‌برند، منشأ آن‌ها را چنین روشن برای خود مشخص نمی‌کنند. معمولاً هنگامی که توجهِ بیمار را به تصورِ اولیه‌ی دارای ماهیتِ جنسی جلب می‌کنیم، این پاسخ را دریافت می‌کنیم: «آخر نمی‌تواند از آن ناشی شده باشد. اصلاً چندان به آن فکر نکرده‌ام. لحظه‌ای ترسیدم، سپس حواسم را پرت کردم و از آن زمان دیگر از بابتِ آن آسوده بوده‌ام.» در این اعتراضِ بسیار رایج، گواهی نهفته است بر اینکه تصورِ وسواسی جانشین یا بدلی برای تصورِ جنسیِ ناسازگار است و در آگاهی جایِ آن را گرفته است.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی"
+        },
+        {
+          "de": "Herkunft",
+          "fa": "منشأ"
+        },
+        {
+          "de": "ursprüngliche Vorstellung sexueller Natur",
+          "fa": "تصورِ اولیه‌ی دارای ماهیتِ جنسی"
+        },
+        {
+          "de": "Einwendung",
+          "fa": "اعتراضِ"
+        },
+        {
+          "de": "Beweis",
+          "fa": "گواهی"
+        },
+        {
+          "de": "Ersatz oder ein Surrogat",
+          "fa": "جانشین یا بدلی"
+        },
+        {
+          "de": "unverträglichen sexuellen Vorstellung",
+          "fa": "تصورِ جنسیِ ناسازگار"
+        },
+        {
+          "de": "Bewußtsein",
+          "fa": "آگاهی"
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "section": "II",
+      "de": "Zwischen der Willensanstrengung des Patienten, der es gelingt, die unannehmbare sexuelle Vorstellung zu verdrängen, und dem Auftauchen der Zwangsvorstellung, die, an sich wenig intensiv, hier mit unbegreiflich starkem Affekt ausgestattet ist, klafft die Lücke, welche die hier entwickelte Theorie ausfüllen will. Die Trennung der sexuellen Vorstellung von ihrem Affekt und die Verknüpfung des letzteren mit einer anderen, passenden, aber nicht unverträglichen Vorstellung — dies sind Vorgänge, die ohne Bewußtsein geschehen, die man nur supponieren, aber durch keine klinisch-psychologische Analyse erweisen kann.",
+      "fa": "میانِ کوششِ ارادیِ بیمار که موفق می‌شود تصورِ جنسیِ پذیرفتنی‌نبوده را واپس براند، و سربرآوردنِ تصورِ وسواسی که فی‌نفسه شدتِ اندکی دارد اما در اینجا به عاطفه‌ای به‌طرزی فهم‌ناپذیر نیرومند مجهز شده است، شکافی دهان می‌گشاید که نظریه‌ی بسط‌یافته در اینجا می‌خواهد آن را پر کند. جداییِ تصورِ جنسی از عاطفه‌اش و پیوندِ عاطفه‌ی اخیر با تصوری دیگر، متناسب اما نه ناسازگار ــ این‌ها فرایندهایی هستند که بدونِ آگاهی رخ می‌دهند و تنها می‌توان آن‌ها را فرض کرد، اما با هیچ تحلیلِ بالینی‌ـ‌روان‌شناختی نمی‌توان اثباتشان کرد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Willensanstrengung des Patienten",
+          "fa": "کوششِ ارادیِ بیمار"
+        },
+        {
+          "de": "unannehmbare sexuelle Vorstellung",
+          "fa": "تصورِ جنسیِ پذیرفتنی‌نبوده"
+        },
+        {
+          "de": "verdrängen",
+          "fa": "واپس براند"
+        },
+        {
+          "de": "Auftauchen der Zwangsvorstellung",
+          "fa": "سربرآوردنِ تصورِ وسواسی"
+        },
+        {
+          "de": "Lücke",
+          "fa": "شکافی"
+        },
+        {
+          "de": "Trennung der sexuellen Vorstellung",
+          "fa": "جداییِ تصورِ جنسی"
+        },
+        {
+          "de": "ohne Bewußtsein",
+          "fa": "بدونِ آگاهی"
+        },
+        {
+          "de": "supponieren",
+          "fa": "فرض کرد"
+        },
+        {
+          "de": "klinisch-psychologische Analyse",
+          "fa": "تحلیلِ بالینی‌ـ‌روان‌شناختی"
         }
       ]
     }
