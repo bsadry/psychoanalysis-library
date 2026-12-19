@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۶",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۳۲",
   "paragraphs": [
     {
       "id": "p1",
@@ -995,6 +995,260 @@
         {
           "de": "klinisch-psychologische Analyse",
           "fa": "تحلیلِ بالینی‌ـ‌روان‌شناختی"
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "section": "II",
+      "de": "Vielleicht wäre es richtiger zu sagen: Dies sind überhaupt nicht Vorgänge psychischer Natur, sondern physische Vorgänge, deren psychische Folge sich so darstellt, als wäre das durch die Redensarten: „Trennung der Vorstellung von ihrem Affekt und falsche Verknüpfung des letzteren“, Ausgedrückte wirklich geschehen.",
+      "fa": "شاید درست‌تر آن باشد که بگوییم: این‌ها اساساً فرایندهایی با ماهیتِ روانی نیستند، بلکه فرایندهایی فیزیکی‌اند که پیامدِ روانیِ آن‌ها چنان نمودار می‌شود که گویی آنچه با عبارت‌های «جداییِ تصور از عاطفه‌اش و پیوندِ نادرستِ عاطفه‌ی اخیر» بیان شده است، واقعاً رخ داده باشد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Vorgänge psychischer Natur",
+          "fa": "فرایندهایی با ماهیتِ روانی"
+        },
+        {
+          "de": "physische Vorgänge",
+          "fa": "فرایندهایی فیزیکی‌اند"
+        },
+        {
+          "de": "psychische Folge",
+          "fa": "پیامدِ روانیِ"
+        },
+        {
+          "de": "Trennung der Vorstellung",
+          "fa": "جداییِ تصور"
+        },
+        {
+          "de": "falsche Verknüpfung",
+          "fa": "پیوندِ نادرستِ"
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "section": "II",
+      "de": "Neben den Fällen, die ein Nacheinander der sexuellen unverträglichen Vorstellung und der Zwangsvorstellung beweisen, findet man eine Reihe anderer, in denen gleichzeitig Zwangsvorstellungen und peinlich betonte sexuelle Vorstellungen vorhanden sind. Letztere „sexuelle Zwangsvorstellungen“ zu heißen, geht nicht gut an; es mangelt ihnen ein wesentlicher Charakter der Zwangsvorstellungen; sie erweisen sich als vollberechtigt, während die Peinlichkeit der gemeinen Zwangsvorstellungen ein Problem für den Arzt und den Kranken bildet. Soweit ich mir in Fälle dieser Art Einsicht verschaffen konnte, handelt es sich hier um eine fortgesetzte Abwehr gegen beständig neu anlangende sexuelle Vorstellungen, eine Arbeit also, die noch nicht zum Abschluß gekommen war.",
+      "fa": "در کنارِ مواردی که توالیِ تصورِ جنسیِ ناسازگار و تصورِ وسواسی را اثبات می‌کنند، شماری مواردِ دیگر یافت می‌شوند که در آن‌ها تصوراتِ وسواسی و تصوراتِ جنسیِ دارای بارِ عاطفیِ دردناک هم‌زمان حضور دارند. نامیدنِ دسته‌ی اخیر به «تصوراتِ وسواسیِ جنسی» چندان روا نیست؛ زیرا فاقدِ یکی از ویژگی‌های اساسیِ تصوراتِ وسواسی‌اند؛ آن‌ها کاملاً موجه از کار درمی‌آیند، حال‌آنکه دردناکیِ تصوراتِ وسواسیِ معمول برای پزشک و بیمار مسئله‌ای پدید می‌آورد. تا آنجا که توانسته‌ام به مواردی از این دست بصیرت پیدا کنم، در اینجا سخن از دفاعی مداوم در برابرِ تصوراتِ جنسی‌ای است که پیوسته از نو سر می‌رسند؛ بنابراین، کاری که هنوز به پایان نرسیده بود.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Nacheinander",
+          "fa": "توالیِ"
+        },
+        {
+          "de": "sexuellen unverträglichen Vorstellung",
+          "fa": "تصورِ جنسیِ ناسازگار"
+        },
+        {
+          "de": "gleichzeitig",
+          "fa": "هم‌زمان"
+        },
+        {
+          "de": "sexuelle Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسیِ جنسی"
+        },
+        {
+          "de": "wesentlicher Charakter",
+          "fa": "ویژگی‌های اساسیِ"
+        },
+        {
+          "de": "vollberechtigt",
+          "fa": "کاملاً موجه"
+        },
+        {
+          "de": "fortgesetzte Abwehr",
+          "fa": "دفاعی مداوم"
+        },
+        {
+          "de": "Abschluß",
+          "fa": "پایان"
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "section": "II",
+      "de": "Die Kranken verheimlichen häufig ihre Zwangsvorstellungen, solange sie sich der sexuellen Abkunft derselben bewußt sind. Wenn sie darüber klagen, so geben sie zumeist ihrer Verwunderung darüber Ausdruck, daß sie dem betreffenden Affekt unterliegen, daß sie sich ängstigen, bestimmte Impulse haben u. dgl. Dem kundigen Arzt dagegen erscheint dieser Affekt berechtigt und verständlich; er findet das Auffällige nur in der Verknüpfung eines solchen Affekts mit einer hiefür nicht würdigen Vorstellung. Der Affekt der Zwangsvorstellung erscheint ihm — mit anderen Worten — als ein dislozierter oder transponierter, und wenn er die hier niedergelegten Bemerkungen angenommen hat, kann er für eine Reihe von Fällen von Zwangsvorstellung die Rückübersetzung ins Sexuelle versuchen.",
+      "fa": "بیماران غالباً تا زمانی که از منشأ جنسیِ تصوراتِ وسواسیِ خود آگاه‌اند، آن‌ها را پنهان می‌کنند. هنگامی که از آن‌ها شکایت می‌کنند، بیشتر شگفتیِ خود را از این ابراز می‌کنند که تحتِ سیطره‌ی عاطفه‌ی مربوطه قرار می‌گیرند، دچارِ اضطراب می‌شوند، تکانه‌های معینی دارند و مانندِ این‌ها. در مقابل، برای پزشکِ آگاه این عاطفه موجه و فهم‌پذیر می‌نماید؛ او امرِ چشمگیر را تنها در پیوندِ چنین عاطفه‌ای با تصوری می‌یابد که سزاوارِ آن نیست. به‌عبارتِ دیگر، عاطفه‌ی تصورِ وسواسی برای او عاطفه‌ای جابه‌جاشده یا انتقال‌یافته می‌نماید و اگر ملاحظاتِ مطرح‌شده در اینجا را پذیرفته باشد، می‌تواند در شماری از مواردِ تصورِ وسواسی، بازترجمه‌ی آن به ساحتِ جنسی را بیازماید.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "verheimlichen",
+          "fa": "پنهان می‌کنند"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسیِ"
+        },
+        {
+          "de": "sexuellen Abkunft",
+          "fa": "منشأ جنسیِ"
+        },
+        {
+          "de": "Verwunderung",
+          "fa": "شگفتیِ"
+        },
+        {
+          "de": "Impulse",
+          "fa": "تکانه‌های"
+        },
+        {
+          "de": "kundigen Arzt",
+          "fa": "پزشکِ آگاه"
+        },
+        {
+          "de": "berechtigt und verständlich",
+          "fa": "موجه و فهم‌پذیر"
+        },
+        {
+          "de": "dislozierter oder transponierter",
+          "fa": "جابه‌جاشده یا انتقال‌یافته"
+        },
+        {
+          "de": "Rückübersetzung ins Sexuelle",
+          "fa": "بازترجمه‌ی آن به ساحتِ جنسی"
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "section": "II",
+      "de": "Zur sekundären Verknüpfung des frei gewordenen Affekts kann jede Vorstellung benützt werden, die entweder ihrer Natur nach mit einem Affekt von solcher Qualität vereinbar ist, oder die gewisse Beziehungen zur unverträglichen hat, denen zufolge sie als Surrogat derselben brauchbar erscheint. So z. B. wirft sich frei gewordene Angst, deren sexuelle Herkunft nicht erinnert werden soll, auf die gemeinen primären Phobien des Menschen vor Tieren, Gewitter, Dunkelheit u. dgl., oder auf Dinge, die unverkennbar mit dem Sexuellen in irgend einer Art assoziiert sind, auf das Urinieren, die Defäkation, auf Beschmutzung und Ansteckung überhaupt.",
+      "fa": "برای پیوندِ ثانویه‌ی عاطفه‌ی آزادشده می‌توان از هر تصوری بهره گرفت که یا بنا بر ماهیتش با عاطفه‌ای با چنین کیفیتی سازگار باشد، یا مناسباتِ معینی با تصورِ ناسازگار داشته باشد که به‌موجبِ آن‌ها همچون بدلی برای آن قابلِ استفاده به نظر رسد. برای مثال، اضطرابِ آزادشده‌ای که منشأ جنسیِ آن نباید به یاد آورده شود، خود را بر فوبیاهای اولیه‌ی معمولِ انسان نسبت به حیوانات، رعدوبرق، تاریکی و مانندِ این‌ها، یا بر چیزهایی می‌افکند که به‌نحوی آشکار با امرِ جنسی تداعی شده‌اند: ادرارکردن، دفعِ مدفوع، آلوده‌شدن و سرایت به‌طورِ کلی.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "sekundären Verknüpfung",
+          "fa": "پیوندِ ثانویه‌ی"
+        },
+        {
+          "de": "frei gewordenen Affekts",
+          "fa": "عاطفه‌ی آزادشده"
+        },
+        {
+          "de": "Qualität",
+          "fa": "کیفیتی"
+        },
+        {
+          "de": "Surrogat",
+          "fa": "بدلی"
+        },
+        {
+          "de": "frei gewordene Angst",
+          "fa": "اضطرابِ آزادشده‌ای"
+        },
+        {
+          "de": "sexuelle Herkunft",
+          "fa": "منشأ جنسیِ"
+        },
+        {
+          "de": "primären Phobien",
+          "fa": "فوبیاهای اولیه‌ی"
+        },
+        {
+          "de": "Dunkelheit",
+          "fa": "تاریکی"
+        },
+        {
+          "de": "Urinieren",
+          "fa": "ادرارکردن"
+        },
+        {
+          "de": "Defäkation",
+          "fa": "دفعِ مدفوع"
+        },
+        {
+          "de": "Ansteckung",
+          "fa": "سرایت"
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "section": "II",
+      "de": "Der Vorteil, den das Ich erreicht, indem es zur Abwehr den Weg der Transposition des Affekts einschlägt, ist ein weit geringerer als bei der hysterischen Konversion psychischer Erregung in somatische Innervation. Der Affekt, unter dem das Ich gelitten hat, bleibt unverändert und unverringert nach wie vor, nur daß die unverträgliche Vorstellung niedergehalten, vom Erinnern ausgeschlossen ist. Die verdrängten Vorstellungen bilden wiederum den Kern einer zweiten psychischen Gruppe, die, wie mir scheint, auch ohne Zuhilfenahme der Hypnose zugänglich ist.",
+      "fa": "مزیتی که منْ با درپیش‌گرفتنِ مسیرِ انتقالِ عاطفه برای دفاع به دست می‌آورد، بسیار کمتر از مزیتی است که در تبدیلِ هیستریکِ برانگیختگیِ روانی به عصب‌دهیِ جسمانی حاصل می‌شود. عاطفه‌ای که منْ از آن رنج برده است، همچنان بی‌تغییر و بی‌کاستی باقی می‌ماند؛ تنها تصورِ ناسازگار است که فرونشانده و از یادآوری محروم شده است. تصوراتِ واپس‌رانده‌شده بارِ دیگر هسته‌ی گروهِ روانیِ دومی را تشکیل می‌دهند که، به نظرم، حتی بدونِ توسل به هیپنوز نیز دسترس‌پذیر است.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Vorteil",
+          "fa": "مزیتی"
+        },
+        {
+          "de": "Ich",
+          "fa": "منْ"
+        },
+        {
+          "de": "Transposition des Affekts",
+          "fa": "انتقالِ عاطفه"
+        },
+        {
+          "de": "hysterischen Konversion",
+          "fa": "تبدیلِ هیستریکِ"
+        },
+        {
+          "de": "psychischer Erregung",
+          "fa": "برانگیختگیِ روانی"
+        },
+        {
+          "de": "somatische Innervation",
+          "fa": "عصب‌دهیِ جسمانی"
+        },
+        {
+          "de": "unverändert und unverringert",
+          "fa": "بی‌تغییر و بی‌کاستی"
+        },
+        {
+          "de": "unverträgliche Vorstellung",
+          "fa": "تصورِ ناسازگار"
+        },
+        {
+          "de": "verdrängten Vorstellungen",
+          "fa": "تصوراتِ واپس‌رانده‌شده"
+        },
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز"
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "section": "II",
+      "de": "Wenn bei den Phobien und Zwangsvorstellungen die auffälligen Symptome ausbleiben, welche bei der Hysterie die Bildung einer unabhängigen psychischen Gruppe begleiten, so rührt dies wohl daher, daß im ersteren Falle die gesamte Veränderung auf psychischem Gebiete geblieben ist, die Beziehung zwischen psychischer Erregung und somatischer Innervation keine Änderung erfahren hat.",
+      "fa": "اگر در فوبیاها و تصوراتِ وسواسی، نشانه‌های چشمگیری که در هیستری همراهِ تشکیلِ گروهی روانی و مستقل‌اند پدیدار نمی‌شوند، احتمالاً از آن روست که در حالتِ نخست تمامیِ دگرگونی در ساحتِ روانی باقی مانده و رابطه‌ی میانِ برانگیختگیِ روانی و عصب‌دهیِ جسمانی دستخوشِ هیچ تغییری نشده است.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Phobien und Zwangsvorstellungen",
+          "fa": "فوبیاها و تصوراتِ وسواسی"
+        },
+        {
+          "de": "auffälligen Symptome",
+          "fa": "نشانه‌های چشمگیری"
+        },
+        {
+          "de": "unabhängigen psychischen Gruppe",
+          "fa": "گروهی روانی و مستقل‌اند"
+        },
+        {
+          "de": "gesamte Veränderung",
+          "fa": "تمامیِ دگرگونی"
+        },
+        {
+          "de": "psychischem Gebiete",
+          "fa": "ساحتِ روانی"
+        },
+        {
+          "de": "psychischer Erregung",
+          "fa": "برانگیختگیِ روانی"
+        },
+        {
+          "de": "somatischer Innervation",
+          "fa": "عصب‌دهیِ جسمانی"
         }
       ]
     }
