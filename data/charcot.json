@@ -8,39 +8,267 @@
   "paragraphs": [
     {
       "id": "charcot-1",
-      "de": "Mit J. M. Charcot, den nach einem glücklichen und ruhm\u0002vollen Leben am 16. August d. J. ein rascher Tod ohne Leiden und Krankheit ereilte, hat die junge Wissenschaft der Neurologie ihren größten Förderer, haben die Neurologen aller Länder ihren Lehrmeister, hat Frankreich einen seiner ersten Männer allzufrüh verloren. Er war erst 68 Jahre alt, seine körperliche Kraft wie seine geistige Frische schienen ihn im Einklänge mit seinen un\u0002verhohlenen Wünschen für jene Langlebigkeit zu bestimmen, die nicht wenigen Geistesarbeitern dieses Jahrhunderts zuteil geworden ist. Die stattlichen neun Bände seiner Oeuvres complètes, in denen seine Schüler seine Beiträge zur Medizin und Neuropathologie gesammelt hatten, dazu die Leçons du Mardi, die Jahresberichte seiner Klinik in der Salpêtrière u. a. m., alle diese Publikationen die der Wissenschaft und seinen Schülern teuer bleiben werden, können uns den Mann nicht ersetzen, der noch viel mehr zu geben und zu lehren hatte, dessen Person oder dessen Werken noch niemand genaht war, ohne von ihnen zu lernen.",
+      "de": "Mit J. M. Charcot, den nach einem glücklichen und ruhmvollen Leben am 16. August d. J. ein rascher Tod ohne Leiden und Krankheit ereilte, hat die junge Wissenschaft der Neurologie ihren größten Förderer, haben die Neurologen aller Länder ihren Lehrmeister, hat Frankreich einen seiner ersten Männer allzufrüh verloren. Er war erst 68 Jahre alt, seine körperliche Kraft wie seine geistige Frische schienen ihn im Einklänge mit seinen unverhohlenen Wünschen für jene Langlebigkeit zu bestimmen, die nicht wenigen Geistesarbeitern dieses Jahrhunderts zuteil geworden ist. Die stattlichen neun Bände seiner Oeuvres complètes, in denen seine Schüler seine Beiträge zur Medizin und Neuropathologie gesammelt hatten, dazu die Leçons du Mardi, die Jahresberichte seiner Klinik in der Salpêtrière u. a. m., alle diese Publikationen die der Wissenschaft und seinen Schülern teuer bleiben werden, können uns den Mann nicht ersetzen, der noch viel mehr zu geben und zu lehren hatte, dessen Person oder dessen Werken noch niemand genaht war, ohne von ihnen zu lernen.",
       "fa": "با درگذشت ژان مارتن شارکو، که پس از زندگی‌ای سعادتمندانه و پرافتخار، در شانزدهم اوت سال جاری مرگی ناگهانی و عاری از رنج و بیماری به سراغش آمد، دانش جوان عصب‌شناسی بزرگ‌ترین پیش‌برنده‌ی خود، عصب‌شناسان همه‌ی کشورها استاد خود و فرانسه یکی از برجسته‌ترین مردان خود را بسیار زود از دست دادند. او تنها ۶۸ سال داشت؛ نیروی جسمانی و شادابی ذهنی‌اش، همسو با آرزوهای آشکارش، گویی او را برای آن طول عمری مقدر می‌کرد که نصیب شمار نه‌چندان اندکی از اهل اندیشه‌ی این قرن شده بود. نه جلد وزین مجموعه‌ی آثارش، که شاگردانش دستاوردهای او را در پزشکی و آسیب‌شناسی عصبی در آن گرد آورده بودند، به‌علاوه‌ی درس‌گفتارهای سه‌شنبه، گزارش‌های سالانه‌ی درمانگاهش در سالپتری‌یر و جز آن، همه‌ی این انتشارات که برای علم و شاگردانش گران‌قدر خواهند ماند، نمی‌توانند جایگزین مردی شوند که هنوز چیزهای بسیار بیشتری برای عرضه و آموزش داشت و هیچ‌کس به شخص او یا آثارش نزدیک نشده بود، بی‌آنکه چیزی از آن‌ها بیاموزد.",
-      "en_note": "متن انگلیسی هنوز افزوده نشده است."
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Neurologie",
+          "fa": "عصب‌شناسی"
+        },
+        {
+          "de": "Neurologen",
+          "fa": "عصب‌شناسان"
+        },
+        {
+          "de": "Lehrmeister",
+          "fa": "استاد"
+        },
+        {
+          "de": "Frankreich",
+          "fa": "فرانسه"
+        },
+        {
+          "de": "körperliche Kraft",
+          "fa": "نیروی جسمانی"
+        },
+        {
+          "de": "geistige Frische",
+          "fa": "شادابی ذهنی‌اش"
+        },
+        {
+          "de": "Langlebigkeit",
+          "fa": "طول عمری"
+        },
+        {
+          "de": "Jahresberichte",
+          "fa": "گزارش‌های سالانه‌ی"
+        },
+        {
+          "de": "Klinik",
+          "fa": "درمانگاهش"
+        },
+        {
+          "de": "Publikationen",
+          "fa": "انتشارات"
+        }
+      ]
     },
     {
       "id": "charcot-2",
-      "de": "Er hatte eine rechtschaffene menschliche Freude an seinem großen Erfolge und pflegte sich gern über seine Anfänge und den Weg, den er gegangen, zu äußern. Seine wissenschaftliche Neugierde war frühzeitig durch das reiche und damals völlig unverstandene Material neuropathologischer Tatsachen erregt worden, wie er erzählte, schon als er junger Interne (Sekundararzt) war. Wenn er damals mit seinem Primararzt die Visite auf einer der Abteilungen der Salpêtrière (Versorgungshaus für Frauen) machte, durch all die Wildnis von Lähmungen, Zuckungen und Krämpfen, für die es vor vierzig Jahren keine Namen und kein Verständnis gab, pflegte er zu sagen: faudrait y retourner et y rester\" und er hielt Wort. Als er médecin des hôpitaux (Primararzt) ge\u0002worden war, trachtete er alsbald in die Salpêtrière zu kommen, auf eine jener Abteilungen, die die Nervenkranken beherbergten, und einmal dort angelangt, verblieb er auch dort, anstatt, wie es den französischen Primarärzten freisteht, im regelmäßigen Turnus Spital und Abteilung und damit auch die Spezialität zu wechseln.",
+      "de": "Er hatte eine rechtschaffene menschliche Freude an seinem großen Erfolge und pflegte sich gern über seine Anfänge und den Weg, den er gegangen, zu äußern. Seine wissenschaftliche Neugierde war frühzeitig durch das reiche und damals völlig unverstandene Material neuropathologischer Tatsachen erregt worden, wie er erzählte, schon als er junger Interne (Sekundararzt) war. Wenn er damals mit seinem Primararzt die Visite auf einer der Abteilungen der Salpêtrière (Versorgungshaus für Frauen) machte, durch all die Wildnis von Lähmungen, Zuckungen und Krämpfen, für die es vor vierzig Jahren keine Namen und kein Verständnis gab, pflegte er zu sagen: faudrait y retourner et y rester\" und er hielt Wort. Als er médecin des hôpitaux (Primararzt) geworden war, trachtete er alsbald in die Salpêtrière zu kommen, auf eine jener Abteilungen, die die Nervenkranken beherbergten, und einmal dort angelangt, verblieb er auch dort, anstatt, wie es den französischen Primarärzten freisteht, im regelmäßigen Turnus Spital und Abteilung und damit auch die Spezialität zu wechseln.",
       "fa": "او از موفقیت بزرگ خود لذتی صادقانه و انسانی می‌برد و دوست داشت از آغاز کارش و راهی که پیموده بود سخن بگوید. چنان‌که روایت می‌کرد، کنجکاوی علمی‌اش از همان دوران جوانی، هنگامی که پزشک دستیار بود، با انبوه واقعیت‌های آسیب‌شناسی عصبی که آن زمان به‌کلی ناشناخته بودند برانگیخته شده بود. آن هنگام که همراه پزشک ارشدش در یکی از بخش‌های سالپتری‌یر (آسایشگاه زنان) بیماران را معاینه می‌کرد و از میان آن آشفتگی فلج‌ها، پرش‌های عضلانی و تشنج‌هایی می‌گذشت که چهل سال پیش نه نامی داشتند و نه فهمی از آن‌ها وجود داشت، عادت داشت بگوید: «باید به اینجا بازگشت و در اینجا ماند»؛ و به قولش وفا کرد. هنگامی که پزشک ارشد بیمارستان شد، بی‌درنگ کوشید به سالپتری‌یر و یکی از بخش‌های مخصوص بیماران عصبی راه یابد؛ و پس از رسیدن به آنجا نیز همان‌جا ماند، به‌جای آنکه، چنان‌که پزشکان ارشد فرانسوی اختیار دارند، در دوره‌های منظم بیمارستان و بخش و در نتیجه تخصص خود را تغییر دهد.",
-      "en_note": "متن انگلیسی هنوز افزوده نشده است."
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "wissenschaftliche Neugierde",
+          "fa": "کنجکاوی علمی‌اش"
+        },
+        {
+          "de": "Lähmungen",
+          "fa": "فلج‌ها"
+        },
+        {
+          "de": "Zuckungen",
+          "fa": "پرش‌های عضلانی"
+        },
+        {
+          "de": "Krämpfen",
+          "fa": "تشنج‌هایی"
+        },
+        {
+          "de": "vierzig Jahren",
+          "fa": "چهل سال"
+        },
+        {
+          "de": "Sekundararzt",
+          "fa": "پزشک دستیار"
+        },
+        {
+          "de": "Spezialität",
+          "fa": "تخصص"
+        },
+        {
+          "de": "Spital",
+          "fa": "بیمارستان"
+        }
+      ]
     },
     {
       "id": "charcot-3",
-      "de": "So war sein erster Eindruck und der Vorsatz, zu dem er ge\u0002führt hatte, bestimmend für seine gesamte weitere Entwicklung geworden. Die Verfügung über ein großes Material an chronisch Nervenkranken gestattete ihm nun, seine eigentümliche Begabung zu verwerten. Er war kein Grübler, kein Denker, sondern eine künstlerisch begabte Natur, wie er es selbst nannte, ein visuel, ein Seher. Von seiner Arbeitsweise erzählte er uns selbst folgendes: Er pflegte sich die Dinge, die er nicht kannte, immer von neuem anzusehen, Tag für Tag den Eindruck zu verstärken, bis ihm dann plötzlich das Verständnis derselben aufging. Vor seinem geistigen Auge ordnete sich dann das Chaos, welches durch die Wiederkehr immer derselben Symptome vorgetäuscht wurde; es ergaben sich die neuen Krankheitsbilder, gekennzeichnet durch die konstante Verknüpfung gewisser Symptomgruppen; die voll\u0002ständigen und extremen Fälle, die „Typen\", ließen sich mit Hilfe einer gewissen Art von Schematisierung hervorheben, und von den Typen aus blickte das Auge auf die lange Reihe der abgeschwächten Fälle, der formes frustes, die von dem oder jenem charakteristischen Merkmal des Typus her ins Unbestimmte ausliefen. Er nannte diese Art der Geistesarbeit, in der er keinen Gleichen hatte, „Nosographie treiben\" und war stolz auf sie.",
+      "de": "So war sein erster Eindruck und der Vorsatz, zu dem er geführt hatte, bestimmend für seine gesamte weitere Entwicklung geworden. Die Verfügung über ein großes Material an chronisch Nervenkranken gestattete ihm nun, seine eigentümliche Begabung zu verwerten. Er war kein Grübler, kein Denker, sondern eine künstlerisch begabte Natur, wie er es selbst nannte, ein visuel, ein Seher. Von seiner Arbeitsweise erzählte er uns selbst folgendes: Er pflegte sich die Dinge, die er nicht kannte, immer von neuem anzusehen, Tag für Tag den Eindruck zu verstärken, bis ihm dann plötzlich das Verständnis derselben aufging. Vor seinem geistigen Auge ordnete sich dann das Chaos, welches durch die Wiederkehr immer derselben Symptome vorgetäuscht wurde; es ergaben sich die neuen Krankheitsbilder, gekennzeichnet durch die konstante Verknüpfung gewisser Symptomgruppen; die vollständigen und extremen Fälle, die „Typen\", ließen sich mit Hilfe einer gewissen Art von Schematisierung hervorheben, und von den Typen aus blickte das Auge auf die lange Reihe der abgeschwächten Fälle, der formes frustes, die von dem oder jenem charakteristischen Merkmal des Typus her ins Unbestimmte ausliefen. Er nannte diese Art der Geistesarbeit, in der er keinen Gleichen hatte, „Nosographie treiben\" und war stolz auf sie.",
       "fa": "بدین‌سان نخستین تأثر او و تصمیمی که از آن حاصل شده بود، مسیر تمامی تحول بعدی‌اش را تعیین کرد. دسترسی به شمار فراوانی از بیماران مبتلا به بیماری‌های مزمن عصبی به او امکان داد استعداد خاص خود را به کار گیرد. او نه اهل غور و تأمل بود و نه متفکر، بلکه سرشتی برخوردار از استعداد هنری داشت؛ به تعبیر خودش، فردی بصری، یک بیننده بود. خود درباره‌ی شیوه‌ی کارش چنین برایمان روایت می‌کرد: عادت داشت چیزهایی را که نمی‌شناخت بارها از نو بنگرد و روزبه‌روز تأثر حاصل از آن‌ها را تقویت کند، تا ناگهان فهم آن‌ها بر او گشوده شود. آنگاه در برابر چشم ذهنش، آشفتگی‌ای که تکرار همیشگی همان نشانه‌ها به‌ظاهر پدید آورده بود نظم می‌یافت؛ تصاویر بالینی تازه‌ای پدیدار می‌شدند که با پیوند ثابت گروه‌های معینی از نشانه‌ها مشخص می‌شدند؛ موارد کامل و حاد، یعنی «تیپ‌ها»، به یاری نوعی طرح‌واره‌سازی برجسته می‌شدند و از این تیپ‌ها چشم به سلسله‌ی طولانی موارد تخفیف‌یافته، یعنی formes frustes، می‌افتاد که از این یا آن ویژگی مشخص تیپ به سوی نامعینی امتداد می‌یافتند. او این نوع کار ذهنی را که در آن همتایی نداشت «بیماری‌نگاری کردن» می‌نامید و به آن می‌بالید.",
-      "en_note": "متن انگلیسی هنوز افزوده نشده است."
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "erster Eindruck",
+          "fa": "نخستین تأثر"
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "تصمیمی"
+        },
+        {
+          "de": "Denker",
+          "fa": "متفکر"
+        },
+        {
+          "de": "Seher",
+          "fa": "بیننده"
+        },
+        {
+          "de": "Arbeitsweise",
+          "fa": "شیوه‌ی کارش"
+        },
+        {
+          "de": "Chaos",
+          "fa": "آشفتگی‌ای"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌ها"
+        },
+        {
+          "de": "Schematisierung",
+          "fa": "طرح‌واره‌سازی"
+        },
+        {
+          "de": "Nosographie treiben",
+          "fa": "بیماری‌نگاری کردن"
+        }
+      ]
     },
     {
       "id": "charcot-4",
-      "de": "Man konnte ihn sagen hören, die größte Befriedigung, die ein Mensch erleben könne, sei, etwas Neues zu sehen, d. h. es als neu zu erkennen, und in immer wiederholten Bemerkungen kam er auf die Schwierigkeit und Verdienstlichkeit dieses „Sehens\" zurück. Woher es denn komme, daß die Menschen in der Medizin immer nur sehen, was sie zu sehen bereits gelernt haben, wie wunderbar es sei, daß man plötzlich neue Dinge — neue Krankheitszustände — sehen könne, die doch wahrscheinlich so alt seien wie das Menschengeschlecht, und wie er sich selbst sagen müsse, er sehe jetzt manches, was er durch 30 Jahre auf seinen Krankenzimmern übersehen habe. Welchen Reichtum an Formen die Neuropathologie durch ihn gewann, welche Ver\u0002schärfung und Sicherheit der Diagnose durch seine Beobachtungen ermöglicht wurde, braucht man dem Arzte nur anzudeuten. Der Schüler aber, der mit ihm einen stundenlangen Gang durch die Krankenzimmer der Salpêtrière, dieses Museums von klinischen Fakten, gemacht hatte, deren Namen und Besonderheit größten\u0002teils von ihm selbst herrührten, wurde an Cuvier erinnert, dessen Statue vor dem Jardin des plantes den großen Kenner und Beschreiber der Tierwelt, umgeben von der Fülle tierischer Gestalten, zeigt, oder er mußte an den Mythus von Adam denken, der jenen von Charcot gepriesenen intellektuellen Genuß im höchsten Ausmaß erlebt haben mochte, als ihm Gott die Lebewesen des Paradieses zur Sonderung und Benennung vor\u0002führte.",
+      "de": "Man konnte ihn sagen hören, die größte Befriedigung, die ein Mensch erleben könne, sei, etwas Neues zu sehen, d. h. es als neu zu erkennen, und in immer wiederholten Bemerkungen kam er auf die Schwierigkeit und Verdienstlichkeit dieses „Sehens\" zurück. Woher es denn komme, daß die Menschen in der Medizin immer nur sehen, was sie zu sehen bereits gelernt haben, wie wunderbar es sei, daß man plötzlich neue Dinge — neue Krankheitszustände — sehen könne, die doch wahrscheinlich so alt seien wie das Menschengeschlecht, und wie er sich selbst sagen müsse, er sehe jetzt manches, was er durch 30 Jahre auf seinen Krankenzimmern übersehen habe. Welchen Reichtum an Formen die Neuropathologie durch ihn gewann, welche Verschärfung und Sicherheit der Diagnose durch seine Beobachtungen ermöglicht wurde, braucht man dem Arzte nur anzudeuten. Der Schüler aber, der mit ihm einen stundenlangen Gang durch die Krankenzimmer der Salpêtrière, dieses Museums von klinischen Fakten, gemacht hatte, deren Namen und Besonderheit größtenteils von ihm selbst herrührten, wurde an Cuvier erinnert, dessen Statue vor dem Jardin des plantes den großen Kenner und Beschreiber der Tierwelt, umgeben von der Fülle tierischer Gestalten, zeigt, oder er mußte an den Mythus von Adam denken, der jenen von Charcot gepriesenen intellektuellen Genuß im höchsten Ausmaß erlebt haben mochte, als ihm Gott die Lebewesen des Paradieses zur Sonderung und Benennung vorführte.",
       "fa": "می‌شد از او شنید که بزرگ‌ترین خرسندی‌ای که انسان می‌تواند تجربه کند، دیدن چیزی تازه، یعنی بازشناختن آن به‌عنوان چیزی تازه است. در گفته‌های مکررش به دشواری و ارزش این «دیدن» بازمی‌گشت: از کجا ناشی می‌شود که آدمیان در پزشکی همواره فقط آنچه را می‌بینند که پیش‌تر دیدنش را آموخته‌اند؛ چه شگفت‌انگیز است که ناگهان بتوان چیزهایی تازه ــ وضعیت‌های بیماری تازه ــ دید که احتمالاً به قدمت نوع بشرند؛ و چگونه خود ناگزیر است اذعان کند که اکنون چیزهایی را می‌بیند که سی سال در اتاق‌های بیمارانش از نظر دور داشته است. کافی است برای پزشک تنها اشاره‌ای شود به غنای صورت‌هایی که آسیب‌شناسی عصبی به واسطه‌ی او به دست آورد و دقت و قطعیتی که مشاهداتش در تشخیص ممکن ساخت. اما شاگردی که ساعت‌ها همراه او در اتاق‌های بیماران سالپتری‌یر، این موزه‌ی واقعیت‌های بالینی که نام و ویژگی بیشترشان از خود او سرچشمه می‌گرفت، گردش کرده بود، به یاد کوویه می‌افتاد که تندیسش در برابر باغ گیاهان، آن شناسنده و توصیف‌کننده‌ی بزرگ جهان جانوران را در میان انبوه صورت‌های جانوری نشان می‌دهد؛ یا ناگزیر به اسطوره‌ی آدم می‌اندیشید که شاید آن لذت عقلانی ستوده‌شده از سوی شارکو را در بالاترین حد تجربه کرده بود، هنگامی که خداوند موجودات زنده‌ی بهشت را برای تفکیک و نام‌گذاری نزد او آورد.",
-      "en_note": "متن انگلیسی هنوز افزوده نشده است."
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "größte Befriedigung",
+          "fa": "بزرگ‌ترین خرسندی‌ای"
+        },
+        {
+          "de": "Schwierigkeit",
+          "fa": "دشواری"
+        },
+        {
+          "de": "Menschengeschlecht",
+          "fa": "نوع بشرند"
+        },
+        {
+          "de": "30 Jahre",
+          "fa": "سی سال"
+        },
+        {
+          "de": "Diagnose",
+          "fa": "تشخیص"
+        },
+        {
+          "de": "Beobachtungen",
+          "fa": "مشاهداتش"
+        },
+        {
+          "de": "Cuvier",
+          "fa": "کوویه"
+        },
+        {
+          "de": "Adam",
+          "fa": "آدم"
+        },
+        {
+          "de": "Gott",
+          "fa": "خداوند"
+        },
+        {
+          "de": "Paradieses",
+          "fa": "بهشت"
+        }
+      ]
     },
     {
       "id": "charcot-5",
-      "de": "Charcot wurde auch niemals müde, die Rechte der rein klinischen Arbeit, die im Sehen und Ordnen besteht, gegen die Übergriffe der theoretischen Medizin zu verteidigen. Wir waren einmal eine kleine Schar von Fremden beisammen, die, in der deutschen Schulphysiologie auferzogen, ihm durch die Beanstän\u0002dung seiner klinischen Neuheiten lästig fielen: „Das kann doch nicht sein,\" wendete ihm einmal einer von uns ein, „das wider\u0002spricht ja der Theorie von Young-Helmholtz\" . Er erwiderte nicht: „Um so ärger für die Theorie, die Tatsachen der Klinik haben den Vorrang\" u. dgl., aber er sagte uns doch, was uns einen großen Eindruck machte: „La théorie, c'est bon, mais ça n'empêche pas d'exister\"",
+      "de": "Charcot wurde auch niemals müde, die Rechte der rein klinischen Arbeit, die im Sehen und Ordnen besteht, gegen die Übergriffe der theoretischen Medizin zu verteidigen. Wir waren einmal eine kleine Schar von Fremden beisammen, die, in der deutschen Schulphysiologie auferzogen, ihm durch die Beanständung seiner klinischen Neuheiten lästig fielen: „Das kann doch nicht sein,\" wendete ihm einmal einer von uns ein, „das widerspricht ja der Theorie von Young-Helmholtz\" . Er erwiderte nicht: „Um so ärger für die Theorie, die Tatsachen der Klinik haben den Vorrang\" u. dgl., aber er sagte uns doch, was uns einen großen Eindruck machte: „La théorie, c'est bon, mais ça n'empêche pas d'exister\"",
       "fa": "شارکو همچنین هرگز از دفاع از حقوق کار صرفاً بالینی، که عبارت از دیدن و نظم‌بخشیدن است، در برابر تعدیات پزشکی نظری خسته نمی‌شد. روزی گروه کوچکی از خارجیان گرد هم آمده بودیم که در مکتب فیزیولوژی آلمانی پرورش یافته بودیم و با ایراد گرفتن به یافته‌های بالینی تازه‌اش او را به زحمت می‌انداختیم. یکی از ما روزی به او اعتراض کرد: «این که نمی‌تواند درست باشد؛ با نظریه‌ی یانگ ـ هلمهولتز مغایرت دارد.» او پاسخ نداد: «چه بدتر برای نظریه؛ واقعیت‌های بالینی اولویت دارند» یا چیزی از این دست، بلکه سخنی گفت که تأثیری عمیق بر ما گذاشت: «نظریه خوب است، اما مانع وجود داشتن نمی‌شود.»",
-      "en_note": "متن انگلیسی هنوز افزوده نشده است."
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "klinischen Arbeit",
+          "fa": "کار صرفاً بالینی"
+        },
+        {
+          "de": "theoretischen Medizin",
+          "fa": "پزشکی نظری"
+        },
+        {
+          "de": "Fremden",
+          "fa": "خارجیان"
+        },
+        {
+          "de": "Young-Helmholtz",
+          "fa": "یانگ ـ هلمهولتز"
+        },
+        {
+          "de": "Tatsachen der Klinik",
+          "fa": "واقعیت‌های بالینی"
+        },
+        {
+          "de": "La théorie",
+          "fa": "نظریه"
+        }
+      ]
     },
     {
       "id": "charcot-6",
-      "de": "Durch eine ganze Reihe von Jahren hatte Charcot die Pro\u0002fessur für pathologische Anatomie in Paris inne, und seine neuropathologischen Arbeiten und Vorlesungen, die ihn rasch auch im Auslande berühmt machten, betrieb er ohne Auftrag als Nebenbeschäftigung; für die Neuropathologie war es aber ein Glück, daß derselbe Mann die Leistung zweier Instanzen auf sich nehmen konnte, einerseits durch klinische Beobachtung die Krankheitsbilder schuf und anderseits beim Typus wie bei der forme fruste die gleiche anatomische Veränderung als Grundlage des Leidens nachwies. Es ist allgemein bekannt, welche Erfolge diese anatomisch-klinische Methode Charcots auf dem Gebiete der organischen Nervenkrankheiten, der Tabes, multiplen Sklerose, der amyotrophischen Lateralsklerose usw. erzielte. Oft bedurfte es jahrelangen geduldigen Harrens, ehe bei diesen chronischen, nicht direkt zum Tode führenden Affektionen der Nachweis der organischen Veränderung gelang, und nur ein Siechenhaus, wie die Salpêtrière, konnte gestatten, die Kranken durch so lange Zeiträume zu verfolgen und zu erhalten. Die erste Feststellung dieser Art machte Charcot übrigens, ehe er über eine Abteilung verfügen konnte. Der Zufall führte ihm während seiner Studien\u0002zeit eine Bedienerin zu, die an einem eigentümlichen Zittern litt und wegen ihrer Ungeschicklichkeit keine Stelle bekommen konnte. Charcot erkannte ihren Zustand als die von Duchenne bereits beschriebene paralysie choréiforme, von der aber nicht bekannt war, worauf sie beruhe. Er behielt die interessante Bedienerin, obwohl sie im Laufe der Jahre ein kleines Ver\u0002mögen an Schüsseln und Tellern kostete, und als sie endlich starb, konnte er an ihr nachweisen, daß die paralysie choréi\u0002forme der klinische Ausdruck der multiplen cerebrospinalen Skle\u0002rose sei.",
+      "de": "Durch eine ganze Reihe von Jahren hatte Charcot die Professur für pathologische Anatomie in Paris inne, und seine neuropathologischen Arbeiten und Vorlesungen, die ihn rasch auch im Auslande berühmt machten, betrieb er ohne Auftrag als Nebenbeschäftigung; für die Neuropathologie war es aber ein Glück, daß derselbe Mann die Leistung zweier Instanzen auf sich nehmen konnte, einerseits durch klinische Beobachtung die Krankheitsbilder schuf und anderseits beim Typus wie bei der forme fruste die gleiche anatomische Veränderung als Grundlage des Leidens nachwies. Es ist allgemein bekannt, welche Erfolge diese anatomisch-klinische Methode Charcots auf dem Gebiete der organischen Nervenkrankheiten, der Tabes, multiplen Sklerose, der amyotrophischen Lateralsklerose usw. erzielte. Oft bedurfte es jahrelangen geduldigen Harrens, ehe bei diesen chronischen, nicht direkt zum Tode führenden Affektionen der Nachweis der organischen Veränderung gelang, und nur ein Siechenhaus, wie die Salpêtrière, konnte gestatten, die Kranken durch so lange Zeiträume zu verfolgen und zu erhalten. Die erste Feststellung dieser Art machte Charcot übrigens, ehe er über eine Abteilung verfügen konnte. Der Zufall führte ihm während seiner Studienzeit eine Bedienerin zu, die an einem eigentümlichen Zittern litt und wegen ihrer Ungeschicklichkeit keine Stelle bekommen konnte. Charcot erkannte ihren Zustand als die von Duchenne bereits beschriebene paralysie choréiforme, von der aber nicht bekannt war, worauf sie beruhe. Er behielt die interessante Bedienerin, obwohl sie im Laufe der Jahre ein kleines Vermögen an Schüsseln und Tellern kostete, und als sie endlich starb, konnte er an ihr nachweisen, daß die paralysie choréiforme der klinische Ausdruck der multiplen cerebrospinalen Sklerose sei.",
       "fa": "شارکو سالیان متمادی کرسی استادی کالبدشناسی آسیب‌شناختی را در پاریس در اختیار داشت و پژوهش‌ها و درس‌گفتارهای آسیب‌شناسی عصبی‌اش را، که به‌سرعت در خارج از کشور نیز مشهورش کردند، بدون مأموریتی رسمی و به‌عنوان فعالیتی جانبی دنبال می‌کرد. اما برای آسیب‌شناسی عصبی بختی خوش بود که یک نفر می‌توانست وظیفه‌ی دو مرجع را بر عهده گیرد: از یک سو با مشاهده‌ی بالینی تصاویر بیماری را شکل دهد و از سوی دیگر، هم در تیپ و هم در صورت تخفیف‌یافته، همان تغییر کالبدشناختی را به‌عنوان مبنای بیماری نشان دهد. همگان می‌دانند که این روش کالبدشناختی ـ بالینی شارکو در حوزه‌ی بیماری‌های عضوی اعصاب، تابس، اسکلروز متعدد، اسکلروز جانبی آمیوتروفیک و جز آن چه موفقیت‌هایی به دست آورد. اغلب سال‌ها انتظار شکیبایانه لازم بود تا در این بیماری‌های مزمن که مستقیماً به مرگ نمی‌انجامیدند، اثبات تغییر عضوی ممکن شود؛ و تنها آسایشگاهی مانند سالپتری‌یر امکان می‌داد بیماران را در چنین دوره‌های طولانی پیگیری و نگهداری کنند. نخستین یافته‌ی شارکو از این نوع، در واقع پیش از آن بود که بخشی در اختیار داشته باشد. در دوران تحصیل، تصادف خدمتکاری را سر راهش قرار داد که از لرزشی خاص رنج می‌برد و به سبب دست‌وپاچلفتی بودن نمی‌توانست کاری پیدا کند. شارکو وضعیت او را همان فلج کره‌ای تشخیص داد که دوشن پیش‌تر توصیف کرده بود، اما مبنای آن ناشناخته بود. او این خدمتکار جالب‌توجه را نزد خود نگه داشت، هرچند در گذر سال‌ها هزینه‌ی هنگفتی بابت کاسه‌ها و بشقاب‌ها بر او تحمیل کرد؛ و هنگامی که سرانجام درگذشت، توانست در او نشان دهد که فلج کره‌ای بیان بالینی اسکلروز متعدد مغزی‌نخاعی است.",
-      "en_note": "متن انگلیسی هنوز افزوده نشده است."
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "pathologische Anatomie",
+          "fa": "کالبدشناسی آسیب‌شناختی"
+        },
+        {
+          "de": "Paris",
+          "fa": "پاریس"
+        },
+        {
+          "de": "Nebenbeschäftigung",
+          "fa": "فعالیتی جانبی"
+        },
+        {
+          "de": "klinische Beobachtung",
+          "fa": "مشاهده‌ی بالینی"
+        },
+        {
+          "de": "forme fruste",
+          "fa": "صورت تخفیف‌یافته"
+        },
+        {
+          "de": "Tabes",
+          "fa": "تابس"
+        },
+        {
+          "de": "multiplen Sklerose",
+          "fa": "اسکلروز متعدد"
+        },
+        {
+          "de": "amyotrophischen Lateralsklerose",
+          "fa": "اسکلروز جانبی آمیوتروفیک"
+        },
+        {
+          "de": "Zittern",
+          "fa": "لرزشی"
+        },
+        {
+          "de": "Duchenne",
+          "fa": "دوشن"
+        },
+        {
+          "de": "Schüsseln und Tellern",
+          "fa": "کاسه‌ها و بشقاب‌ها"
+        }
+      ]
     }
   ]
 }
