@@ -1,8 +1,8 @@
 {
   "title": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
   "title_fa": "موردی از درمان هیپنوتیزمی، همراه با ملاحظاتی دربارهٔ پیدایش نشانه‌های هیستریک بر اثر «ضداراده»",
-  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–10 (PDF ارسالی کاربر).",
-  "status": "بندهای ۱ تا ۱۸؛ ترجمهٔ فارسی از متن آلمانی.",
+  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–13 (PDF ارسالی کاربر).",
+  "status": "بندهای ۱ تا ۲۴؛ ترجمهٔ فارسی از متن آلمانی.",
   "paragraphs": [
     {
       "id": "hh-001",
@@ -237,6 +237,154 @@
         {
           "de": "folie de doute",
           "fa": "جنون شک"
+        }
+      ]
+    },
+    {
+      "id": "hh-019",
+      "de": "Bei der Neurasthenie wird die krankhaft gesteigerte Kontrastvorstellung mit der Willensvorstellung zu einem Bewußtseinsakt verknüpft, sie zieht sich von letzterer ab und erzeugt die auffällige Willensschwäche der Neurastheniker, die ihnen selbst bewußt ist. Der Vorgang bei der Hysterie hingegen weicht in zwei Punkten ab, oder vielleicht nur in einem einzigen. Wie es der Neigung der Hysterie zur Dissoziation des Bewußtseins entspricht, wird die peinliche Kontrastvorstellung, die anscheinend gehemmt ist, außer Assoziation mit dem Vorsatz gebracht und besteht, oft dem Kranken selbst unbewußt, als abgesonderte Vorstellung weiter. Exquisit hysterisch ist es nun, daß sich diese gehemmte Kontrastvorstellung, wenn es zur Ausführung des Vorsatzes kommen soll, mit derselben Leichtigkeit durch Innervation des Körpers objektiviert wie im normalen Zustande die Willensvorstellung. Die Kontrastvorstellung etabliert sich sozusagen als „Gegenwille“, während sich der Kranke mit Erstaunen eines entschiedenen aber machtlosen Willens bewußt ist. Vielleicht sind, wie gesagt, die beiden Momente im Grunde nur eines, etwa so, daß die Kontrastvorstellung nur darum den Weg zur Objektivierung findet, weil sie nicht durch die Verknüpfung mit dem Vorsatz selbst gehemmt ist, wie sie diesen hemmt.¹\n\n¹ Zwischen Abfassung und Korrektur dieser Zeilen ist mir eine Schrift von H. Kaan zugekommen (Der neurasthenische Angstaffekt bei Zwangsvorstellungen etc., Wien 1893), welche analoge Ausführungen enthält.",
+      "fa": "در نوراستنی، بازنمایی متضاد که به‌نحوی بیمارگون تشدید شده است، با بازنمایی اراده در یک کنش آگاهی پیوند می‌یابد؛ از نیروی بازنمایی اخیر می‌کاهد و ضعف آشکار اراده را در مبتلایان به نوراستنی پدید می‌آورد، ضعفی که خود از آن آگاه‌اند. در مقابل، فرایند در هیستری از دو جهت، یا شاید تنها از یک جهت، متفاوت است. مطابق با گرایش هیستری به گسست آگاهی، بازنمایی متضادِ رنج‌آور که ظاهراً مهار شده است، از پیوند تداعی با قصد خارج می‌شود و به‌صورت بازنمایی جداگانه‌ای، اغلب ناآگاه برای خود بیمار، به حیاتش ادامه می‌دهد. آنچه به‌طور بارز هیستریک است این است که این بازنمایی متضادِ مهارشده، هنگامی که قرار است قصد اجرا شود، از طریق عصب‌دهی بدن با همان سهولتی عینیت می‌یابد که بازنمایی اراده در وضعیت عادی. بازنمایی متضاد، به‌اصطلاح، به‌منزلهٔ «ضداراده» استقرار می‌یابد، درحالی‌که بیمار با شگفتی از اراده‌ای مصمم اما ناتوان آگاه است. شاید، چنان‌که گفته شد، این دو عامل اساساً یکی باشند؛ بدین معنا که بازنمایی متضاد تنها از آن رو راه عینیت‌یابی را می‌یابد که خود به‌واسطهٔ پیوند با قصد مهار نمی‌شود، آن‌گونه که قصد را مهار می‌کند.¹\n\n۱. میان نگارش و تصحیح این سطور، نوشته‌ای از ه‍. کان به دستم رسید (عاطفهٔ اضطراب نوراستنیک در بازنمایی‌های وسواسی و غیره، وین، ۱۸۹۳) که حاوی توضیحاتی مشابه است.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Kontrastvorstellung",
+          "fa": "بازنمایی متضاد"
+        },
+        {
+          "de": "Willensvorstellung",
+          "fa": "بازنمایی اراده"
+        },
+        {
+          "de": "Dissoziation des Bewußtseins",
+          "fa": "گسست آگاهی"
+        },
+        {
+          "de": "Gegenwille",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "Objektivierung",
+          "fa": "عینیت‌یابی"
+        },
+        {
+          "de": "Innervation",
+          "fa": "عصب‌دهی"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری"
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد"
+        }
+      ]
+    },
+    {
+      "id": "hh-020",
+      "de": "In unserem Falle einer Mutter, die durch nervöse Schwierigkeit am Säuggeschäft verhindert wird, hätte sich eine Neurasthenica etwa so benommen: Sie hätte sich mit Bewußtsein vor der ihr gestellten Aufgabe gefürchtet, sich viel mit den möglichen Zwischenfällen und Gefahren beschäftigt und nach vielem Zaudern unter Bangen und Zweifeln doch das Säugen ohne Schwierigkeit durchgeführt, oder wenn die Kontrastvorstellung die Oberhand behalten hätte, es unterlassen, weil sie sich dessen nicht getraut.",
+      "fa": "در مورد ما، یعنی مادری که دشواری عصبی مانع شیردهی او می‌شود، زنی مبتلا به نوراستنی احتمالاً چنین رفتار می‌کرد: آگاهانه از وظیفه‌ای که پیش رویش قرار گرفته بود می‌ترسید، بسیار به پیشامدها و خطرهای احتمالی می‌اندیشید و پس از دودلی بسیار، با وجود بیم و تردید، سرانجام بدون دشواری به کودک شیر می‌داد؛ یا اگر بازنمایی متضاد همچنان چیره می‌ماند، از شیردهی صرف‌نظر می‌کرد، زیرا جرئت انجام آن را نداشت.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Kontrastvorstellung",
+          "fa": "بازنمایی متضاد"
+        }
+      ]
+    },
+    {
+      "id": "hh-021",
+      "de": "Die Hysterica benimmt sich dabei anders, sie ist sich ihrer Furcht vielleicht nicht bewußt, hat den festen Vorsatz es durchzuführen und geht ohne Zögern daran. Dann aber benimmt sie sich so, als ob sie den Willen hätte, das Kind auf keinen Fall zu säugen, und dieser Wille ruft bei ihr alle jene subjektiven Symptome hervor, welche eine Simulantin angeben würde, um sich dem Säuggeschäft zu entziehen: Die Appetitlosigkeit, den Abscheu vor der Speise, die Schmerzen beim Anlegen des Kindes und außerdem, da der Gegenwille der bewußten Simulation in der Beherrschung des Körpers überlegen ist, eine Reihe von objektiven Zeichen am Verdauungstrakt, welche die Simulation nicht herzustellen vermag. Im Gegensatz zur Willensschwäche der Neurasthenie besteht hier Willensperversion, und im Gegensatz zur resignierten Unentschlossenheit dort, hier Staunen und Erbitterung über den der Kranken unverständlichen Zwiespalt.",
+      "fa": "زن هیستریک در این میان به‌گونه‌ای دیگر رفتار می‌کند. شاید از ترس خود آگاه نباشد؛ قصدی راسخ برای انجام کار دارد و بی‌درنگ به آن می‌پردازد. اما سپس چنان رفتار می‌کند که گویی اراده‌اش این است که به‌هیچ‌وجه به کودک شیر ندهد. این اراده تمامی آن نشانه‌های ذهنی را در او پدید می‌آورد که زنی تظاهرکننده برای گریز از شیردهی اظهار می‌کرد: بی‌اشتهایی، انزجار از غذا، درد هنگام گذاشتن کودک بر پستان و افزون بر این، از آنجا که ضداراده در تسلط بر بدن بر تظاهر آگاهانه برتری دارد، مجموعه‌ای از نشانه‌های عینی در دستگاه گوارش که تظاهر قادر به ایجادشان نیست. در برابر ضعف اراده در نوراستنی، اینجا با انحراف اراده روبه‌رو هستیم؛ و در برابر بلاتکلیفی تسلیم‌آمیز در آنجا، اینجا شگفتی و خشم از تعارضی وجود دارد که برای بیمار فهم‌ناپذیر است.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Willensschwäche",
+          "fa": "ضعف اراده"
+        },
+        {
+          "de": "Gegenwille",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی"
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد"
+        },
+        {
+          "de": "Willensperversion",
+          "fa": "انحراف اراده"
+        },
+        {
+          "de": "Appetitlosigkeit",
+          "fa": "بی‌اشتهایی"
+        },
+        {
+          "de": "Verdauungstrakt",
+          "fa": "دستگاه گوارش"
+        }
+      ]
+    },
+    {
+      "id": "hh-022",
+      "de": "Ich halte mich also für berechtigt, meine Kranke als eine hystérique d'occasion zu bezeichnen, da sie unter dem Einfluß einer Gelegenheitsursache einen Symptomkomplex von so exquisit hysterischem Mechanismus zu produzieren imstande war. Als Gelegenheitsursache mag hier die Erregung vor der ersten Entbindung oder die Erschöpfung nach derselben angenommen werden, wie denn die erste Entbindung der größten Erschütterung entspricht, welcher der weibliche Organismus ausgesetzt ist, in deren Gefolge auch die Frau alle neurotischen Symptome zu produzieren pflegt, zu denen die Anlage in ihr schlummert.",
+      "fa": "بنابراین خود را محق می‌دانم که بیمارم را هیستریکِ موقعیتی بنامم، زیرا توانسته بود تحت تأثیر علتی موقعیتی، مجموعهٔ نشانه‌هایی با سازوکاری چنین بارزاً هیستریک پدید آورد. در اینجا می‌توان برانگیختگی پیش از نخستین زایمان یا فرسودگی پس از آن را علت موقعیتی دانست؛ چراکه نخستین زایمان بزرگ‌ترین تکانی است که ارگانیسم زنانه در معرض آن قرار می‌گیرد و در پی آن زن نیز معمولاً تمامی نشانه‌های روان‌نژندانه‌ای را پدید می‌آورد که آمادگی آنها در او نهفته است.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Symptomkomplex",
+          "fa": "مجموعهٔ نشانه‌هایی"
+        },
+        {
+          "de": "Gelegenheitsursache",
+          "fa": "علت موقعیتی"
+        }
+      ]
+    },
+    {
+      "id": "hh-023",
+      "de": "Wahrscheinlich ist der Fall meiner Patientin vorbildlich und aufklärend für eine große Reihe anderer Fälle, in denen das Säuggeschäft oder ähnliche Verrichtungen durch nervöse Einflüsse verhindert werden. Da ich aber den psychischen Mechanismus des von mir beschriebenen Falles bloß erschlossen habe, beeile ich mich mit der Versicherung fortzusetzen, daß es mir durch Ausforschung der Kranken in der Hypnose wiederholt gelungen ist, einen derartigen psychischen Mechanismus für hysterische Symptome direkt nachzuweisen.¹\n\n¹ Vgl. die gleichzeitig erscheinende vorläufige Mitteilung von J. Breuer und S. Freud über den psychischen Mechanismus hysterischer Phänomene in Mendels Zentralblatt Nr. 1 und 2, 1893. [Als einleitender Teil der „Studien über Hysterie“ enthalten in diesem Bande der Ges. Werke.]",
+      "fa": "احتمالاً مورد بیمار من برای شمار زیادی از موارد دیگر که در آنها شیردهی یا کارکردهای مشابه بر اثر تأثیرات عصبی مختل می‌شوند، نمونه‌وار و روشنگر است. اما از آنجا که سازوکار روانی مورد توصیف‌شده را صرفاً استنباط کرده‌ام، شتاب دارم این اطمینان را بدهم که بارها از طریق کاوش در بیماران تحت هیپنوز موفق شده‌ام چنین سازوکار روانی‌ای را برای نشانه‌های هیستریک مستقیماً نشان دهم.¹\n\n۱. بنگرید به گزارش مقدماتی هم‌زمانِ ی. بروئر و ز. فروید دربارهٔ سازوکار روانی پدیده‌های هیستریک در نشریهٔ مرکزی مندل، شماره‌های ۱ و ۲، ۱۸۹۳. [به‌عنوان بخش آغازین «مطالعاتی دربارهٔ هیستری» در همین جلد مجموعهٔ آثار آمده است.]",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز"
+        },
+        {
+          "de": "psychischen Mechanismus",
+          "fa": "سازوکار روانی"
+        }
+      ]
+    },
+    {
+      "id": "hh-024",
+      "de": "Ich führe nur eines der auffälligsten Beispiele hier an: Vor Jahren behandelte ich eine hysterische Dame, die ebenso willensstark in all den Stücken war, in welche sich ihre Krankheit nicht eingemengt hatte, wie anderseits schwer belastet mit mannigfaltigen und drückenden hysterischen Verhinderungen und Unfähigkeiten. Unter anderem fiel sie durch ein eigentümliches Geräusch auf, welches sie ticartig in ihre Konversation einschob, und das ich als ein besonderes Zungenschnalzen mit plötzlichem Durchbruch des krampfhaften Lippenverschlusses beschreiben möchte. Nachdem ich es wochenlang mitangehört hatte, erkundigte ich mich einmal, wann und bei welcher Gelegenheit es entstanden sei. Die Antwort war: „Ich weiß nicht wann, o schon seit langer Zeit.“ Ich hielt es darum auch für einen echten Tic, bis es mir einmal einfiel, der Kranken in tiefer Hypnose dieselbe Frage zu stellen. In der Hypnose verfügte diese Kranke — ohne daß man sie dazu suggerieren mußte — sofort über ihr ganzes Erinnerungsvermögen; ich möchte sagen über den ganzen, im Wachen eingeengten Umfang ihres Bewußtseins. Sie antwortete prompt: „Wie mein kleineres Kind so krank war, den ganzen Tag Krämpfe gehabt hatte und endlich am Abend eingeschlafen war, und wie ich dann am Bette saß und mir dachte: Jetzt mußt du aber recht ruhig sein, um sie nicht aufzuwecken, da ... bekam ich das Schnalzen zum erstenmal. Es verging dann wieder; wie wir aber viele Jahre später einmal nachts durch den Wald bei * * fuhren, und ein großes Gewitter losbrach und der Blitz gerade in einen Baumstamm vor uns am Wege einschlug, so daß der Kutscher die Pferde zurückreißen mußte, und ich mir dachte: Jetzt darfst du nur ja nicht schreien, sonst werden die Pferde scheu, da — kam es wieder und ist seitdem geblieben.“",
+      "fa": "در اینجا تنها یکی از چشمگیرترین نمونه‌ها را ذکر می‌کنم: سال‌ها پیش بانویی هیستریک را درمان می‌کردم که در تمامی اموری که بیماری‌اش در آنها دخالت نکرده بود، به همان اندازه اراده‌ای نیرومند داشت که از سوی دیگر زیر بار موانع و ناتوانی‌های گوناگون و طاقت‌فرسای هیستریک بود. از جمله، صدای عجیبی جلب توجه می‌کرد که همچون تیک در میان گفت‌وگویش وارد می‌کرد و می‌خواهم آن را نوع خاصی از صدای تق‌تق زبان توصیف کنم که با گشوده‌شدن ناگهانی لب‌های به‌طور انقباضی بسته همراه بود. پس از آنکه هفته‌ها این صدا را شنیدم، یک بار پرسیدم چه هنگام و در چه موقعیتی پدید آمده است. پاسخ این بود: «نمی‌دانم چه وقت، آه، از خیلی وقت پیش.» ازاین‌رو آن را تیکی واقعی می‌پنداشتم تا اینکه به فکرم رسید همان پرسش را در هیپنوز عمیق از بیمار بپرسم. در هیپنوز، این بیمار ــ بی‌آنکه نیازی به تلقین در این خصوص باشد ــ بلافاصله به تمامی توان یادآوری خود دسترسی داشت؛ می‌خواهم بگویم به تمامی گسترهٔ آگاهی‌اش که در بیداری محدود شده بود. بی‌درنگ پاسخ داد: «وقتی فرزند کوچک‌ترم آن‌قدر بیمار بود، تمام روز تشنج داشت و سرانجام شب به خواب رفت، و وقتی کنار بسترش نشسته بودم و با خود فکر کردم: حالا باید کاملاً ساکت باشی تا بیدارش نکنی، آن‌وقت ... برای نخستین بار آن صدای تق‌تق زبان به سراغم آمد. بعد برطرف شد؛ اما سال‌ها بعد، شبی که از جنگل نزدیک ** می‌گذشتیم و توفان شدیدی درگرفت و صاعقه درست به تنهٔ درختی در مسیر پیش رویمان اصابت کرد، چنان‌که درشکه‌چی ناچار شد اسب‌ها را به عقب بکشد، با خود فکر کردم: حالا به‌هیچ‌وجه نباید فریاد بزنی، وگرنه اسب‌ها رم می‌کنند؛ آن‌وقت ــ دوباره برگشت و از آن زمان باقی مانده است.»",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز"
+        },
+        {
+          "de": "Zungenschnalzen",
+          "fa": "صدای تق‌تق زبان"
+        },
+        {
+          "de": "Erinnerungsvermögen",
+          "fa": "توان یادآوری"
+        },
+        {
+          "de": "Tic",
+          "fa": "تیک"
         }
       ]
     }
