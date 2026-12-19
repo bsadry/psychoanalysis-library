@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–49 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–195",
-  "status": "بندهای ۱ تا ۲۹",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–51 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–196",
+  "status": "بندهای ۱ تا ۳۲؛ پایان بخش III",
   "paragraphs": [
     {
       "id": "p1",
@@ -621,6 +621,85 @@
         {
           "de": "nature",
           "fa": "ماهیت"
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "section": "III",
+      "de": "M. Charcot nous a enseigné assez souvent que c'est une lésion corticale mais purement dynamique ou fonctionnelle. C'est une thèse dont on comprend bien le côté négatif. Cela équivaut à affirmer qu'on ne trouvera pas de changements de tissus appréciables à l'autopsie; mais à un point de vue plus positif, son interprétation est loin d'être à l'abri de l'équivoque. Qu'est-ce donc qu'une lésion dynamique? Je suis bien sûr que beaucoup de ceux qui lisent les œuvres de M. Charcot croient que la lésion dynamique est bien une lésion, mais une lésion dont on ne retrouve pas la trace dans le cadavre, comme un œdème, une anémie, une hypérémie active. Mais ce sont là, bien qu'elles ne persistent pas nécessairement après la mort, qu'elles soient légères et fugaces, des lésions organiques vraies. Il est nécessaire que les paralysies produites par les lésions de cet ordre partagent en tout les caractères de la paralysie organique. L'œdème, l'anémie ne pourraient, plutôt que l'hémorragie et le ramollissement, produire la dissociation et l'intensité des paralysies hystériques. La seule différence serait que la paralysie par l'œdème, par la constriction vasculaire etc., doit être moins durable que la paralysie par destruction du tissu nerveux. Toutes les autres conditions leur sont communes et l'anatomie du système nerveux déterminera les propriétés de la paralysie aussi bien dans le cas d'anémie fugace que dans le cas d'anémie permanente et définitive.",
+      "fa": "آقای شارکو بارها به ما آموخته است که این ضایعهْ قشری، اما صرفاً پویشی یا کارکردی است. این گزاره‌ای است که جنبه‌ی سلبیِ آن را به‌خوبی درمی‌یابیم. این سخن معادلِ آن است که بگوییم در کالبدگشایی هیچ تغییرِ قابلِ تشخیصی در بافت‌ها یافت نخواهد شد؛ اما از دیدگاهی ایجابی‌تر، تفسیرِ آن به‌هیچ‌روی از ابهام مصون نیست. پس ضایعه‌ی پویشی چیست؟ یقین دارم بسیاری از خوانندگانِ آثارِ آقای شارکو بر این باورند که ضایعه‌ی پویشیْ واقعاً ضایعه است، اما ضایعه‌ای که اثری از آن در جسد یافت نمی‌شود، مانندِ ادم، کم‌خونی یا پرخونیِ فعال. بااین‌حال، این‌ها، هرچند لزوماً پس از مرگ باقی نمی‌مانند و خفیف و گذرایند، ضایعاتِ ارگانیکِ واقعی‌اند. فلج‌های حاصل از این‌گونه ضایعات ضرورتاً در تمامیِ ویژگی‌های فلجِ ارگانیک سهیم‌اند. ادم و کم‌خونی، بیش از خون‌ریزی و نرم‌شدگیِ بافت، قادر به ایجادِ گسست و شدتِ فلج‌های هیستریک نیستند. تنها تفاوت این خواهد بود که فلجِ ناشی از ادم، تنگیِ عروق و غیره باید کم‌دوام‌تر از فلجِ ناشی از نابودیِ بافتِ عصبی باشد. تمامیِ شرایطِ دیگر میانِ آن‌ها مشترک‌اند و کالبدشناسیِ دستگاهِ عصبی، چه در کم‌خونیِ گذرا و چه در کم‌خونیِ پایدار و قطعی، ویژگی‌های فلج را تعیین خواهد کرد.",
+      "en": "We have several times heard from M. Charcot that it is a cortical lesion, but one that is purely dynamic or functional. This is a thesis whose negative aspect we can well understand: it is equivalent to asserting that no appreciable tissue changes will be found post mortem. But in its positive aspect its interpretation is far from being unequivocal. What, after all, is a dynamic lesion? I am quite sure that many who read M. Charcot’s works believe that a dynamic lesion is indeed a lesion, but one of which no trace is found after death, such as an oedema, an anaemia or an active hyperaemia. These, however, although they may not necessarily persist after death, are true organic lesions even if they are slight and transitory. Paralyses produced by lesions of this order would necessarily share the characteristics of organic paralyses. Neither oedema nor anaemia, any more than haemorrhage or softening [infarction], could produce the dissociation and intensity of hysterical paralyses. The only difference would be that paralysis due to oedema, by vascular constriction, etc., would be less lasting than paralysis due to destruction of nervous tissue. They have all the other conditions in common, and the anatomy of the nervous system will determine the properties of the paralysis as much in the case of a transitory anaemia as in that of one that is permanent and final.",
+      "alignments": [
+        {
+          "de": "lésion dynamique",
+          "fa": "ضایعه‌ی پویشی"
+        },
+        {
+          "de": "anatomie",
+          "fa": "کالبدشناسی"
+        },
+        {
+          "de": "œdème",
+          "fa": "ادم"
+        },
+        {
+          "de": "anémie",
+          "fa": "کم‌خونی"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "section": "III",
+      "de": "Je ne crois pas que ces remarques soient tout à fait gratuites. Si on lit «qu'il doit y avoir une lésion hystérique» dans tel ou tel centre, le même dont la lésion organique produirait le syndrome organique correspondant, si l'on se souvient qu'on s'est habitué à localiser la lésion hystérique dynamique de même manière que la lésion organique, on est porté à croire que sous l'expression «lésion dynamique» se cache l'idée d'une lésion comme l'œdème, l'anémie, qui, en vérité, sont des affections organiques passagères. J'affirme par contre que la lésion des paralysies hystériques doit être tout à fait indépendante de l'anatomie du système nerveux, puisque l'hystérie se comporte dans ses paralysies et autres manifestations comme si l'anatomie n'existait pas, ou comme si elle n'en avait nulle connaissance.",
+      "fa": "گمان نمی‌کنم این ملاحظات یکسره بی‌وجه باشند. اگر بخوانیم که در فلان مرکز «باید ضایعه‌ای هیستریک وجود داشته باشد»، یعنی همان مرکزی که ضایعه‌ی ارگانیکِ آن نشانگانِ ارگانیکِ متناظر را ایجاد می‌کند، و اگر به یاد آوریم که عادت کرده‌ایم محلِ ضایعه‌ی پویشیِ هیستریک را به همان شیوه‌ی ضایعه‌ی ارگانیک تعیین کنیم، به این باور متمایل می‌شویم که در پسِ عبارتِ «ضایعه‌ی پویشی»، تصورِ ضایعه‌ای مانندِ ادم یا کم‌خونی نهفته است که در حقیقت عوارضِ ارگانیکِ گذرایند. در مقابل، تأکید می‌کنم که ضایعه‌ی فلج‌های هیستریک باید کاملاً مستقل از کالبدشناسیِ دستگاهِ عصبی باشد، زیرا هیستری در فلج‌ها و دیگر تظاهراتِ خود چنان رفتار می‌کند که گویی کالبدشناسی وجود ندارد یا هیستری هیچ شناختی از آن ندارد.",
+      "en": "These remarks do not seem to me entirely gratuitous. If one reads that ‘there must be a hysterical lesion’ in such and such a centre, the same centre in which an organic lesion would produce a corresponding organic syndrome, and if one recalls that one is accustomed to localize a hysterical dynamic lesion in the same manner as an organic lesion, one is led to believe that behind the expression ‘dynamic lesion’ there is hidden the idea of a lesion like oedema or anaemia, which are in fact transitory organic affections. I, on the contrary, assert that the lesion in hysterical paralyses must be completely independent of the anatomy of the nervous system, since in its paralyses and other manifestations hysteria behaves as though anatomy did not exist or as though it had no knowledge of it.",
+      "alignments": [
+        {
+          "de": "lésion dynamique",
+          "fa": "ضایعه‌ی پویشی"
+        },
+        {
+          "de": "anatomie",
+          "fa": "کالبدشناسی"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        },
+        {
+          "de": "œdème",
+          "fa": "ادم"
+        },
+        {
+          "de": "anémie",
+          "fa": "کم‌خونی"
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "section": "III",
+      "de": "Un bon nombre des caractères des paralysies hystériques justifient en vérité cette affirmation. L'hystérie est ignorante de la distribution des nerfs et c'est pour cette raison qu'elle ne simule pas les paralysies périphéro-spinales ou de projection; elle ne connaît pas le chiasma des nerfs optiques et conséquemment elle ne produit pas l'hémianopsie. Elle prend les organes dans le sens vulgaire, populaire du nom qu'ils portent: la jambe est la jambe jusqu'à l'insertion de la hanche, le bras est l'extrémité supérieure comme elle se dessine sous les vêtements. Il n'y a pas de raison pour joindre à la paralysie du bras la paralysie de la face. L'hystérique qui ne sait pas parler n'a pas de motif pour oublier l'intelligence du langage, puisque aphasie motrice et surdité verbale n'ont aucune parenté dans la notion populaire, etc. Je ne peux que m'associer pleinement sur ce point aux vues que M. Janet a avancées dans les derniers numéros des Archives de Neurologie; les paralysies hystériques en donnent la preuve aussi bien que les anesthésies et les symptômes psychiques.",
+      "fa": "در حقیقت، شمارِ زیادی از ویژگی‌های فلج‌های هیستریک این ادعا را موجه می‌سازند. هیستری از توزیعِ اعصاب بی‌خبر است و به همین دلیل فلج‌های محیطی‌ـ‌نخاعی یا فرافکنی را تقلید نمی‌کند؛ کیاسمای اعصابِ بینایی را نمی‌شناسد و در نتیجه نیمه‌نابینایی ایجاد نمی‌کند. اندام‌ها را به معنای عامیانه و رایجِ نام‌هایشان در نظر می‌گیرد: پا همان پاست تا محلِ اتصالش به لگن، و بازو همان اندامِ فوقانی است چنان‌که از زیرِ لباس نمایان می‌شود. دلیلی برای افزودنِ فلجِ صورت به فلجِ بازو وجود ندارد. فردِ هیستریکی که نمی‌تواند سخن بگوید، دلیلی برای فراموش‌کردنِ فهمِ زبان ندارد، زیرا زبان‌پریشیِ حرکتی و ناشنواییِ واژگانی در تصورِ عامیانه هیچ خویشاوندی‌ای با یکدیگر ندارند و غیره. در این نکته جز هم‌داستانیِ کامل با دیدگاه‌هایی که آقای ژانه در شماره‌های اخیرِ Archives de Neurologie مطرح کرده است، کاری نمی‌توانم بکنم؛ فلج‌های هیستریک همان‌قدر گواهِ این دیدگاه‌هایند که بی‌حسی‌ها و نشانه‌های روانی.",
+      "en": "And in fact a good number of the characteristics of hysterical paralyses justify this assertion. Hysteria is ignorant of the distribution of the nerves, and that is why it does not simulate periphero-spinal or projection paralyses. It has no knowledge of the optic chiasma, and consequently it does not produce hemianopsia. It takes the organs in the ordinary, popular sense of the names they bear: the leg is the leg as far up as its insertion into the hip, the arm is the upper limb as it is visible under the clothing. There is no reason for adding paralysis of the face to paralysis of the arm. A hysteric who cannot talk has no motive for forgetting his comprehension of speech, since motor aphasia and word deafness are unrelated to each other in the popular mind, and so on. I can only associate myself fully with the views advanced by M. Janet in recent numbers of the Archives de Neurologie; they are confirmed as much by hysterical paralyses as by anaesthesia and psychical symptoms.",
+      "alignments": [
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        },
+        {
+          "de": "hémianopsie",
+          "fa": "نیمه‌نابینایی"
+        },
+        {
+          "de": "symptômes psychiques",
+          "fa": "نشانه‌های روانی"
         }
       ]
     }
