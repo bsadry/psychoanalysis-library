@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–46 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–192",
-  "status": "بندهای ۱ تا ۱۸",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–47 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–193",
+  "status": "بندهای ۱ تا ۲۳؛ پایان بخش II",
   "paragraphs": [
     {
       "id": "p1",
@@ -407,6 +407,90 @@
         {
           "de": "intensité",
           "fa": "شدت"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "section": "II",
+      "de": "Ajoutons quelques remarques d'une importance secondaire, qui même dépassent un peu les limites de notre sujet.",
+      "fa": "چند ملاحظه‌ی دارای اهمیتِ ثانوی را نیز بیفزاییم که حتی اندکی از حدودِ موضوعِ ما فراتر می‌روند.",
+      "en": "I will add a few comments which are of secondary importance and are even somewhat outside the limits of our topic.",
+      "alignments": []
+    },
+    {
+      "id": "p20",
+      "section": "II",
+      "de": "Je constaterai d'abord que les paralysies hystériques s'accompagnent beaucoup plus souvent de troubles de la sensibilité que les paralysies organiques. En général, ceux-ci sont plus profonds et plus fréquents dans la névrose que dans la symptomatologie organique. Rien de plus commun que l'anesthésie ou l'analgésie hystérique. Qu'on se rappelle par contre avec quelle ténacité la sensibilité persiste en cas de lésion nerveuse. Si l'on sectionne un nerf périphérique, l'anesthésie sera moindre en étendue et intensité qu'on ne s'y attend. Si une lésion inflammatoire attaque les nerfs spinaux ou les centres de la moelle, on trouvera toujours que la motilité souffre en premier lieu et que la sensibilité est épargnée ou seulement affaiblie, car il persiste toujours quelque part des éléments nerveux qui ne sont pas complètement détruits. En cas de lésion cérébrale, on connaît la fréquence et la durée de l'hémiplégie motrice, tandis que l'hémianesthésie concomitante est indistincte, fugace et ne se trouve pas dans tous les cas. Il n'y a que quelques localisations tout à fait spéciales qui puissent produire une affection de la sensibilité intense et durable (carrefour sensitif), et même ce fait n'est pas exempt de doutes.",
+      "fa": "نخست خاطرنشان می‌کنم که فلج‌های هیستریک بسیار بیش از فلج‌های ارگانیک با اختلالاتِ حس همراه‌اند. به‌طورِ کلی، این اختلالات در روان‌رنجوری عمیق‌تر و شایع‌تر از نشانه‌شناسیِ ارگانیک‌اند. هیچ‌چیز شایع‌تر از بی‌حسی یا بی‌دردیِ هیستریک نیست. در مقابل، به یاد آوریم که حسْ در صورتِ وجودِ ضایعه‌ی عصبی با چه سرسختی‌ای پابرجا می‌ماند. اگر عصبی محیطی را قطع کنیم، گستره و شدتِ بی‌حسی کمتر از آن خواهد بود که انتظار داریم. اگر ضایعه‌ای التهابی اعصابِ نخاعی یا مراکزِ نخاع را درگیر کند، همواره خواهیم دید که نخست تواناییِ حرکت آسیب می‌بیند و حسْ مصون می‌ماند یا صرفاً تضعیف می‌شود؛ زیرا همواره در جایی عناصرِ عصبی‌ای باقی می‌مانند که کاملاً نابود نشده‌اند. در ضایعه‌ی مغزی، فراوانی و دوامِ نیمه‌فلجیِ حرکتی را می‌شناسیم، حال‌آنکه نیمه‌بی‌حسیِ همراهِ آن نامشخص و گذراست و در همه‌ی موارد یافت نمی‌شود. تنها چند محلِ کاملاً خاص می‌توانند اختلالی شدید و پایدار در حس ایجاد کنند (محلِ تلاقیِ مسیرهای حسی) و حتی این واقعیت نیز خالی از تردید نیست.",
+      "en": "In the first place I may point out that hysterical paralyses are much more frequently accompanied by disorders of sensibility than are organic paralyses. Such disturbances are in general more profound and more frequent in neuroses than in organic symptomatology. Nothing is commoner than hysterical anaesthesia or analgesia. It will, on the other hand, be recalled with what tenacity sensibility persists where there is a neural lesion. If a peripheral nerve is severed, the anaesthesia will be less in extent and intensity than would have been expected. If an inflammatory lesion attacks the spinal nerves or the centres in the spinal cord, we always find that motility is the first thing to suffer and that sensibility is spared or merely weakened, for somewhere or other neural elements always persist which have not been totally destroyed. Where there is a cerebral lesion, we are familiar with the frequency and duration of the motor hemiplegia, while the accompanying hemianaesthesia is indistinct and transitory and is not present in every case. It is only a few quite special localizations of the lesion which can produce an intense and lasting disturbance of sensibility (confluence of sensory pathways), and even this fact is open to doubt.",
+      "alignments": [
+        {
+          "de": "sensibilité",
+          "fa": "حس"
+        },
+        {
+          "de": "névrose",
+          "fa": "روان‌رنجوری"
+        },
+        {
+          "de": "anesthésie",
+          "fa": "بی‌حسی"
+        },
+        {
+          "de": "analgésie",
+          "fa": "بی‌دردی"
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "section": "II",
+      "de": "Cette manière d'être de la sensibilité, différente dans les lésions organiques et dans l'hystérie, n'est guère explicable aujourd'hui. Il semble qu'il y ait là un problème dont la solution nous renseignerait peut-être sur la nature intime des choses.",
+      "fa": "این نحوه‌ی رفتارِ حس، که در ضایعاتِ ارگانیک و هیستری متفاوت است، امروزه به‌سختی تبیین‌پذیر است. به نظر می‌رسد در اینجا با مسئله‌ای روبه‌روییم که حلِ آن شاید ما را از ماهیتِ درونیِ امور آگاه سازد.",
+      "en": "This behaviour of sensibility, differing in organic lesions and in hysteria, is scarcely explicable at present. We seem to have here a problem whose solution might perhaps throw light on the intimate nature of the phenomena.",
+      "alignments": [
+        {
+          "de": "sensibilité",
+          "fa": "حس"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "section": "II",
+      "de": "Un autre point qui me paraît digne d'être relevé, c'est qu'il y a quelques formes de paralysie cérébrale qui ne se trouvent pas réalisées dans l'hystérie, pas plus que les paralysies périphéro-spinales de projection. Il faut citer en premier lieu la paralysie du facial inférieur, la manifestation la plus fréquente d'une affection organique du cerveau et, si je me permets de passer dans les paralysies sensorielles pour un moment, l'hémianopsie latérale homonyme. Je sais que c'est presque une gageure que de vouloir affirmer que tel ou tel symptôme ne se trouve pas dans l'hystérie, quand les recherches de M. Charcot et de ses élèves y découvrent, on pourrait dire journellement, des symptômes nouveaux qu'on n'avait point soupçonnés jusque-là. Mais il me faut prendre les choses comme elles sont actuellement. La paralysie faciale hystérique est fortement contestée par M. Charcot et même, si on croit ceux qui en sont partisans, c'est un phénomène d'une grande rareté. L'hémianopsie n'a pas encore été vue dans l'hystérie et, je pense, elle ne le sera jamais.",
+      "fa": "نکته‌ی دیگری که به نظرم شایسته‌ی ذکر است، این است که برخی صورت‌های فلجِ مغزی، همچون فلج‌های فرافکنیِ محیطی‌ـ‌نخاعی، در هیستری تحقق نمی‌یابند. پیش از همه باید از فلجِ بخشِ تحتانیِ صورت، شایع‌ترین تظاهرِ عارضه‌ای ارگانیک در مغز، و اگر اجازه داشته باشم لحظه‌ای به فلج‌های حسی بپردازم، از نیمه‌نابیناییِ جانبیِ هم‌نام یاد کرد. می‌دانم که ادعای یافت‌نشدنِ فلان نشانه در هیستری تقریباً نوعی شرط‌بندی است، هنگامی که پژوهش‌های آقای شارکو و شاگردانش، می‌توان گفت هر روز، نشانه‌های تازه‌ای را در آن کشف می‌کنند که تا آن زمان حتی به وجودشان گمان نبرده بودیم. اما باید امور را چنان‌که اکنون هستند در نظر بگیرم. فلجِ هیستریکِ صورت به‌شدت موردِ انکارِ آقای شارکوست و حتی اگر سخنِ طرفدارانِ وجودِ آن را بپذیریم، پدیده‌ای بسیار نادر است. نیمه‌نابینایی هنوز در هیستری مشاهده نشده است و گمان می‌کنم هرگز مشاهده نخواهد شد.",
+      "en": "Another point which seems to me to deserve mention is that there are certain forms of cerebral paralysis which are not found in hysteria any more than are the periphero-spinal projection paralyses. Such, in the first place, is paralysis of the lower half of the face, the most frequent manifestation of an organic disease of the brain, and (if I may be allowed to pass for a moment to sensory paralyses) homonymous lateral hemianopsia. I am conscious that it is almost risking a wager to assert that such and such a symptom is not found in hysteria, when the researches of M. Charcot and his pupils find in it – one might say every day – fresh symptoms which had not been suspected previously. But I must take things as they are at the moment. The occurrence of hysterical facial paralysis is strongly disputed by M. Charcot, and, even if we believe its partisans, is a phenomenon of great rarity. Hemianopsia has not yet been observed in hysteria, and, I believe, never will be.",
+      "alignments": [
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        },
+        {
+          "de": "hémianopsie",
+          "fa": "نیمه‌نابینایی"
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "section": "II",
+      "de": "Maintenant, d'où vient-il que les paralysies hystériques, tout en simulant de près les paralysies corticales, s'en écartent par les traits distinctifs que j'ai tâché d'énumérer, et quel est le caractère général de la représentation spéciale auquel il faut les rattacher? La réponse à cette question contiendrait une bonne et importante partie de la théorie de la névrose.",
+      "fa": "اکنون، از چه رو فلج‌های هیستریک، با وجودِ تقلیدِ نزدیک از فلج‌های قشری، به‌واسطه‌ی ویژگی‌های متمایزکننده‌ای که کوشیدم برشمارم، از آن‌ها فاصله می‌گیرند؟ و ویژگیِ کلیِ آن بازنماییِ خاص که باید این فلج‌ها را به آن مرتبط ساخت چیست؟ پاسخ به این پرسشْ بخشِ قابلِ توجه و مهمی از نظریه‌ی روان‌رنجوری را در بر خواهد داشت.",
+      "en": "How is it, then, that hysterical paralyses, while closely simulating cortical paralyses, diverge from them by the distinctive characteristics which I have tried to enumerate? And what is the general character of the special sort of representation with which they must be associated? The answer to this question would include a large and important part of the theory of the neurosis.",
+      "alignments": [
+        {
+          "de": "névrose",
+          "fa": "روان‌رنجوری"
+        },
+        {
+          "de": "représentation",
+          "fa": "بازنمایی"
         }
       ]
     }
