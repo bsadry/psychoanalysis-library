@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–43 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–190",
-  "status": "بندهای ۱ تا ۱۲",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–46 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–192",
+  "status": "بندهای ۱ تا ۱۸",
   "paragraphs": [
     {
       "id": "p1",
@@ -253,6 +253,160 @@
         {
           "de": "dissociation",
           "fa": "گسست"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "section": "II",
+      "de": "II\n\nPour avancer dans cette direction je me propose d'étudier les autres traits distinctifs entre la paralysie hystérique et la paralysie corticale, type le plus parfait de la paralysie cérébrale organique.",
+      "fa": "II\n\nبرای پیشروی در این جهت، بر آنم که دیگر ویژگی‌های متمایزکننده‌ی فلجِ هیستریک از فلجِ قشری، یعنی کامل‌ترین نوعِ فلجِ مغزیِ ارگانیک، را بررسی کنم.",
+      "en": "II\n\nAs a step in that direction, I propose to study the other distinguishing characteristics between hysterical paralysis and cortical paralysis, the most perfect type of organic cerebral paralysis.",
+      "alignments": [
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "paralysie corticale",
+          "fa": "فلجِ قشری"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "section": "II",
+      "de": "Le premier de ces caractères distinctifs, nous l'avons déjà mentionné, c'est que la paralysie hystérique peut être beaucoup plus dissociée, systématisée que la paralysie cérébrale. Les symptômes de la paralysie organique se retrouvent comme morcelés dans l'hystérie. De l'hémiplégie commune organique (paralysie des membres supérieur et inférieur et du facial inférieur) l'hystérie ne reproduit que la paralysie des membres et dissocie même assez souvent, et avec la plus grande facilité, la paralysie du bras de celle de la jambe sous forme de monoplégies. Du syndrome de l'aphasie organique, elle reproduit l'aphasie motrice à l'état d'isolement, et ce qui est chose inouïe dans l'aphasie organique, elle peut créer une aphasie totale (motrice et sensitive) pour telle langue, sans attaquer le moins du monde la faculté de comprendre et d'articuler telle autre, comme je l'ai observé dans quelques cas inédits. Ce même pouvoir de dissociation se manifeste dans les paralysies isolées d'un segment de membre avec intégrité complète des autres parties du même membre, ou encore dans l'abolition complète d'une fonction (abasie, astasie) avec intégrité d'une autre fonction exécutée par les mêmes organes. Cette dissociation est d'autant plus frappante, quand la fonction respectée est la plus complexe. Dans la symptomatologie organique, quand il y a affaiblissement inégal de plusieurs fonctions, c'est toujours la fonction la plus complexe, celle d'une acquisition postérieure, qui est la plus atteinte en conséquence de la paralysie.",
+      "fa": "نخستینِ این ویژگی‌های متمایزکننده را پیش‌تر ذکر کرده‌ایم: فلجِ هیستریک می‌تواند بسیار بیش از فلجِ مغزی دستخوشِ گسست و نظام‌مندی شود. نشانه‌های فلجِ ارگانیک در هیستری گویی به‌صورتِ قطعه‌قطعه بازپدیدار می‌شوند. از نیمه‌فلجیِ معمولِ ارگانیک (فلجِ اندام‌های فوقانی و تحتانی و بخشِ تحتانیِ صورت)، هیستری تنها فلجِ اندام‌ها را بازتولید می‌کند و حتی اغلب و به‌آسانیِ تمام، فلجِ بازو را از فلجِ پا به‌صورتِ تک‌اندام‌فلجی جدا می‌کند. از نشانگانِ زبان‌پریشیِ ارگانیک، زبان‌پریشیِ حرکتی را به‌صورتِ مجزا بازتولید می‌کند و، چیزی که در زبان‌پریشیِ ارگانیک بی‌سابقه است، می‌تواند برای زبانی معین زبان‌پریشیِ کامل (حرکتی و حسی) ایجاد کند، بی‌آنکه کمترین آسیبی به تواناییِ فهم و تکلم به زبانی دیگر وارد آورد؛ چنان‌که در چند موردِ منتشرنشده مشاهده کرده‌ام. همین توانِ گسست در فلج‌های مجزای بخشی از یک اندام، با سالم‌ماندنِ کاملِ دیگر بخش‌های همان اندام، یا در ازمیان‌رفتنِ کاملِ یک کارکرد (ناتوانی در راه‌رفتن یا ایستادن) با سالم‌ماندنِ کارکردی دیگر که همان اندام‌ها انجام می‌دهند، آشکار می‌شود. هنگامی که کارکردِ سالم‌مانده پیچیده‌تر باشد، این گسستْ چشمگیرتر است. در نشانه‌شناسیِ ارگانیک، هنگامی که چند کارکرد به‌طورِ نابرابر تضعیف می‌شوند، همواره پیچیده‌ترین کارکرد، یعنی کارکردی که دیرتر کسب شده است، در نتیجه‌ی فلج بیشترین آسیب را می‌بیند.",
+      "en": "We have already mentioned the first of these characteristics – the fact that hysterical paralysis can be more dissociated, more systematized, than cerebral paralysis. The symptoms of organic paralysis appear piecemeal, as it were, in hysteria. Among the symptoms of common organic hemiplegia (paralysis of the upper and lower limbs and of the lower part of the face) hysteria reproduces only the paralysis of the limbs and even dissociates, quite often and with the greatest ease, paralyses of the arm and of the leg in the form of monoplegias. From the syndrome of organic aphasia it reproduces motor aphasia in isolation; and – something unheard of in organic aphasia – it can create total aphasia (motor and sensory) for a particular language without in the slightest interfering with the faculty of understanding and articulating another. (I have observed this in some unpublished cases.) This same power of dissociation is manifested in isolated paralyses of one segment of a limb while other parts of the same limb remain completely unimpaired, or, again, in the total abolition of a function (e.g. in abasia and astasia) while another function performed by the same organs remains intact. This dissociation is all the more striking when the function that is unimpaired is the more complex one. In organic symptomatology, if there is an unequal weakening of several functions, it is always the more complex function, the one that has been more recently acquired, that is most affected as the result of the paralysis.",
+      "alignments": [
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie organique",
+          "fa": "فلجِ ارگانیک"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
+        },
+        {
+          "de": "aphasie",
+          "fa": "زبان‌پریشی"
+        },
+        {
+          "de": "monoplégie",
+          "fa": "تک‌اندام‌فلجی"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "section": "II",
+      "de": "La paralysie hystérique présente de plus un autre caractère qui est comme la signature de la névrose et qui vient s'ajouter au premier. En effet, comme je l'ai entendu dire à M. Charcot, l'hystérie est une maladie à manifestations excessives, ayant une tendance à produire ses symptômes avec la plus grande intensité possible. C'est un caractère qui ne se montre pas seulement dans les paralysies, mais aussi dans les contractures et les anesthésies. On sait jusqu'à quel degré de distorsion peuvent aller les contractures hystériques, qui sont presque sans égales dans la symptomatologie organique. On sait aussi combien sont fréquentes dans l'hystérie les anesthésies absolues, profondes, dont les lésions organiques ne peuvent reproduire qu'une faible esquisse. Il en est de même pour les paralysies. Elles sont souvent on ne peut plus absolues; l'aphasique ne profère pas un mot, tandis que l'aphasique organique garde presque toujours quelques syllabes, le «oui et non», un juron, etc.; le bras paralysé est absolument inerte, etc. Ce caractère est trop bien connu pour y persister longuement. Au contraire, on sait que, dans la paralysie organique, la parésie est toujours plus fréquente que la paralysie absolue.",
+      "fa": "فلجِ هیستریک افزون بر این، ویژگیِ دیگری دارد که گویی امضای روان‌رنجوری است و به ویژگیِ نخست افزوده می‌شود. درواقع، چنان‌که از آقای شارکو شنیده‌ام، هیستری بیماری‌ای با تظاهراتِ افراطی است که گرایش دارد نشانه‌هایش را با بیشترین شدتِ ممکن ایجاد کند. این ویژگی نه‌تنها در فلج‌ها، بلکه در انقباض‌های پایدار و بی‌حسی‌ها نیز آشکار می‌شود. می‌دانیم انقباض‌های پایدارِ هیستریک تا چه اندازه می‌توانند موجبِ تغییرِ شکل شوند، به‌گونه‌ای که در نشانه‌شناسیِ ارگانیک تقریباً نظیری ندارند. همچنین می‌دانیم بی‌حسی‌های مطلق و عمیق در هیستری چه اندازه شایع‌اند؛ ضایعاتِ ارگانیک تنها می‌توانند نمودِ ضعیفی از آن‌ها را بازتولید کنند. درباره‌ی فلج‌ها نیز چنین است. آن‌ها اغلب به مطلق‌ترین حدِ ممکن می‌رسند؛ فردِ مبتلا به زبان‌پریشی کلمه‌ای بر زبان نمی‌آورد، حال‌آنکه مبتلای ارگانیک تقریباً همواره چند هجا، «بله و نه»، دشنامی و جز آن را حفظ می‌کند؛ بازوی فلج‌شده مطلقاً بی‌حرکت است و غیره. این ویژگی چنان شناخته‌شده است که نیازی به درنگِ بیشتر بر آن نیست. برعکس، می‌دانیم در فلجِ ارگانیک، فلجِ ناقص همواره شایع‌تر از فلجِ مطلق است.",
+      "en": "Furthermore, hysterical paralysis exhibits another characteristic which is, as it were, the hallmark of the neurosis and which comes as an addition to the first one. Hysteria, as I have heard M. Charcot say, is indeed a disease of excessive manifestations; it tends to produce its symptoms with the greatest possible intensity. This characteristic is shown not only in its paralyses but also in its contractures and anaesthesia. We know to what a degree of distortion hysterical contractures can be carried – a degree almost unequalled in organic symptomatology. We know, too, the frequency in hysteria of absolute, profound anaesthesia, of which organic lesions can reproduce only a feeble sketch. It is the same with paralyses. They are often absolute to the most extreme extent. The aphasic utters not a word, whereas the organic aphasic almost always retains a few words, ‘yes’ or ‘no’, a swear word, etc.; the paralysed arm is completely inert – and so on. This characteristic is too well known to need insisting upon. In contrast to this, we know that in organic paralysis paresis is always commoner than absolute paralysis.",
+      "alignments": [
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "paralysie organique",
+          "fa": "فلجِ ارگانیک"
+        },
+        {
+          "de": "névrose",
+          "fa": "روان‌رنجوری"
+        },
+        {
+          "de": "intensité",
+          "fa": "شدت"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "section": "II",
+      "de": "La paralysie hystérique est donc d'une limitation exacte et d'une intensité excessive; elle possède ces deux qualités à la fois et c'est en cela qu'elle contraste le plus avec la paralysie cérébrale organique, dans laquelle, d'une manière constante, ces deux caractères ne s'associent pas. Il existe aussi des monoplégies dans la symptomatologie organique, mais celles-ci sont presque toujours des monoplégies a potiori et non exactement délimitées. Si le bras se trouve paralysé en conséquence d'une lésion corticale organique, il y a presque toujours aussi atteinte concomitante moindre du facial et de la jambe, et si cette complication ne se voit plus à un moment donné, elle a cependant bien existé au commencement de l'affection. La monoplégie corticale est, à vrai dire, toujours une hémiplégie dont telle ou telle partie est plus ou moins effacée, mais toujours reconnaissable. Pour aller plus loin, supposons que la paralysie n'ait affecté aucune autre partie que le bras, que ce soit une monoplégie corticale pure; alors on voit que la paralysie est d'une intensité modérée. Aussitôt que cette monoplégie augmentera en intensité, qu'elle deviendra une paralysie absolue, elle perdra son caractère de monoplégie pure et s'accompagnera de troubles moteurs dans la jambe ou la face. Elle ne peut pas devenir absolue et rester délimitée à la fois.",
+      "fa": "پس فلجِ هیستریک دارای محدوده‌ای دقیق و شدتی افراطی است؛ هر دو ویژگی را هم‌زمان دارد و بیشترین تضادِ آن با فلجِ مغزیِ ارگانیک در همین است، زیرا در نوعِ اخیر این دو ویژگی همواره با یکدیگر همراه نمی‌شوند. در نشانه‌شناسیِ ارگانیک نیز تک‌اندام‌فلجی‌هایی وجود دارند، اما تقریباً همواره برحسبِ ویژگیِ غالبشان (a potiori) چنین نامیده می‌شوند و حدودِ دقیقی ندارند. اگر بازو در نتیجه‌ی ضایعه‌ای قشری و ارگانیک فلج شود، تقریباً همواره صورت و پا نیز به میزانِ کمتری درگیر می‌شوند؛ و اگر این عارضه‌ی همراه در زمانی معین دیگر دیده نشود، قطعاً در آغازِ بیماری وجود داشته است. تک‌اندام‌فلجیِ قشری در حقیقت همواره نوعی نیمه‌فلجی است که بخشی از آن کمابیش محو شده، اما همچنان قابلِ تشخیص است. فراتر برویم و فرض کنیم فلجْ هیچ بخشی جز بازو را درگیر نکرده و تک‌اندام‌فلجیِ قشریِ خالصی باشد؛ در این صورت می‌بینیم که شدتِ فلج متوسط است. به‌محضِ افزایشِ شدتِ این تک‌اندام‌فلجی و تبدیلِ آن به فلجِ مطلق، ویژگیِ خالص‌بودنِ خود را از دست می‌دهد و با اختلالاتِ حرکتیِ پا یا صورت همراه می‌شود. نمی‌تواند هم مطلق شود و هم محدود بماند.",
+      "en": "Hysterical paralysis is thus characterized by precise limitation and excessive intensity; it possesses both these qualities at once, and it is in this that it shows the greatest contrast to organic cerebral paralysis, in which it is regularly found that these two characteristics are not associated with each other. There are monoplegias in organic symptomatology, but they are almost always monoplegias a potiori and not precisely delimited. If the arm is paralysed as the result of an organic cortical lesion, there is almost always a minor concomitant affection of the face and leg; and if this complication is not apparent at a particular moment it will certainly have existed at the start of the illness. The truth is that a cortical monoplegia is always a hemiplegia of which one part or another is more or less obliterated but is still recognizable. To go a little further, let us suppose that the paralysis has affected no part other than the arm, that it is a pure cortical monoplegia; the paralysis will then be seen to be of moderate intensity. As soon as this monoplegia increases in intensity and becomes an absolute paralysis, it will lose its character of a pure monoplegia and will be accompanied by motor disorders in the leg or face. It cannot at the same time become absolute and retain its delimitation.",
+      "alignments": [
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "monoplégie",
+          "fa": "تک‌اندام‌فلجی"
+        },
+        {
+          "de": "intensité",
+          "fa": "شدت"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "section": "II",
+      "de": "C'est ce que la paralysie hystérique peut, au contraire, fort bien réaliser, comme la clinique le montre chaque jour. Elle affecte par exemple le bras d'une façon exclusive, on n'en trouve pas trace dans la jambe ou la face. De plus, au niveau du bras, elle est aussi forte qu'une paralysie peut l'être, et c'est là une différence frappante avec la paralysie organique, différence qui prête grandement à penser.",
+      "fa": "برعکس، فلجِ هیستریک به‌خوبی می‌تواند چنین چیزی را محقق کند، چنان‌که تجربه‌ی بالینی هر روز نشان می‌دهد. برای مثال، منحصراً بازو را درگیر می‌کند و هیچ اثری از آن در پا یا صورت یافت نمی‌شود. افزون بر این، در بازو به بیشترین شدتِ ممکنِ یک فلج می‌رسد و این تفاوتی چشمگیر با فلجِ ارگانیک است؛ تفاوتی که بسیار تأمل‌برانگیز است.",
+      "en": "This, on the contrary, is what can be achieved quite easily by a hysterical paralysis, as clinical experience shows us daily. For instance, it will affect an arm exclusively and without our finding a trace of it in the leg or face. Moreover, at the arm level it is as severe as a paralysis can be, and there we have a striking difference from an organic paralysis – a difference which gives us decided cause for reflection.",
+      "alignments": [
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "paralysie organique",
+          "fa": "فلجِ ارگانیک"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "section": "II",
+      "de": "Naturellement, il y a des cas de paralysie hystérique dans lesquels l'intensité n'est pas excessive et où la dissociation n'offre rien de remarquable. Ceux-ci, on les reconnaît au moyen d'autres caractères; mais ce sont des cas qui ne portent pas l'empreinte typique de la névrose et qui, ne pouvant en rien nous renseigner sur sa nature, ne présentent point d'intérêt au point de vue qui nous occupe ici.",
+      "fa": "طبیعتاً مواردی از فلجِ هیستریک وجود دارند که شدتِ آن‌ها افراطی نیست و گسستْ هیچ ویژگیِ چشمگیری ندارد. این موارد را به‌کمکِ ویژگی‌های دیگری تشخیص می‌دهیم؛ اما مواردی‌اند که نشانِ نوعیِ روان‌رنجوری را بر خود ندارند و چون هیچ آگاهی‌ای درباره‌ی ماهیتِ آن به ما نمی‌دهند، از دیدگاهی که در اینجا به آن می‌پردازیم واجدِ اهمیتی نیستند.",
+      "en": "There are, of course, cases of hysterical paralysis in which the intensity is not excessive and in which the dissociation is not in any way remarkable. These can be recognized by other characteristics; but they are cases which do not carry the typical mark of the neurosis, and which, since they can teach us nothing of its nature, are not of any interest from our present point of view.",
+      "alignments": [
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
+        },
+        {
+          "de": "névrose",
+          "fa": "روان‌رنجوری"
+        },
+        {
+          "de": "intensité",
+          "fa": "شدت"
         }
       ]
     }
