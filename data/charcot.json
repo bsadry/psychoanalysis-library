@@ -3,8 +3,8 @@
   "title_fa": "شارکو",
   "title_en": "Charcot",
   "year": 1893,
-  "status": "صفحه‌ی نخست؛ بندهای ۱ تا ۶. متن انگلیسی هنوز افزوده نشده است.",
-  "source": "Gesammelte Werke, Bd. I, S. 21–25",
+  "status": "بندهای ۱ تا ۱۲؛ متن انگلیسی هنوز افزوده نشده است.",
+  "source": "Gesammelte Werke, Bd. I, S. 21–29",
   "paragraphs": [
     {
       "id": "charcot-1",
@@ -267,6 +267,690 @@
         {
           "de": "Schüsseln und Tellern",
           "fa": "کاسه‌ها و بشقاب‌ها"
+        }
+      ]
+    },
+    {
+      "id": "charcot-7",
+      "de": "Die pathologische Anatomie hat für die Neuropathologie zweierlei zu leisten: neben dem Nachweis der krankhaften Veränderung die Feststellung von deren Lokalisation, und wir alle wissen, daß in den letzten beiden Dezennien der zweite Teil der Aufgabe das größere Interesse gefunden und die größere Förderung erfahren hat. Charcot hat auch an diesem Werke in hervorragendster Weise mitgearbeitet, wenngleich die bahnbrechenden Funde nicht von ihm herrühren. Er folgte zunächst den Spuren unseres Landsmannes Türck, der, wie es heißt, ziemlich einsam in unserer Mitte gelebt und geforscht hat, und als dann die beiden großen Neuerungen kamen, die eine neue Epoche für unsere Kenntnis der „Lokalisation der Nervenkrankheiten\" einleiteten, die Reizungsversuche von Hitzig-Fritsch und die Markentwicklungsbefunde von Flechsig, hat er in seinen Vorlesungen über die Lokalisation das Meiste und das Beste dazu getan, die neuen Lehren mit der Klinik zu vereinigen und für sie fruchtbar zu machen. Was speziell die Beziehung der Körpermuskulatur zur motorischen Zone des menschlichen Großhirns betrifft, so erinnere ich daran, wie lange die genauere Art und Topik dieser Beziehung in Frage stand (gemeinsame Vertretung beider Extremitäten an denselben Stellen — Vertretung der oberen Extremität in der vorderen, der unteren in der hinteren Zentralwindung, also vertikale Gliederung), bis endlich fortgesetzte klinische Beobachtungen und Reiz- wie Exstirpationsversuche am lebenden Menschen bei Gelegenheit chirurgischer Eingriffe zugunsten der Ansicht von Charcot und Pitres entschieden, daß das mittlere Drittel der Zentralwindungen vorwiegend der Armvertretung, das obere Drittel und der mediale Anteil der Beinvertretung diene, daß also eine horizontale Gliederung in der motorischen Region durchgeführt sei.",
+      "fa": "آسیب‌شناسی تشریحی برای آسیب‌شناسی عصبی دو وظیفه دارد: علاوه بر اثبات تغییر بیمارگون، تعیین محل آن؛ و همه می‌دانیم که در دو دهه‌ی اخیر بخش دوم این وظیفه توجه بیشتری برانگیخته و پیشرفت بیشتری یافته است. شارکو در این کار نیز به‌طرزی برجسته مشارکت داشت، هرچند کشفیات راهگشا از او نبودند. نخست رد پای هم‌میهنمان تورک را دنبال کرد که گفته می‌شود در میان ما نسبتاً تنها زیست و پژوهش کرد. سپس، هنگامی که دو نوآوری بزرگ، یعنی آزمایش‌های تحریک هیتسیگ و فریتش و یافته‌های فلشیش درباره‌ی رشد میلین، دوران تازه‌ای در شناخت ما از «موضع‌یابی بیماری‌های عصبی» گشودند، او در درس‌گفتارهایش درباره‌ی موضع‌یابی بیشترین و بهترین کوشش را برای پیوند دادن آموزه‌های جدید با بالین و ثمربخش ساختن آن‌ها برای بالین انجام داد. به‌ویژه در خصوص رابطه‌ی عضلات بدن با ناحیه‌ی حرکتی مخ انسان، یادآور می‌شوم که ماهیت دقیق و موضع این رابطه تا چه مدت محل بحث بود (بازنمایی مشترک هر دو اندام در نقاط یکسان ــ بازنمایی اندام فوقانی در شکنج مرکزی پیشین و اندام تحتانی در شکنج مرکزی پسین، یعنی تقسیم‌بندی عمودی)، تا سرانجام مشاهدات بالینی مستمر و آزمایش‌های تحریک و برداشت بافت در انسان زنده، هنگام مداخلات جراحی، به سود نظر شارکو و پیتر تصمیم گرفتند که یک‌سوم میانی شکنج‌های مرکزی عمدتاً به بازنمایی بازو و یک‌سوم فوقانی و بخش میانیِ رو به خط وسط به بازنمایی پا اختصاص دارد؛ یعنی در ناحیه‌ی حرکتی تقسیم‌بندی افقی برقرار است.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "pathologische Anatomie",
+          "fa": "آسیب‌شناسی تشریحی"
+        },
+        {
+          "de": "Neuropathologie",
+          "fa": "آسیب‌شناسی عصبی"
+        },
+        {
+          "de": "krankhaften Veränderung",
+          "fa": "تغییر بیمارگون"
+        },
+        {
+          "de": "Feststellung von deren Lokalisation",
+          "fa": "تعیین محل آن"
+        },
+        {
+          "de": "letzten beiden Dezennien",
+          "fa": "دو دهه‌ی اخیر"
+        },
+        {
+          "de": "zweite Teil",
+          "fa": "بخش دوم"
+        },
+        {
+          "de": "größere Interesse",
+          "fa": "توجه بیشتری"
+        },
+        {
+          "de": "unseres Landsmannes",
+          "fa": "هم‌میهنمان"
+        },
+        {
+          "de": "ziemlich einsam",
+          "fa": "نسبتاً تنها"
+        },
+        {
+          "de": "beiden großen Neuerungen",
+          "fa": "دو نوآوری بزرگ"
+        },
+        {
+          "de": "neue Epoche",
+          "fa": "دوران تازه‌ای"
+        },
+        {
+          "de": "Lokalisation der Nervenkrankheiten",
+          "fa": "موضع‌یابی بیماری‌های عصبی"
+        },
+        {
+          "de": "Reizungsversuche",
+          "fa": "آزمایش‌های تحریک"
+        },
+        {
+          "de": "Markentwicklungsbefunde",
+          "fa": "یافته‌های"
+        },
+        {
+          "de": "Vorlesungen über die Lokalisation",
+          "fa": "درس‌گفتارهایش درباره‌ی موضع‌یابی"
+        },
+        {
+          "de": "neuen Lehren",
+          "fa": "آموزه‌های جدید"
+        },
+        {
+          "de": "mit der Klinik zu vereinigen",
+          "fa": "پیوند دادن"
+        },
+        {
+          "de": "Körpermuskulatur",
+          "fa": "عضلات بدن"
+        },
+        {
+          "de": "motorischen Zone",
+          "fa": "ناحیه‌ی حرکتی"
+        },
+        {
+          "de": "menschlichen Großhirns",
+          "fa": "مخ انسان"
+        },
+        {
+          "de": "gemeinsame Vertretung",
+          "fa": "بازنمایی مشترک"
+        },
+        {
+          "de": "beider Extremitäten",
+          "fa": "هر دو اندام"
+        },
+        {
+          "de": "vertikale Gliederung",
+          "fa": "تقسیم‌بندی عمودی"
+        },
+        {
+          "de": "klinische Beobachtungen",
+          "fa": "مشاهدات بالینی"
+        },
+        {
+          "de": "lebenden Menschen",
+          "fa": "انسان زنده"
+        },
+        {
+          "de": "chirurgischer Eingriffe",
+          "fa": "مداخلات جراحی"
+        },
+        {
+          "de": "mittlere Drittel",
+          "fa": "یک‌سوم میانی"
+        },
+        {
+          "de": "obere Drittel",
+          "fa": "یک‌سوم فوقانی"
+        },
+        {
+          "de": "horizontale Gliederung",
+          "fa": "تقسیم‌بندی افقی"
+        }
+      ]
+    },
+    {
+      "id": "charcot-8",
+      "de": "Es würde nicht gelingen, die Bedeutung Charcots für die Neuropathologie durch die Aufzählung einzelner Leistungen zu erweisen, denn es hat in den letzten zwei Dezennien überhaupt nicht viele Themata von einigem Belang gegeben, an deren Aufstellung und Diskussion die Schule der Salpêtrière nicht einen hervorragenden Anteil genommen hätte. „Die Schule der Salpêtrière\", das war natürlich Charcot selbst, der mit dem Reichtume seiner Erfahrung, der durchsichtigen Klarheit seiner Diktion und der Plastik seiner Schilderungen unschwer in jeder Schülerarbeit zu erkennen war. Aus dem Kreise von jungen Männern, die er so an sich heranzog und zu Teilnehmern seiner Forschungen machte, erhoben sich dann einzelne zum Bewußtsein ihrer Individualität, gewannen für sich selbst einen glänzenden Namen, und hie und da kam es auch vor, daß einer mit einer Behauptung hervortrat, die dem Meister mehr geistreich als richtig erschien und die er in Gesprächen und Vorlesungen sarkastisch genug bekämpfte, ohne daß das Verhältnis zu dem geliebten Schüler darunter litt. Tatsächlich hinterläßt Charcot eine Schar von Schülern, deren geistige Qualität und bisherige Leistungen eine Bürgschaft bieten, daß die Pflege der Neuropathologie in Paris nicht so bald von der Höhe heruntergleiten wird, zu der Charcot sie geführt hat.",
+      "fa": "نمی‌توان اهمیت شارکو را برای آسیب‌شناسی عصبی با برشمردن دستاوردهای منفرد نشان داد؛ زیرا در دو دهه‌ی اخیر اساساً موضوعات مهم چندانی وجود نداشته‌اند که مکتب سالپتری‌یر در طرح و بحث آن‌ها سهم برجسته‌ای نداشته باشد. «مکتب سالپتری‌یر» البته خود شارکو بود که با غنای تجربه‌اش، وضوح شفاف بیانش و تجسم‌بخشی توصیف‌هایش به‌آسانی در هر اثر شاگردانش بازشناخته می‌شد. از میان جوانانی که بدین‌سان به خود جذب می‌کرد و در پژوهش‌هایش شریک می‌ساخت، برخی به آگاهی از فردیت خویش رسیدند و نامی درخشان برای خود به دست آوردند. گاه نیز پیش می‌آمد که یکی ادعایی مطرح می‌کرد که به نظر استاد بیش از آنکه درست باشد هوشمندانه بود و استاد در گفتگوها و درس‌گفتارها با طنزی گزنده با آن مخالفت می‌کرد، بی‌آنکه رابطه‌اش با شاگرد محبوب آسیب ببیند. در حقیقت شارکو گروهی از شاگردان بر جای می‌گذارد که کیفیت فکری و دستاوردهای تاکنونی آنان تضمینی است بر اینکه پرورش آسیب‌شناسی عصبی در پاریس به این زودی از مرتبه‌ای که شارکو آن را بدان رسانده است فرو نخواهد افتاد.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Bedeutung Charcots",
+          "fa": "اهمیت شارکو"
+        },
+        {
+          "de": "Aufzählung einzelner Leistungen",
+          "fa": "برشمردن دستاوردهای منفرد"
+        },
+        {
+          "de": "letzten zwei Dezennien",
+          "fa": "دو دهه‌ی اخیر"
+        },
+        {
+          "de": "Schule der Salpêtrière",
+          "fa": "مکتب سالپتری‌یر"
+        },
+        {
+          "de": "hervorragenden Anteil",
+          "fa": "سهم برجسته‌ای"
+        },
+        {
+          "de": "Reichtume seiner Erfahrung",
+          "fa": "غنای تجربه‌اش"
+        },
+        {
+          "de": "Klarheit seiner Diktion",
+          "fa": "وضوح شفاف بیانش"
+        },
+        {
+          "de": "Plastik seiner Schilderungen",
+          "fa": "تجسم‌بخشی توصیف‌هایش"
+        },
+        {
+          "de": "jungen Männern",
+          "fa": "جوانانی"
+        },
+        {
+          "de": "Teilnehmern seiner Forschungen",
+          "fa": "در پژوهش‌هایش شریک"
+        },
+        {
+          "de": "Bewußtsein ihrer Individualität",
+          "fa": "آگاهی از فردیت خویش"
+        },
+        {
+          "de": "glänzenden Namen",
+          "fa": "نامی درخشان"
+        },
+        {
+          "de": "hie und da",
+          "fa": "گاه"
+        },
+        {
+          "de": "Behauptung",
+          "fa": "ادعایی"
+        },
+        {
+          "de": "mehr geistreich als richtig",
+          "fa": "بیش از آنکه درست باشد هوشمندانه"
+        },
+        {
+          "de": "Gesprächen und Vorlesungen",
+          "fa": "گفتگوها و درس‌گفتارها"
+        },
+        {
+          "de": "geliebten Schüler",
+          "fa": "شاگرد محبوب"
+        },
+        {
+          "de": "geistige Qualität",
+          "fa": "کیفیت فکری"
+        },
+        {
+          "de": "bisherige Leistungen",
+          "fa": "دستاوردهای تاکنونی"
+        },
+        {
+          "de": "Pflege der Neuropathologie",
+          "fa": "پرورش آسیب‌شناسی عصبی"
+        }
+      ]
+    },
+    {
+      "id": "charcot-9",
+      "de": "Wir haben in Wien wiederholt die Erfahrung machen können, daß die geistige Bedeutung eines akademischen Lehrers nicht ohneweiters mit jener direkten persönlichen Beeinflussung der Jugend vereinigt sein muß, die sich in der Schöpfung einer zahlreichen und bedeutsamen Schule äußert. Wenn Charcot in diesem Punkte so viel glücklicher war, so mußte man dies den persönlichen Eigenschaften des Mannes zuschreiben, dem Zauber, der von seiner Erscheinung und Stimme ausging, der liebenswürdigen Offenheit, die sein Benehmen auszeichnete, sobald einmal die gegenseitigen Beziehungen das Stadium der ersten Fremdheit überwunden hatten, der Bereitwilligkeit, mit der er seinen Schülern alles zur Verfügung stellte, und der Treue, die er ihnen durch das Leben hielt. Die Stunden, die er auf seinen Krankenzimmern verbrachte, waren Stunden des Beisammenseins und des Gedankenaustausches mit seinem gesamten ärztlichen Stab; er schloß sich da niemals ein; der jüngste Externe hatte Gelegenheit, ihn bei der Arbeit zu sehen und durfte ihn in dieser Arbeit stören, und dieselbe Freiheit genossen die Fremden, die in späteren Jahren niemals bei seiner Visite fehlten. Endlich, wenn am Abend Madame Charcot ihr gastliches Haus einer auserlesenen Gesellschaft öffnete, unterstützt von einer hochbegabten, in der Ähnlichkeit des Vaters aufblühenden Tochter, so standen die nie fehlenden Schüler und ärztlichen Gehilfen ihres Mannes als ein Teil der Familie den Gästen gegenüber.",
+      "fa": "در وین بارها تجربه کرده‌ایم که اهمیت فکری یک استاد دانشگاه لزوماً با آن تأثیرگذاری مستقیم و شخصی بر جوانان، که در پدید آوردن مکتبی پرشمار و مهم نمود می‌یابد، همراه نیست. اگر شارکو از این حیث بسیار کامیاب‌تر بود، باید آن را به ویژگی‌های شخصی او نسبت داد: به جذبه‌ای که از ظاهر و صدایش برمی‌خاست، به صراحت دلپذیری که رفتارش را پس از گذشتن روابط متقابل از مرحله‌ی بیگانگی نخستین متمایز می‌ساخت، به آمادگی‌اش برای در اختیار گذاشتن همه‌چیز به شاگردانش و به وفاداری‌ای که در سراسر زندگی به آنان داشت. ساعت‌هایی که در اتاق‌های بیمارانش می‌گذراند، ساعت‌های باهم‌بودن و تبادل اندیشه با تمامی کادر پزشکی‌اش بود؛ هرگز خود را در آنجا محصور نمی‌کرد؛ جوان‌ترین کارآموز بیرونی فرصت داشت او را هنگام کار ببیند و حتی در کارش وقفه ایجاد کند. بیگانگانی نیز که در سال‌های بعد هرگز در بازدیدهای بالینی او غایب نبودند از همین آزادی برخوردار بودند. سرانجام، هنگامی که مادام شارکو شامگاهان خانه‌ی مهمان‌نواز خود را به روی جمعی برگزیده می‌گشود، با یاری دختری بسیار بااستعداد که در شباهت به پدر شکوفا می‌شد، شاگردان و دستیاران پزشکی همسرش که هرگز غایب نبودند، همچون بخشی از خانواده در برابر مهمانان قرار می‌گرفتند.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "in Wien",
+          "fa": "در وین"
+        },
+        {
+          "de": "geistige Bedeutung",
+          "fa": "اهمیت فکری"
+        },
+        {
+          "de": "akademischen Lehrers",
+          "fa": "استاد دانشگاه"
+        },
+        {
+          "de": "direkten persönlichen Beeinflussung der Jugend",
+          "fa": "تأثیرگذاری مستقیم و شخصی بر جوانان"
+        },
+        {
+          "de": "zahlreichen und bedeutsamen Schule",
+          "fa": "مکتبی پرشمار و مهم"
+        },
+        {
+          "de": "persönlichen Eigenschaften",
+          "fa": "ویژگی‌های شخصی"
+        },
+        {
+          "de": "Erscheinung und Stimme",
+          "fa": "ظاهر و صدایش"
+        },
+        {
+          "de": "liebenswürdigen Offenheit",
+          "fa": "صراحت دلپذیری"
+        },
+        {
+          "de": "gegenseitigen Beziehungen",
+          "fa": "روابط متقابل"
+        },
+        {
+          "de": "ersten Fremdheit",
+          "fa": "بیگانگی نخستین"
+        },
+        {
+          "de": "Bereitwilligkeit",
+          "fa": "آمادگی‌اش"
+        },
+        {
+          "de": "Treue",
+          "fa": "وفاداری‌ای"
+        },
+        {
+          "de": "durch das Leben",
+          "fa": "در سراسر زندگی"
+        },
+        {
+          "de": "Krankenzimmern",
+          "fa": "اتاق‌های بیمارانش"
+        },
+        {
+          "de": "Gedankenaustausches",
+          "fa": "تبادل اندیشه"
+        },
+        {
+          "de": "gesamten ärztlichen Stab",
+          "fa": "تمامی کادر پزشکی‌اش"
+        },
+        {
+          "de": "jüngste Externe",
+          "fa": "جوان‌ترین کارآموز بیرونی"
+        },
+        {
+          "de": "dieselbe Freiheit",
+          "fa": "همین آزادی"
+        },
+        {
+          "de": "späteren Jahren",
+          "fa": "سال‌های بعد"
+        },
+        {
+          "de": "gastliches Haus",
+          "fa": "خانه‌ی مهمان‌نواز"
+        },
+        {
+          "de": "auserlesenen Gesellschaft",
+          "fa": "جمعی برگزیده"
+        },
+        {
+          "de": "hochbegabten",
+          "fa": "بسیار بااستعداد"
+        },
+        {
+          "de": "ärztlichen Gehilfen",
+          "fa": "دستیاران پزشکی"
+        },
+        {
+          "de": "Teil der Familie",
+          "fa": "بخشی از خانواده"
+        }
+      ]
+    },
+    {
+      "id": "charcot-10",
+      "de": "Das Jahr 1882 oder 83 brachte die endgültige Gestaltung in Charcots Lebens- und Arbeitsbedingungen. Man war zur Einsicht gekommen, daß das Wirken dieses Mannes einen Teil des Besitzstandes der nationalen Glorie bilde, der nach dem unglücklichen Kriege von 1870/71 um so eifersüchtiger behütet wurde. Die Regierung, an deren Spitze Charcots alter Freund Gambetta stand, schuf für ihn einen Lehrstuhl für Neuropathologie an der Fakultät, für welchen er der pathologischen Anatomie entsagen konnte, und eine Klinik samt wissenschaftlichen Nebeninstituten in der Salpêtrière. „Le service de M. Charcot“ umfaßte jetzt nebst den früheren mit chronisch Kranken belegten Räumen mehrere klinische Zimmer, in welche auch Männer Aufnahme fanden, eine riesige Ambulanz, die Consultation externe, ein histologisches Laboratorium, ein Museum, eine elektrotherapeutische, eine Augen- und Ohrenabteilung und ein eigenes photographisches Atelier, als ebensoviel Anlässe, um ehemalige Assistenten und Schüler in festen Stellungen dauernd an die Klinik zu binden. Die zwei Stock hohen, verwittert aussehenden Gebäude mit den Höfen, die sie umschlossen, erinnerten den Fremden auffällig an unser Allgemeines Krankenhaus, aber die Ähnlichkeit ging wohl nicht weit genug. „Es ist vielleicht nicht schön hier,\" sagte Charcot, wenn er dem Besucher seinen Besitz zeigte, „aber man findet Platz für alles, was man machen will. \"",
+      "fa": "سال ۱۸۸۲ یا ۱۸۸۳ شکل نهایی شرایط زندگی و کار شارکو را رقم زد. دریافته بودند که فعالیت این مرد بخشی از سرمایه‌ی افتخار ملی است که پس از جنگ ناگوار ۱۸۷۰–۱۸۷۱ با حساسیت بیشتری پاسداری می‌شد. دولت، که گامبتا، دوست دیرین شارکو، در رأس آن بود، برای او کرسی آسیب‌شناسی عصبی در دانشکده ایجاد کرد که به خاطر آن می‌توانست از آسیب‌شناسی تشریحی کناره بگیرد، و نیز درمانگاهی همراه با مؤسسات علمی وابسته در سالپتری‌یر. «بخش آقای شارکو» اکنون علاوه بر اتاق‌های پیشین که بیماران مزمن در آن‌ها بستری بودند، چند اتاق بالینی که مردان نیز در آن‌ها پذیرفته می‌شدند، یک درمانگاه سرپایی عظیم، بخش مشاوره‌ی سرپایی، آزمایشگاه بافت‌شناسی، موزه، بخش برق‌درمانی، بخش چشم و گوش و آتلیه‌ی عکاسی اختصاصی را در بر می‌گرفت؛ هر یک فرصتی برای پیوند دائمی دستیاران و شاگردان پیشین با درمانگاه در سمت‌های ثابت بود. ساختمان‌های دوطبقه با ظاهری فرسوده و حیاط‌هایی که احاطه می‌کردند، برای بیگانگان به‌طرزی چشمگیر یادآور بیمارستان عمومی ما بودند، اما شباهت چندان فراتر نمی‌رفت. شارکو هنگامی که قلمرو خود را به بازدیدکننده نشان می‌داد می‌گفت: «شاید اینجا زیبا نباشد، اما برای هر کاری که بخواهید انجام دهید جا پیدا می‌شود.»",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "endgültige Gestaltung",
+          "fa": "شکل نهایی"
+        },
+        {
+          "de": "Lebens- und Arbeitsbedingungen",
+          "fa": "شرایط زندگی و کار"
+        },
+        {
+          "de": "nationalen Glorie",
+          "fa": "افتخار ملی"
+        },
+        {
+          "de": "unglücklichen Kriege",
+          "fa": "جنگ ناگوار"
+        },
+        {
+          "de": "Regierung",
+          "fa": "دولت"
+        },
+        {
+          "de": "alter Freund",
+          "fa": "دوست دیرین"
+        },
+        {
+          "de": "Lehrstuhl für Neuropathologie",
+          "fa": "کرسی آسیب‌شناسی عصبی"
+        },
+        {
+          "de": "Fakultät",
+          "fa": "دانشکده"
+        },
+        {
+          "de": "pathologischen Anatomie",
+          "fa": "آسیب‌شناسی تشریحی"
+        },
+        {
+          "de": "wissenschaftlichen Nebeninstituten",
+          "fa": "مؤسسات علمی وابسته"
+        },
+        {
+          "de": "chronisch Kranken",
+          "fa": "بیماران مزمن"
+        },
+        {
+          "de": "klinische Zimmer",
+          "fa": "اتاق بالینی"
+        },
+        {
+          "de": "riesige Ambulanz",
+          "fa": "درمانگاه سرپایی عظیم"
+        },
+        {
+          "de": "Consultation externe",
+          "fa": "مشاوره‌ی سرپایی"
+        },
+        {
+          "de": "histologisches Laboratorium",
+          "fa": "آزمایشگاه بافت‌شناسی"
+        },
+        {
+          "de": "Museum",
+          "fa": "موزه"
+        },
+        {
+          "de": "elektrotherapeutische",
+          "fa": "برق‌درمانی"
+        },
+        {
+          "de": "Augen- und Ohrenabteilung",
+          "fa": "بخش چشم و گوش"
+        },
+        {
+          "de": "photographisches Atelier",
+          "fa": "آتلیه‌ی عکاسی"
+        },
+        {
+          "de": "ehemalige Assistenten und Schüler",
+          "fa": "دستیاران و شاگردان پیشین"
+        },
+        {
+          "de": "festen Stellungen",
+          "fa": "سمت‌های ثابت"
+        },
+        {
+          "de": "zwei Stock hohen",
+          "fa": "دوطبقه"
+        },
+        {
+          "de": "verwittert aussehenden Gebäude",
+          "fa": "ساختمان‌های دوطبقه با ظاهری فرسوده"
+        },
+        {
+          "de": "Allgemeines Krankenhaus",
+          "fa": "بیمارستان عمومی"
+        },
+        {
+          "de": "Besucher",
+          "fa": "بازدیدکننده"
+        },
+        {
+          "de": "Platz für alles",
+          "fa": "برای هر کاری"
+        }
+      ]
+    },
+    {
+      "id": "charcot-11",
+      "de": "Charcot stand auf der Höhe des Lebens, als ihm diese Fülle von Lehr- und Forschungsmitteln zur Verfügung gestellt wurde. Er war ein unermüdlicher Arbeiter, ich glaube, immer noch der fleißigste der ganzen Schule. Eine Privatordination, zu der sich die Kranken „aus Samarkand und von den Antillen\" drängten, vermochte es nicht, ihn seiner Lehrtätigkeit oder seinen Forschungen zu entfremden. Sicherlich wandte sich dieser Zulauf von Menschen nicht allein an den berühmten Forscher, sondern ebensosehr an den großen Arzt und Menschenfreund, der immer einen Bescheid zu finden wußte und dort erriet, wo der gegenwärtige Zustand der Wissenschaft ihm nicht gestattete zu wissen. Man hat ihm vielfach seine Therapie zum Vorwurf gemacht, die durch ihren Reichtum an Verschreibungen ein rationalistisches Gewissen beleidigen mußte. Allein er setzte einfach die örtlich und zeitlich gebräuchlichen Methoden fort, ohne sich über deren Wirksamkeit viel zu täuschen. In der therapeutischen Erwartung war er übrigens nicht pessimistisch und hat früher und später die Hand dazu geboten, neue Behandlungsmethoden an seiner Klinik zu versuchen, deren kurzlebiger Erfolg von anderer Seite her seine Aufklärung fand. Als Lehrer war Charcot geradezu fesselnd, jeder seiner Vorträge ein kleines Kunstwerk an Aufbau und Gliederung, formvollendet und in einer Weise eindringlich, daß man den ganzen Tag über das gehörte Wort nicht aus seinem Ohr und das demonstrierte Objekt nicht aus dem Sinne bringen konnte. Er demonstrierte selten einen einzigen Kranken, meist eine Reihe oder Gegenstücke, die er miteinander verglich. Der Saal, in welchem er seine Vorlesungen hielt, war mit einem Bilde geschmückt, welches den „Bürger\" Pinel darstellt, wie er den armen Irrsinnigen der Salpêtrière die Fesseln abnehmen läßt; die Salpêtrière, die während der Revolution so viel Schrecken gesehen, war doch auch die Stätte dieser humansten aller Umwälzungen gewesen. Meister Charcot selbst machte bei einer solchen Vorlesung einen eigentümlichen Eindruck; er, der sonst vor Lebhaftigkeit und Heiterkeit übersprudelte, auf dessen Lippen der Witz nicht erstarb, sah dann unter seinem Samtkäppchen ernst und feierlich, ja eigentlich gealtert aus, seine Stimme klang uns wie gedämpft, und wir konnten etwa verstehen, wieso übelwollende Fremde dazu kamen, der ganzen Vorlesung den Vorwurf des Theatralischen zu machen. Die so sprachen, waren wohl die Formlosigkeit des deutschen klinischen Vortrags gewöhnt oder vergaßen, daß Charcot nur eine Vorlesung in der Woche hielt, die er also sorgfältig vorbereiten konnte.",
+      "fa": "شارکو در اوج زندگی بود که این وفور امکانات آموزشی و پژوهشی در اختیارش قرار گرفت. او کارگری خستگی‌ناپذیر بود و گمان می‌کنم همچنان کوشاترین فرد سراسر مکتب بود. مطب خصوصی‌ای که بیماران «از سمرقند و از جزایر آنتیل» به آن هجوم می‌آوردند، نمی‌توانست او را از فعالیت آموزشی یا پژوهش‌هایش دور کند. یقیناً این سیل مردم نه فقط به پژوهشگر نامدار، بلکه به همان اندازه به پزشک بزرگ و انسان‌دوستی روی می‌آورد که همواره می‌دانست چگونه پاسخی بیابد و آنجا که وضعیت کنونی علم به او اجازه‌ی دانستن نمی‌داد، حدس می‌زد. بارها شیوه‌ی درمانش را سرزنش کرده‌اند که با فراوانی نسخه‌هایش ناگزیر وجدان عقل‌گرایانه را می‌آزرد. اما او صرفاً روش‌های رایج زمان و مکان خود را ادامه می‌داد، بی‌آنکه درباره‌ی اثربخشی آن‌ها چندان خود را بفریبد. در انتظار درمانی نیز بدبین نبود و در زمان‌های مختلف به آزمودن روش‌های درمانی جدید در درمانگاهش یاری رساند؛ روش‌هایی که موفقیت کوتاه‌مدتشان از سوی دیگر توضیح داده شد. شارکو در مقام آموزگار به‌راستی مسحورکننده بود؛ هر درس‌گفتارش از حیث ساختار و تقسیم‌بندی اثر هنری کوچکی بود، از نظر صورت کامل و چنان نافذ که آدمی در تمام روز نمی‌توانست سخن شنیده‌شده را از گوش و موضوع نمایش‌داده‌شده را از ذهن بیرون کند. به‌ندرت تنها یک بیمار را نشان می‌داد؛ غالباً مجموعه‌ای یا نمونه‌های متقابلی را که با یکدیگر مقایسه می‌کرد. تالاری که درس‌گفتارهایش را در آن برگزار می‌کرد با تصویری آراسته بود که «شهروند» پینل را در حال فرمان دادن به گشودن زنجیرهای دیوانگان بینوای سالپتری‌یر نشان می‌داد؛ سالپتری‌یر که در دوران انقلاب وحشت‌های بسیار دیده بود، صحنه‌ی انسانی‌ترینِ همه‌ی این دگرگونی‌ها نیز بود. خود استاد شارکو در چنین درس‌گفتاری تأثیری غریب می‌گذاشت؛ او که معمولاً سرشار از سرزندگی و شادمانی بود و شوخی بر لبانش خاموش نمی‌شد، آن هنگام زیر کلاهک مخملی‌اش جدی و باوقار، و در واقع پیرشده به نظر می‌رسید؛ صدایش برای ما گویی خفه بود و تا اندازه‌ای می‌توانستیم بفهمیم چگونه بیگانگان بدخواه به این نتیجه می‌رسیدند که کل درس‌گفتار را نمایشی بخوانند. آنان که چنین می‌گفتند احتمالاً به بی‌قالبی درس‌گفتار بالینی آلمانی عادت داشتند یا فراموش می‌کردند که شارکو تنها یک درس‌گفتار در هفته برگزار می‌کرد و بنابراین می‌توانست آن را با دقت آماده کند.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "Höhe des Lebens",
+          "fa": "اوج زندگی"
+        },
+        {
+          "de": "Fülle von Lehr- und Forschungsmitteln",
+          "fa": "وفور امکانات آموزشی و پژوهشی"
+        },
+        {
+          "de": "unermüdlicher Arbeiter",
+          "fa": "کارگری خستگی‌ناپذیر"
+        },
+        {
+          "de": "fleißigste der ganzen Schule",
+          "fa": "کوشاترین فرد سراسر مکتب"
+        },
+        {
+          "de": "Privatordination",
+          "fa": "مطب خصوصی‌ای"
+        },
+        {
+          "de": "aus Samarkand und von den Antillen",
+          "fa": "از سمرقند و از جزایر آنتیل"
+        },
+        {
+          "de": "Lehrtätigkeit",
+          "fa": "فعالیت آموزشی"
+        },
+        {
+          "de": "Forschungen",
+          "fa": "پژوهش‌هایش"
+        },
+        {
+          "de": "berühmten Forscher",
+          "fa": "پژوهشگر نامدار"
+        },
+        {
+          "de": "großen Arzt und Menschenfreund",
+          "fa": "پزشک بزرگ و انسان‌دوستی"
+        },
+        {
+          "de": "gegenwärtige Zustand der Wissenschaft",
+          "fa": "وضعیت کنونی علم"
+        },
+        {
+          "de": "Reichtum an Verschreibungen",
+          "fa": "فراوانی نسخه‌هایش"
+        },
+        {
+          "de": "rationalistisches Gewissen",
+          "fa": "وجدان عقل‌گرایانه"
+        },
+        {
+          "de": "gebräuchlichen Methoden",
+          "fa": "روش‌های رایج"
+        },
+        {
+          "de": "Wirksamkeit",
+          "fa": "اثربخشی"
+        },
+        {
+          "de": "therapeutischen Erwartung",
+          "fa": "انتظار درمانی"
+        },
+        {
+          "de": "pessimistisch",
+          "fa": "بدبین"
+        },
+        {
+          "de": "neue Behandlungsmethoden",
+          "fa": "روش‌های درمانی جدید"
+        },
+        {
+          "de": "kurzlebiger Erfolg",
+          "fa": "موفقیت کوتاه‌مدتشان"
+        },
+        {
+          "de": "kleines Kunstwerk",
+          "fa": "اثر هنری کوچکی"
+        },
+        {
+          "de": "Aufbau und Gliederung",
+          "fa": "ساختار و تقسیم‌بندی"
+        },
+        {
+          "de": "formvollendet",
+          "fa": "از نظر صورت کامل"
+        },
+        {
+          "de": "ganzen Tag",
+          "fa": "تمام روز"
+        },
+        {
+          "de": "gehörte Wort",
+          "fa": "سخن شنیده‌شده"
+        },
+        {
+          "de": "demonstrierte Objekt",
+          "fa": "موضوع نمایش‌داده‌شده"
+        },
+        {
+          "de": "einzigen Kranken",
+          "fa": "تنها یک بیمار"
+        },
+        {
+          "de": "Saal",
+          "fa": "تالاری"
+        },
+        {
+          "de": "armen Irrsinnigen",
+          "fa": "دیوانگان بینوای"
+        },
+        {
+          "de": "Fesseln",
+          "fa": "زنجیرهای"
+        },
+        {
+          "de": "während der Revolution",
+          "fa": "در دوران انقلاب"
+        },
+        {
+          "de": "humansten aller Umwälzungen",
+          "fa": "انسانی‌ترینِ همه‌ی این دگرگونی‌ها"
+        },
+        {
+          "de": "eigentümlichen Eindruck",
+          "fa": "تأثیری غریب"
+        },
+        {
+          "de": "Lebhaftigkeit und Heiterkeit",
+          "fa": "سرزندگی و شادمانی"
+        },
+        {
+          "de": "ernst und feierlich",
+          "fa": "جدی و باوقار"
+        },
+        {
+          "de": "übelwollende Fremde",
+          "fa": "بیگانگان بدخواه"
+        },
+        {
+          "de": "deutschen klinischen Vortrags",
+          "fa": "درس‌گفتار بالینی آلمانی"
+        },
+        {
+          "de": "eine Vorlesung in der Woche",
+          "fa": "یک درس‌گفتار در هفته"
+        },
+        {
+          "de": "sorgfältig vorbereiten",
+          "fa": "با دقت آماده"
+        }
+      ]
+    },
+    {
+      "id": "charcot-12",
+      "de": "Folgte Charcot mit dieser feierlichen Vorlesung, in der alles vorbereitet war und alles eintreffen mußte, wahrscheinlich einer eingewurzelten Tradition, so empfand er doch auch das Bedürfnis, seinen Hörern ein minder verkünsteltes Bild seiner Tätigkeit zu geben. Dazu diente ihm die Ambulanz der Klinik, die er in den sogenannten Leçons du Mardi persönlich erledigte. Da nahm er ihm völlig unbekannte Fälle vor, setzte sich allen Wechselfällen des Examens, allen Irrwegen einer ersten Untersuchung aus, warf seine Autorität von sich, um gelegentlich einzugestehen, daß dieser Fall keine Diagnose zulasse, daß in jenem ihn der Anschein getäuscht habe, und niemals erschien er seinen Hörern größer, als nachdem er sich so bemüht hatte, durch die eingehendste Rechenschaft über seine Gedankengänge, durch die größte Offenheit in seinen Zweifeln und Bedenken die Kluft zwischen Lehrer und Schülern zu verringern. Die Veröffentlichung dieser improvisierten Vorträge aus den Jahren 1887 und 1888, zunächst in französischer, gegenwärtig auch in deutscher Sprache, hat auch den Kreis seiner Bewunderer ins Ungemessene erweitert, und niemals hat ein neuropathologisches Werk einen ähnlichen Erfolg im ärztlichen Publikum erzielt wie dieses.",
+      "fa": "اگر شارکو با این درس‌گفتار رسمی، که در آن همه‌چیز آماده شده بود و همه‌چیز می‌بایست مطابق انتظار رخ دهد، احتمالاً از سنتی ریشه‌دار پیروی می‌کرد، بااین‌حال نیاز داشت تصویری کمتر تصنعی از فعالیتش به شنوندگان ارائه دهد. درمانگاه سرپایی برای همین منظور به کارش می‌آمد که شخصاً در درس‌های موسوم به «درس‌های سه‌شنبه» به آن می‌پرداخت. در آنجا مواردی کاملاً ناشناخته برای خود را بررسی می‌کرد، خود را در معرض تمامی پیشامدهای معاینه و تمامی بیراهه‌های نخستین بررسی قرار می‌داد، اقتدار خویش را کنار می‌گذاشت تا گاه اذعان کند که این مورد امکان تشخیص نمی‌دهد یا در آن مورد ظاهر امر او را فریفته است. هرگز در نظر شنوندگانش بزرگ‌تر از زمانی جلوه نمی‌کرد که بدین‌سان می‌کوشید با شرح هرچه دقیق‌تر مسیرهای اندیشه‌اش و با بیشترین صراحت در تردیدها و ملاحظاتش، شکاف میان استاد و شاگردان را کاهش دهد. انتشار این درس‌گفتارهای بداهه از سال‌های ۱۸۸۷ و ۱۸۸۸، نخست به زبان فرانسوی و اکنون به زبان آلمانی نیز، حلقه‌ی ستایشگرانش را بی‌اندازه گسترش داده است و هرگز اثری در آسیب‌شناسی عصبی در میان جامعه‌ی پزشکان موفقیتی همانند این اثر به دست نیاورده است.",
+      "en_note": "متن انگلیسی هنوز افزوده نشده است.",
+      "alignments": [
+        {
+          "de": "feierlichen Vorlesung",
+          "fa": "درس‌گفتار رسمی"
+        },
+        {
+          "de": "eingewurzelten Tradition",
+          "fa": "سنتی ریشه‌دار"
+        },
+        {
+          "de": "minder verkünsteltes Bild",
+          "fa": "تصویری کمتر تصنعی"
+        },
+        {
+          "de": "seinen Hörern",
+          "fa": "شنوندگان"
+        },
+        {
+          "de": "Ambulanz der Klinik",
+          "fa": "درمانگاه سرپایی"
+        },
+        {
+          "de": "Leçons du Mardi",
+          "fa": "درس‌های سه‌شنبه"
+        },
+        {
+          "de": "völlig unbekannte Fälle",
+          "fa": "مواردی کاملاً ناشناخته"
+        },
+        {
+          "de": "Wechselfällen des Examens",
+          "fa": "پیشامدهای معاینه"
+        },
+        {
+          "de": "Irrwegen einer ersten Untersuchung",
+          "fa": "بیراهه‌های نخستین بررسی"
+        },
+        {
+          "de": "Autorität",
+          "fa": "اقتدار"
+        },
+        {
+          "de": "keine Diagnose",
+          "fa": "امکان تشخیص نمی‌دهد"
+        },
+        {
+          "de": "Anschein getäuscht",
+          "fa": "ظاهر امر او را فریفته"
+        },
+        {
+          "de": "Gedankengänge",
+          "fa": "مسیرهای اندیشه‌اش"
+        },
+        {
+          "de": "größte Offenheit",
+          "fa": "بیشترین صراحت"
+        },
+        {
+          "de": "Zweifeln und Bedenken",
+          "fa": "تردیدها و ملاحظاتش"
+        },
+        {
+          "de": "Kluft zwischen Lehrer und Schülern",
+          "fa": "شکاف میان استاد و شاگردان"
+        },
+        {
+          "de": "improvisierten Vorträge",
+          "fa": "درس‌گفتارهای بداهه"
+        },
+        {
+          "de": "französischer",
+          "fa": "فرانسوی"
+        },
+        {
+          "de": "deutscher Sprache",
+          "fa": "زبان آلمانی"
+        },
+        {
+          "de": "Kreis seiner Bewunderer",
+          "fa": "حلقه‌ی ستایشگرانش"
+        },
+        {
+          "de": "neuropathologisches Werk",
+          "fa": "اثری در آسیب‌شناسی عصبی"
+        },
+        {
+          "de": "ärztlichen Publikum",
+          "fa": "جامعه‌ی پزشکان"
         }
       ]
     }
