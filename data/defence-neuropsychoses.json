@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "بندهای ۱ تا ۳۷؛ پایان بخش II",
+  "status": "بندهای ۱ تا ۴۳",
   "paragraphs": [
     {
       "id": "p1",
@@ -1350,6 +1350,160 @@
         {
           "de": "Neurasthenie",
           "fa": "نوراستنی"
+        }
+      ]
+    },
+    {
+      "id": "p38",
+      "section": "III",
+      "de": "In beiden bisher betrachteten Fällen war die Abwehr der unverträglichen Vorstellung durch Trennung derselben von ihrem Affekt geschehen; die Vorstellung war, wenngleich geschwächt und isoliert, dem Bewußtsein verblieben. Es gibt nun eine weit energischere und erfolgreichere Art der Abwehr, die darin besteht, daß das Ich die unerträgliche Vorstellung mitsamt ihrem Affekt verwirft und sich so benimmt, als ob die Vorstellung nie an das Ich herangetreten wäre. Allein in dem Moment, in dem dies gelungen ist, befindet sich die Person in einer Psychose, die man wohl nur als „halluzinatorische Verworrenheit“ klassifizieren kann. Ein einziges Beispiel soll diese Behauptung erläutern:",
+      "fa": "در هر دو موردی که تاکنون بررسی شدند، دفاع در برابرِ تصورِ ناسازگار از طریقِ جداییِ آن از عاطفه‌اش صورت گرفته بود؛ تصورْ هرچند تضعیف‌شده و منزوی، در آگاهی باقی مانده بود. اکنون نوعِ بسیار نیرومندتر و موفق‌تری از دفاع وجود دارد که در آن منْ تصورِ تحمل‌ناپذیر را همراه با عاطفه‌اش طرد می‌کند و چنان رفتار می‌کند که گویی تصورْ هرگز به من راه نیافته است. اما درست در لحظه‌ای که این امر موفقیت‌آمیز می‌شود، شخص در روان‌پریشی‌ای قرار دارد که احتمالاً تنها می‌توان آن را «آشفتگیِ توهمی» طبقه‌بندی کرد. یک نمونه این مدعا را روشن خواهد کرد:",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Abwehr",
+          "fa": "دفاع"
+        },
+        {
+          "de": "unverträglichen Vorstellung",
+          "fa": "تصورِ ناسازگار"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه"
+        },
+        {
+          "de": "halluzinatorische Verworrenheit",
+          "fa": "آشفتگیِ توهمی"
+        },
+        {
+          "de": "Psychose",
+          "fa": "روان‌پریشی"
+        }
+      ]
+    },
+    {
+      "id": "p39",
+      "section": "III",
+      "de": "Ein junges Mädchen hat einem Mann eine erste impulsive Neigung geschenkt und glaubt fest an seine Gegenliebe. Tatsächlich befindet sie sich im Irrtum; der junge Mann hat ein anderes Motiv, ihr Haus aufzusuchen. Die Enttäuschungen bleiben auch nicht aus; sie erwehrt sich ihrer zunächst, indem sie die entsprechenden Erfahrungen hysterisch konvertiert, erhält so ihren Glauben, daß er eines Tages kommen und um sie anhalten werde, fühlt sich aber dabei infolge unvollständiger Konversion und beständigen Andranges neuer schmerzlicher Eindrücke unglücklich und krank. Sie erwartet ihn endlich in höchster Spannung für einen bestimmten Tag, den Tag einer Familienfeier. Der Tag verrinnt, ohne daß er gekommen wäre. Nachdem alle Züge, mit denen er ankommen könnte, vorüber sind, schlägt sie in halluzinatorische Verworrenheit um. Er ist angekommen, sie hört seine Stimme im Garten, eilt in Nachtkleidung herunter, ihn zu empfangen. Von da an lebt sie durch zwei Monate in einem glücklichen Traum, dessen Inhalt ist: er sei da, sei immer um sie, es sei alles so wie vorhin (vor der Zeit der mühsam abgewehrten Enttäuschungen). Hysterie und Verstimmung sind überwunden; von der ganzen letzten Zeit des Zweifels und der Leiden wird während der Krankheit nicht gesprochen; sie ist glücklich, solange man sie ungestört läßt, und tobt nur dann, wenn eine Maßregel ihrer Umgebung sie an etwas hindert, was sie ganz konsequent aus ihrem seligen Traum folgern will. Diese seinerzeit unverständliche Psychose wurde zehn Jahre später durch eine hypnotische Analyse aufgedeckt.",
+      "fa": "دخترِ جوانی نخستین میلِ تکانشیِ خود را نثارِ مردی کرده و به عشقِ متقابلِ او سخت باور دارد. در واقع در اشتباه است؛ مردِ جوان انگیزه‌ی دیگری برای آمدن به خانه‌ی او دارد. سرخوردگی‌ها نیز از راه می‌رسند؛ دختر نخست با تبدیلِ هیستریکِ تجربه‌های مربوطه در برابرشان دفاع می‌کند و بدین‌ترتیب باورش را حفظ می‌کند که مردْ روزی خواهد آمد و از او خواستگاری خواهد کرد؛ اما در اثرِ تبدیلِ ناکامل و هجومِ مداومِ تأثیراتِ دردناکِ تازه، خود را ناخوشبخت و بیمار احساس می‌کند. سرانجام با نهایتِ تنش در روزِ معینی، روزِ جشنی خانوادگی، منتظرِ اوست. روز سپری می‌شود بی‌آنکه مرد آمده باشد. پس از گذشتنِ تمامیِ قطارهایی که مرد می‌توانست با آن‌ها برسد، دختر دچارِ آشفتگیِ توهمی می‌شود. مرد آمده است؛ دختر صدایش را در باغ می‌شنود و با لباسِ خواب شتابان پایین می‌رود تا به استقبالش برود. از آن پس دو ماه در رؤیایی خوشبختانه زندگی می‌کند که محتوایش چنین است: مرد اینجاست، همواره در کنارِ اوست و همه‌چیز همچون گذشته است (پیش از دورانِ سرخوردگی‌هایی که با مشقت در برابرشان دفاع کرده بود). هیستری و بدخلقی مغلوب شده‌اند؛ در طولِ بیماری از تمامیِ دورانِ اخیرِ تردید و رنج سخنی گفته نمی‌شود؛ تا زمانی که مزاحمش نشوند خوشبخت است و تنها هنگامی به خشم می‌آید که اقدامی از سوی اطرافیانش مانعِ کاری شود که می‌خواهد کاملاً به‌طورِ منطقی از رؤیای سعادت‌بارش نتیجه بگیرد. این روان‌پریشی که در آن زمان فهم‌ناپذیر بود، ده سال بعد از طریقِ تحلیلی هیپنوتیزمی آشکار شد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "halluzinatorische Verworrenheit",
+          "fa": "آشفتگیِ توهمی"
+        },
+        {
+          "de": "Psychose",
+          "fa": "روان‌پریشی"
+        },
+        {
+          "de": "Konversion",
+          "fa": "تبدیل"
+        },
+        {
+          "de": "Enttäuschungen",
+          "fa": "سرخوردگی‌ها"
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "section": "III",
+      "de": "Die Tatsache, auf die ich aufmerksam mache, ist die, daß der Inhalt einer solchen halluzinatorischen Psychose gerade in der Hervorhebung jener Vorstellung besteht, die durch den Anlaß der Erkrankung bedroht war. Man ist also berechtigt zu sagen, daß das Ich durch die Flucht in die Psychose die unerträgliche Vorstellung abgewehrt hat; der Vorgang, durch den dies erreicht worden ist, entzieht sich wiederum der Selbstwahrnehmung wie der psychologisch-klinischen Analyse. Er ist als der Ausdruck einer pathologischen Disposition höheren Grades anzusehen und läßt sich etwa wie folgt umschreiben: Das Ich reißt sich von der unerträglichen Vorstellung los, diese hängt aber untrennbar mit einem Stück der Realität zusammen, und indem das Ich diese Leistung vollbringt, hat es sich auch von der Realität ganz oder teilweise losgelöst. Letzteres ist nach meiner Meinung die Bedingung, unter der eigenen Vorstellungen halluzinatorische Lebhaftigkeit zuerkannt wird, und somit befindet sich die Person nach glücklich gelungener Abwehr in halluzinatorischer Verworrenheit.",
+      "fa": "واقعیتی که توجه را به آن جلب می‌کنم این است که محتوای چنین روان‌پریشیِ توهمی‌ای درست عبارت است از برجسته‌کردنِ همان تصوری که به‌واسطه‌ی موجبِ بیماری تهدید شده بود. بنابراین رواست بگوییم که منْ از طریقِ گریز به روان‌پریشی در برابرِ تصورِ تحمل‌ناپذیر دفاع کرده است؛ فرایندی که این امر از طریقِ آن حاصل شده، بارِ دیگر از خودادراکی و نیز تحلیلِ روان‌شناختی‌ـ‌بالینی می‌گریزد. باید آن را تجلیِ آمادگیِ مرضیِ مرتبه‌ای بالاتر دانست و می‌توان تقریباً چنین توصیفش کرد: منْ خود را از تصورِ تحمل‌ناپذیر می‌گسلد، اما این تصورْ با بخشی از واقعیت پیوندی ناگسستنی دارد و منْ با انجامِ این کار، خود را به‌طورِ کامل یا جزئی از واقعیت نیز گسسته است. به نظرِ من، این امرِ اخیر شرطی است که تحتِ آن به تصوراتِ خودْ سرزندگیِ توهمی نسبت داده می‌شود و بدین‌ترتیب شخص پس از دفاعِ موفقیت‌آمیز در آشفتگیِ توهمی قرار می‌گیرد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Abwehr",
+          "fa": "دفاع"
+        },
+        {
+          "de": "Psychose",
+          "fa": "روان‌پریشی"
+        },
+        {
+          "de": "Realität",
+          "fa": "واقعیت"
+        },
+        {
+          "de": "pathologischen Disposition",
+          "fa": "آمادگیِ مرضیِ"
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "section": "III",
+      "de": "Ich verfüge nur über sehr wenige Analysen von derartigen Psychosen; ich meine aber, es muß sich um einen sehr häufig benützten Typus psychischer Erkrankung handeln, denn die als analog aufzufassenden Beispiele der Mutter, die, über den Verlust ihres Kindes erkrankt, jetzt unablässig ein Stück Holz im Arme wiegt, oder der verschmähten Braut, die seit Jahren im Putz ihren Bräutigam erwartet, fehlen in keinem Irrenhause.",
+      "fa": "تنها تحلیل‌های بسیار اندکی از چنین روان‌پریشی‌هایی در اختیار دارم؛ اما گمان می‌کنم باید سخن از نوعی بسیار رایج از بیماریِ روانی باشد، زیرا نمونه‌هایی که باید مشابه تلقی شوند، یعنی مادری که بر اثرِ فقدانِ فرزندش بیمار شده و اکنون بی‌وقفه تکه‌ای چوب را در آغوش می‌جنباند، یا عروسِ طردشده‌ای که سال‌هاست آراسته منتظرِ دامادِ خویش است، در هیچ تیمارستانی غایب نیستند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Psychose",
+          "fa": "روان‌پریشی"
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "section": "III",
+      "de": "Es ist vielleicht nicht überflüssig hervorzuheben, daß die drei hier geschilderten Arten der Abwehr und somit die drei Formen von Erkrankung, zu denen diese Abwehr führt, an derselben Person vereinigt sein können. Das gleichzeitige Vorkommen von Phobien und hysterischen Symptomen, das in praxi so häufig beobachtet wird, gehört ja mit zu den Momenten, die eine reinliche Trennung der Hysterie von anderen Neurosen erschweren und zur Aufstellung der „gemischten Neurosen“ nötigen. Die halluzinatorische Verworrenheit zwar verträgt sich häufig nicht mit dem Fortbestand der Hysterie, in der Regel nicht mit dem der Zwangsvorstellungen. Dafür ist es nichts Seltenes, daß eine Abwehrpsychose den Verlauf einer hysterischen oder gemischten Neurose episodisch durchbricht.",
+      "fa": "شاید تأکید بر این نکته زائد نباشد که سه نوعِ دفاعِ توصیف‌شده در اینجا و در نتیجه سه صورتِ بیماری که این دفاع به آن‌ها می‌انجامد، می‌توانند در شخصی واحد جمع شوند. وقوعِ هم‌زمانِ فوبیاها و نشانه‌های هیستریک، که در عمل چنین فراوان مشاهده می‌شود، از جمله عواملی است که جداسازیِ روشنِ هیستری از دیگر روان‌نژندی‌ها را دشوار می‌سازد و ما را به طرحِ «روان‌نژندی‌های مختلط» وامی‌دارد. البته آشفتگیِ توهمی غالباً با تداومِ هیستری و معمولاً با تداومِ تصوراتِ وسواسی سازگار نیست. در عوض، نادر نیست که روان‌پریشیِ دفاعی به‌صورتِ دوره‌ای سیرِ روان‌نژندیِ هیستریک یا مختلط را قطع کند.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Abwehr",
+          "fa": "دفاع"
+        },
+        {
+          "de": "halluzinatorische Verworrenheit",
+          "fa": "آشفتگیِ توهمی"
+        },
+        {
+          "de": "gemischten Neurosen",
+          "fa": "روان‌نژندی‌های مختلط"
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "section": "III",
+      "de": "Ich will endlich mit wenigen Worten der Hilfsvorstellung gedenken, deren ich mich in dieser Darstellung der Abwehrneurosen bedient habe. Es ist dies die Vorstellung, daß an den psychischen Funktionen etwas zu unterscheiden ist (Affektbetrag, Erregungssumme), das alle Eigenschaften einer Quantität hat — wenngleich wir kein Mittel besitzen, dieselbe zu messen — etwas, das der Vergrößerung, Verminderung, der Verschiebung und der Abfuhr fähig ist und sich über die Gedächtnisspuren der Vorstellungen verbreitet, etwa wie eine elektrische Ladung über die Oberflächen der Körper.",
+      "fa": "سرانجام می‌خواهم با چند کلمه به تصورِ کمکی‌ای اشاره کنم که در این شرحِ روان‌نژندی‌های دفاعی از آن بهره برده‌ام. این همان تصور است که در کارکردهای روانی می‌توان چیزی را متمایز کرد (مقدارِ عاطفه، مجموعِ برانگیختگی) که تمامیِ ویژگی‌های یک کمیت را دارد ــ هرچند وسیله‌ای برای اندازه‌گیریِ آن در اختیار نداریم ــ چیزی که قابلیتِ افزایش، کاهش، جابه‌جایی و تخلیه را دارد و بر ردهای حافظه‌ایِ تصورات گسترده می‌شود، تقریباً همچون باری الکتریکی بر سطحِ اجسام.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Abwehr",
+          "fa": "دفاع"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه"
+        },
+        {
+          "de": "Affektbetrag",
+          "fa": "مقدارِ عاطفه"
+        },
+        {
+          "de": "Erregungssumme",
+          "fa": "مجموعِ برانگیختگی"
+        },
+        {
+          "de": "Quantität",
+          "fa": "کمیت"
+        },
+        {
+          "de": "Verschiebung",
+          "fa": "جابه‌جایی"
+        },
+        {
+          "de": "Abfuhr",
+          "fa": "تخلیه"
+        },
+        {
+          "de": "elektrische Ladung",
+          "fa": "باری الکتریکی"
         }
       ]
     }
