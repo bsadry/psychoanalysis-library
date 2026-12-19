@@ -254,6 +254,9 @@
           "de": "dissociation",
           "fa": "گسست"
         }
+      ],
+      "notes": [
+        "فروید: ویژگیِ یادشده توضیح می‌دهد چرا بیمارِ هیستریک پای خود را همچون توده‌ای بی‌حرکت می‌کشد، به‌جای آنکه مانند بیمارِ مبتلا به نیمه‌فلجیِ ارگانیک با حرکتِ دورانیِ لگن آن را پیش ببرد. در هیستری بخشِ نزدیک به تنه نیز می‌تواند به‌اندازه‌ی بخشِ دور از تنه فلج باشد. (RSE، ص. ۱۹۰؛ تلخیص)"
       ]
     },
     {
@@ -312,6 +315,11 @@
           "de": "hystérie",
           "fa": "هیستری"
         }
+      ],
+      "notes": [
+        "ویراستاران: یکی از مواردِ منتشرنشده احتمالاً آنا اُ. بوده است (RSE، جلد ۲، ص. ۲۲ به بعد).",
+        "ویراستاران: این نکته در مدخلِ «هیستری» (۱۸۸۸) نیز آمده است.",
+        "ویراستاران: فروید در مفهوم‌پردازیِ فلج‌های مغزیِ کودکان بر این اصلِ پویشیِ جکسونی تکیه داشت."
       ]
     },
     {
@@ -366,6 +374,9 @@
           "de": "intensité",
           "fa": "شدت"
         }
+      ],
+      "notes": [
+        "ویراستاران: a potiori یعنی نام‌گذاری بر اساسِ ویژگیِ غالب."
       ]
     },
     {
@@ -542,6 +553,9 @@
           "de": "dissociation",
           "fa": "گسست"
         }
+      ],
+      "notes": [
+        "ویراستاران: Fernwirkungen در اصل به زبانِ آلمانی آمده است."
       ]
     },
     {
@@ -680,6 +694,9 @@
           "de": "anémie",
           "fa": "کم‌خونی"
         }
+      ],
+      "notes": [
+        "ویراستاران: عبارتی بسیار مشابه در مدخلِ «هیستری» (۱۸۸۸)، ص. ۵۱ همین جلد، آمده است."
       ]
     },
     {
@@ -810,13 +827,16 @@
           "de": "altération",
           "fa": "دگرگونی"
         }
+      ],
+      "notes": [
+        "ویراستاران: conception در فرانسوی احتمالاً معادلِ Vorstellung در آلمانی است؛ فروید در ادامه conception و idée را مترادف به کار می‌برد (RSE، جلد ۲۴، صص. ۹۴–۹۸)."
       ]
     },
     {
       "id": "p38",
       "section": "IV",
       "de": "Considérée psychologiquement, la paralysie du bras consiste dans le fait que la conception du bras ne peut pas entrer en association avec les autres idées qui constituent le moi dont le corps de l'individu forme une partie importante. La lésion serait donc l'abolition de l'accessibilité associative de la conception du bras. Le bras se comporte comme s'il n'existait pas pour le jeu des associations. Assurément si les conditions matérielles, qui correspondent à la conception du bras, se trouvent profondément altérées, cette conception sera perdue aussi, mais j'ai à montrer qu'elle peut être inaccessible sans qu'elle soit détruite et sans que son substratum matériel (le tissu nerveux de la région correspondante de l'écorce) soit endommagé.",
-      "fa": "از دیدگاهِ روان‌شناختی، فلجِ بازو عبارت است از این واقعیت که تصورِ بازو نمی‌تواند با دیگر ایده‌هایی که من [moi] را تشکیل می‌دهند، به تداعی درآید؛ بدنی که فرد دارد بخشِ مهمی از این من را تشکیل می‌دهد. بنابراین، ضایعه عبارت خواهد بود از زوالِ دسترس‌پذیریِ تداعی‌گرانه‌ی تصورِ بازو. بازو چنان رفتار می‌کند که گویی برای بازیِ تداعی‌ها وجود ندارد. بی‌گمان اگر شرایطِ مادیِ متناظر با تصورِ بازو عمیقاً دگرگون شوند، این تصور نیز از دست خواهد رفت؛ اما باید نشان دهم که این تصور می‌تواند بدونِ نابودشدن و بدونِ آسیب‌دیدنِ زیرلایه‌ی مادی‌اش (بافتِ عصبیِ ناحیه‌ی متناظرِ قشر) دسترس‌ناپذیر باشد.",
+      "fa": "از دیدگاهِ روان‌شناختی، فلجِ بازو عبارت است از این واقعیت که تصورِ بازو نمی‌تواند با دیگر ایده‌هایی که من [moi] را تشکیل می‌دهند، به تداعی درآید؛ بدنِ فرد بخشِ مهمی از این من را تشکیل می‌دهد. بنابراین، ضایعه عبارت خواهد بود از زوالِ دسترس‌پذیریِ تداعی‌گرانه‌ی تصورِ بازو. بازو چنان رفتار می‌کند که گویی برای بازیِ تداعی‌ها وجود ندارد. بی‌گمان اگر شرایطِ مادیِ متناظر با تصورِ بازو عمیقاً دگرگون شوند، این تصور نیز از دست خواهد رفت؛ اما باید نشان دهم که این تصور می‌تواند بدونِ نابودشدن و بدونِ آسیب‌دیدنِ زیرلایه‌ی مادی‌اش (بافتِ عصبیِ ناحیه‌ی متناظرِ قشر) دسترس‌ناپذیر باشد.",
       "en": "Considered psychologically, the paralysis of the arm consists in the fact that the conception of the arm cannot enter into association with the other ideas constituting the ego [moi] of which the subject’s body forms an important part. The lesion would therefore be the abolition of the associative accessibility of the conception of the arm. The arm behaves as though it did not exist for the play of associations. There is no doubt that, if the material conditions corresponding to the conception of the arm are profoundly altered, the conception will also be lost. But I have to show that it can be inaccessible without being destroyed and without its material substratum (the nervous tissue of the corresponding region of the cortex) being damaged.",
       "alignments": [
         {
@@ -868,6 +888,10 @@
           "de": "objet",
           "fa": "ابژه"
         }
+      ],
+      "notes": [
+        "ویراستاران: valeur affective؛ بنگرید به پانویسِ Affektbetrag در ص. ۱۹۸.",
+        "ویراستاران: فروید از این نکته در نظریه‌ی شکل‌گیریِ رؤیا نیز بهره گرفت (تفسیرِ رؤیا، فصل VII، بخش C)."
       ]
     },
     {
@@ -897,6 +921,10 @@
           "de": "trauma",
           "fa": "تروما"
         }
+      ],
+      "notes": [
+        "ویراستاران: subconsciente از مواردِ بسیار نادرِ کاربردِ این واژه در آثارِ فروید است.",
+        "ویراستاران: فروید در شرحِ حالِ امی فون ن. به نشانه‌ی بی‌اشتهایی برای تأییدِ این نظریه اشاره می‌کند (RSE، جلد ۲، صص. ۷۸–۸۰)."
       ]
     },
     {
@@ -930,6 +958,11 @@
           "de": "Affektbetrag",
           "fa": "Affektbetrag"
         }
+      ],
+      "notes": [
+        "ویراستاران: درباره‌ی انگ‌های هیستری، بنگرید به سبب‌شناسیِ هیستری، RSE، جلد ۳، ص. ۲۰۰، پانویس ۲.",
+        "ویراستاران: Affektbetrag در اصل آلمانی است؛ بروئر از Affektwert استفاده می‌کند که معادلِ لفظیِ دقیق‌تری برای valeur affective است.",
+        "ویراستاران: عبارتِ آلمانیِ Das Abreagieren der Reizzuwächse به واکنش‌زداییِ افزوده‌های تحریک اشاره دارد؛ بنگرید به RSE، جلد ۳، ص. ۳۵ به بعد."
       ]
     },
     {
@@ -979,6 +1012,9 @@
           "de": "lésion",
           "fa": "ضایعه"
         }
+      ],
+      "notes": [
+        "ویراستاران: درباره‌ی تثبیت، بنگرید به پانویسِ ص. ۱۵۲ همین جلد."
       ]
     }
   ]
