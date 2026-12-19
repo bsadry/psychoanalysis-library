@@ -1,0 +1,128 @@
+{
+  "title_fa": "ملاحظاتی برای مطالعه‌ی تطبیقیِ فلج‌های حرکتیِ ارگانیک و هیستریک",
+  "title": "Quelques considérations pour une étude comparative des paralysies motrices organiques et hystériques",
+  "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
+  "year": "1893",
+  "source_lang": "fr",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–41 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–189",
+  "status": "بندهای ۱ تا ۶",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "de": "M. Charcot, dont j'ai été l'élève en 1885 et 1886, a bien voulu, à cette époque, me confier le soin de faire une étude comparative des paralysies motrices organiques et hystériques, basée sur les observations de la Salpêtrière, qui pourrait servir à saisir quelques caractères généraux de la névrose et conduire à une conception sur la nature de cette dernière. Des causes accidentelles et personnelles m'ont empêché pendant longtemps d'obéir à son inspiration; aussi je ne veux apporter maintenant que quelques résultats de mes recherches, laissant de côté les détails nécessaires pour une démonstration complète de mes opinions.",
+      "fa": "آقای شارکو، که در سال‌های ۱۸۸۵ و ۱۸۸۶ شاگردِ او بودم، در آن هنگام لطف کرد و انجامِ مطالعه‌ای تطبیقی درباره‌ی فلج‌های حرکتیِ ارگانیک و هیستریک را بر پایه‌ی مشاهداتِ سالپتری‌یر به من سپرد؛ مطالعه‌ای که می‌توانست به شناختِ برخی ویژگی‌های عمومیِ روان‌نژندی و دستیابی به تصوری از ماهیتِ آن یاری رساند. عللِ اتفاقی و شخصی مدت‌ها مانع از پیرویِ من از پیشنهادِ او شدند؛ ازاین‌رو اکنون تنها می‌خواهم برخی نتایجِ پژوهش‌هایم را عرضه کنم و جزئیاتِ لازم برای اثباتِ کاملِ دیدگاه‌هایم را کنار بگذارم.",
+      "en": "At the time at which, in 1885 and 1886, I was a pupil of M. Charcot’s, he was kind enough to entrust me with the task of making a comparative study of organic and hysterical motor paralyses based on the observations of the Salpêtrière, in the hope that it might reveal some general characteristics of the neurosis and lead to a view of its nature. For accidental and personal reasons I have long been prevented from carrying out his commission, and even now I am only bringing forward some results of my researches, leaving on one side the details necessary for a complete statement of my opinions.",
+      "alignments": [
+        {
+          "de": "Charcot",
+          "fa": "شارکو"
+        },
+        {
+          "de": "Salpêtrière",
+          "fa": "سالپتری‌یر"
+        },
+        {
+          "de": "névrose",
+          "fa": "روان‌نژندی"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "de": "I\n\nIl faudra commencer par quelques remarques sur les paralysies motrices organiques, d'ailleurs généralement admises. La clinique nerveuse reconnaît deux sortes de paralysies motrices, la paralysie périphéro-spinale (ou bulbaire) et la paralysie cérébrale. Cette distinction est parfaitement en accord avec les données de l'anatomie du système nerveux qui nous montrent qu'il n'y a que deux segments sur le parcours des fibres motrices conductrices, le premier qui va de la périphérie jusqu'aux cellules des cornes antérieures dans la moelle, et le second qui va de là jusqu'à l'écorce cérébrale. La nouvelle histologie du système nerveux, fondée sur les travaux de Golgi, Ramon y Cajal, Kölliker etc., traduit ce fait par les mots: «le trajet des fibres de conduction motrices est constitué par deux neurones (unités nerveuses cellulofibrillaires), qui se rencontrent pour entrer en relation au niveau des cellules dites motrices des cornes antérieures.» La différence essentielle de ces deux sortes de paralysies, en clinique, est la suivante: la paralysie périphéro-spinale est une paralysie détaillée, la paralysie cérébrale est une paralysie en masse. Le type de la première est la paralysie faciale dans la maladie de Bell, la paralysie dans la poliomyélite aiguë de l'enfance, etc. Or, dans ces affections, chaque muscle, on pourrait dire chaque fibre musculaire, peut être paralysée individuellement et isolément. Cela ne dépend que du siège et de l'étendue de la lésion nerveuse, et il n'y a pas de règle fixe pour que l'un des éléments périphériques échappe à la paralysie, tandis que l'autre en souffre d'une manière constante.",
+      "fa": "I\n\nباید با چند ملاحظه درباره‌ی فلج‌های حرکتیِ ارگانیک آغاز کرد که عموماً نیز پذیرفته شده‌اند. عصب‌شناسیِ بالینی دو گونه فلجِ حرکتی را بازمی‌شناسد: فلجِ محیطی‌ـ‌نخاعی (یا بصل‌النخاعی) و فلجِ مغزی. این تمایز کاملاً با یافته‌های کالبدشناسیِ دستگاهِ عصبی سازگار است که نشان می‌دهند در مسیرِ رشته‌های هدایت‌کننده‌ی حرکتی تنها دو بخش وجود دارد: نخستین بخش از محیط تا سلول‌های شاخ‌های قدامیِ نخاع امتداد دارد و دومین بخش از آنجا تا قشرِ مغز. بافت‌شناسیِ جدیدِ دستگاهِ عصبی، مبتنی بر آثارِ گلژی، رامون ای کاخال، کولیکر و دیگران، این واقعیت را چنین بیان می‌کند: «مسیرِ رشته‌های هدایت‌کننده‌ی حرکتی از دو نورون (واحدهای عصبیِ سلولی‌ـ‌رشته‌ای) تشکیل شده است که در سطحِ سلول‌های موسوم به سلول‌های حرکتیِ شاخ‌های قدامی به یکدیگر می‌رسند و ارتباط برقرار می‌کنند.» تفاوتِ اساسیِ این دو گونه فلج از نظرِ بالینی چنین است: فلجِ محیطی‌ـ‌نخاعی فلجی جزءبه‌جزء است و فلجِ مغزی فلجی توده‌ای. نمونه‌ی نوعِ نخست فلجِ چهره در بیماریِ بل، فلج در پولیومیلیتِ حادِ کودکی و جز آن است. در این عارضه‌ها هر عضله، یا حتی می‌توان گفت هر رشته‌ی عضلانی، ممکن است به‌طورِ منفرد و مجزا فلج شود. این امر تنها به محل و گستره‌ی ضایعه‌ی عصبی بستگی دارد و هیچ قاعده‌ی ثابتی وجود ندارد که بر اساسِ آن یکی از عناصرِ محیطی از فلج مصون بماند، حال آنکه دیگری همواره دچارِ آن شود.",
+      "en": "I\n\nI must begin with some remarks on organic motor paralyses which, incidentally, are generally accepted. Clinical neurology recognizes two kinds of motor paralysis – periphero-spinal (or bulbar) paralysis and cerebral paralysis. This distinction agrees entirely with the findings of the anatomy of the nervous system, which show that the course of the motor conductive fibres falls into two sections only: of which the first runs from the periphery to the cells of the anterior horns of the spinal cord and the second from there to the cerebral cortex. The modern histology of the nervous system, founded on the work of Golgi, Ramón y Cajal, Kölliker, etc., expresses these facts in the statement that ‘the course of the motor conductive fibres is made up of two neurons (cellulo-fibrillary neural units), which meet and enter into relation with each other at the level of the cells known as the motor cells of the anterior horns.’ The essential difference between these two sorts of paralysis is, in clinical terms, as follows: periphero-spinal paralysis is a paralysis ‘détaillée’, cerebral paralysis is a paralysis ‘en masse’.\n\nThe type of the former is the facial paralysis in Bell’s palsy, the paralysis in acute infantile poliomyelitis, etc. In these disorders each muscle – one might say, each muscle fibre – can be paralysed individually and in isolation. What happens depends only on the site and extent of the nervous lesion; and there is no fixed rule according to which one peripheral element escapes paralysis while another suffers from it permanently.",
+      "alignments": [
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie périphéro-spinale",
+          "fa": "فلجِ محیطی‌ـ‌نخاعی"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "de": "La paralysie cérébrale, au contraire, est toujours une affection qui attaque une grande partie de la périphérie, une extrémité, un segment de celle-ci, un appareil moteur compliqué. Jamais elle n'affecte un muscle individuellement, par exemple le biceps du bras, le tibial isolément, etc., et s'il y a des exceptions apparentes à cette règle (le ptosis cortical, par exemple), on voit bien qu'il s'agit de muscles qui, à eux seuls, remplissent une fonction de laquelle ils sont l'instrument unique.",
+      "fa": "برعکس، فلجِ مغزی همواره عارضه‌ای است که بخشِ بزرگی از محیط، یک اندام، بخشی از آن یا دستگاهِ حرکتیِ پیچیده‌ای را درگیر می‌کند. هرگز عضله‌ای را به‌تنهایی درگیر نمی‌کند، مثلاً عضله‌ی دوسرِ بازو یا عضله‌ی درشت‌نی را به‌طورِ مجزا؛ و اگر استثناهای ظاهری بر این قاعده وجود داشته باشند (برای مثال افتادگیِ پلکِ قشری)، به‌روشنی می‌توان دید که سخن از عضلاتی است که به‌تنهایی کارکردی را انجام می‌دهند که یگانه ابزارِ آن‌اند.",
+      "en": "Cerebral paralysis, on the contrary, is always a disorder that attacks a large portion of the periphery, a limb, a segment of an extremity or a complicated motor apparatus. It never affects an individual muscle – for instance, the biceps of the arm or the tibialis in isolation; and if there are apparent exceptions to this rule (cortical ptosis, for example), we can see clearly that what are in question are muscles which perform by themselves a function of which they are the sole instrument.",
+      "alignments": [
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "de": "Dans les paralysies cérébrales des extrémités, on peut remarquer que les segments périphériques souffrent toujours plus que les segments rapprochés du centre; la main, par exemple, est plus paralysée que l'épaule. Il n'y a pas, que je sache, une paralysie cérébrale isolée de l'épaule, la main conservant sa motilité, tandis que le contraire est la règle dans les paralysies qui ne sont pas complètes.",
+      "fa": "در فلج‌های مغزیِ اندام‌ها می‌توان مشاهده کرد که بخش‌های دورتر از مرکز همواره بیش از بخش‌های نزدیک‌تر به مرکز آسیب می‌بینند؛ برای مثال دست بیش از شانه فلج می‌شود. تا آنجا که می‌دانم، فلجِ مغزیِ مجزای شانه به‌گونه‌ای که دستْ تواناییِ حرکتِ خود را حفظ کند وجود ندارد، حال آنکه عکسِ آن در فلج‌های ناکامل قاعده است.",
+      "en": "In the cerebral paralyses of the extremities, it can be observed that the distal segments always suffer more than the proximal ones; for instance, the hand is more paralysed than the shoulder. So far as I know, there is no such thing as an isolated cerebral paralysis of the shoulder with the hand retaining its motility, whereas the contrary is the rule in paralyses which are not complete.",
+      "alignments": [
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "l'épaule",
+          "fa": "شانه"
+        },
+        {
+          "de": "la main",
+          "fa": "دست"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "de": "Dans une étude critique sur l'aphasie, publiée en 1891, Zur Auffassung der Aphasien, Wien, 1891, j'ai tâché de montrer que la cause de cette différence importante entre la paralysie périphéro-spinale et la paralysie cérébrale doit être cherchée dans la structure du système nerveux. Chaque élément de la périphérie correspond à un élément dans l'axe gris, qui est, comme le dit M. Charcot, son aboutissant nerveux; la périphérie est pour ainsi dire projetée sur la substance grise de la moelle, point pour point, élément pour élément. J'ai proposé de dénommer la paralysie détaillée périphéro-spinale, paralysie de projection. Mais il n'en est pas de même pour les relations entre les éléments de la moelle et ceux de l'écorce. Le nombre des fibres conductrices ne suffirait plus pour donner une seconde projection de la périphérie sur l'écorce. Il faut supposer que les fibres qui vont de la moelle à l'écorce ne représentent plus chacune un seul élément périphérique, mais plutôt un groupe de ceux-ci et que même, d'autre part, un élément périphérique peut correspondre à plusieurs fibres conductrices spino-corticales. C'est qu'il y a un changement d'arrangement qui a eu lieu au point de connexion entre les deux segments du système moteur.",
+      "fa": "در مطالعه‌ای انتقادی درباره‌ی زبان‌پریشی، منتشرشده در سالِ ۱۸۹۱ (Zur Auffassung der Aphasien، وین، ۱۸۹۱)، کوشیدم نشان دهم که علتِ این تفاوتِ مهم میانِ فلجِ محیطی‌ـ‌نخاعی و فلجِ مغزی را باید در ساختارِ دستگاهِ عصبی جست. هر عنصرِ محیطی با عنصری در محورِ خاکستری متناظر است که به گفته‌ی آقای شارکو پایانه‌ی عصبیِ آن است؛ محیط، به‌اصطلاح، نقطه‌به‌نقطه و عنصربه‌عنصر بر ماده‌ی خاکستریِ نخاع فرافکنده می‌شود. پیشنهاد کردم فلجِ جزءبه‌جزءِ محیطی‌ـ‌نخاعی را فلجِ فرافکنی بنامیم. اما در موردِ روابطِ میانِ عناصرِ نخاع و عناصرِ قشر چنین نیست. شمارِ رشته‌های هدایت‌کننده دیگر برای ایجادِ فرافکنیِ دومی از محیط بر قشر کافی نیست. باید فرض کرد که هر یک از رشته‌هایی که از نخاع به قشر می‌روند دیگر نه یک عنصرِ محیطیِ منفرد، بلکه گروهی از آن‌ها را بازنمایی می‌کنند و حتی، از سوی دیگر، یک عنصرِ محیطی می‌تواند با چندین رشته‌ی هدایت‌کننده‌ی نخاعی‌ـ‌قشری متناظر باشد. در واقع در نقطه‌ی اتصالِ دو بخشِ دستگاهِ حرکتی تغییری در آرایش رخ داده است.",
+      "en": "In a critical study of aphasia, published in 1891, I endeavoured to show that the cause of this important difference between periphero-spinal and cerebral paralyses is to be looked for in the structure of the nervous system. Each element in the periphery corresponds to an element in the grey matter of the cord, which, as M. Charcot has said, is its nervous termination; the periphery is, so to say, projected upon the grey matter of the cord, point by point and element by element. I have proposed to give the periphero-spinal paralysis détaillée the name of projection paralysis. But the same is not true of the relations between the elements of the cord and those of the cortex. The number of conductive fibres would no longer be sufficient to give a second projection of the periphery upon the cortex. We must suppose that the fibres running from the cord to the cortex no longer each represent a single element of the periphery but rather a group of them, and even, on the other hand, that one element of the periphery may correspond to several spino-cortical conductive fibres. The fact is that there is a change in arrangement at the connecting point between the two sections of the motor system.",
+      "alignments": [
+        {
+          "de": "Charcot",
+          "fa": "شارکو"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie périphéro-spinale",
+          "fa": "فلجِ محیطی‌ـ‌نخاعی"
+        },
+        {
+          "de": "paralysie de projection",
+          "fa": "فلجِ فرافکنی"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "de": "Alors, je dis que la reproduction de la périphérie dans l'écorce n'est plus une reproduction fidèle point par point, n'est plus une projection véritable; c'est une relation par des fibres, pour ainsi dire représentatives et je propose, pour la paralysie cérébrale, le nom de paralysie de représentation.",
+      "fa": "پس می‌گویم که بازتولیدِ محیط در قشر دیگر بازتولیدی وفادارانه و نقطه‌به‌نقطه نیست، دیگر فرافکنیِ حقیقی نیست؛ بلکه رابطه‌ای است به‌واسطه‌ی رشته‌هایی که به‌اصطلاح بازنماینده‌اند، و برای فلجِ مغزی نامِ فلجِ بازنمایی را پیشنهاد می‌کنم.",
+      "en": "I argue, therefore, that the reproduction of the periphery in the cortex is no longer a faithful reproduction point by point, that it is no longer a true projection. It is a relation by means of what may be termed representative fibres, and for cerebral paralysis I propose the name of representation paralysis.",
+      "alignments": [
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie de représentation",
+          "fa": "فلجِ بازنمایی"
+        },
+        {
+          "de": "projection véritable",
+          "fa": "فرافکنیِ حقیقی"
+        },
+        {
+          "de": "reproduction",
+          "fa": "بازتولید"
+        }
+      ]
+    }
+  ]
+}
