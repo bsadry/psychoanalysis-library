@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۳۲",
+  "status": "بندهای ۱ تا ۳۷؛ پایان بخش II",
   "paragraphs": [
     {
       "id": "p1",
@@ -1249,6 +1249,107 @@
         {
           "de": "somatischer Innervation",
           "fa": "عصب‌دهیِ جسمانی"
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "section": "II",
+      "de": "Ich will das hier über die Zwangsvorstellungen Gesagte durch einige Beispiele erläutern, die wahrscheinlich typischer Natur sind:",
+      "fa": "می‌خواهم آنچه را در اینجا درباره‌ی تصوراتِ وسواسی گفته شد، با چند نمونه که احتمالاً ماهیتی نمونه‌وار دارند، روشن کنم:",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی"
+        },
+        {
+          "de": "Beispiele",
+          "fa": "نمونه"
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "section": "II",
+      "de": "1) Ein junges Mädchen leidet an Zwangsvorwürfen. Las sie in der Zeitung von Falschmünzern, so kam ihr der Gedanke, sie habe auch falsches Geld gemacht; war irgendwo von einem unbekannten Täter eine Mordtat geschehen, so fragte sie sich ängstlich, ob sie nicht diesen Mord begangen habe. Dabei war sie sich der Ungereimtheit dieser Zwangsvorwürfe klar bewußt. Eine Zeitlang gewann das Schuldbewußtsein solche Macht über sie, daß ihre Kritik erstickt wurde und sie sich vor ihren Verwandten und vor dem Arzt anklagte, sie habe alle diese Untaten wirklich begangen (Psychose durch einfache Steigerung — Überwältigungspsychose). Ein scharfes Verhör deckte jetzt die Quelle auf, aus der ihr Schuldbewußtsein stammte: Durch eine zufällige wollüstige Empfindung angeregt, hatte sie sich von einer Freundin zur Masturbation verleiten lassen und betrieb diese seit Jahren mit dem vollen Bewußtsein ihres Unrechts und unter den heftigsten, aber wie gewöhnlich nutzlosen Selbstvorwürfen. Ein Exzeß nach dem Besuche eines Balles hatte die Steigerung zur Psychose hervorgerufen. — Das Mädchen heilte nach einigen Monaten Behandlung und strengster Überwachung.",
+      "fa": "۱) دخترِ جوانی از خودسرزنشگری‌های وسواسی رنج می‌برد. اگر در روزنامه درباره‌ی جاعلانِ پول می‌خواند، این فکر به ذهنش می‌رسید که او نیز پولِ جعلی ساخته است؛ اگر در جایی قتلی به دستِ مرتکبی ناشناس رخ داده بود، با اضطراب از خود می‌پرسید که آیا خودش مرتکبِ آن قتل نشده است. درعین‌حال، به نامعقول‌بودنِ این خودسرزنشگری‌های وسواسی کاملاً آگاه بود. مدتی آگاهیِ گناه چنان بر او چیره شد که قوه‌ی نقادی‌اش خاموش شد و نزدِ بستگان و پزشک خود را متهم کرد که واقعاً همه‌ی این جنایت‌ها را مرتکب شده است (روان‌پریشی از طریقِ تشدیدِ صرف ــ روان‌پریشیِ غلبه). پرسشگریِ دقیق اکنون سرچشمه‌ی آگاهیِ گناهش را آشکار کرد: برانگیخته از احساسی شهوانی و اتفاقی، به ترغیبِ دوستی به خودارضایی روی آورده بود و سال‌ها با آگاهیِ کامل از نادرست‌بودنِ آن و با شدیدترین خودسرزنشگری‌ها، که طبقِ معمول بی‌فایده بودند، به آن می‌پرداخت. افراطی پس از شرکت در مجلسِ رقص، تشدید تا حدِّ روان‌پریشی را پدید آورده بود. ــ دختر پس از چند ماه درمان و نظارتِ بسیار سخت‌گیرانه بهبود یافت.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Schuldbewußtsein",
+          "fa": "آگاهیِ گناه"
+        },
+        {
+          "de": "Masturbation",
+          "fa": "خودارضایی"
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "section": "II",
+      "de": "2) Ein anderes Mädchen litt unter der Furcht, von Harndrang überfallen zu werden und sich nässen zu müssen, seitdem ein solcher Drang sie wirklich einmal genötigt hatte, einen Konzertsaal während der Aufführung zu verlassen. Diese Phobie hatte sie allmählich völlig genuß- und verkehrsunfähig gemacht. Sie fühlte sich nur wohl, wenn sie ein Klosett in der Nähe wußte, zu dem sie unauffällig gelangen konnte. Ein organisches Leiden, welches dieses Mißtrauen in die Beherrschung der Blase gerechtfertigt hätte, war ausgeschlossen. Der Harndrang war zu Hause unter ruhigen Verhältnissen und zur Nachtzeit nicht vorhanden. Eingehendes Examen wies nach, daß der Harndrang zum ersten Male unter folgenden Verhältnissen aufgetreten war: In dem Konzertsaale hatte ein Herr nicht weit von ihr Platz genommen, der ihrem Empfinden nicht gleichgültig war. Sie begann an ihn zu denken und sich auszumalen, wie sie als seine Frau neben ihm sitzen würde. In dieser erotischen Träumerei bekam sie jene körperliche Empfindung, die man mit der Erektion des Mannes vergleichen muß, und die bei ihr — ich weiß nicht, ob allgemein — mit einem leichten Harndrang abschloß. Sie erschrak jetzt heftig über die ihr sonst gewohnte sexuelle Empfindung, weil sie bei sich beschlossen hatte, diese wie jede andere Neigung zu bekämpfen, und im nächsten Moment hatte sich der Affekt auf den begleitenden Harndrang übertragen und nötigte sie, nach qualvollem Kampf den Saal zu verlassen. Sie war im Leben so prüde, daß sie sich vor allem Sexuellen intensiv grauste, und den Gedanken, je zu heiraten, nicht fassen konnte; anderseits war sie sexuell so hyperästhetisch, daß bei jeder erotischen Träumerei, die sie sich gerne gestattete, jene wollüstige Empfindung auftrat. Der Harndrang hatte die Erektion jedesmal begleitet, ohne ihr bis zu der Szene im Konzertsaal einen Eindruck zu machen. Die Behandlung führte zu einer fast vollkommenen Beherrschung der Phobie.",
+      "fa": "۲) دخترِ دیگری از ترسِ هجومِ احساسِ نیاز به ادرار و خیس‌کردنِ خود رنج می‌برد، از زمانی که چنین نیازی واقعاً او را یک‌بار واداشته بود هنگامِ اجرا سالنِ کنسرت را ترک کند. این فوبیا به‌تدریج او را کاملاً از لذت‌بردن و معاشرت ناتوان کرده بود. تنها هنگامی احساسِ آسودگی می‌کرد که می‌دانست مستراحی در نزدیکی هست که می‌تواند بی‌جلبِ توجه به آن برسد. بیماریِ ارگانیکی که این بی‌اعتمادی به مهارِ مثانه را موجه سازد، منتفی بود. نیاز به ادرار در خانه، در شرایطِ آرام و هنگامِ شب وجود نداشت. بررسیِ دقیق نشان داد که نخستین‌بار در شرایطِ زیر پدید آمده بود: در سالنِ کنسرت مردی نه‌چندان دور از او نشسته بود که نسبت به او بی‌تفاوت نبود. به اندیشیدن به او و مجسم‌کردنِ اینکه چگونه به‌عنوانِ همسرش در کنارش خواهد نشست، پرداخت. در این خیال‌پردازیِ اروتیک، آن احساسِ جسمانی به او دست داد که باید با نعوظِ مرد مقایسه شود و در او ــ نمی‌دانم آیا به‌طورِ کلی نیز چنین است ــ با نیازِ خفیفی به ادرار پایان می‌یافت. اکنون از احساسِ جنسی‌ای که در مواقعِ دیگر برایش آشنا بود، سخت هراسان شد، زیرا تصمیم گرفته بود با آن همچون هر میلِ دیگری مبارزه کند؛ لحظه‌ای بعد عاطفه به نیازِ همراهِ آن به ادرار منتقل شده بود و او را پس از کشمکشی دردناک به ترکِ سالن واداشت. در زندگی چنان عفیف‌مآب بود که از هر امرِ جنسی شدیداً وحشت داشت و نمی‌توانست تصورِ ازدواج را به ذهن راه دهد؛ از سویِ دیگر، از لحاظِ جنسی چنان حساسیتِ مفرطی داشت که با هر خیال‌پردازیِ اروتیک، که با رغبت به خود اجازه‌ی آن را می‌داد، آن احساسِ شهوانی پدید می‌آمد. نیاز به ادرار هر بار با نعوظ همراه بود، بی‌آنکه تا صحنه‌ی سالنِ کنسرت تأثیری بر او بگذارد. درمان به مهارِ تقریباً کاملِ فوبیا انجامید.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Harndrang",
+          "fa": "نیاز به ادرار"
+        },
+        {
+          "de": "Phobie",
+          "fa": "فوبیا"
+        },
+        {
+          "de": "Erektion",
+          "fa": "نعوظ"
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "section": "II",
+      "de": "3) Eine junge Frau, die aus fünfjähriger Ehe nur ein Kind hatte, klagte mir über den Zwangsimpuls, sich vom Fenster oder Balkon zu stürzen, und über die Furcht, die sie beim Anblick eines scharfen Messers ergreife, ihr Kind damit zu erstechen. Der eheliche Verkehr, gestand sie zu, werde selten und nur mit Vorsicht gegen die Konzeption ausgeübt; allein das fehle ihr nicht, sie sei keine sinnliche Natur. Ich getraute mich darauf, ihr zu sagen, daß sie beim Anblicke eines Mannes erotische Vorstellungen bekomme, daß sie darum das Vertrauen zu sich verloren habe und sich als eine verworfene Person vorkomme, die zu allem fähig sei. Die Rückübersetzung der Zwangsvorstellung ins Sexuelle war gelungen; sie gestand sofort weinend ihr lange verborgenes eheliches Elend ein und teilte später auch peinliche Vorstellungen von unverändert sexuellem Charakter mit, so die häufig wiederkehrende Empfindung, als ob sich etwas unter ihre Röcke dränge.",
+      "fa": "۳) زنِ جوانی که از پنج سال زندگیِ زناشویی تنها یک فرزند داشت، از تکانه‌ی وسواسیِ پرتاب‌کردنِ خود از پنجره یا بالکن و از ترسی شکایت داشت که هنگامِ دیدنِ چاقویی تیز او را فرامی‌گرفت، مبادا فرزندش را با آن بکشد. اذعان کرد که آمیزشِ زناشویی به‌ندرت و تنها با احتیاط برای جلوگیری از بارداری صورت می‌گیرد؛ اما کمبودِ آن را احساس نمی‌کند و سرشتی شهوانی ندارد. جرئت کردم به او بگویم که با دیدنِ مردی تصوراتِ اروتیک به ذهنش می‌آیند، ازاین‌رو اعتماد به خود را از دست داده و خود را شخصی تباه می‌پندارد که قادر به هر کاری است. بازترجمه‌ی تصورِ وسواسی به ساحتِ جنسی موفق شده بود؛ بلافاصله گریه‌کنان به فلاکتِ دیرزمان پنهان‌شده‌ی زناشویی‌اش اعتراف کرد و بعدها تصوراتِ دردناکی را نیز که ماهیتِ جنسی‌شان تغییر نکرده بود، گزارش داد؛ از جمله احساسِ مکررِ اینکه گویی چیزی به زیرِ دامن‌هایش راه می‌یابد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Zwangsimpuls",
+          "fa": "تکانه‌ی وسواسی"
+        },
+        {
+          "de": "erotische Vorstellungen",
+          "fa": "تصوراتِ اروتیک"
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "section": "II",
+      "de": "Ich habe mir derartige Erfahrungen für die Therapie zunutze gemacht, um bei Phobien und Zwangsvorstellungen trotz alles Sträubens der Kranken die Aufmerksamkeit auf die verdrängten sexuellen Vorstellungen zurückzulenken und, wo es anging, die Quellen, aus denen dieselben stammten, zu verstopfen. Ich kann natürlich nicht behaupten, daß alle Phobien und Zwangsvorstellungen auf die hier aufgedeckte Weise entstehen; erstens umfaßt meine Erfahrung eine im Verhältnis zur Reichhaltigkeit dieser Neurosen nur beschränkte Anzahl, und zweitens weiß ich selbst, daß diese „psychasthenischen“ Symptome (nach Janets Bezeichnung) nicht alle gleichwertig sind. Es gibt z. B. rein hysterische Phobien. Ich meine aber, daß der Mechanismus der Transposition des Affekts bei der großen Mehrzahl der Phobien und Zwangsvorstellungen nachzuweisen sein wird, und möchte dafür eintreten, diese Neurosen, die sich ebenso oft isoliert als mit Hysterie oder Neurasthenie kombiniert finden, nicht mit der gemeinen Neurasthenie zusammenzuwerfen, für deren Grundsymptome ein psychischer Mechanismus gar nicht anzunehmen ist.",
+      "fa": "از چنین تجربه‌هایی در درمان بهره برده‌ام تا در فوبیاها و تصوراتِ وسواسی، به‌رغمِ تمامیِ مقاومتِ بیماران، توجه را به تصوراتِ جنسیِ واپس‌رانده‌شده بازگردانم و هرجا ممکن بود، سرچشمه‌هایی را که از آن‌ها نشئت می‌گرفتند، مسدود کنم. البته نمی‌توانم مدعی شوم که همه‌ی فوبیاها و تصوراتِ وسواسی به شیوه‌ی آشکارشده در اینجا پدید می‌آیند؛ نخست اینکه تجربه‌ی من در قیاس با تنوعِ این روان‌نژندی‌ها تنها شمارِ محدودی را دربرمی‌گیرد و دوم اینکه خود می‌دانم این نشانه‌های «پسیکاستنیک» (به تعبیرِ ژانه) همگی هم‌ارز نیستند. برای مثال، فوبیاهای صرفاً هیستریک وجود دارند. اما گمان می‌کنم سازوکارِ انتقالِ عاطفه در اکثریتِ بزرگِ فوبیاها و تصوراتِ وسواسی اثبات‌پذیر خواهد بود و می‌خواهم از این نظر دفاع کنم که این روان‌نژندی‌ها، که به همان اندازه به‌صورتِ مجزا یا همراه با هیستری یا نوراستنی یافت می‌شوند، با نوراستنیِ معمول درهم آمیخته نشوند؛ زیرا برای نشانه‌های بنیادیِ آن اساساً نمی‌توان سازوکاری روانی فرض کرد.",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی"
+        },
+        {
+          "de": "Phobie",
+          "fa": "فوبیا"
+        },
+        {
+          "de": "Therapie",
+          "fa": "درمان"
+        },
+        {
+          "de": "Transposition des Affekts",
+          "fa": "انتقالِ عاطفه"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی"
         }
       ]
     }
