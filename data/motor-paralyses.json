@@ -4,9 +4,9 @@
   "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
   "year": "1893",
   "source_lang": "fr",
-  "source": "Gesammelte Werke, Bd. 1, S. 39–47 (texte original français)",
-  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–193",
-  "status": "بندهای ۱ تا ۲۳؛ پایان بخش II",
+  "source": "Gesammelte Werke, Bd. 1, S. 39–49 (texte original français)",
+  "english_reference": "Revised Standard Edition, Vol. 1, pp. 187–195",
+  "status": "بندهای ۱ تا ۲۹",
   "paragraphs": [
     {
       "id": "p1",
@@ -491,6 +491,136 @@
         {
           "de": "représentation",
           "fa": "بازنمایی"
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "section": "III",
+      "de": "III\n\nIl n'y a pas le moindre doute sur les conditions qui dominent la symptomatologie de la paralysie cérébrale. Ce sont les faits de l'anatomie, la construction du système nerveux, la distribution de ses vaisseaux et la relation entre ces deux séries de faits et les circonstances de la lésion. Nous avons dit que le nombre moindre des fibres qui vont de la moelle au cortex en comparaison avec le nombre des fibres qui vont de la périphérie à la moelle, est la base de la différence entre la paralysie de projection et celle de représentation. De même, chaque détail clinique de la paralysie de représentation peut trouver son explication dans un détail de la structure cérébrale et vice versa nous pouvons déduire la construction du cerveau des caractères cliniques des paralysies. Nous croyons à un parallélisme parfait entre ces deux séries.",
+      "fa": "III\n\nکمترین تردیدی درباره‌ی شرایطِ حاکم بر نشانه‌شناسیِ فلجِ مغزی وجود ندارد. این شرایط عبارت‌اند از واقعیاتِ کالبدشناختی، یعنی ساختارِ دستگاهِ عصبی و توزیعِ عروقِ آن، و رابطه‌ی میانِ این دو دسته از واقعیات و شرایطِ ضایعه. گفتیم که کمتر بودنِ شمارِ رشته‌هایی که از نخاع به قشر می‌روند، در قیاس با شمارِ رشته‌هایی که از محیط به نخاع می‌روند، مبنای تفاوتِ میانِ فلجِ فرافکنی و فلجِ بازنمایی است. به همین ترتیب، هر جزئیاتِ بالینیِ فلجِ بازنمایی را می‌توان با جزئی از ساختارِ مغزی تبیین کرد و برعکس، می‌توانیم ساختارِ مغز را از ویژگی‌های بالینیِ فلج‌ها استنتاج کنیم. به وجودِ تناظرِ کاملی میانِ این دو دسته باور داریم.",
+      "en": "III\n\nThere is not the slightest doubt as to the conditions which dominate the symptomatology of cerebral paralysis. They are the facts of anatomy – the construction of the nervous system and the distribution of its vessels – and the relation between these two series of facts and the circumstances of the lesion. We have pointed out that the lesser number of the fibres running from the spinal cord to the cortex in comparison with the number of fibres running from the periphery to the cord is the basis of the difference between projection and representation paralysis. In the same way every clinical detail of representation paralysis can be explained by some detail of cerebral structure; and, conversely, we can deduce the construction of the brain from the clinical characteristics of the paralyses. I believe there is a complete parallelism between these two series.",
+      "alignments": [
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        },
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "paralysie de représentation",
+          "fa": "فلجِ بازنمایی"
+        },
+        {
+          "de": "paralysie de projection",
+          "fa": "فلجِ فرافکنی"
+        },
+        {
+          "de": "système nerveux",
+          "fa": "دستگاهِ عصبی"
+        },
+        {
+          "de": "cortex",
+          "fa": "قشر"
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "section": "III",
+      "de": "Ainsi s'il n'y a pas une grande facilité de dissociation pour la paralysie cérébrale commune, c'est parce que les fibres de conduction motrices sont trop rapprochées sur une longue partie de leur trajet intracérébral pour être lésées isolément. Si la paralysie corticale montre plus de tendance aux monoplégies, c'est parce que le diamètre du faisceau conducteur brachial, crural, etc., va en croissant jusqu'à l'écorce. Si de toutes les paralysies corticales celle de la main est la plus complète, cela vient, croyons-nous, du fait, que la relation croisée entre l'hémisphère et la périphérie est plus exclusive pour la main que pour toute autre partie du corps. Si le segment périphérique d'une extrémité souffre plus de la paralysie que le segment central, nous supposons que les fibres représentatives du segment périphérique sont beaucoup plus nombreuses que celles du segment central, de sorte que l'influence corticale devient plus importante pour le premier qu'elle n'est pour le dernier. Si les lésions un peu étendues de l'écorce ne réussissent pas à produire des monoplégies pures, nous en concluons que les centres moteurs sur l'écorce ne sont pas nettement séparés les uns des autres par des territoires neutres, ou qu'il y a des actions à distance (Fernwirkungen) qui annuleraient l'effet d'une séparation exacte des centres.",
+      "fa": "بنابراین، اگر گسست در فلجِ مغزیِ معمول به‌آسانی رخ نمی‌دهد، از آن روست که رشته‌های هدایت‌کننده‌ی حرکتی در بخشِ درازی از مسیرِ درون‌مغزیِ خود چنان به یکدیگر نزدیک‌اند که نمی‌توانند به‌طورِ مجزا آسیب ببینند. اگر فلجِ قشری گرایشِ بیشتری به تک‌اندام‌فلجی نشان می‌دهد، از آن روست که قطرِ دسته‌رشته‌های هدایت‌کننده‌ی بازو، پا و غیره تا قشر افزایش می‌یابد. اگر از میانِ تمامیِ فلج‌های قشری، فلجِ دست کامل‌ترین است، به باورِ ما از آن روست که رابطه‌ی متقاطعِ میانِ نیمکره و محیط برای دستْ انحصاری‌تر از هر بخشِ دیگری از بدن است. اگر بخشِ محیطیِ اندامی بیش از بخشِ مرکزیِ آن از فلج آسیب می‌بیند، فرض می‌کنیم که رشته‌های بازنماینده‌ی بخشِ محیطی بسیار پرشمارتر از رشته‌های بخشِ مرکزی‌اند، به‌گونه‌ای که تأثیرِ قشری بر بخشِ نخست بیشتر از بخشِ دوم می‌شود. اگر ضایعاتِ نسبتاً گسترده‌ی قشر نمی‌توانند تک‌اندام‌فلجی‌های خالص ایجاد کنند، نتیجه می‌گیریم که مراکزِ حرکتیِ قشر با نواحیِ خنثی به‌وضوح از یکدیگر جدا نشده‌اند، یا تأثیراتی از راهِ دور (Fernwirkungen) وجود دارند که اثرِ جداییِ دقیقِ مراکز را خنثی می‌کنند.",
+      "en": "Thus, if there is no great facility for dissociation in ordinary cerebral paralysis, that is because the motor fibres run too close together over a long stretch of their intracerebral course for them to be damaged individually. If cortical paralysis shows more tendency to being monoplegic, that is because the diameter of the conducting bundles (brachial, crural, etc.) increases towards the cortex. If paralysis of the hand is the most complete of all the cortical paralyses, that, we believe, is due to the fact that the crossed relation between the cerebral hemisphere and the periphery is more exclusive in the case of the hand than of any other part of the body. If the distal segment of an extremity suffers more from paralysis than the proximal one, we suppose that the representative fibres of the distal segment are far more numerous than those of the proximal one, so that cortical influence becomes more important for the former than it is for the latter. If fairly extensive lesions of the cortex do not succeed in producing pure monoplegias, we infer that the motor centres in the cortex are not sharply separated from one another by neutral territory, or that there are factors operating at a distance (Fernwirkungen), which would seem to cancel the effect of a precise separation of the centres.",
+      "alignments": [
+        {
+          "de": "paralysie cérébrale",
+          "fa": "فلجِ مغزی"
+        },
+        {
+          "de": "dissociation",
+          "fa": "گسست"
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "section": "III",
+      "de": "De même s'il y a, dans l'aphasie organique, toujours un mélange de troubles de diverses fonctions, ça s'explique par le fait que des branches de la même artère nourrissent tous les centres du langage, ou si l'on accepte l'opinion énoncée dans mon étude critique sur l'aphasie, parce qu'il ne s'agit pas de centres séparés, mais d'un territoire continu d'association. En tout cas, il existe toujours une raison tirée de l'anatomie.",
+      "fa": "به همین ترتیب، اگر در زبان‌پریشیِ ارگانیک همواره آمیزه‌ای از اختلالاتِ کارکردهای گوناگون وجود دارد، این امر با این واقعیت تبیین می‌شود که شاخه‌های یک شریانْ تمامیِ مراکزِ زبان را تغذیه می‌کنند؛ یا اگر دیدگاهِ بیان‌شده در مطالعه‌ی انتقادی‌ام درباره‌ی زبان‌پریشی را بپذیریم، از آن روست که با مراکزِ جداگانه سروکار نداریم، بلکه با ناحیه‌ای پیوسته از تداعی‌ها مواجهیم. در هر صورت، همواره دلیلی برگرفته از کالبدشناسی وجود دارد.",
+      "en": "In the same way, if in organic aphasia there is always a mixture of disturbances of various functions, that is to be explained by the fact that branches of the same artery nourish all the speech centres, or, if the opinion expressed in my critical study of aphasia [Freud, 1891b; NSW, 4] is accepted, by the fact that we are dealing not with separate centres but with a continuous area of association. However that may be, an explanation derived from anatomy is always to be found.",
+      "alignments": [
+        {
+          "de": "anatomie",
+          "fa": "کالبدشناسی"
+        },
+        {
+          "de": "aphasie",
+          "fa": "زبان‌پریشی"
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "section": "III",
+      "de": "Les associations remarquables qu'on observe si souvent dans la clinique des paralysies corticales: aphasie motrice et hémiplégie droite, alexie et hémianopsie droite, s'expliquent par le voisinage des centres lésés. L'hémianopsie même, symptôme bien curieux et étranger à l'esprit non scientifique, ne se comprend que par l'entre-croisement des fibres du nerf optique dans le chiasma; elle en est l'expression clinique, comme tous les détails des paralysies cérébrales sont l'expression clinique d'un fait anatomique.",
+      "fa": "همراهی‌های چشمگیری که در بالینِ فلج‌های قشری بسیار مشاهده می‌شوند، یعنی زبان‌پریشیِ حرکتی و نیمه‌فلجیِ راست، خوانش‌پریشی و نیمه‌نابیناییِ راست، با مجاورتِ مراکزِ آسیب‌دیده تبیین می‌شوند. خودِ نیمه‌نابینایی، نشانه‌ای بسیار شگفت و بیگانه با ذهنِ غیرعلمی، تنها از طریقِ تقاطعِ رشته‌های عصبِ بینایی در کیاسما فهمیدنی است؛ این نشانهْ بیانِ بالینیِ آن تقاطع است، همان‌گونه که تمامیِ جزئیاتِ فلج‌های مغزی بیانِ بالینیِ واقعیتی کالبدشناختی‌اند.",
+      "en": "The remarkable associations that are so often observed clinically in cortical paralyses (motor aphasia and right hemiplegia, alexia and right hemianopsia) are explained by the propinquity of the damaged centres. Hemianopsia itself, a symptom that is very curious and strange to a non-scientific mind, is only explicable by the crossing of the fibres of the optic nerve at the chiasma; it is a clinical expression of it, just as every detail of the cerebral paralyses is the clinical expression of a fact of anatomy.",
+      "alignments": [
+        {
+          "de": "aphasie",
+          "fa": "زبان‌پریشی"
+        },
+        {
+          "de": "hémianopsie",
+          "fa": "نیمه‌نابینایی"
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "section": "III",
+      "de": "Comme il ne peut y avoir qu'une seule anatomie cérébrale qui soit la vraie et comme elle trouve son expression dans les caractères cliniques des paralysies cérébrales, il est évidemment impossible que cette anatomie puisse expliquer les traits distinctifs de la paralysie hystérique. Pour cette raison, il n'est pas permis de tirer au sujet de l'anatomie cérébrale des conclusions basées sur la symptomatologie de ces paralysies.",
+      "fa": "از آنجا که تنها یک کالبدشناسیِ مغزی می‌تواند درست باشد و از آنجا که این کالبدشناسی در ویژگی‌های بالینیِ فلج‌های مغزی بیانِ خود را می‌یابد، آشکارا ناممکن است که بتواند ویژگی‌های متمایزکننده‌ی فلجِ هیستریک را تبیین کند. به همین دلیل، مجاز نیستیم درباره‌ی کالبدشناسیِ مغز بر پایه‌ی نشانه‌شناسیِ این فلج‌ها نتیجه‌گیری کنیم.",
+      "en": "Since there can only be a single cerebral anatomy that is true, and since it finds expression in the clinical characteristics of the cerebral paralyses, it is clearly impossible for that anatomy to be the explanation of the distinctive features of hysterical paralyses. For that reason we must not draw conclusions on the subject of cerebral anatomy that are based on the symptomatology of those paralyses.",
+      "alignments": [
+        {
+          "de": "anatomie",
+          "fa": "کالبدشناسی"
+        },
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "section": "III",
+      "de": "Assurément il faut s'adresser à la nature de la lésion pour obtenir cette explication difficile. Dans les paralysies organiques, la nature de la lésion joue un rôle secondaire, ce sont plutôt l'étendue et la localisation de la lésion qui, dans les conditions données de structure du système nerveux, produisent les caractères de la paralysie organique que nous avons relevés. Quelle pourrait être la nature de la lésion dans la paralysie hystérique, qui à elle seule domine la situation, indépendamment de la localisation, de l'étendue de la lésion et de l'anatomie du système nerveux ?",
+      "fa": "بی‌گمان برای دستیابی به این تبیینِ دشوار باید به ماهیتِ ضایعه روی آوریم. در فلج‌های ارگانیک، ماهیتِ ضایعه نقشی ثانوی دارد؛ بیشتر گستره و محلِ ضایعه‌اند که در شرایطِ ساختاریِ معینِ دستگاهِ عصبی، ویژگی‌های فلجِ ارگانیک را که برشمردیم پدید می‌آورند. ماهیتِ ضایعه در فلجِ هیستریک چه می‌تواند باشد که به‌تنهایی و مستقل از محل و گستره‌ی ضایعه و کالبدشناسیِ دستگاهِ عصبی بر وضعیتْ حاکم است؟",
+      "en": "In order to explain this difficult problem we must certainly consider the nature of the lesion concerned. In organic paralyses the nature of the lesion plays a secondary part; it is rather the extent and localization of the lesion which, in the given structural conditions of the nervous system, produce the characteristics of organic paralysis which we have indicated. What might be the nature of the lesion in hysterical paralysis, which dominates the situation, without regard to the localization or extent of the lesion or of the anatomy of the nervous system?",
+      "alignments": [
+        {
+          "de": "anatomie",
+          "fa": "کالبدشناسی"
+        },
+        {
+          "de": "lésion",
+          "fa": "ضایعه"
+        },
+        {
+          "de": "paralysie hystérique",
+          "fa": "فلجِ هیستریک"
+        },
+        {
+          "de": "système nerveux",
+          "fa": "دستگاهِ عصبی"
+        },
+        {
+          "de": "nature",
+          "fa": "ماهیت"
         }
       ]
     }
