@@ -3,7 +3,7 @@
   "title_fa": "گزارش سفر مطالعاتی من به پاریس و برلین",
   "source": "Sigmund Freud Edition, Digitale historisch-kritische Gesamtausgabe; Library of Congress, Freud Archives, OV13 Box 39/20.",
   "english_reference": "Freud, Revised Standard Edition, Vol. 1, pp. 5–15.",
-  "status": "بندهای ۱ تا ۵؛ شماره‌گذاری اصلاح‌شده بر اساس دست‌نوشته؛ ستون انگلیسی فعلاً ارجاع کتاب‌شناختی است.",
+  "status": "بندهای ۱ تا ۶؛ متن انگلیسی فعلاً با ارجاع کتاب‌شناختی مشخص شده است.",
   "paragraphs": [
     {
       "id": "rpb-001",
@@ -33,6 +33,12 @@
       "id": "rpb-005",
       "de": "Von dieser Persönlichkeit angezogen, habe ich mich bald darauf beschränkt, das eine Spital zu besuchen und dem Unterricht des einen Mannes zu folgen. Gelegentliche Versuche andere Vorlesungen zu hören, gab ich auf, nachdem ich mich überzeugt hatte, daß man sich zumeist mit wolgefügten rhetorischen Leistungen zufrieden geben müßte. Nur die gerichtlichen Sektionen und Vorträge von Prof. Brouardel in der Morgue pflegte ich selten zu versäumen.",
       "fa": "مجذوب این شخصیت، به‌زودی خود را به حضور در همان یک بیمارستان و پیگیری آموزش‌های همان یک مرد محدود کردم. کوشش‌های گهگاه برای شنیدن درس‌گفتارهای دیگر را کنار گذاشتم، زیرا دریافتم که غالباً باید به هنرنمایی‌های خوش‌ساختِ سخنورانه بسنده کرد. تنها کالبدشکافی‌های پزشکی قانونی و درس‌گفتارهای پروفسور برواردل در سردخانه بود که به‌ندرت از دست می‌دادم.",
+      "en_note": "متن انگلیسی متناظر: Freud, Revised Standard Edition, Vol. 1, pp. 5–15؛ برای حفظ حقوق نشر، فعلاً متن انگلیسی کامل بازنشر نشده است."
+    },
+    {
+      "id": "rpb-006",
+      "de": "In der Salpêtrière selbst gestaltete sich meine Arbeit anders, als ich mir ursprünglich vorgesetzt hatte. Ich war in der Absicht gekommen, eine einzelne Frage zum Gegenstande einer eingehenden Untersuchung zu machen und hatte mir, da mich in Wien vorzugsweise anatomische Probleme beschäftigt hatten, das Studium der sekundären Atrophien und Degenerationen nach infantilen Gehirnaffektionen erwählt. Man stellte mir ein äußerst wertvolles pathologisches Material zur Verfügung; ich fand aber, daß die Verhältnisse der Ausnützung desselben sehr ungünstig waren. Das Laboratorium war in keiner Weise darauf eingerichtet, einen fremden Arbeiter aufzunehmen, und was etwa an Raum und Hilfsmitteln vorhanden war, wurde durch den Mangel einer jeglichen Organisation unzugänglich. Ich sah mich also genötigt die anatomische Arbeit aufzugeben und begnügte mich mit einem auf das Verhalten der Hinterstrangskerne im verlängerten Mark bezüglichen Funde. Doch fand sich später Gelegenheit derartige Untersuchungen in Gemeinschaft mit Herrn Dr. v. Darkschewitsch aus Moskau aufzunehmen und unser Verkehr führte zu einer Publikation im ‚Neurologischen Centralblatt‘ Nr. 6, 1886, welche den Titel trägt: „Über die Beziehung des Strickkörpers zum Hinterstrang und Hinterstrangskern nebst Bemerkungen über zwei Felder der Oblongata“.",
+      "fa": "در خود سالپتری‌یر، کارم به‌گونه‌ای متفاوت از آنچه در آغاز در نظر داشتم پیش رفت. با این قصد آمده بودم که مسئله‌ای واحد را موضوع پژوهشی ژرف قرار دهم و چون در وین عمدتاً به مسائل تشریحی مشغول بودم، مطالعهٔ آتروفی‌ها و دژنراسیون‌های ثانویهٔ متعاقب عوارض مغزی دوران کودکی را برگزیده بودم. نمونه‌های آسیب‌شناختی بسیار ارزشمندی در اختیارم گذاشتند؛ اما دریافتم که شرایط بهره‌گیری از آن‌ها بسیار نامساعد است. آزمایشگاه به‌هیچ‌وجه برای پذیرش پژوهشگری از بیرون آماده نبود و فضای موجود و امکانات اندک آن نیز به‌سبب فقدان هرگونه سازمان‌دهی دسترس‌ناپذیر بود. بنابراین ناگزیر شدم پژوهش تشریحی را کنار بگذارم و به یافته‌ای دربارهٔ وضعیت هسته‌های ستون خلفی در بصل‌النخاع بسنده کنم. بااین‌حال، بعدها فرصتی فراهم شد تا چنین پژوهش‌هایی را با همکاری آقای دکتر فون دارکشویچ از مسکو پی بگیرم و همکاری ما به انتشار مقاله‌ای در شمارهٔ ۶ سال ۱۸۸۶ نشریهٔ Neurologisches Centralblatt انجامید، با عنوان «دربارهٔ ارتباط جسم طنابی با ستون خلفی و هستهٔ ستون خلفی، همراه با ملاحظاتی دربارهٔ دو ناحیهٔ بصل‌النخاع».",
       "en_note": "متن انگلیسی متناظر: Freud, Revised Standard Edition, Vol. 1, pp. 5–15؛ برای حفظ حقوق نشر، فعلاً متن انگلیسی کامل بازنشر نشده است."
     }
   ]
