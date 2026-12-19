@@ -1,8 +1,8 @@
 {
   "title": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
   "title_fa": "موردی از درمان هیپنوتیزمی، همراه با ملاحظاتی دربارهٔ پیدایش نشانه‌های هیستریک بر اثر «ضداراده»",
-  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–8 (PDF ارسالی کاربر).",
-  "status": "بندهای ۱ تا ۱۲؛ ترجمهٔ فارسی از متن آلمانی.",
+  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–10 (PDF ارسالی کاربر).",
+  "status": "بندهای ۱ تا ۱۸؛ ترجمهٔ فارسی از متن آلمانی.",
   "paragraphs": [
     {
       "id": "hh-001",
@@ -75,6 +75,170 @@
       "de": "Indessen kam meine Zeit ein Jahr später, als ein drittes Kind dieselben Ansprüche an die Mutter stellte, welche sie ebenso wenig wie die vorigen Male zu befriedigen vermochte. Ich traf die Frau in demselben Zustande wie voriges Jahr, und geradezu erbittert gegen sich, daß sie gegen die Eßabneigung und die anderen Symptome mit ihrem Willen nichts vermochte. Die Hypnose des ersten Abends hatte auch nur den Erfolg, die Kranke noch hoffnungsloser zu machen. Nach der zweiten Hypnose war der Symptomkomplex wiederum so vollständig abgeschnitten, daß es einer dritten nicht bedurfte. Die Frau hat auch dieses Kind, das heute eineinhalb Jahre alt ist, ohne alle Beschwerde genährt und sich des ungestörtesten Wohlbefindens erfreut.",
       "fa": "بااین‌حال، یک سال بعد نوبت من فرا رسید؛ هنگامی که فرزند سوم همان مطالبات را از مادر داشت که او، همچون دفعات پیشین، قادر به برآوردنشان نبود. زن را در همان وضعیت سال گذشته یافتم؛ از خود به‌راستی خشمگین بود که با اراده‌اش نمی‌توانست در برابر بیزاری از خوردن و دیگر نشانه‌ها کاری از پیش ببرد. هیپنوز شب نخست نیز تنها این نتیجه را داشت که بیمار را نومیدتر کند. پس از هیپنوز دوم، مجموعهٔ نشانه‌ها بار دیگر چنان به‌طور کامل قطع شد که نیازی به هیپنوز سوم نبود. زن به این کودک نیز، که اکنون یک‌سال‌ونیم دارد، بدون هیچ ناراحتی شیر داده و از آسایشی کاملاً بی‌اختلال برخوردار بوده است.",
       "en_note": "متن انگلیسی فعلاً منتشر نشده است."
+    },
+    {
+      "id": "hh-013",
+      "de": "Angesichts dieser Wiederholung des Erfolges tauten nun auch die beiden Eheleute auf und bekannten das Motiv, welches ihr Benehmen gegen mich geleitet hatte. Ich habe mich geschämt, sagte mir die Frau, daß so etwas wie die Hypnose nützen soll, da, wo ich mit all meiner Willenskraft machtlos war. Ich glaube indes nicht, daß sie oder ihr Mann ihre Abneigung gegen die Hypnose überwunden haben.",
+      "fa": "در برابر این تکرار موفقیت، یخ هر دو همسر نیز آب شد و به انگیزه‌ای اعتراف کردند که رفتارشان را در قبال من هدایت کرده بود. زن به من گفت: شرم داشتم از اینکه چیزی مانند هیپنوز در جایی سودمند واقع شود که من با تمام نیروی اراده‌ام ناتوان بودم. بااین‌حال، گمان نمی‌کنم او یا شوهرش بر بیزاری خود از هیپنوز غلبه کرده باشند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Hypnose",
+          "fa": "هیپنوز"
+        }
+      ]
+    },
+    {
+      "id": "hh-014",
+      "de": "Ich gehe nun zu der Erörterung über, welches wohl der psychische Mechanismus jener durch Suggestion behobenen Störung bei meiner Patientin war. Ich habe nicht wie in anderen Fällen, von denen ein andermal die Rede sein soll, direkte Auskunft darüber, sondern bin darauf angewiesen, ihn zu erraten.",
+      "fa": "اکنون به بررسی این مسئله می‌پردازم که سازوکار روانی آن اختلال در بیمارم، که به‌واسطهٔ تلقین برطرف شد، چه بوده است. برخلاف موارد دیگری که در فرصتی دیگر از آنها سخن خواهم گفت، دربارهٔ آن اطلاع مستقیمی ندارم، بلکه ناگزیرم آن را حدس بزنم.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Suggestion",
+          "fa": "تلقین"
+        },
+        {
+          "de": "psychische Mechanismus",
+          "fa": "سازوکار روانی"
+        },
+        {
+          "de": "Störung",
+          "fa": "اختلال"
+        }
+      ]
+    },
+    {
+      "id": "hh-015",
+      "de": "Es gibt Vorstellungen, mit denen ein Erwartungsaffekt verbunden ist, und zwar sind dieselben von zweierlei Art, Vorstellungen, daß ich dies oder jenes tun werde, sogenannte Vorsätze und Vorstellungen, daß dies oder jenes mit mir geschehen wird, eigentlich Erwartungen. Der daran geknüpfte Affekt hängt von zwei Faktoren ab, erstens von der Bedeutung, den der Ausfall für mich hat, zweitens von dem Grade von Unsicherheit, mit welchem die Erwartung desselben behaftet ist.",
+      "fa": "بازنمایی‌هایی وجود دارند که عاطفهٔ انتظار با آنها پیوند دارد و این بازنمایی‌ها بر دو گونه‌اند: بازنمایی‌هایی مبنی بر اینکه من این یا آن کار را انجام خواهم داد، که قصد نامیده می‌شوند، و بازنمایی‌هایی مبنی بر اینکه این یا آن اتفاق برایم رخ خواهد داد، که به معنای دقیق کلمه انتظارند. عاطفهٔ پیوسته به آنها به دو عامل بستگی دارد: نخست اهمیت نتیجه برای من و دوم درجهٔ عدم‌قطعیتی که انتظار آن نتیجه با آن همراه است.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Vorstellungen",
+          "fa": "بازنمایی‌هایی"
+        },
+        {
+          "de": "Erwartungsaffekt",
+          "fa": "عاطفهٔ انتظار"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه"
+        },
+        {
+          "de": "Unsicherheit",
+          "fa": "عدم‌قطعیت"
+        }
+      ]
+    },
+    {
+      "id": "hh-016",
+      "de": "Die subjektive Unsicherheit, die Gegenerwartung, wird selbst durch eine Summe von Vorstellungen dargestellt, welche wir als „peinliche Kontrastvorstellungen“ bezeichnen wollen. Für den Fall des Vorsatzes lauten diese Kontrastvorstellungen so: Es wird mir nicht gelingen, meinen Vorsatz auszuführen, weil dies oder jenes für mich zu schwer ist, ich dafür ungeeignet bin; auch weiß ich, daß es bestimmten anderen Personen in ähnlicher Lage gleichfalls mißlungen ist. Der andere Fall, der der Erwartung, ist ohneweiters klar; die Gegenerwartung beruht auf der Erwägung aller anderen Möglichkeiten, die mir zustoßen können, bis auf die eine, die ich wünsche. Die weitere Erörterung dieses Falles führt zu den Phobien, die in der Symptomatologie der Neurosen eine so große Rolle spielen. Wir verbleiben bei der ersten Kategorie, bei den Vorsätzen.",
+      "fa": "عدم‌قطعیت ذهنی، یعنی ضدانتظار، خود به‌وسیلهٔ مجموعه‌ای از بازنمایی‌ها بازنموده می‌شود که می‌خواهیم آنها را «بازنمایی‌های متضادِ رنج‌آور» بنامیم. در مورد قصد، این بازنمایی‌های متضاد چنین‌اند: در اجرای قصدم موفق نخواهم شد، زیرا این یا آن کار برایم بیش از حد دشوار است یا برای آن مناسب نیستم؛ همچنین می‌دانم که اشخاص دیگری نیز در موقعیتی مشابه ناکام مانده‌اند. مورد دیگر، یعنی انتظار، به‌خودی‌خود روشن است؛ ضدانتظار بر درنظرگرفتن همهٔ امکانات دیگری استوار است که ممکن است برایم رخ دهند، به‌استثنای همان یک امکانی که آرزویش را دارم. بررسی بیشتر این مورد ما را به فوبیاها می‌رساند که در نشانه‌شناسی روان‌نژندی‌ها چنین نقش بزرگی دارند. ما به همان دستهٔ نخست، یعنی قصدها، می‌پردازیم.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Unsicherheit",
+          "fa": "عدم‌قطعیت"
+        },
+        {
+          "de": "Gegenerwartung",
+          "fa": "ضدانتظار"
+        },
+        {
+          "de": "peinliche Kontrastvorstellungen",
+          "fa": "بازنمایی‌های متضادِ رنج‌آور"
+        },
+        {
+          "de": "Kontrastvorstellungen",
+          "fa": "بازنمایی‌های متضاد"
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد"
+        },
+        {
+          "de": "Vorsätzen",
+          "fa": "قصدها"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها"
+        }
+      ]
+    },
+    {
+      "id": "hh-017",
+      "de": "Was tut nun ein gesundes Vorstellungsleben mit den Kontrastvorstellungen gegen den Vorsatz? Es unterdrückt und hemmt dieselben nach Möglichkeit, wie es dem kräftigen Selbstbewußtsein der Gesundheit entspricht, schließt sie von der Assoziation aus, und dies gelingt häufig in so hohem Grade, daß die Existenz der Kontrastvorstellung gegen den Vorsatz meist nicht evident ist, sondern erst durch die Betrachtung der Neurosen wahrscheinlich gemacht wird. Bei den Neurosen hingegen, — und ich beziehe mich durchaus nicht allein auf die Hysterie, sondern auf den Status nervosus im allgemeinen, — ist als primär vorhanden eine Tendenz zur Verstimmung, zur Herabsetzung des Selbstbewußtseins anzunehmen, wie wir sie als höchstentwickeltes und vereinzeltes Symptom bei der Melancholie kennen. Bei den Neurosen fällt nun auch den Kontrastvorstellungen gegen den Vorsatz eine große Beachtung zu, vielleicht weil deren Inhalt zu der Stimmungsfärbung der Neurose paßt, oder vielleicht in der Weise, daß auf dem Boden der Neurose Kontrastvorstellungen entstehen, die sonst unterblieben wären.",
+      "fa": "حال حیات سالم بازنمایی‌ها با بازنمایی‌های متضاد با قصد چه می‌کند؟ تا حد امکان آنها را سرکوب و مهار می‌کند، چنان‌که با اعتمادبه‌نفس نیرومندِ حالت سلامت سازگار است، و آنها را از تداعی کنار می‌گذارد. این کار اغلب چنان موفقیت‌آمیز است که وجود بازنمایی متضاد با قصد عموماً آشکار نیست و تنها بررسی روان‌نژندی‌ها وجود آن را محتمل می‌سازد. در روان‌نژندی‌ها، برعکس ــ و منظورم به‌هیچ‌وجه فقط هیستری نیست، بلکه وضعیت عصبی به‌طور کلی است ــ باید گرایشی به بدخلقی و کاهش اعتمادبه‌نفس را از آغاز موجود فرض کرد، همان‌گونه که آن را به‌صورت نشانه‌ای بسیار رشد‌یافته و مجزا در مالیخولیا می‌شناسیم. در روان‌نژندی‌ها توجه زیادی نیز به بازنمایی‌های متضاد با قصد معطوف می‌شود؛ شاید از آن رو که محتوای آنها با رنگ‌وبوی خلقی روان‌نژندی سازگار است، یا شاید از آن رو که بر بستر روان‌نژندی بازنمایی‌های متضادی پدید می‌آیند که در غیر این صورت پدید نمی‌آمدند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Kontrastvorstellungen",
+          "fa": "بازنمایی‌های متضاد"
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها"
+        },
+        {
+          "de": "Assoziation",
+          "fa": "تداعی"
+        },
+        {
+          "de": "Melancholie",
+          "fa": "مالیخولیا"
+        },
+        {
+          "de": "Selbstbewußtseins",
+          "fa": "اعتمادبه‌نفس"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری"
+        }
+      ]
+    },
+    {
+      "id": "hh-018",
+      "de": "Diese Kräftigung der Kontrastvorstellungen zeigt sich nun beim einfachen Status nervosus auf die Erwartung bezogen als allgemein pessimistische Neigung, bei der Neurasthenie gibt sie durch Assoziation mit den zufälligsten Empfindungen Anlaß zu den mannigfachen Phobien der Neurastheniker. Auf die Vorsätze übertragen, erzeugt dieser Faktor jene Störungen, die als folie de doute zusammengefaßt werden, und die das Mißtrauen des Individuums in die eigene Leistung zum Inhalt haben. Gerade hier verhalten sich die beiden großen Neurosen, Neurasthenie und Hysterie, in einer für jede charakteristischen Weise verschieden.",
+      "fa": "این تقویت بازنمایی‌های متضاد در وضعیت عصبی ساده، در ارتباط با انتظار، به‌صورت گرایشی عموماً بدبینانه نمود می‌یابد؛ در نوراستنی، از طریق تداعی با اتفاقی‌ترین احساس‌ها، موجب فوبیاهای گوناگون مبتلایان به نوراستنی می‌شود. همین عامل، هنگامی که به قصدها مربوط شود، اختلالاتی را پدید می‌آورد که تحت عنوان folie de doute (جنون شک) گرد هم می‌آیند و محتوایشان بی‌اعتمادی فرد به عملکرد خویش است. درست در همین‌جا دو روان‌نژندی بزرگ، نوراستنی و هیستری، به شیوه‌ای متفاوت و مشخصهٔ هر یک رفتار می‌کنند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Störung",
+          "fa": "اختلال"
+        },
+        {
+          "de": "Kontrastvorstellungen",
+          "fa": "بازنمایی‌های متضاد"
+        },
+        {
+          "de": "Assoziation",
+          "fa": "تداعی"
+        },
+        {
+          "de": "Phobien",
+          "fa": "فوبیاهای"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری"
+        },
+        {
+          "de": "folie de doute",
+          "fa": "جنون شک"
+        }
+      ]
     }
   ]
 }
