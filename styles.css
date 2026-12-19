@@ -3,3 +3,6 @@
 h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{text-align:right!important}.article-title span[lang=de],.article-title span[lang=en]{text-align:left!important}.persian{text-align:right}.german,.english[lang=en]{text-align:left}
 
 .library-home{max-width:1000px;margin:0 auto;padding:24px 30px 48px}.library-home h2{font-size:20px;font-weight:600;margin:0 0 18px}.library-home ol{padding-inline-start:28px;margin:0}.library-home li{padding:16px 8px;border-bottom:1px solid var(--rule);font-size:17px}.library-home li a{display:block;color:var(--ink);text-decoration:none}.library-home li a:hover{text-decoration:underline}.library-home li span{display:block;line-height:1.7}.library-home span[lang=fa]{text-align:right;font-family:var(--fa-font)}.library-home span[lang=de],.library-home span[lang=en]{text-align:left;font-family:var(--latin-font)}[hidden]{display:none!important}.site-header h1 a:hover{text-decoration:underline!important}
+
+/* Compact German reading lines */
+.text-row .language.german{line-height:1.35;}
