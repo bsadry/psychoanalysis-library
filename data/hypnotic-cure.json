@@ -1,8 +1,8 @@
 {
   "title": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
   "title_fa": "موردی از درمان هیپنوتیزمی، همراه با ملاحظاتی درباره‌ی پیدایش نشانه‌های هیستریک بر اثر «ضداراده»",
-  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–13 (PDF ارسالی کاربر).",
-  "status": "بندهای ۱ تا ۲۴؛ ترجمه‌ی فارسی از متن آلمانی.",
+  "source": "Sigmund Freud, Gesammelte Werke, Band I, S. 3–16 (PDF ارسالی کاربر).",
+  "status": "بندهای ۱ تا ۳۰؛ ترجمه‌ی فارسی از متن آلمانی.",
   "paragraphs": [
     {
       "id": "hh-001",
@@ -385,6 +385,206 @@
         {
           "de": "Tic",
           "fa": "تیک"
+        }
+      ]
+    },
+    {
+      "id": "hh-025",
+      "de": "Ich konnte mich überzeugen, daß jenes Schnalzen kein echter Tic war, denn es war von dieser Zurückführung auf seinen Grund an beseitigt und blieb so durch Jahre, so lange ich die Kranke verfolgen konnte. Ich hatte aber damals zum erstenmal Gelegenheit, die Entstehung hysterischer Symptome durch die Objektivierung der peinlichen Kontrastvorstellung, durch den Gegenwillen zu erfassen. Die durch Angst und Krankenpflege erschöpfte Mutter nimmt sich vor, ja keinen Laut über ihre Lippen zu bringen, um das Kind nicht in dem so spät eingetretenen Schlaf zu stören. In ihrer Erschöpfung erweist sich die begleitende Kontrastvorstellung, sie werde es doch tun, als die stärkere, gelangt zur Innervation der Zunge, welche zu hemmen der Vorsatz lautlos zu bleiben, vielleicht vergessen hatte, durchbricht den Verschluß der Lippen und erzeugt ein Geräusch, welches sich von nun an, zumal seit einer Wiederholung desselben Vorganges, für viele Jahre fixiert.",
+      "fa": "توانستم یقین حاصل کنم که آن صدای تق‌تق زبان تیکی واقعی نبود، زیرا از هنگام بازگرداندن آن به علتش برطرف شد و تا سال‌ها، تا زمانی که می‌توانستم وضعیت بیمار را پیگیری کنم، برطرف‌شده باقی ماند. اما آن هنگام برای نخستین بار فرصت یافتم پیدایش نشانه‌های هیستریک را از طریق عینیت‌یابی بازنمایی متضادِ رنج‌آور، یعنی از طریق ضداراده، دریابم. مادری که از ترس و پرستاری بیمار فرسوده شده است، قصد می‌کند هیچ صدایی از لبانش بیرون نیاید تا خواب کودکش را که چنین دیر به خواب رفته است، برهم نزند. در فرسودگی او، بازنمایی متضادِ همراه، مبنی بر اینکه با وجود این صدایی از او سر خواهد زد، نیرومندتر از آب درمی‌آید، به عصب‌دهی زبان راه می‌یابد ــ که شاید قصد بی‌صدا ماندن، مهار آن را از یاد برده بود ــ بستگی لب‌ها را می‌شکند و صدایی پدید می‌آورد که از آن پس، به‌ویژه پس از تکرار همان فرایند، برای سال‌ها تثبیت می‌شود.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Tic",
+          "fa": "تیک"
+        },
+        {
+          "de": "Objektivierung",
+          "fa": "عینیت‌یابی"
+        },
+        {
+          "de": "peinlichen Kontrastvorstellung",
+          "fa": "بازنمایی متضادِ رنج‌آور"
+        },
+        {
+          "de": "Gegenwillen",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "Innervation der Zunge",
+          "fa": "عصب‌دهی زبان"
+        },
+        {
+          "de": "Erschöpfung",
+          "fa": "فرسودگی"
+        },
+        {
+          "de": "Vorsatz",
+          "fa": "قصد"
+        }
+      ]
+    },
+    {
+      "id": "hh-026",
+      "de": "Das Verständnis dieses Vorganges ist kein vollkommenes, so lange nicht ein bestimmter Einwand erledigt worden ist. Man wird fragen dürfen, wie es komme, daß bei einer allgemeinen Erschöpfung — die doch die Disposition für jenen Vorgang darstellt — gerade die Kontrastvorstellung die Oberhand gewinnt? Ich möchte darauf mit der Annahme erwidern, daß diese Erschöpfung eine bloß partielle ist. Erschöpft sind diejenigen Elemente des Nervensystems, welche die materiellen Grundlagen der zum primären Bewußtsein assoziierten Vorstellungen sind; die von dieser Assoziationskette — des normalen Ichs — ausgeschlossenen, die gehemmten und unterdrückten Vorstellungen sind nicht erschöpft und überwiegen daher im Momente der hysterischen Disposition.",
+      "fa": "فهم این فرایند تا زمانی که ایرادی معین برطرف نشده باشد، کامل نیست. می‌توان پرسید چگونه است که در فرسودگی عمومی ــ که خود زمینه‌ساز آن فرایند است ــ درست بازنمایی متضاد دست بالا را می‌یابد؟ می‌خواهم با این فرض پاسخ دهم که این فرسودگی صرفاً جزئی است. آن دسته از عناصر دستگاه عصبی فرسوده‌اند که مبانی مادی بازنمایی‌های تداعی‌شده با آگاهی اولیه را تشکیل می‌دهند؛ بازنمایی‌های طردشده از این زنجیره‌ی تداعی ــ زنجیره‌ی منِ بهنجار ــ یعنی بازنمایی‌های مهارشده و سرکوب‌شده، فرسوده نیستند و ازاین‌رو در لحظه‌ی آمادگی هیستریک غلبه می‌یابند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "allgemeinen Erschöpfung",
+          "fa": "فرسودگی عمومی"
+        },
+        {
+          "de": "Kontrastvorstellung",
+          "fa": "بازنمایی متضاد"
+        },
+        {
+          "de": "Nervensystems",
+          "fa": "دستگاه عصبی"
+        },
+        {
+          "de": "primären Bewußtsein",
+          "fa": "آگاهی اولیه"
+        },
+        {
+          "de": "Assoziationskette",
+          "fa": "زنجیره‌ی تداعی"
+        },
+        {
+          "de": "normalen Ichs",
+          "fa": "منِ بهنجار"
+        },
+        {
+          "de": "hysterischen Disposition",
+          "fa": "آمادگی هیستریک"
+        }
+      ]
+    },
+    {
+      "id": "hh-027",
+      "de": "Jeder Kenner der Hysterie wird aber bemerken, daß der hier geschilderte psychische Mechanismus nicht bloß vereinzelte hysterische Zufälle, sondern große Stücke des Symptombildes der Hysterie sowie einen geradezu auffälligen Charakterzug derselben aufzuklären vermag. Halten wir fest, daß es die peinlichen Kontrastvorstellungen, welche das normale Bewußtsein hemmt und zurückweist, waren, die im Momente der hysterischen Disposition hervortraten und den Weg zur Körperinnervation fanden, so haben wir den Schlüssel auch zum Verständnis der Eigentümlichkeit hysterischer Anfallsdelirien in der Hand. Es ist nicht zufällig, daß die hysterischen Delirien der Nonnen in den Epidemien des Mittelalters aus schweren Gotteslästerungen und ungezügelter Erotik bestanden, oder daß gerade bei wohlerzogenen und artigen Knaben, wie Charcot (Leçons du Mardi, vol. I.) hervorhebt, hysterische Anfälle vorkommen, in denen jeder Gassenbüberei, jeder Bubentollheit und Unart freier Lauf gelassen wird. Die unterdrückten und mühsam unterdrückten Vorstellungsreihen sind es, die hier infolge einer Art von Gegenwillen in Aktion umgesetzt werden, wenn die Person der hysterischen Erschöpfung verfallen ist. Ja der Zusammenhang ist vielleicht mitunter ein intimerer, indem gerade durch die mühevolle Unterdrückung jener hysterische Zustand erzeugt wird, — auf dessen psychologische Kennzeichnung ich hier übrigens nicht eingegangen bin. Ich habe es hier nur mit der Erklärung zu tun, warum — jenen Zustand hysterischer Disposition vorausgesetzt — die Symptome so ausfallen, wie wir sie tatsächlich beobachten.",
+      "fa": "اما هر کس با هیستری آشنا باشد درمی‌یابد که سازوکار روانی توصیف‌شده در اینجا نه‌تنها می‌تواند عوارض پراکنده‌ی هیستریک، بلکه بخش‌های بزرگی از تصویر نشانه‌شناختی هیستری و نیز یکی از ویژگی‌های به‌راستی چشمگیر منش آن را روشن سازد. اگر در نظر داشته باشیم که همین بازنمایی‌های متضادِ رنج‌آور، که آگاهی بهنجار آنها را مهار و طرد می‌کند، در لحظه‌ی آمادگی هیستریک سر برآورده و به عصب‌دهی بدن راه یافته‌اند، کلید فهم خصوصیت هذیان‌های حمله‌ای هیستریک را نیز در دست داریم. تصادفی نیست که هذیان‌های هیستریک راهبه‌ها در همه‌گیری‌های قرون وسطی از کفرگویی‌های شدید و شهوت‌ورزی مهارگسیخته تشکیل می‌شدند، یا اینکه درست در پسران خوش‌تربیت و مؤدب، چنان‌که شارکو (درس‌های سه‌شنبه، جلد اول) تأکید می‌کند، حمله‌های هیستریکی رخ می‌دهند که در آنها هرگونه ولگردی، شیطنت و بدرفتاری آزادانه مجال بروز می‌یابد. این رشته‌های بازنماییِ سرکوب‌شده، و به‌زحمت سرکوب‌شده، هستند که در اینجا بر اثر نوعی ضداراده به عمل درمی‌آیند، هنگامی که شخص دچار فرسودگی هیستریک شده است. آری، شاید گاهی این پیوند نزدیک‌تر نیز باشد، از آن رو که درست از طریق سرکوب دشوار آنها آن حالت هیستریک پدید می‌آید ــ که البته در اینجا به توصیف روان‌شناختی آن نپرداخته‌ام. در اینجا فقط با توضیح این مسئله سروکار دارم که چرا ــ با فرض آن حالت آمادگی هیستریک ــ نشانه‌ها به همان صورتی پدیدار می‌شوند که عملاً مشاهده می‌کنیم.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "psychische Mechanismus",
+          "fa": "سازوکار روانی"
+        },
+        {
+          "de": "peinlichen Kontrastvorstellungen",
+          "fa": "بازنمایی‌های متضادِ رنج‌آور"
+        },
+        {
+          "de": "normale Bewußtsein",
+          "fa": "آگاهی بهنجار"
+        },
+        {
+          "de": "Körperinnervation",
+          "fa": "عصب‌دهی بدن"
+        },
+        {
+          "de": "Gegenwillen",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "hysterischen Erschöpfung",
+          "fa": "فرسودگی هیستریک"
+        }
+      ]
+    },
+    {
+      "id": "hh-028",
+      "de": "Im ganzen verdankt die Hysterie diesem Hervortreten des Gegenwillens jenen dämonischen Zug, der ihr so häufig zukommt, der sich darin äußert, daß die Kranken gerade dann und dort etwas nicht können, wo sie es am sehnlichsten wollen, daß sie das genaue Gegenteil von dem tun, um was man sie gebeten hat, und daß sie, was ihnen am teuersten ist, beschimpfen und verdächtigen müssen. Die Charakterperversion der Hysterie, der Kitzel, das Schlechte zu tun, sich krank stellen zu müssen, wo sie sehnlichst die Gesundheit wünschen, — wer hysterische Kranke kennt, weiß, daß dieser Zwang oft genug die tadellosesten Charaktere betrifft, die ihren Kontrastvorstellungen für eine Zeit hilflos preisgegeben sind.",
+      "fa": "در مجموع، هیستری آن خصلت اهریمنی را که چنین غالباً از آن برخوردار است، مدیون این سر برآوردن ضداراده است؛ خصلتی که در این امر نمود می‌یابد که بیماران درست در همان زمان و جایی که چیزی را بیش از هر چیز آرزو می‌کنند، از انجام آن ناتوان‌اند، درست عکس آنچه از ایشان خواسته شده انجام می‌دهند و ناچارند آنچه را برایشان از همه عزیزتر است دشنام دهند و مورد سوءظن قرار دهند. انحراف منش در هیستری، کشش به انجام کار بد، ناچاری به بیمار وانمود کردن خود در جایی که مشتاقانه خواهان سلامت‌اند ــ هر کس بیماران هیستریک را بشناسد می‌داند که این اجبار چه‌بسا بی‌عیب‌ترین منش‌ها را گرفتار می‌کند؛ کسانی که برای مدتی بی‌دفاع در چنگ بازنمایی‌های متضاد خود رها شده‌اند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "Gegenwillens",
+          "fa": "ضداراده"
+        },
+        {
+          "de": "dämonischen Zug",
+          "fa": "خصلت اهریمنی"
+        },
+        {
+          "de": "Charakterperversion",
+          "fa": "انحراف منش"
+        },
+        {
+          "de": "Zwang",
+          "fa": "اجبار"
+        },
+        {
+          "de": "Kontrastvorstellungen",
+          "fa": "بازنمایی‌های متضاد"
+        }
+      ]
+    },
+    {
+      "id": "hh-029",
+      "de": "Die Frage: Was wird aus den gehemmten Vorsätzen? scheint für das normale Vorstellungsleben sinnlos zu sein. Man möchte darauf antworten, sie kommen eben nicht zustande. Das Studium der Hysterie zeigt, daß sie dennoch Zustandekommen, d. h. daß die ihnen entsprechende materielle Veränderung erhalten bleibt, und daß sie aufbewahrt werden, in einer Art von Schattenreich eine ungeahnte Existenz fristen, bis sie als Spuk hervortreten und sich des Körpers bemächtigen, der sonst dem herrschenden Ichbewußtsein gedient hat.",
+      "fa": "این پرسش که بر سر قصدهای مهارشده چه می‌آید، برای حیات بهنجار بازنمایی‌ها بی‌معنا به نظر می‌رسد. آدمی مایل است پاسخ دهد که آنها اساساً تحقق نمی‌یابند. مطالعه‌ی هیستری نشان می‌دهد که آنها با وجود این تحقق می‌یابند؛ یعنی تغییر مادی متناظر با آنها باقی می‌ماند و آنها حفظ می‌شوند، در نوعی قلمرو سایه‌ها به هستیِ دور از گمانی ادامه می‌دهند، تا آنکه همچون اشباح سر برآورند و بدنی را به تصرف خود درآورند که در غیر این صورت در خدمت آگاهیِ منِ حاکم بوده است.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "gehemmten Vorsätzen",
+          "fa": "قصدهای مهارشده"
+        },
+        {
+          "de": "normale Vorstellungsleben",
+          "fa": "حیات بهنجار بازنمایی‌ها"
+        },
+        {
+          "de": "materielle Veränderung",
+          "fa": "تغییر مادی"
+        },
+        {
+          "de": "Schattenreich",
+          "fa": "قلمرو سایه‌ها"
+        },
+        {
+          "de": "Ichbewußtsein",
+          "fa": "آگاهیِ منِ حاکم"
+        }
+      ]
+    },
+    {
+      "id": "hh-030",
+      "de": "Ich habe vorhin gesagt, daß dieser Mechanismus ein exquisit hysterischer ist; ich muß hinzufügen, daß er nicht ausschließlich der Hysterie zukommt. Er findet sich in auffälliger Weise beim tic convulsif wieder, einer Neurose, die so viel symptomatische Ähnlichkeit mit der Hysterie hat, daß ihr ganzes Bild als Teilerscheinung der Hysterie auftreten kann, so daß Charcot, wenn ich seine Lehren darüber nicht von Grund aus mißverstanden habe, nach längerer Sonderung kein anderes Unterscheidungsmerkmal gelten lassen kann, als daß der hysterische Tic sich wieder einmal löst, der echte fortbestehen bleibt. Das Bild eines schweren tic convulsif setzt sich bekanntlich zusammen aus unwillkürlichen Bewegungen, häufig (nach Charcot und Guinon immer) vom Charakter der Grimassen oder einmal zweckmäßig gewesener Verrichtungen, aus Koprolalie, Echolalie und Zwangsvorstellungen aus der Reihe der folie de doute. Es ist nun überraschend zu hören, daß Guinon, dem das Eingehen in den psychischen Mechanismus dieser Symptome ferne liegt, von einigen seiner Kranken berichtet, sie seien zu ihren Zuckungen und Grimassen auf dem Wege der Objektivierung der Kontrastvorstellung gelangt.",
+      "fa": "پیش‌تر گفتم که این سازوکار به‌طور بارزی هیستریک است؛ باید بیفزایم که منحصراً به هیستری تعلق ندارد. این سازوکار به‌طرزی چشمگیر در تیک تشنجی نیز یافت می‌شود؛ روان‌نژندی‌ای که از حیث نشانه‌ها چنان شباهتی به هیستری دارد که تمامی تصویر آن می‌تواند به‌عنوان پدیده‌ای جزئی از هیستری ظاهر شود، چنان‌که شارکو، اگر آموزه‌های او را در این‌باره از اساس بد نفهمیده باشم، پس از مدتی طولانی تفکیک این دو، هیچ معیار تمایز دیگری را معتبر نمی‌داند جز اینکه تیک هیستریک سرانجام برطرف می‌شود و تیک واقعی پابرجا می‌ماند. چنان‌که می‌دانیم، تصویر یک تیک تشنجی شدید از حرکات غیرارادی، که غالباً (به نظر شارکو و گینون همواره) به شکل اداهای چهره یا اعمالی هستند که زمانی هدفمند بوده‌اند، و نیز از کوپرولالی، اکولالی و بازنمایی‌های اجباری از سنخ جنون شک تشکیل می‌شود. اکنون شگفت‌آور است که می‌شنویم گینون، که پرداختن به سازوکار روانی این نشانه‌ها از حوزه‌ی توجه او دور است، درباره‌ی برخی بیمارانش گزارش می‌دهد که آنان از راه عینیت‌یابی بازنمایی متضاد به پرش‌های عضلانی و اداهای چهره‌ی خود رسیده‌اند.",
+      "en_note": "متن انگلیسی فعلاً منتشر نشده است.",
+      "alignments": [
+        {
+          "de": "tic convulsif",
+          "fa": "تیک تشنجی"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی‌ای"
+        },
+        {
+          "de": "unwillkürlichen Bewegungen",
+          "fa": "حرکات غیرارادی"
+        },
+        {
+          "de": "Koprolalie",
+          "fa": "کوپرولالی"
+        },
+        {
+          "de": "Echolalie",
+          "fa": "اکولالی"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "بازنمایی‌های اجباری"
+        },
+        {
+          "de": "folie de doute",
+          "fa": "جنون شک"
+        },
+        {
+          "de": "Objektivierung der Kontrastvorstellung",
+          "fa": "عینیت‌یابی بازنمایی متضاد"
         }
       ]
     }
