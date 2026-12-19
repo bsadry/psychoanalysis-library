@@ -4,7 +4,7 @@
   "title_en": "The Neuro-Psychoses of Defence",
   "year": 1894,
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۵۹–۷۴",
-  "status": "بندهای ۱ تا ۴۳",
+  "status": "متن آلمانی و ترجمه فارسی کامل؛ ۴۴ بند؛ انگلیسی و پانویس‌ها در دست تکمیل",
   "paragraphs": [
     {
       "id": "p1",
@@ -1504,6 +1504,43 @@
         {
           "de": "elektrische Ladung",
           "fa": "باری الکتریکی"
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "section": "III",
+      "de": "Man kann diese Hypothese, die übrigens bereits unserer Theorie des „Abreagierens“ (Vorläufige Mitteilung, 1893) zugrunde liegt, in demselben Sinne verwenden, wie es die Physiker mit der Annahme des strömenden elektrischen Fluidums tun. Gerechtfertigt ist sie vorläufig durch ihre Brauchbarkeit zur Zusammenfassung und Erklärung mannigfaltiger psychischer Zustände.\n\nWien, Ende Jänner 1894",
+      "fa": "می‌توان این فرضیه را، که گذشته از این از پیش در بنیادِ نظریه‌ی «واکنش‌زداییِ» ما (گزارشِ مقدماتی، ۱۸۹۳) قرار دارد، به همان معنایی به کار برد که فیزیک‌دانان فرضِ سیالِ الکتریکیِ جاری را به کار می‌برند. این فرضیه فعلاً به‌واسطه‌ی کارآمدی‌اش در جمع‌بندی و تبیینِ حالاتِ روانیِ گوناگون موجه است.\n\nوین، پایانِ ژانویه‌ی ۱۸۹۴",
+      "en": "",
+      "alignments": [
+        {
+          "de": "Hypothese",
+          "fa": "فرضیه"
+        },
+        {
+          "de": "Abreagierens",
+          "fa": "واکنش‌زداییِ"
+        },
+        {
+          "de": "Vorläufige Mitteilung",
+          "fa": "گزارشِ مقدماتی"
+        },
+        {
+          "de": "Physiker",
+          "fa": "فیزیک‌دانان"
+        },
+        {
+          "de": "strömenden elektrischen Fluidums",
+          "fa": "سیالِ الکتریکیِ جاری"
+        },
+        {
+          "de": "Zusammenfassung und Erklärung",
+          "fa": "جمع‌بندی و تبیینِ"
+        },
+        {
+          "de": "psychischer Zustände",
+          "fa": "حالاتِ روانیِ گوناگون"
         }
       ]
     }
