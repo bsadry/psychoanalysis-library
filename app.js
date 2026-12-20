@@ -46,20 +46,32 @@ function linkGermanPersian(de,fa,p){
 }
 
 
-/* Project rule: each newly added page must cover >=50% of words in each of
-   German/source, Persian and English with explicit semantic trilingual links.
-   A phrase is used where a word-for-word translation is not grammatical. */
+/* Project rule: explicitly link only meaningful specialist terms, named entities,
+   and specific concepts in each of the three languages; never whole sentences.
+   Prefer single words or the shortest semantic phrase. */
 function trilingualRanges(p) {
- const keys=["de","fa","en"], cursors=[0,0,0], groups=[];
+ const keys=["de","fa","en"], used=[[],[],[]], groups=[];
+ const letter=c=>!!c&&/[\p{L}\p{M}\u200c]/u.test(c);
+ function all(t,w){
+  const found=[];let start=0;
+  while((start=t.indexOf(w,start))!==-1){
+   const end=start+w.length;
+   if((!letter(w[0])||!letter(t[start-1]))&&(!letter(w[w.length-1])||!letter(t[end])))found.push({start,end});
+   start=end;
+  }
+  return found;
+ }
  for (const pair of p.trilingual || []) {
   const ranges=keys.map((key,i)=>{
    const term=pair[key], full=p[key];
    if(typeof full!=="string"||typeof term!=="string"||!term.trim())return null;
-   const start=full.indexOf(term,cursors[i]);
-   return start<0?null:{start,end:start+term.length};
+   const candidates=all(full,term);
+   const free=r=>r&&!used[i].some(x=>r.start<x.end&&x.start<r.end);
+   const explicit=pair[key+"Occurrence"];
+   return explicit? (free(candidates[explicit-1])?candidates[explicit-1]:null):candidates.find(free);
   });
   if(ranges.some(r=>!r))continue;
-  ranges.forEach((r,i)=>cursors[i]=r.end);
+  ranges.forEach((r,i)=>used[i].push(r));
   groups.push(ranges);
  }
  return groups;
@@ -72,8 +84,8 @@ function linkThreeLanguages(de,fa,en,p) {
   const raw=p[["de","fa","en"][k]];
   el.replaceChildren();
   let pos=0;
-  groups.forEach((ranges,j)=>{
-   const r=ranges[k];
+  const ordered=groups.map((ranges,j)=>({r:ranges[k],j})).sort((a,b)=>a.r.start-b.r.start);
+  ordered.forEach(({r,j})=>{
    el.append(document.createTextNode(raw.slice(pos,r.start)));
    const span=document.createElement("span");
    span.textContent=raw.slice(r.start,r.end);
@@ -90,7 +102,6 @@ function linkThreeLanguages(de,fa,en,p) {
  });
  return true;
 }
-
 function renderArticle(a){const french=a.source_lang==="fr";const heads=document.querySelectorAll(".column-headings h3");heads[1].textContent=french?"متنِ فرانسویِ فروید":"متن آلمانی فروید";heads[2].textContent=french?"ترجمه‌ی فارسی از متنِ فرانسوی":"ترجمه فارسی هوشواره از متن آلمانی";const heading=document.getElementById("article-title");heading.replaceChildren();for(const [label,lang,dir] of [[a.title_fa,"fa","rtl"],[a.title,a.source_lang||"de","ltr"],[a.title_en,"en","ltr"]]){if(!label)continue;const line=document.createElement("span");line.lang=lang;line.dir=dir;line.style.cssText="display:block;text-align:"+ (lang==="fa"?"right":"left")+";line-height:1.6;margin:4px 0;"+(lang==="fa"?"font-family:var(--fa-font);":"font-family:var(--latin-font);");const year=a.year?(lang==="fa"?String(a.year).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[Number(d)]):a.year):"";line.textContent=label+(year?" ("+year+")":"");heading.append(line);}document.getElementById("article-status").textContent=a.status;content.replaceChildren();const total=Math.max(1,Math.ceil(a.paragraphs.length/pageSize));currentPage=Math.min(currentPage,total-1);a.paragraphs.slice(currentPage*pageSize,(currentPage+1)*pageSize).forEach((p,i)=>{const row=document.createElement("article");row.className="text-row";row.id=p.id;const num=document.createElement("div");num.className="paragraph-number";num.textContent=new Intl.NumberFormat("fa-IR").format(p.originalNumber??(currentPage*pageSize+i+1));const de=document.createElement("section");de.className="language german";de.lang=a.source_lang||"de";de.dir="ltr";de.textContent=p.de;const fa=document.createElement("section");fa.className="language persian";fa.lang="fa";fa.dir="rtl";fa.textContent=p.fa;const en=document.createElement("section");en.className="language english";en.lang="en";en.dir=typeof p.en==="string"?"ltr":"rtl";en.lang=typeof p.en==="string"?"en":"fa";en.textContent=p.en??p.en_note;if(typeof p.en==="string"){en.style.fontFamily="var(--latin-font)";en.style.fontSize="var(--reader-size)";en.style.textAlign="left";en.style.color="var(--ink)";}if(!linkThreeLanguages(de,fa,en,p)){linkTerms(fa,en,p);if(french||typeof p.en!=="string")linkGermanPersian(de,fa,p);else if(!Array.isArray(p.terms)||!p.terms.length)linkGermanPersian(de,fa,p);}if(p.notes?.length){const d=document.createElement("details");d.style.cssText="font-size:0.8em;margin-top:12px;border-top:1px solid var(--rule);padding-top:6px;";const summary=document.createElement("summary");summary.textContent="پانویس‌ها و توضیحاتِ منبع ("+fmt.format(p.notes.length)+")";d.append(summary);const list=document.createElement("ol");for(const note of p.notes){const li=document.createElement("li");li.textContent=note;list.append(li);}d.append(list);fa.append(d);}row.append(num,de,fa,en);content.append(row)});nav.replaceChildren();const makeButton=(label,delta,disabled)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.disabled=disabled;b.style.cssText="font:inherit;padding:6px 12px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:3px;";b.onclick=()=>{currentPage+=delta;renderArticle(a);syncReaderUrl();window.scrollTo(0,0)};return b};const sections=activeWork?.chapters?.length?activeWork.chapters:[{id:"",paragraphs:a.paragraphs}];const allPages=sections.flatMap(c=>Array.from({length:Math.max(1,Math.ceil(c.paragraphs.length/pageSize))},(_,page)=>({id:c.id,page})));const globalPage=Math.max(0,allPages.findIndex(p=>p.id===(chapterSelect.disabled?"":chapterSelect.value)&&p.page===currentPage));const goGlobal=(label,index,disabled)=>{const b=makeButton(label,0,disabled);b.onclick=()=>{const target=allPages[index];if(!target)return;if(!chapterSelect.disabled)chapterSelect.value=target.id;currentPage=target.page;renderArticle(chapterView(activeWork,sections.find(c=>c.id===target.id&&target.id)));syncReaderUrl();window.scrollTo(0,0);};return b;};const indicator=document.createElement("span");indicator.textContent="صفحه‌ی "+fmt.format(globalPage+1)+" از "+fmt.format(allPages.length);nav.append(goGlobal("صفحه‌ی قبل",globalPage-1,globalPage===0));for(let i=0;i<allPages.length;i++){const b=goGlobal(fmt.format(i+1),i,false);b.className="page-number-button";b.setAttribute("aria-label","صفحه‌ی "+fmt.format(i+1));b.style.minWidth="36px";b.style.cursor="pointer";if(i===globalPage){b.setAttribute("aria-current","page");b.style.background="var(--ink)";b.style.color="var(--paper)";b.style.fontWeight="bold";}nav.append(b);}nav.append(goGlobal("صفحه‌ی بعد",globalPage+1,globalPage===allPages.length-1));document.querySelector(".source-note").textContent=(french?"متن فرانسوی: ":"متن آلمانی: ")+a.source+(a.english_reference?" | "+a.english_reference:"");}
 const works=[["hypnotic-cure","موردی از درمان هیپنوتیزمی"],["charcot","شارکو"],["motor-paralyses","ملاحظاتی برای مطالعه‌ی تطبیقیِ فلج‌های حرکتیِ ارگانیک و هیستریک"],["defence-neuropsychoses","روان‌نژندی‌های دفاعی"],["report-paris-berlin","گزارش سفر مطالعاتی من به پاریس و برلین"],["studies-on-hysteria","مطالعاتی درباره‌ی هیستری"]];workSelect.replaceChildren();for(const [id,title] of works){const o=document.createElement("option");o.value=id;o.textContent=title;workSelect.append(o);}let loadId=0;
 const chapterLabel=document.createElement("label");chapterLabel.textContent="بخش";const chapterSelect=document.createElement("select");chapterSelect.id="chapter-select";chapterLabel.append(chapterSelect);workSelect.closest("label").firstChild.textContent="نوشتار";workSelect.closest("label").after(chapterLabel);
