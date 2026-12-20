@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۹۲ (صفحاتِ PDF: ۸۳–۹۸؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–12",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۳۲؛ گزارشِ مقدماتی، بخش III کامل شد",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۹۶ (صفحاتِ PDF: ۸۳–۱۰۲؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–15",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۴۱؛ گزارشِ مقدماتی، بخش IV کامل شد",
   "chapters": [
     {
       "id": "prefaces",
@@ -2480,6 +2480,1637 @@
           ],
           "notes": [
             "۱. یادداشتِ RSE (ص. ۱۲): پیش‌نویسِ مقدماتیِ این بخش از نوشتار در یادداشتی که پس از مرگ منتشر شده (Freud, 1941b [1892]) و عنوانِ «III» دارد باقی مانده است؛ RSE، جلد ۱، ص. ۱۷۷ و بعد."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preliminary-IV",
+      "title_fa": "گزارشِ مقدماتی — بخش IV",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۹۳–۹۶ (صفحاتِ PDF: ۹۹–۱۰۲)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Preliminary Communication pp. 12–15",
+      "paragraphs": [
+        {
+          "id": "p33",
+          "originalNumber": 33,
+          "de": "Fast die nämlichen Behauptungen, die wir für die hysterischen Dauersymptome aufgestellt haben, können wir auch für die hysterischen Anfälle wiederholen. Wir besitzen, wie bekannt, eine von Charcot gegebene schematische Beschreibung des „großen“ hysterischen Anfalles, welcher zufolge ein vollständiger Anfall vier Phasen erkennen läßt: 1) die epileptoide, 2) die der großen Bewegungen, 3) die der attitudes passionnelles (die halluzinatorische Phase), 4) die des abschließenden Deliriums. Aus der Verkürzung und Verlängerung, dem Ausfall und der Isolierung der einzelnen Phasen läßt Charcot alle jene Formen des hysterischen Anfalles hervorgehen, die man tatsächlich häufiger als die vollständige grande attaque beobachtet.",
+          "fa": "تقریباً همان مدعاهایی را که درباره‌ی نشانه‌های پایدارِ هیستریک طرح کرده‌ایم، می‌توانیم درباره‌ی حملاتِ هیستریک نیز تکرار کنیم. چنان‌که می‌دانیم، وصفی طرح‌واره‌ای از حمله‌ی «بزرگِ» هیستریک به‌دستِ شارکو در اختیار داریم که بنا بر آن، در حمله‌ای کامل چهار مرحله بازشناختنی است: ۱) صرع‌گون، ۲) حرکاتِ بزرگ، ۳) حالاتِ شورمندانه (attitudes passionnelles؛ مرحله‌ی توهمی)، ۴) هذیانِ پایانی. شارکو همه‌ی صورت‌های حمله‌ی هیستریک را که در واقع بیش از حمله‌ی بزرگِ کامل (grande attaque) مشاهده می‌شوند، از کوتاه‌شدن و طولانی‌شدن، حذف و جداسازیِ مراحلِ منفرد مشتق می‌داند.",
+          "en": "What we have asserted of chronic hysterical symptoms can be applied almost completely to hysterical attacks. Charcot, as is well known, has given us a schematic description of the ‘major’ hysterical attack, according to which four phases can be distinguished in a complete attack: (1) the epileptoid phase, (2) the phase of large movements, (3) the phase of ‘attitudes passionnelles’ (the hallucinatory phase), and (4) the phase of terminal delirium. Charcot derives all those forms of hysterical attack which are in practice met with more often than the complete ‘grande attaque’, from the abbreviation or prolongation, absence or isolation of these four distinct phases.²",
+          "trilingual": [
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حملاتِ",
+              "en": "attacks"
+            },
+            {
+              "de": "Charcot",
+              "fa": "شارکو",
+              "en": "Charcot"
+            },
+            {
+              "de": "schematische",
+              "fa": "طرح‌واره‌ای",
+              "en": "schematic"
+            },
+            {
+              "de": "Beschreibung",
+              "fa": "وصفی",
+              "en": "description"
+            },
+            {
+              "de": "großen",
+              "fa": "بزرگِ",
+              "en": "major"
+            },
+            {
+              "de": "Anfalles",
+              "fa": "حمله‌ی",
+              "en": "attack"
+            },
+            {
+              "de": "vollständiger",
+              "fa": "کامل",
+              "en": "complete"
+            },
+            {
+              "de": "Phasen",
+              "fa": "مرحله",
+              "en": "phases"
+            },
+            {
+              "de": "epileptoide",
+              "fa": "صرع‌گون",
+              "en": "epileptoid"
+            },
+            {
+              "de": "Bewegungen",
+              "fa": "حرکاتِ",
+              "en": "movements"
+            },
+            {
+              "de": "attitudes passionnelles",
+              "fa": "حالاتِ شورمندانه",
+              "en": "attitudes passionnelles"
+            },
+            {
+              "de": "halluzinatorische",
+              "fa": "توهمی",
+              "en": "hallucinatory"
+            },
+            {
+              "de": "Deliriums",
+              "fa": "هذیانِ",
+              "en": "delirium"
+            },
+            {
+              "de": "abschließenden",
+              "fa": "پایانی",
+              "en": "terminal"
+            },
+            {
+              "de": "Verkürzung",
+              "fa": "کوتاه‌شدن",
+              "en": "abbreviation"
+            },
+            {
+              "de": "Verlängerung",
+              "fa": "طولانی‌شدن",
+              "en": "prolongation"
+            },
+            {
+              "de": "Ausfall",
+              "fa": "حذف",
+              "en": "absence"
+            },
+            {
+              "de": "Isolierung",
+              "fa": "جداسازیِ",
+              "en": "isolation"
+            },
+            {
+              "de": "Formen",
+              "fa": "صورت‌های",
+              "en": "forms"
+            },
+            {
+              "de": "grande attaque",
+              "fa": "grande attaque",
+              "en": "grande attaque"
+            },
+            {
+              "de": "einzelnen",
+              "fa": "منفرد",
+              "en": "distinct"
+            },
+            {
+              "de": "Dauersymptome",
+              "fa": "نشانه‌های پایدارِ",
+              "en": "symptoms"
+            },
+            {
+              "de": "Charcot",
+              "fa": "شارکو",
+              "en": "Charcot"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌ای",
+              "en": "attack"
+            },
+            {
+              "de": "Phasen",
+              "fa": "مراحلِ",
+              "en": "phases"
+            }
+          ],
+          "notes": [
+            "۲. یادداشتِ RSE (ص. ۱۲): بنگرید به Charcot, 1887, p. 261."
+          ]
+        },
+        {
+          "id": "p34",
+          "originalNumber": 34,
+          "de": "Unser Erklärungsversuch knüpft an die dritte Phase, die der attitudes passionnelles an. Wo dieselbe ausgeprägt ist, liegt in ihr die halluzinatorische Reproduktion einer Erinnerung bloß, welche für den Ausbruch der Hysterie bedeutsam war, die Erinnerung an das eine große Trauma der κατ’ ἐξοχήν sogenannten traumatischen Hysterie oder an eine Reihe von zusammengehörigen Partialtraumen, wie sie der gemeinen Hysterie zugrunde liegen. Oder endlich der Anfall bringt jene Geschehnisse wieder, welche durch ihr Zusammentreffen mit einem Momente besonderer Disposition zu Traumen erhoben worden sind.",
+          "fa": "کوششِ ما برای تبیین به مرحله‌ی سوم، یعنی حالاتِ شورمندانه، پیوند می‌خورد. هرگاه این مرحله آشکار باشد، در آن بازتولیدِ توهمیِ خاطره‌ای عیان می‌شود که برای آغازِ هیستری اهمیت داشته است؛ خاطره‌ی یک ترومای بزرگِ هیستری‌ای که به معنای اخص (κατ’ ἐξοχήν) تروماتیک خوانده می‌شود، یا خاطره‌ی رشته‌ای از تروماهای جزئیِ مرتبط که در بنیادِ هیستریِ معمول قرار دارند. یا سرانجام حملهْ آن رخدادهایی را بازمی‌آورد که به سببِ تقارن با لحظه‌ای از آمادگیِ خاص، به مرتبه‌ی تروماها ارتقا یافته‌اند.",
+          "en": "Our attempted explanation takes its start from the third of these phases, that of the ‘attitudes passionnelles’. Where this is present in a well-marked form, it exhibits the hallucinatory reproduction of a memory which was of importance in bringing about the onset of the hysteria – the memory either of a single major trauma (which we find par excellence in what is called traumatic hysteria) or of a series of interconnected part-traumas (such as underlie common hysteria). Or, lastly, the attack may revive the events which have become emphasized owing to their coinciding with a moment of special disposition to trauma.",
+          "trilingual": [
+            {
+              "de": "Erklärungsversuch",
+              "fa": "تبیین",
+              "en": "explanation"
+            },
+            {
+              "de": "dritte",
+              "fa": "سوم",
+              "en": "third"
+            },
+            {
+              "de": "Phase",
+              "fa": "مرحله‌ی",
+              "en": "phases"
+            },
+            {
+              "de": "attitudes passionnelles",
+              "fa": "حالاتِ شورمندانه",
+              "en": "attitudes passionnelles"
+            },
+            {
+              "de": "ausgeprägt",
+              "fa": "آشکار",
+              "en": "well-marked"
+            },
+            {
+              "de": "halluzinatorische",
+              "fa": "توهمیِ",
+              "en": "hallucinatory"
+            },
+            {
+              "de": "Reproduktion",
+              "fa": "بازتولیدِ",
+              "en": "reproduction"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ای",
+              "en": "memory"
+            },
+            {
+              "de": "Ausbruch",
+              "fa": "آغازِ",
+              "en": "onset"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "bedeutsam",
+              "fa": "اهمیت",
+              "en": "importance"
+            },
+            {
+              "de": "große",
+              "fa": "بزرگِ",
+              "en": "major"
+            },
+            {
+              "de": "Trauma",
+              "fa": "ترومای",
+              "en": "trauma"
+            },
+            {
+              "de": "κατ’ ἐξοχήν",
+              "fa": "κατ’ ἐξοχήν",
+              "en": "par excellence"
+            },
+            {
+              "de": "traumatischen",
+              "fa": "تروماتیک",
+              "en": "traumatic"
+            },
+            {
+              "de": "Reihe",
+              "fa": "رشته‌ای",
+              "en": "series"
+            },
+            {
+              "de": "Partialtraumen",
+              "fa": "تروماهای جزئیِ",
+              "en": "part-traumas"
+            },
+            {
+              "de": "zusammengehörigen",
+              "fa": "مرتبط",
+              "en": "interconnected"
+            },
+            {
+              "de": "gemeinen",
+              "fa": "معمول",
+              "en": "common"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حملهْ",
+              "en": "attack"
+            },
+            {
+              "de": "Geschehnisse",
+              "fa": "رخدادهایی",
+              "en": "events"
+            },
+            {
+              "de": "Zusammentreffen",
+              "fa": "تقارن",
+              "en": "coinciding"
+            },
+            {
+              "de": "Momente",
+              "fa": "لحظه‌ای",
+              "en": "moment"
+            },
+            {
+              "de": "besonderer",
+              "fa": "خاص",
+              "en": "special"
+            },
+            {
+              "de": "Disposition",
+              "fa": "آمادگیِ",
+              "en": "disposition"
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماها",
+              "en": "trauma"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memory"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستریِ",
+              "en": "hysteria"
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "originalNumber": 35,
+          "de": "Es gibt aber auch Anfälle, die anscheinend nur aus motorischen Phänomenen bestehen, denen eine phase passionnelle fehlt. Gelingt es bei einem solchen Anfalle von allgemeinen Zuckungen, kataleptischer Starre oder bei einer attaque de sommeil, sich während desselben in Rapport mit dem Kranken zu setzen, oder noch besser, gelingt es, den Anfall in der Hypnose hervorzurufen, so findet man, daß auch hier die Erinnerung an das psychische Trauma oder an eine Reihe von Traumen zugrunde liegt, die sich sonst in einer halluzinatorischen Phase auffällig macht. Ein kleines Mädchen leidet seit Jahren an Anfällen von allgemeinen Krämpfen, die man für epileptische halten könnte und auch gehalten hat. Sie wird zum Zwecke der Differentialdiagnose hypnotisiert und verfällt sofort in ihren Anfall. Befragt: Was siehst du denn jetzt? antwortet sie aber: Der Hund, der Hund kommt, und wirklich ergibt sich, daß der erste Anfall dieser Art nach einer Verfolgung durch einen wilden Hund aufgetreten war. Der Erfolg der Therapie vervollständigt dann die diagnostische Entscheidung.",
+          "fa": "اما حملاتی نیز وجود دارند که ظاهراً تنها از پدیده‌های حرکتی تشکیل شده‌اند و مرحله‌ی شورمندانه (phase passionnelle) را ندارند. اگر در خلالِ چنین حمله‌ای از پرش‌های عضلانیِ عمومی، خشکیِ کاتالپتیک یا حمله‌ی خواب (attaque de sommeil)، بتوان با بیمار ارتباط (Rapport) برقرار کرد، یا بهتر از آن، اگر بتوان حمله را در هیپنوز برانگیخت، درمی‌یابیم که اینجا نیز خاطره‌ی ترومای روانی یا رشته‌ای از تروماها در بنیاد قرار دارد که در مواردِ دیگر در مرحله‌ای توهمی آشکار می‌شود. دخترکی سال‌هاست از حملاتِ تشنجِ عمومی رنج می‌برد که می‌توان آن‌ها را صرعی دانست و در واقع چنین نیز پنداشته‌اند. او به قصدِ تشخیصِ افتراقی هیپنوتیزم می‌شود و بی‌درنگ دچارِ حمله‌اش می‌گردد. اما در پاسخ به این پرسش که اکنون چه می‌بینی، می‌گوید: سگ، سگ می‌آید؛ و به‌راستی روشن می‌شود که نخستین حمله از این نوع پس از تعقیب‌شدن به‌دستِ سگی وحشی پدید آمده بود. موفقیتِ درمان سپس تصمیمِ تشخیصی را تکمیل می‌کند.",
+          "en": "There are also attacks, however, which appear to consist exclusively of motor phenomena and in which the phase of attitudes passionnelles is absent. If one can succeed in getting into rapport with the patient during an attack such as this of generalized clonic spasms or cataleptic rigidity, or during an attaque de sommeil [attack of sleep] – or if, better still, one can succeed in provoking the attack under hypnosis – one finds that here, too, there is an underlying memory of the psychical trauma or series of traumas, which usually comes to our notice in a hallucinatory phase. Thus, a little girl suffered for years from attacks of general convulsions which could well be, and indeed were, regarded as epileptic. She was hypnotized with a view to a differential diagnosis, and promptly had one of her attacks. She was asked what she was seeing and replied ‘The dog! The dog’s coming!’; and in fact it turned out that she had had the first of her attacks after being chased by a savage dog. The success of the treatment confirmed the choice of diagnosis.",
+          "trilingual": [
+            {
+              "de": "Anfälle",
+              "fa": "حملاتی",
+              "en": "attacks"
+            },
+            {
+              "de": "motorischen",
+              "fa": "حرکتی",
+              "en": "motor"
+            },
+            {
+              "de": "Phänomenen",
+              "fa": "پدیده‌های",
+              "en": "phenomena"
+            },
+            {
+              "de": "phase passionnelle",
+              "fa": "مرحله‌ی شورمندانه",
+              "en": "attitudes passionnelles"
+            },
+            {
+              "de": "Zuckungen",
+              "fa": "پرش‌های عضلانیِ",
+              "en": "clonic spasms"
+            },
+            {
+              "de": "allgemeinen",
+              "fa": "عمومی",
+              "en": "generalized"
+            },
+            {
+              "de": "kataleptischer",
+              "fa": "کاتالپتیک",
+              "en": "cataleptic"
+            },
+            {
+              "de": "Starre",
+              "fa": "خشکیِ",
+              "en": "rigidity"
+            },
+            {
+              "de": "attaque de sommeil",
+              "fa": "حمله‌ی خواب",
+              "en": "attaque de sommeil"
+            },
+            {
+              "de": "Rapport",
+              "fa": "ارتباط",
+              "en": "rapport"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "en": "patient"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "hervorzurufen",
+              "fa": "برانگیخت",
+              "en": "provoking"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memory"
+            },
+            {
+              "de": "psychische",
+              "fa": "روانی",
+              "en": "psychical"
+            },
+            {
+              "de": "Trauma",
+              "fa": "ترومای",
+              "en": "trauma"
+            },
+            {
+              "de": "Reihe",
+              "fa": "رشته‌ای",
+              "en": "series"
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماها",
+              "en": "traumas"
+            },
+            {
+              "de": "halluzinatorischen",
+              "fa": "توهمی",
+              "en": "hallucinatory"
+            },
+            {
+              "de": "Phase",
+              "fa": "مرحله‌ای",
+              "en": "phase"
+            },
+            {
+              "de": "Mädchen",
+              "fa": "دخترکی",
+              "en": "girl"
+            },
+            {
+              "de": "Jahren",
+              "fa": "سال‌هاست",
+              "en": "years"
+            },
+            {
+              "de": "Krämpfen",
+              "fa": "تشنجِ",
+              "en": "convulsions"
+            },
+            {
+              "de": "epileptische",
+              "fa": "صرعی",
+              "en": "epileptic"
+            },
+            {
+              "de": "Differentialdiagnose",
+              "fa": "تشخیصِ افتراقی",
+              "en": "differential diagnosis"
+            },
+            {
+              "de": "hypnotisiert",
+              "fa": "هیپنوتیزم",
+              "en": "hypnotized"
+            },
+            {
+              "de": "sofort",
+              "fa": "بی‌درنگ",
+              "en": "promptly"
+            },
+            {
+              "de": "Hund",
+              "fa": "سگ",
+              "en": "dog"
+            },
+            {
+              "de": "erste",
+              "fa": "نخستین",
+              "en": "first"
+            },
+            {
+              "de": "Verfolgung",
+              "fa": "تعقیب‌شدن",
+              "en": "chased"
+            },
+            {
+              "de": "wilden",
+              "fa": "وحشی",
+              "en": "savage"
+            },
+            {
+              "de": "Erfolg",
+              "fa": "موفقیتِ",
+              "en": "success"
+            },
+            {
+              "de": "Therapie",
+              "fa": "درمان",
+              "en": "treatment"
+            },
+            {
+              "de": "diagnostische",
+              "fa": "تشخیصی",
+              "en": "diagnosis"
+            },
+            {
+              "de": "Anfällen",
+              "fa": "حملاتِ",
+              "en": "attacks"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌اش",
+              "en": "attack"
+            },
+            {
+              "de": "allgemeinen",
+              "fa": "عمومی",
+              "en": "general"
+            },
+            {
+              "de": "Hund",
+              "fa": "سگ",
+              "en": "dog"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "originalNumber": 36,
+          "de": "Ein Angestellter, der infolge einer Mißhandlung von seiten seines Chefs hysterisch geworden ist, leidet an Anfällen, in denen er zusammenstürzt, tobt und wütet, ohne ein Wort zu sprechen oder eine Halluzination zu verraten. Der Anfall läßt sich in der Hypnose provozieren und der Kranke gibt nun an, daß er die Szene wieder durchlebt, wie der Herr ihn auf der Straße beschimpft und mit einem Stocke schlägt. Wenige Tage später kommt er mit der Klage wieder, er habe denselben Anfall von neuem gehabt, und diesmal ergibt sich in der Hypnose, daß er die Szene durchlebt hat, an die sich eigentlich der Ausbruch der Krankheit knüpfte; die Szene im Gerichtssaale, als es ihm nicht gelang, Satisfaktion für die Mißhandlung zu erreichen usw.",
+          "fa": "کارمندی که در پیِ بدرفتاریِ رئیسش هیستریک شده است، از حملاتی رنج می‌برد که در آن‌ها به زمین می‌افتد، به تکاپو می‌افتد و خشمگینانه می‌خروشد، بی‌آنکه کلامی بر زبان آورد یا توهمی را آشکار کند. حمله را می‌توان در هیپنوز برانگیخت و بیمار اکنون گزارش می‌دهد که صحنه‌ای را دوباره از سر می‌گذراند که در آن کارفرما در خیابان به او دشنام می‌دهد و با عصایی او را می‌زند. چند روز بعد با شکایت از آنکه همان حمله دوباره رخ داده است بازمی‌گردد، و این بار در هیپنوز آشکار می‌شود که صحنه‌ای را از سر گذرانده که در واقع آغازِ بیماری به آن گره خورده بود؛ صحنه‌ی دادگاه، هنگامی که نتوانسته بود برای بدرفتاریِ صورت‌گرفته دادخواهی‌اش را به نتیجه برساند و جز آن.",
+          "en": "Again, an employee who had become a hysteric as a result of being ill-treated by his superior, suffered from attacks in which he collapsed and fell into a frenzy of rage, but without uttering a word or giving any sign of a hallucination. It was possible to provoke an attack under hypnosis, and the patient then revealed that he was living through the scene in which his employer had abused him in the street and hit him with a stick. A few days later the patient came back and complained of having had another attack of the same kind. On this occasion it turned out under hypnosis that he had been reliving the scene to which the actual onset of the illness was related: the scene in the law court when he failed to obtain satisfaction for his maltreatment.",
+          "trilingual": [
+            {
+              "de": "Angestellter",
+              "fa": "کارمندی",
+              "en": "employee"
+            },
+            {
+              "de": "Mißhandlung",
+              "fa": "بدرفتاریِ",
+              "en": "ill-treated"
+            },
+            {
+              "de": "Chefs",
+              "fa": "رئیسش",
+              "en": "superior"
+            },
+            {
+              "de": "hysterisch",
+              "fa": "هیستریک",
+              "en": "hysteric"
+            },
+            {
+              "de": "Anfällen",
+              "fa": "حملاتی",
+              "en": "attacks"
+            },
+            {
+              "de": "wütet",
+              "fa": "خشمگینانه",
+              "en": "rage"
+            },
+            {
+              "de": "Wort",
+              "fa": "کلامی",
+              "en": "word"
+            },
+            {
+              "de": "Halluzination",
+              "fa": "توهمی",
+              "en": "hallucination"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "provozieren",
+              "fa": "برانگیخت",
+              "en": "provoke"
+            },
+            {
+              "de": "Kranke",
+              "fa": "بیمار",
+              "en": "patient"
+            },
+            {
+              "de": "Szene",
+              "fa": "صحنه‌ای",
+              "en": "scene"
+            },
+            {
+              "de": "Herr",
+              "fa": "کارفرما",
+              "en": "employer"
+            },
+            {
+              "de": "Straße",
+              "fa": "خیابان",
+              "en": "street"
+            },
+            {
+              "de": "beschimpft",
+              "fa": "دشنام می‌دهد",
+              "en": "abused"
+            },
+            {
+              "de": "Stocke",
+              "fa": "عصایی",
+              "en": "stick"
+            },
+            {
+              "de": "Tage",
+              "fa": "روز",
+              "en": "days"
+            },
+            {
+              "de": "Klage",
+              "fa": "شکایت",
+              "en": "complained"
+            },
+            {
+              "de": "Ausbruch",
+              "fa": "آغازِ",
+              "en": "onset"
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماری",
+              "en": "illness"
+            },
+            {
+              "de": "Gerichtssaale",
+              "fa": "دادگاه",
+              "en": "law court"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Szene",
+              "fa": "صحنه‌ی",
+              "en": "scene"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "Mißhandlung",
+              "fa": "بدرفتاریِ",
+              "en": "maltreatment"
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "originalNumber": 37,
+          "de": "Die Erinnerungen, welche in den hysterischen Anfällen hervortreten oder in ihnen geweckt werden können, entsprechen auch in allen anderen Stücken den Anlässen, welche sich uns als Gründe hysterischer Dauersymptome ergeben haben. Wie diese, betreffen sie psychische Traumen, die sich der Erledigung durch Abreagieren oder durch assoziative Denkarbeit entzogen haben; wie diese, fehlen sie gänzlich oder mit ihren wesentlichen Bestandteilen dem Erinnerungsvermögen des normalen Bewußtseins und zeigen sich als zugehörig zu dem Vorstellungsinhalte hypnoider Bewußtseinszustände mit eingeschränkter Assoziation. Endlich gestatten sie auch die therapeutische Probe. Unsere Beobachtungen haben uns oftmals gelehrt, daß eine solche Erinnerung, die bis dahin Anfälle provoziert hatte, dazu unfähig wird, wenn man sie in der Hypnose zur Reaktion und assoziativen Korrektur bringt.",
+          "fa": "خاطراتی که در حملاتِ هیستریک پدیدار می‌شوند یا می‌توان آن‌ها را در خلالِ حملات بیدار کرد، از همه‌ی جهاتِ دیگر نیز با موجباتی متناظرند که برای ما به‌منزله‌ی عللِ نشانه‌های پایدارِ هیستریک آشکار شده‌اند. همچون آن علل، این خاطرات به تروماهای روانی‌ای مربوط‌اند که از فیصله‌یابی از طریقِ واکنش‌زدایی یا کارِ تداعی‌گرانه‌ی اندیشه گریخته‌اند؛ همچون آن‌ها، به‌تمامی یا در مؤلفه‌های اساسی‌شان از قوه‌ی یادآوریِ آگاهیِ بهنجار غایب‌اند و متعلق به محتوای تصوریِ حالاتِ هیپنوئیدِ آگاهی با تداعیِ محدود آشکار می‌شوند. سرانجام آزمونِ درمانی را نیز روا می‌دارند. مشاهداتِ ما بارها به ما آموخته‌اند که چنین خاطره‌ای که تا آن هنگام حملات را برمی‌انگیخت، اگر در هیپنوز به واکنش و تصحیحِ تداعی‌گرانه رسانده شود، دیگر تواناییِ برانگیختنِ حملات را ندارد.",
+          "en": "In all other respects, too, the memories which emerge, or can be aroused, in hysterical attacks correspond to the precipitating causes which we have found at the root of chronic hysterical symptoms. Like these latter causes, the memories underlying hysterical attacks relate to psychical traumas which have not been disposed of by abreaction or by associative thought activity. Like them, they are, whether completely or in essential elements, out of reach of the memory of normal consciousness and are found to belong to the ideational content of hypnoid states of consciousness with restricted association. Finally, too, the therapeutic test can be applied to them. Our observations have often taught us that a memory of this kind which had hitherto provoked attacks ceases to be able to do so after the process of reaction and associative correction have been applied to it under hypnosis.",
+          "trilingual": [
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطراتی",
+              "en": "memories"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfällen",
+              "fa": "حملاتِ",
+              "en": "attacks"
+            },
+            {
+              "de": "hervortreten",
+              "fa": "پدیدار",
+              "en": "emerge"
+            },
+            {
+              "de": "geweckt",
+              "fa": "بیدار",
+              "en": "aroused"
+            },
+            {
+              "de": "entsprechen",
+              "fa": "متناظرند",
+              "en": "correspond"
+            },
+            {
+              "de": "Anlässen",
+              "fa": "موجباتی",
+              "en": "precipitating causes"
+            },
+            {
+              "de": "psychische",
+              "fa": "روانی‌ای",
+              "en": "psychical"
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماهای",
+              "en": "traumas"
+            },
+            {
+              "de": "Abreagieren",
+              "fa": "واکنش‌زدایی",
+              "en": "abreaction"
+            },
+            {
+              "de": "assoziative",
+              "fa": "تداعی‌گرانه‌ی",
+              "en": "associative"
+            },
+            {
+              "de": "gänzlich",
+              "fa": "به‌تمامی",
+              "en": "completely"
+            },
+            {
+              "de": "Bestandteilen",
+              "fa": "مؤلفه‌های",
+              "en": "elements"
+            },
+            {
+              "de": "wesentlichen",
+              "fa": "اساسی‌شان",
+              "en": "essential"
+            },
+            {
+              "de": "Erinnerungsvermögen",
+              "fa": "قوه‌ی یادآوریِ",
+              "en": "memory"
+            },
+            {
+              "de": "normalen",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Bewußtseins",
+              "fa": "آگاهیِ",
+              "en": "consciousness"
+            },
+            {
+              "de": "Vorstellungsinhalte",
+              "fa": "محتوای تصوریِ",
+              "en": "ideational content"
+            },
+            {
+              "de": "hypnoider",
+              "fa": "هیپنوئیدِ",
+              "en": "hypnoid"
+            },
+            {
+              "de": "eingeschränkter",
+              "fa": "محدود",
+              "en": "restricted"
+            },
+            {
+              "de": "Assoziation",
+              "fa": "تداعیِ",
+              "en": "association"
+            },
+            {
+              "de": "therapeutische",
+              "fa": "درمانی",
+              "en": "therapeutic"
+            },
+            {
+              "de": "Probe",
+              "fa": "آزمونِ",
+              "en": "test"
+            },
+            {
+              "de": "Beobachtungen",
+              "fa": "مشاهداتِ",
+              "en": "observations"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ای",
+              "en": "memory"
+            },
+            {
+              "de": "provoziert",
+              "fa": "برمی‌انگیخت",
+              "en": "provoked"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنش",
+              "en": "reaction"
+            },
+            {
+              "de": "Korrektur",
+              "fa": "تصحیحِ",
+              "en": "correction"
+            },
+            {
+              "de": "Dauersymptome",
+              "fa": "نشانه‌های پایدارِ",
+              "en": "symptoms"
+            },
+            {
+              "de": "Gründe",
+              "fa": "عللِ",
+              "en": "causes"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حملات",
+              "en": "attacks"
+            },
+            {
+              "de": "assoziativen",
+              "fa": "تداعی‌گرانه",
+              "en": "associative"
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "originalNumber": 38,
+          "de": "Die motorischen Phänomene des hysterischen Anfalles lassen sich zum Teil als allgemeine Reaktionsformen des die Erinnerung begleitenden Affektes (wie das Zappeln mit allen Gliedern, dessen sich bereits der Säugling bedient), zum Teil als direkte Ausdrucksbewegungen dieser Erinnerung deuten, zum andern Teil entziehen sie sich ebenso wie die hysterischen Stigmata bei den Dauersymptomen dieser Erklärung.",
+          "fa": "پدیده‌های حرکتیِ حمله‌ی هیستریک را می‌توان تا اندازه‌ای به‌منزله‌ی صورت‌های عمومیِ واکنش به عاطفه‌ی همراهِ خاطره (مانندِ دست‌وپازدن با همه‌ی اندام‌ها که شیرخوار نیز از آن بهره می‌گیرد)، و تا اندازه‌ای همچون حرکاتِ بیانگرِ مستقیمِ این خاطره تفسیر کرد؛ اما از جهتی دیگر، همچون داغ‌های هیستریک در نشانه‌های پایدار، از این تبیین می‌گریزند.",
+          "en": "The motor phenomena of hysterical attacks can be interpreted partly as universal forms of reaction appropriate to the affect accompanying the memory (such as kicking about and waving the arms and legs, which even young babies do), partly as a direct expression of these memories; but in part, like the hysterical stigmata¹ found among the chronic symptoms, they cannot be explained in this way.",
+          "trilingual": [
+            {
+              "de": "motorischen",
+              "fa": "حرکتیِ",
+              "en": "motor"
+            },
+            {
+              "de": "Phänomene",
+              "fa": "پدیده‌های",
+              "en": "phenomena"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfalles",
+              "fa": "حمله‌ی",
+              "en": "attacks"
+            },
+            {
+              "de": "allgemeine",
+              "fa": "عمومیِ",
+              "en": "universal"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memory"
+            },
+            {
+              "de": "Affektes",
+              "fa": "عاطفه‌ی",
+              "en": "affect"
+            },
+            {
+              "de": "Zappeln",
+              "fa": "دست‌وپازدن",
+              "en": "kicking"
+            },
+            {
+              "de": "Säugling",
+              "fa": "شیرخوار",
+              "en": "young babies"
+            },
+            {
+              "de": "direkte",
+              "fa": "مستقیمِ",
+              "en": "direct"
+            },
+            {
+              "de": "Ausdrucksbewegungen",
+              "fa": "حرکاتِ بیانگرِ",
+              "en": "expression"
+            },
+            {
+              "de": "Stigmata",
+              "fa": "داغ‌های",
+              "en": "stigmata"
+            },
+            {
+              "de": "Dauersymptomen",
+              "fa": "نشانه‌های پایدار",
+              "en": "chronic symptoms"
+            },
+            {
+              "de": "deuten",
+              "fa": "تفسیر",
+              "en": "interpreted"
+            },
+            {
+              "de": "Erklärung",
+              "fa": "تبیین",
+              "en": "explained"
+            },
+            {
+              "de": "Reaktionsformen",
+              "fa": "صورت‌های",
+              "en": "forms"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memories"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE (ص. ۱۴): «نشانه‌های پایدارِ هیستری» (Charcot, 1887, p. 255). بروئر درباره‌ی داغ‌ها در ص. ۲۱۸ همین جلد بحث می‌کند."
+          ]
+        },
+        {
+          "id": "p39",
+          "originalNumber": 39,
+          "de": "Eine besondere Würdigung des hysterischen Anfalles ergibt sich noch, wenn man auf die vorhin angedeutete Theorie Rücksicht nimmt, daß bei der Hysterie in hypnoiden Zuständen entstandene Vorstellungsgruppen vorhanden sind, die vom assoziativen Verkehre mit den übrigen ausgeschlossen, aber untereinander assoziierbar, ein mehr oder minder hoch organisiertes Rudiment eines zweiten Bewußtseins, einer condition seconde darstellen. Dann entspricht ein hysterisches Dauersymptom einem Hineinragen dieses zweiten Zustandes in die sonst vom normalen Bewußtsein beherrschte Körperinnervation, ein hysterischer Anfall zeugt aber von einer höheren Organisation dieses zweiten Zustandes und bedeutet, wenn er frisch entstanden ist, einen Moment, in dem sich dieses Hypnoidbewußtsein der gesamten Existenz bemächtigt hat, also einer akuten Hysterie; wenn es aber ein wiederkehrender Anfall ist, der eine Erinnerung enthält, einer Wiederkehr eines solchen. Charcot hat bereits den Gedanken ausgesprochen, daß der hysterische Anfall das Rudiment einer condition seconde sein dürfte. Während des Anfalles ist die Herrschaft über die gesamte Körperinnervation auf das hypnoide Bewußtsein übergegangen. Das normale Bewußtsein ist, wie bekannte Erfahrungen zeigen, dabei nicht immer völlig verdrängt; es kann selbst die motorischen Phänomene des Anfalles wahrnehmen, während die psychischen Vorgänge desselben seiner Kenntnisnahme entgehen.",
+          "fa": "اگر نظریه‌ای را که پیش‌تر بدان اشاره شد در نظر آوریم، حمله‌ی هیستریک اهمیتی خاص می‌یابد: در هیستری گروه‌هایی از تصورات وجود دارند که در حالاتِ هیپنوئید پدید آمده‌اند و از مراوده‌ی تداعی‌گرانه با دیگر تصورات برکنارند، اما با یکدیگر تداعی‌پذیرند و بدین‌سان نمونه‌ی ابتداییِ کمابیش سازمان‌یافته‌ی آگاهیِ دوم، یعنی condition seconde، را تشکیل می‌دهند. در این صورت، نشانه‌ای پایدار از هیستری متناظر با نفوذِ این حالتِ دوم به عصب‌دهیِ جسمانی‌ای است که معمولاً تحتِ سلطه‌ی آگاهیِ بهنجار قرار دارد؛ اما حمله‌ای هیستریک گواهِ سازمان‌یافتگیِ بالاترِ این حالتِ دوم است و هنگامی که تازه پدید آمده باشد، دلالت بر لحظه‌ای دارد که در آن آگاهیِ هیپنوئیدْ بر تمامیِ هستیِ شخص مسلط شده است، یعنی لحظه‌ی هیستریِ حاد؛ اما اگر حمله‌ای بازگشت‌کننده و حاویِ خاطره‌ای باشد، دلالت بر بازگشتِ چنین لحظه‌ای دارد. شارکو پیش‌تر این اندیشه را بیان کرده است که حمله‌ی هیستریک احتمالاً صورتِ ابتداییِ یک condition seconde است. در طولِ حمله، سلطه بر تمامیِ عصب‌دهیِ جسمانی به آگاهیِ هیپنوئید منتقل شده است. چنان‌که تجربه‌های شناخته‌شده نشان می‌دهند، آگاهیِ بهنجار در این حین همواره به‌کلی واپس‌رانده نمی‌شود؛ حتی می‌تواند پدیده‌های حرکتیِ حمله را ادراک کند، درحالی‌که فرایندهای روانیِ آن از آگاهی‌اش می‌گریزند.",
+          "en": "Hysterical attacks, furthermore, appear in a specially interesting light if we bear in mind a theory that we have mentioned above, namely, that in hysteria groups of ideas originating in hypnoid states are present and that these are cut off from associative connection with the other ideas, but can be associated among themselves, and thus form the more or less highly organized rudiment of a second consciousness, a condition seconde. If this is so, a chronic hysterical symptom will correspond to the intrusion of this second state into the somatic innervation which is as a rule under the control of normal consciousness. A hysterical attack, on the other hand, is evidence of a higher organization of this second state. When the attack makes its first appearance, it indicates a moment at which this hypnoid consciousness has obtained control of the subject’s whole existence – it points, that is, to an acute hysteria; when it occurs on subsequent occasions and contains a memory, it points to a return of that moment. Charcot has already suggested that hysterical attacks are a rudimentary form of a condition seconde. During the attack, control over the whole of the somatic innervation passes over to the hypnoid consciousness. Normal consciousness, as well-known observations show, is not always entirely repressed. It may even be aware of the motor phenomena of the attack, while the accompanying psychical events are outside its knowledge.",
+          "trilingual": [
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "Hysterical"
+            },
+            {
+              "de": "Anfalles",
+              "fa": "حمله‌ی",
+              "en": "attacks"
+            },
+            {
+              "de": "Theorie",
+              "fa": "نظریه‌ای",
+              "en": "theory"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "hypnoiden",
+              "fa": "هیپنوئید",
+              "en": "hypnoid"
+            },
+            {
+              "de": "Zuständen",
+              "fa": "حالاتِ",
+              "en": "states"
+            },
+            {
+              "de": "Vorstellungsgruppen",
+              "fa": "گروه‌هایی از تصورات",
+              "en": "groups of ideas"
+            },
+            {
+              "de": "assoziativen",
+              "fa": "تداعی‌گرانه",
+              "en": "associative"
+            },
+            {
+              "de": "Verkehre",
+              "fa": "مراوده‌ی",
+              "en": "connection"
+            },
+            {
+              "de": "assoziierbar",
+              "fa": "تداعی‌پذیرند",
+              "en": "associated"
+            },
+            {
+              "de": "organisiertes",
+              "fa": "سازمان‌یافته‌ی",
+              "en": "organized"
+            },
+            {
+              "de": "Rudiment",
+              "fa": "نمونه‌ی ابتداییِ",
+              "en": "rudiment"
+            },
+            {
+              "de": "zweiten",
+              "fa": "دوم",
+              "en": "second"
+            },
+            {
+              "de": "Bewußtseins",
+              "fa": "آگاهیِ",
+              "en": "consciousness"
+            },
+            {
+              "de": "condition seconde",
+              "fa": "condition seconde",
+              "en": "condition seconde"
+            },
+            {
+              "de": "Dauersymptom",
+              "fa": "نشانه‌ای پایدار",
+              "en": "chronic hysterical symptom"
+            },
+            {
+              "de": "Hineinragen",
+              "fa": "نفوذِ",
+              "en": "intrusion"
+            },
+            {
+              "de": "Zustandes",
+              "fa": "حالتِ",
+              "en": "state"
+            },
+            {
+              "de": "normalen",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Körperinnervation",
+              "fa": "عصب‌دهیِ جسمانی‌ای",
+              "en": "somatic innervation"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌ای",
+              "en": "attack"
+            },
+            {
+              "de": "Organisation",
+              "fa": "سازمان‌یافتگیِ",
+              "en": "organization"
+            },
+            {
+              "de": "höheren",
+              "fa": "بالاترِ",
+              "en": "higher"
+            },
+            {
+              "de": "Moment",
+              "fa": "لحظه‌ای",
+              "en": "moment"
+            },
+            {
+              "de": "Hypnoidbewußtsein",
+              "fa": "آگاهیِ هیپنوئیدْ",
+              "en": "hypnoid consciousness"
+            },
+            {
+              "de": "Existenz",
+              "fa": "هستیِ",
+              "en": "existence"
+            },
+            {
+              "de": "akuten",
+              "fa": "حاد",
+              "en": "acute"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ای",
+              "en": "memory"
+            },
+            {
+              "de": "Wiederkehr",
+              "fa": "بازگشتِ",
+              "en": "return"
+            },
+            {
+              "de": "Charcot",
+              "fa": "شارکو",
+              "en": "Charcot"
+            },
+            {
+              "de": "Herrschaft",
+              "fa": "سلطه",
+              "en": "control"
+            },
+            {
+              "de": "gesamte",
+              "fa": "تمامیِ",
+              "en": "whole"
+            },
+            {
+              "de": "verdrängt",
+              "fa": "واپس‌رانده",
+              "en": "repressed"
+            },
+            {
+              "de": "motorischen",
+              "fa": "حرکتیِ",
+              "en": "motor"
+            },
+            {
+              "de": "Phänomene",
+              "fa": "پدیده‌های",
+              "en": "phenomena"
+            },
+            {
+              "de": "wahrnehmen",
+              "fa": "ادراک",
+              "en": "aware"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Vorgänge",
+              "fa": "فرایندهای",
+              "en": "events"
+            },
+            {
+              "de": "Kenntnisnahme",
+              "fa": "آگاهی‌اش",
+              "en": "knowledge"
+            },
+            {
+              "de": "zweiten",
+              "fa": "دوم",
+              "en": "second"
+            },
+            {
+              "de": "Zustandes",
+              "fa": "حالتِ",
+              "en": "state"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهیِ",
+              "en": "consciousness"
+            },
+            {
+              "de": "Körperinnervation",
+              "fa": "عصب‌دهیِ جسمانی",
+              "en": "somatic innervation"
+            },
+            {
+              "de": "hysterischer",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌ای",
+              "en": "attack"
+            },
+            {
+              "de": "hysterische",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌ی",
+              "en": "attacks"
+            },
+            {
+              "de": "Rudiment",
+              "fa": "صورتِ ابتداییِ",
+              "en": "rudimentary form"
+            },
+            {
+              "de": "condition seconde",
+              "fa": "condition seconde",
+              "en": "condition seconde"
+            },
+            {
+              "de": "hypnoide",
+              "fa": "هیپنوئید",
+              "en": "hypnoid"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهیِ",
+              "en": "consciousness"
+            },
+            {
+              "de": "normale",
+              "fa": "بهنجار",
+              "en": "Normal"
+            },
+            {
+              "de": "Anfalles",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "Erfahrungen",
+              "fa": "تجربه‌های",
+              "en": "observations"
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "originalNumber": 40,
+          "de": "Der typische Verlauf einer schweren Hysterie ist bekanntlich der, daß zunächst in hypnoiden Zuständen ein Vorstellungsinhalt gebildet wird, der dann, genügend angewachsen, sich während einer Zeit von „akuter Hysterie“ der Körperinnervation und der Existenz des Kranken bemächtigt, Dauersymptome und Anfälle schafft und dann bis auf Reste abheilt. Kann die normale Person die Herrschaft wieder übernehmen, so kehrt das, was von jenem hypnoiden Vorstellungsinhalt überlebt hat, in hysterischen Anfällen wieder und bringt die Person zeitweise wieder in ähnliche Zustände, die selbst wieder beeinflußbar und für Traumen aufnahmsfähig sind. Es stellt sich dann häufig eine Art von Gleichgewicht zwischen den psychischen Gruppen her, die in derselben Person vereinigt sind; Anfall und normales Leben gehen nebeneinander her, ohne einander zu beeinflussen. Der Anfall kommt dann spontan, wie auch bei uns die Erinnerungen zu kommen pflegen, er kann aber auch provoziert werden, wie jede Erinnerung nach den Gesetzen der Assoziation zu erwecken ist. Die Provokation des Anfalles erfolgt entweder durch die Reizung einer hysterogenen Zone oder durch ein neues Erlebnis, welches durch Ähnlichkeit an das pathogene Erlebnis anklingt. Wir hoffen, zeigen zu können, daß zwischen beiden anscheinend so verschiedenen Bedingungen ein wesentlicher Unterschied nicht besteht, daß in beiden Fällen an eine hyperästhetische Erinnerung gerührt wird. In anderen Fällen ist dieses Gleichgewicht ein sehr labiles, der Anfall erscheint als Äußerung des hypnoiden Bewußtseinsrestes, so oft die normale Person erschöpft und leistungsunfähig wird. Es ist nicht von der Hand zu weisen, daß in solchen Fällen auch der Anfall, seiner ursprünglichen Bedeutung entkleidet, als inhaltslose motorische Reaktion wiederkehren mag.",
+          "fa": "چنان‌که می‌دانیم، سیرِ نمونه‌وارِ یک هیستریِ شدید چنین است که نخست در حالاتِ هیپنوئید محتوایی تصوری شکل می‌گیرد؛ سپس این محتوا پس از رشدِ کافی، در طیِ دوره‌ای از «هیستریِ حاد» بر عصب‌دهیِ جسمانی و هستیِ بیمار مسلط می‌شود، نشانه‌های پایدار و حملات را پدید می‌آورد و آنگاه، به استثنای بقایایی، بهبود می‌یابد. اگر شخصیتِ بهنجار بتواند سلطه را دوباره به دست گیرد، آنچه از محتوای تصوریِ هیپنوئید باقی مانده است در حملاتِ هیستریک بازمی‌گردد و گهگاه شخص را به حالاتی مشابه بازمی‌گرداند که خود دوباره تأثیرپذیر و مستعدِ پذیرشِ تروماها هستند. آنگاه اغلب نوعی تعادل میانِ گروه‌های روانیِ گردآمده در همان شخص برقرار می‌شود؛ حمله و زندگیِ بهنجار در کنارِ هم پیش می‌روند، بی‌آنکه در یکدیگر تأثیر بگذارند. حمله سپس به‌طورِ خودانگیخته پدید می‌آید، همان‌گونه که خاطرات نیز در ما پدید می‌آیند؛ اما می‌توان آن را برانگیخت، همان‌گونه که هر خاطره‌ای را بنا بر قوانینِ تداعی می‌توان بیدار کرد. برانگیختنِ حمله یا از طریقِ تحریکِ ناحیه‌ای هیستری‌زا رخ می‌دهد، یا از رهگذرِ تجربه‌ای تازه که از حیثِ شباهت با تجربه‌ی بیماری‌زا هم‌طنین می‌شود. امیدواریم بتوانیم نشان دهیم که میانِ این دو شرطِ به‌ظاهر بسیار متفاوت، تفاوتی اساسی وجود ندارد و در هر دو مورد خاطره‌ای فزون‌حس لمس می‌شود. در مواردِ دیگر این تعادل بسیار ناپایدار است؛ حمله به‌منزله‌ی تجلیِ بقایای آگاهیِ هیپنوئید ظاهر می‌شود، هر بار که شخصیتِ بهنجار فرسوده و از کار افتاده می‌شود. نمی‌توان منتفی دانست که در چنین مواردی، حمله نیز، تهی‌شده از معنای آغازینِ خود، همچون واکنشی حرکتی و بی‌محتوا بازگردد.",
+          "en": "The typical course of a severe case of hysteria is, as we know, as follows. To begin with, an ideational content is formed during hypnoid states; when this has increased to a sufficient extent, it gains control, during a period of ‘acute hysteria’, of the somatic innervation and of the patient’s whole existence, and creates chronic symptoms and attacks; after this it clears up, apart from certain residues. If the normal personality can regain control, what is left over from the hypnoid ideational content recurs in hysterical attacks and puts the subject back from time to time into similar states, which are themselves once more open to influence and susceptible to traumas. A state of equilibrium, as it were, may then be established between the two psychical groups which are combined in the same person: hysterical attacks and normal life proceed side by side without interfering with each other. An attack will occur spontaneously, just as memories do in normal people; it is, however, possible to provoke one, just as any memory can be aroused in accordance with the laws of association. It can be provoked either by stimulation of a hysterogenic zone¹ or by a new experience which sets it going owing to a similarity with the pathogenic experience. We hope to be able to show that these two kinds of determinant, though they appear to be so unlike, do not differ in essentials, but that in both a hyperaesthetic memory is touched on. In other cases this equilibrium is very unstable. The attack makes its appearance as a manifestation of the residue of the hypnoid consciousness whenever the normal personality is exhausted and incapacitated. The possibility cannot be dismissed that here the attack may have been divested of its original meaning and may be recurring as a motor reaction without any content.",
+          "trilingual": [
+            {
+              "de": "typische",
+              "fa": "نمونه‌وارِ",
+              "en": "typical"
+            },
+            {
+              "de": "Verlauf",
+              "fa": "سیرِ",
+              "en": "course"
+            },
+            {
+              "de": "schweren",
+              "fa": "شدید",
+              "en": "severe"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستریِ",
+              "en": "hysteria"
+            },
+            {
+              "de": "hypnoiden",
+              "fa": "هیپنوئید",
+              "en": "hypnoid"
+            },
+            {
+              "de": "Zuständen",
+              "fa": "حالاتِ",
+              "en": "states"
+            },
+            {
+              "de": "Vorstellungsinhalt",
+              "fa": "محتوایی تصوری",
+              "en": "ideational content"
+            },
+            {
+              "de": "gebildet",
+              "fa": "شکل",
+              "en": "formed"
+            },
+            {
+              "de": "angewachsen",
+              "fa": "رشدِ",
+              "en": "increased"
+            },
+            {
+              "de": "akuter",
+              "fa": "حاد",
+              "en": "acute"
+            },
+            {
+              "de": "Körperinnervation",
+              "fa": "عصب‌دهیِ جسمانی",
+              "en": "somatic innervation"
+            },
+            {
+              "de": "Existenz",
+              "fa": "هستیِ",
+              "en": "existence"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "en": "patient’s"
+            },
+            {
+              "de": "Dauersymptome",
+              "fa": "نشانه‌های پایدار",
+              "en": "chronic symptoms"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حملات",
+              "en": "attacks"
+            },
+            {
+              "de": "Reste",
+              "fa": "بقایایی",
+              "en": "residues"
+            },
+            {
+              "de": "abheilt",
+              "fa": "بهبود",
+              "en": "clears up"
+            },
+            {
+              "de": "normale",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Person",
+              "fa": "شخصیتِ",
+              "en": "personality"
+            },
+            {
+              "de": "Herrschaft",
+              "fa": "سلطه",
+              "en": "control"
+            },
+            {
+              "de": "überlebt",
+              "fa": "باقی",
+              "en": "left over"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "ähnliche",
+              "fa": "مشابه",
+              "en": "similar"
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماها",
+              "en": "traumas"
+            },
+            {
+              "de": "Gleichgewicht",
+              "fa": "تعادل",
+              "en": "equilibrium"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Gruppen",
+              "fa": "گروه‌های",
+              "en": "groups"
+            },
+            {
+              "de": "Leben",
+              "fa": "زندگیِ",
+              "en": "life"
+            },
+            {
+              "de": "spontan",
+              "fa": "خودانگیخته",
+              "en": "spontaneously"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطرات",
+              "en": "memories"
+            },
+            {
+              "de": "provoziert",
+              "fa": "برانگیخت",
+              "en": "provoke"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ای",
+              "en": "memory"
+            },
+            {
+              "de": "Gesetzen",
+              "fa": "قوانینِ",
+              "en": "laws"
+            },
+            {
+              "de": "Assoziation",
+              "fa": "تداعی",
+              "en": "association"
+            },
+            {
+              "de": "erwecken",
+              "fa": "بیدار",
+              "en": "aroused"
+            },
+            {
+              "de": "Reizung",
+              "fa": "تحریکِ",
+              "en": "stimulation"
+            },
+            {
+              "de": "hysterogenen",
+              "fa": "هیستری‌زا",
+              "en": "hysterogenic"
+            },
+            {
+              "de": "Zone",
+              "fa": "ناحیه‌ای",
+              "en": "zone"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ای",
+              "en": "experience"
+            },
+            {
+              "de": "Ähnlichkeit",
+              "fa": "شباهت",
+              "en": "similarity"
+            },
+            {
+              "de": "pathogene",
+              "fa": "بیماری‌زا",
+              "en": "pathogenic"
+            },
+            {
+              "de": "Bedingungen",
+              "fa": "شرطِ",
+              "en": "determinant"
+            },
+            {
+              "de": "hyperästhetische",
+              "fa": "فزون‌حس",
+              "en": "hyperaesthetic"
+            },
+            {
+              "de": "labiles",
+              "fa": "ناپایدار",
+              "en": "unstable"
+            },
+            {
+              "de": "Äußerung",
+              "fa": "تجلیِ",
+              "en": "manifestation"
+            },
+            {
+              "de": "Bewußtseinsrestes",
+              "fa": "بقایای",
+              "en": "residue"
+            },
+            {
+              "de": "erschöpft",
+              "fa": "فرسوده",
+              "en": "exhausted"
+            },
+            {
+              "de": "leistungsunfähig",
+              "fa": "از کار افتاده",
+              "en": "incapacitated"
+            },
+            {
+              "de": "ursprünglichen",
+              "fa": "آغازینِ",
+              "en": "original"
+            },
+            {
+              "de": "Bedeutung",
+              "fa": "معنای",
+              "en": "meaning"
+            },
+            {
+              "de": "motorische",
+              "fa": "حرکتی",
+              "en": "motor"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنشی",
+              "en": "reaction"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستریِ",
+              "en": "hysteria"
+            },
+            {
+              "de": "hypnoiden",
+              "fa": "هیپنوئید",
+              "en": "hypnoid"
+            },
+            {
+              "de": "Vorstellungsinhalt",
+              "fa": "محتوای تصوریِ",
+              "en": "ideational content"
+            },
+            {
+              "de": "Anfällen",
+              "fa": "حملاتِ",
+              "en": "attacks"
+            },
+            {
+              "de": "Person",
+              "fa": "شخص",
+              "en": "subject"
+            },
+            {
+              "de": "Zustände",
+              "fa": "حالاتی",
+              "en": "states"
+            },
+            {
+              "de": "Person",
+              "fa": "شخص",
+              "en": "person"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attacks"
+            },
+            {
+              "de": "normales",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "Anfalles",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ی",
+              "en": "experience"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ای",
+              "en": "memory"
+            },
+            {
+              "de": "Gleichgewicht",
+              "fa": "تعادل",
+              "en": "equilibrium"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            },
+            {
+              "de": "normale",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Person",
+              "fa": "شخصیتِ",
+              "en": "personality"
+            },
+            {
+              "de": "Fällen",
+              "fa": "مواردِ",
+              "en": "cases"
+            },
+            {
+              "de": "entkleidet",
+              "fa": "تهی‌شده",
+              "en": "divested"
+            },
+            {
+              "de": "wiederkehren",
+              "fa": "بازگردد",
+              "en": "recurring"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE (ص. ۱۵): این اصطلاح را شارکو مرتباً به کار می‌برد؛ برای نمونه Charcot, 1887, p. 85 ff."
+          ]
+        },
+        {
+          "id": "p41",
+          "originalNumber": 41,
+          "de": "Es bleibt eine Aufgabe weiterer Untersuchung, welche Bedingungen dafür maßgebend sind, ob eine hysterische Individualität sich in Anfällen, in Dauersymptomen oder in einem Gemenge von beiden äußert.",
+          "fa": "اینکه کدام شرایطْ تعیین‌کننده‌اند که یک فردیتِ هیستریک خود را در حملات، در نشانه‌های پایدار یا در آمیزه‌ای از هر دو نمایان سازد، همچنان مسئله‌ای برای پژوهشِ بیشتر باقی می‌ماند.",
+          "en": "It must be left to further investigation to discover what it is that determines whether a hysterical personality manifests itself in attacks, in chronic symptoms or in a mixture of the two.²",
+          "trilingual": [
+            {
+              "de": "Untersuchung",
+              "fa": "پژوهشِ",
+              "en": "investigation"
+            },
+            {
+              "de": "weiterer",
+              "fa": "بیشتر",
+              "en": "further"
+            },
+            {
+              "de": "maßgebend",
+              "fa": "تعیین‌کننده‌اند",
+              "en": "determines"
+            },
+            {
+              "de": "hysterische",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Individualität",
+              "fa": "فردیتِ",
+              "en": "personality"
+            },
+            {
+              "de": "Anfällen",
+              "fa": "حملات",
+              "en": "attacks"
+            },
+            {
+              "de": "Dauersymptomen",
+              "fa": "نشانه‌های پایدار",
+              "en": "chronic symptoms"
+            },
+            {
+              "de": "Gemenge",
+              "fa": "آمیزه‌ای",
+              "en": "mixture"
+            },
+            {
+              "de": "äußert",
+              "fa": "نمایان سازد",
+              "en": "manifests"
+            }
+          ],
+          "notes": [
+            "۲. یادداشتِ RSE (ص. ۱۵): پیش‌نویسِ مقدماتیِ این بحث درباره‌ی حملاتِ هیستریک در نوامبرِ ۱۸۹۲ نوشته شد و پس از مرگ منتشر گردید (Breuer & Freud, 1940d). فروید بسیار بعدتر در نوشتاری درباره‌ی حملاتِ هیستریک (1909a)، RSE، جلد ۹، ص. ۲۰۱ و بعد، به این موضوع پرداخت."
           ]
         }
       ]
