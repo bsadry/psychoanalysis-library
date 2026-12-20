@@ -1,0 +1,249 @@
+{
+  "title_fa": "مطالعاتی درباره‌ی هیستری",
+  "title": "Studien über Hysterie",
+  "title_en": "Studies on Hysteria",
+  "year": "1895",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۸۰ (صفحاتِ PDF: ۸۳–۸۶؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces to the First and Second Editions, pp. xxvii–xxix",
+  "status": "در دستِ تکمیل؛ پیشگفتارهای چاپِ اول و دوم، بندهای ۱ تا ۵؛ نوشته‌ی مشترکِ یوزف بروئر و زیگموند فروید",
+  "chapters": [
+    {
+      "id": "prefaces",
+      "title_fa": "پیشگفتارها",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "originalNumber": 1,
+          "de": "VORWORT ZUR ERSTEN AUFLAGE\n\nWir haben unsere Erfahrungen über eine neue Methode der Erforschung und Behandlung hysterischer Phänomene 1893 in einer „Vorläufigen Mitteilung“¹ veröffentlicht und daran in möglichster Knappheit die theoretischen Anschauungen geknüpft, zu denen wir gekommen waren. Diese „Vorläufige Mitteilung“ wird hier, als die zu illustrierende und zu erweisende These, nochmals abgedruckt.",
+          "fa": "پیشگفتارِ چاپِ نخست\n\nدر سالِ ۱۸۹۳، تجربه‌های خود را درباره‌ی روشی نو برای پژوهش و درمانِ پدیده‌های هیستریک، در «گزارشی مقدماتی»¹ منتشر کردیم و دیدگاه‌های نظری‌ای را که بدان‌ها رسیده بودیم، تا حدِ امکان به‌اختصار به آن پیوستیم. این «گزارشِ مقدماتی» در اینجا به‌منزله‌ی تزّی که باید با نمونه‌ها روشن و اثبات شود، بارِ دیگر به چاپ می‌رسد.",
+          "en": "PREFACE TO THE FIRST EDITION\n\nIn 1893 we published a ‘Preliminary Communication’¹ on a new method of examining and treating hysterical phenomena. To this we added as concisely as possible the theoretical conclusions at which we had arrived. We are here reprinting this ‘Preliminary Communication’ to serve as the thesis which it is our purpose to illustrate and prove.",
+          "alignments": [
+            {
+              "de": "VORWORT ZUR ERSTEN AUFLAGE",
+              "fa": "پیشگفتارِ چاپِ نخست"
+            },
+            {
+              "de": "Erfahrungen",
+              "fa": "تجربه‌های خود"
+            },
+            {
+              "de": "neue Methode",
+              "fa": "روشی نو"
+            },
+            {
+              "de": "Erforschung und Behandlung",
+              "fa": "پژوهش و درمانِ"
+            },
+            {
+              "de": "hysterischer Phänomene",
+              "fa": "پدیده‌های هیستریک"
+            },
+            {
+              "de": "theoretischen Anschauungen",
+              "fa": "دیدگاه‌های نظری‌ای"
+            },
+            {
+              "de": "These",
+              "fa": "تزّی"
+            }
+          ],
+          "notes": [
+            "۱. Über den psychischen Mechanismus hysterischer Phänomene. Neurologisches Zentralblatt 1893, Nr. 1 und 2. — درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک؛ نشریه‌ی Neurologisches Zentralblatt، سالِ ۱۸۹۳، شماره‌های ۱ و ۲.",
+            "یادداشتِ ویراستارانِ GW، پیش از پیشگفتار: Auch in dieser Gesamtausgabe sind die nur von Breuer herrührenden Arbeiten (d. h. die Krankengeschichte Frl. Anna O. … und die Arbeit „Theoretisches“) weggelassen worden; für die Aufnahme des von beiden Verfassern gemeinsam geschriebenen, einleitenden Teils wurde seinerzeit die Genehmigung des Herrn Dr. Josef Breuer eingeholt. — در این مجموعه‌ی کامل نیز آثارِ صرفاً تألیف‌شده به‌دستِ بروئر (یعنی شرح‌حالِ دوشیزه آنا اُ. و نوشتارِ «مباحثِ نظری») حذف شده‌اند؛ در آن زمان برای گنجاندنِ بخشِ مقدماتی‌ای که هر دو مؤلف مشترکاً نوشته بودند، اجازه‌ی آقای دکتر یوزف بروئر اخذ شد."
+          ]
+        },
+        {
+          "id": "p2",
+          "originalNumber": 2,
+          "de": "Wir schließen nun hieran eine Reihe von Krankenbeobachtungen, bei deren Auswahl wir uns leider nicht bloß von wissenschaftlichen Rücksichten bestimmen lassen durften. Unsere Erfahrungen entstammen der Privatpraxis in einer gebildeten und lesenden Gesellschaftsklasse und ihr Inhalt berührt vielfach das intimste Leben und Geschick unserer Kranken. Es wäre ein schwerer Vertrauensmißbrauch, solche Mitteilungen zu veröffentlichen, auf die Gefahr hin, daß die Kranken erkannt und Tatsachen in ihrem Kreise verbreitet werden, welche nur dem Arzte anvertraut wurden. Wir haben darum auf instruktivste und beweiskräftigste Beobachtungen verzichten müssen. Dieses betrifft naturgemäß vor allem jene Fälle, in denen die sexualen und ehelichen Verhältnisse ätiologische Bedeutung haben. Daher kommt es, daß wir nur sehr unvollständig den Beweis für unsere Anschauung erbringen können: die Sexualität spiele als Quelle psychischer Traumen und als Motiv der „Abwehr“, der Verdrängung von Vorstellungen aus dem Bewußtsein, eine Hauptrolle in der Pathogenese der Hysterie. Wir mußten eben die stark sexualen Beobachtungen von der Veröffentlichung ausschließen.",
+          "fa": "اکنون رشته‌ای از مشاهداتِ بالینی را به آن می‌افزاییم که متأسفانه در گزینشِ آن‌ها نمی‌توانستیم صرفاً ملاحظاتِ علمی را ملاک قرار دهیم. تجربه‌های ما از طبابتِ خصوصی در میانِ طبقه‌ای فرهیخته و اهلِ مطالعه از جامعه سرچشمه می‌گیرند و محتوای آن‌ها در بسیاری موارد با خصوصی‌ترین جنبه‌های زندگی و سرگذشتِ بیماران‌مان تماس می‌یابد. انتشارِ چنین گزارش‌هایی، با این خطر که بیماران شناخته شوند و واقعیاتی که تنها به پزشک سپرده شده‌اند در حلقه‌ی اطرافیان‌شان انتشار یابند، سوءاستفاده‌ای سنگین از اعتمادِ آنان می‌بود. ازاین‌رو ناگزیر شدیم از آموزنده‌ترین مشاهدات و مشاهداتی که بیشترین قوّتِ اثباتی را داشتند، چشم بپوشیم. این امر طبعاً بیش از همه به مواردی مربوط می‌شود که در آن‌ها مناسباتِ جنسی و زناشویی اهمیتِ سبب‌شناختی دارند. از همین رو، تنها به‌نحوی بسیار ناقص می‌توانیم دیدگاهِ خود را به اثبات رسانیم: اینکه جنسیت، به‌منزله‌ی سرچشمه‌ی تروماهای روانی و انگیزه‌ی «دفاع»، یعنی واپس‌رانیِ تصورات از آگاهی، نقشی اصلی در بیماری‌زاییِ هیستری ایفا می‌کند. ناگزیر بودیم دقیقاً مشاهداتی را که جنبه‌ی جنسیِ بارزی داشتند، از انتشار مستثنا کنیم.",
+          "en": "We have appended to it a series of case histories, the selection of which could not unfortunately be determined on purely scientific grounds. Our experience is derived from private practice in an educated and literate social class, and the subject matter with which we deal often touches upon our patients’ most intimate lives and histories. It would be a grave breach of confidence to publish material of this kind, with the risk of the patients being recognized and their acquaintances becoming informed of facts which were confided only to the physician. It has therefore been impossible for us to make use of some of the most instructive and convincing of our observations. This of course applies especially to all those cases in which sexual and marital relations play an important aetiological part. Thus it comes about that we are able to produce only very incomplete evidence in favour of our view that sexuality seems to play a principal part in the pathogenesis of hysteria as a source of psychical traumas and as a motive for ‘defence’ [‘Abwehr’]ᵀ – that is, for repressing [Verdrängung]ᵀ ideas [Vorstellungen]ᵀ from consciousness. It is precisely observations of a markedly sexual nature that we have been obliged to leave unpublished.",
+          "alignments": [
+            {
+              "de": "Krankenbeobachtungen",
+              "fa": "مشاهداتِ بالینی"
+            },
+            {
+              "de": "wissenschaftlichen Rücksichten",
+              "fa": "ملاحظاتِ علمی"
+            },
+            {
+              "de": "Privatpraxis",
+              "fa": "طبابتِ خصوصی"
+            },
+            {
+              "de": "Vertrauensmißbrauch",
+              "fa": "سوءاستفاده‌ای سنگین از اعتمادِ آنان"
+            },
+            {
+              "de": "sexualen und ehelichen Verhältnisse",
+              "fa": "مناسباتِ جنسی و زناشویی"
+            },
+            {
+              "de": "ätiologische Bedeutung",
+              "fa": "اهمیتِ سبب‌شناختی"
+            },
+            {
+              "de": "Sexualität",
+              "fa": "جنسیت"
+            },
+            {
+              "de": "psychischer Traumen",
+              "fa": "تروماهای روانی"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاع"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانیِ"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصورات"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهی"
+            },
+            {
+              "de": "Pathogenese der Hysterie",
+              "fa": "بیماری‌زاییِ هیستری"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "originalNumber": 3,
+          "de": "Den Krankengeschichten folgt eine Reihe theoretischer Erörterungen und in einem therapeutischen Schlußkapitel wird die Technik der „kathartischen Methode“ dargelegt, so wie sie sich in der Hand des Neurologen entwickelt hat.",
+          "fa": "پس از شرح‌حال‌های بالینی، رشته‌ای از مباحثِ نظری می‌آید و در فصلِ پایانیِ مختصِ درمان، فنِ «روشِ کاتارتیک» به همان صورتی تشریح می‌شود که در دستانِ متخصصِ اعصاب تحول یافته است.",
+          "en": "The case histories are followed by a number of theoretical reflections, and in a final chapter on therapeutics the technique of the ‘cathartic method’ is propounded, just as it has grown up under the hands of the neurologist.",
+          "alignments": [
+            {
+              "de": "Krankengeschichten",
+              "fa": "شرح‌حال‌های بالینی"
+            },
+            {
+              "de": "theoretischer Erörterungen",
+              "fa": "مباحثِ نظری"
+            },
+            {
+              "de": "therapeutischen Schlußkapitel",
+              "fa": "فصلِ پایانیِ مختصِ درمان"
+            },
+            {
+              "de": "Technik",
+              "fa": "فنِ"
+            },
+            {
+              "de": "kathartischen Methode",
+              "fa": "روشِ کاتارتیک"
+            },
+            {
+              "de": "Neurologen",
+              "fa": "متخصصِ اعصاب"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "originalNumber": 4,
+          "de": "Wenn an manchen Stellen verschiedene, ja sich widersprechende Meinungen vertreten werden, so möge das nicht als ein Schwanken der Auffassung betrachtet werden. Es entspringt den natürlichen und berechtigten Meinungsverschiedenheiten zweier Beobachter, die bezüglich der Tatsachen und der Grundanschauungen übereinstimmen, deren Deutungen und Vermutungen aber nicht immer zusammenfallen.\n\nApril 1895.\nJ. Breuer, S. Freud.",
+          "fa": "اگر در برخی مواضع از دیدگاه‌هایی متفاوت و حتی متناقض دفاع شده است، نباید آن را تزلزلِ دیدگاه تلقی کرد. این امر از اختلافِ نظرهای طبیعی و موجهِ دو مشاهده‌گری سرچشمه می‌گیرد که در موردِ واقعیات و دیدگاه‌های بنیادین توافق دارند، اما تفسیرها و حدس‌های‌شان همواره بر یکدیگر منطبق نیستند.\n\nآوریلِ ۱۸۹۵\nی. بروئر، س. فروید",
+          "en": "If at some points divergent and indeed contradictory opinions are expressed, this is not to be regarded as evidence of any fluctuation in our views [Auffassung]ᵀ. It arises from the natural and justifiable differences between the opinions of two observers who are agreed upon the facts and their basic reading of them, but who are not invariably at one in their interpretations and conjectures.\n\nJ. Breuer, S. Freud\nApril, 1895",
+          "alignments": [
+            {
+              "de": "Schwanken der Auffassung",
+              "fa": "تزلزلِ دیدگاه"
+            },
+            {
+              "de": "Meinungsverschiedenheiten",
+              "fa": "اختلافِ نظرهای"
+            },
+            {
+              "de": "zweier Beobachter",
+              "fa": "دو مشاهده‌گری"
+            },
+            {
+              "de": "Tatsachen",
+              "fa": "واقعیات"
+            },
+            {
+              "de": "Grundanschauungen",
+              "fa": "دیدگاه‌های بنیادین"
+            },
+            {
+              "de": "Deutungen und Vermutungen",
+              "fa": "تفسیرها و حدس‌های‌شان"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "originalNumber": 5,
+          "de": "VORWORT ZUR ZWEITEN AUFLAGE\n\nDie unveränderte Wiedergabe des Textes der ersten Auflage war auch für meinen Anteil¹ an diesem Buche das einzig Mögliche. Die Entwicklung und Veränderungen, welche meine Anschauungen im Laufe von 13 Arbeitsjahren erfahren haben, sind doch zu weitgehend, als daß es gelingen könnte, sie an meiner Darstellung von damals zur Geltung zu bringen, ohne deren Charakter völlig zu zerstören. Es fehlt mir aber auch das Motiv, das mich veranlassen könnte, dieses Zeugnis meiner anfänglichen Meinungen zu beseitigen. Ich betrachte dieselben auch heute nicht als Irrtümer, sondern als schätzenswerte erste Annäherungen an Einsichten, die sich erst nach länger fortgesetzter Bemühung vollständiger gewinnen ließen. Ein aufmerksamer Leser wird von allen späteren Zutaten zur Lehre von der Katharsis (wie: die Rolle der psychosexuellen Momente, des Infantilismus, die Bedeutung der Träume und der Symbolik des Unbewußten) die Keime schon in dem vorliegenden Buche auffinden können. Auch weiß ich für jeden, der sich für die Entwicklung der Katharsis zur Psychoanalyse interessiert, keinen besseren Rat als den, mit den „Studien über Hysterie“ zu beginnen und so den Weg zu gehen, den ich selbst zurückgelegt habe.\n\nWien, im Juli 1908.\nFreud.",
+          "fa": "پیشگفتارِ چاپِ دوم\n\nبازنشرِ بی‌تغییرِ متنِ چاپِ نخست، در موردِ سهمِ من¹ از این کتاب نیز تنها امرِ ممکن بود. تحول و دگرگونی‌هایی که دیدگاه‌های من در طولِ سیزده سال کار از سر گذرانده‌اند، چنان دامنه‌دارند که نمی‌توان آن‌ها را در شرح و بیانِ آن روزگارِ من وارد کرد، بی‌آنکه خصلتِ آن به‌کلی ویران شود. از سوی دیگر، انگیزه‌ای نیز ندارم که مرا به محوِ این گواهِ نظرهای آغازینِ خود وادارد. حتی امروز هم آن‌ها را نه خطا، بلکه نخستین تقریب‌های ارزشمند به بصیرت‌هایی می‌دانم که تنها پس از کوششِ مستمر و طولانی‌تر می‌شد به‌نحوی کامل‌تر بدان‌ها دست یافت. خواننده‌ی دقیق خواهد توانست نطفه‌های همه‌ی افزوده‌های بعدی به آموزه‌ی کاتارسیس (از قبیلِ نقشِ عواملِ روانی‌ـ‌جنسی، صبغه‌ی کودکانه، اهمیتِ رؤیاها و نمادپردازیِ ناآگاه) را از پیش در همین کتاب بیابد. همچنین برای هر کسی که به تحولِ کاتارسیس به روان‌کاوی علاقه‌مند است، اندرزی بهتر از این سراغ ندارم که از «مطالعاتی درباره‌ی هیستری» آغاز کند و بدین‌سان همان مسیری را بپیماید که من خود پیموده‌ام.\n\nوین، ژوئیه‌ی ۱۹۰۸\nفروید",
+          "en": "PREFACE TO THE SECOND EDITION\n\nAs regards my share of the book, too, the only possible decision has been that the text of the first edition shall be reprinted without alteration. The developments and changes in my views during the course of thirteen years of work have been too far-reaching for it to be possible to attach them to my earlier exposition without entirely destroying its essential character. Nor have I any reason for wishing to eliminate this evidence of my initial views. Even today I regard them not as errors but as valuable first approximations to knowledge which could only be fully acquired after long and continuous efforts. The attentive reader will be able to detect in the present book the germs of all that has since been added to the theory of catharsis: for instance, the part played by psychosexual factors and infantilism, the importance of dreams and of unconscious symbolism. And I can give no better advice to anyone interested in the development of catharsis into psychoanalysis than to begin with Studies on Hysteria and thus follow the path which I myself have trodden.\n\nFreud\nVienna, July, 1908",
+          "alignments": [
+            {
+              "de": "VORWORT ZUR ZWEITEN AUFLAGE",
+              "fa": "پیشگفتارِ چاپِ دوم"
+            },
+            {
+              "de": "unveränderte Wiedergabe",
+              "fa": "بازنشرِ بی‌تغییرِ"
+            },
+            {
+              "de": "Entwicklung und Veränderungen",
+              "fa": "تحول و دگرگونی‌هایی"
+            },
+            {
+              "de": "13 Arbeitsjahren",
+              "fa": "سیزده سال کار"
+            },
+            {
+              "de": "anfänglichen Meinungen",
+              "fa": "نظرهای آغازینِ"
+            },
+            {
+              "de": "Irrtümer",
+              "fa": "خطا"
+            },
+            {
+              "de": "erste Annäherungen",
+              "fa": "نخستین تقریب‌های ارزشمند"
+            },
+            {
+              "de": "Lehre von der Katharsis",
+              "fa": "آموزه‌ی کاتارسیس"
+            },
+            {
+              "de": "psychosexuellen Momente",
+              "fa": "عواملِ روانی‌ـ‌جنسی"
+            },
+            {
+              "de": "Infantilismus",
+              "fa": "صبغه‌ی کودکانه"
+            },
+            {
+              "de": "Träume",
+              "fa": "رؤیاها"
+            },
+            {
+              "de": "Symbolik des Unbewußten",
+              "fa": "نمادپردازیِ ناآگاه"
+            },
+            {
+              "de": "Psychoanalyse",
+              "fa": "روان‌کاوی"
+            }
+          ],
+          "notes": [
+            "۱. پیشگفتارِ بروئر بر چاپِ دوم، که در GW به‌صورتِ پانویسِ پیشگفتارِ فروید آمده است:\nDas Interesse, welches in steigendem Maße der Psychoanalyse entgegengebracht wird, scheint sich jetzt auch den „Studien über Hysterie“ zuzuwenden. Der Verleger wünscht eine Neuauflage des vergriffenen Buches. Es erscheint nun hier in unverändertem Neudrucke, obwohl die Anschauungen und Methoden, welche in der ersten Auflage dargestellt wurden, seitdem eine weit- und tiefgehende Entwicklung erfahren haben. Was mich selbst betrifft, so habe ich mich seit damals mit dem Gegenstande nicht aktiv beschäftigt, habe keinen Anteil an seiner bedeutsamen Entwicklung und wüßte dem 1895 Gegebenen nichts Neues hinzuzufügen. So konnte ich nur wünschen, daß meine beiden in dem Buche enthaltenen Abhandlungen bei der Neuauflage desselben in unverändertem Abdrucke wieder erscheinen mögen.\nعلاقه‌ای که به‌نحوی فزاینده به روان‌کاوی معطوف می‌شود، اکنون ظاهراً به «مطالعاتی درباره‌ی هیستری» نیز روی آورده است. ناشر خواهانِ چاپِ تازه‌ای از کتابی است که نسخه‌های آن به اتمام رسیده‌اند. اکنون کتاب بدونِ تغییر تجدید چاپ می‌شود، هرچند دیدگاه‌ها و روش‌هایی که در چاپِ نخست عرضه شدند، از آن زمان تحولی دامنه‌دار و عمیق از سر گذرانده‌اند. در موردِ خودم، از آن هنگام به این موضوع فعالانه نپرداخته‌ام، در تحولِ مهمِ آن سهمی نداشته‌ام و چیز تازه‌ای نمی‌شناسم که بر آنچه در ۱۸۹۵ ارائه شد، بیفزایم. ازاین‌رو تنها می‌توانستم خواستارِ آن باشم که دو نوشتارِ من در این کتاب، در چاپِ تازه‌ی آن بی‌تغییر بازنشر شوند.\nدر RSE، پیشگفتارِ بروئر مستقل و پیش از پیشگفتارِ فروید چاپ شده است (جلد ۲، ص. xxix).\nRSE: The interest which, to an ever-increasing degree, is being directed to psychoanalysis seems now to be extending to these Studies on Hysteria. The publisher desires to bring out a new edition of the book, which is at present out of print. It appears now in a reprint, without any alterations, though the opinions and methods which were put forward in the first edition have since undergone far-reaching and profound developments. So far as I personally am concerned, I have since that time had no active dealings with the subject; I have had no part in its important development and I could add nothing fresh to what was written in 1895. So I have been able to do no more than express a wish that my two contributions to the volume should be reprinted without alteration."
+          ]
+        }
+      ]
+    }
+  ]
+}
