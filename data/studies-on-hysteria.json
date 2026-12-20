@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۱۱۰ (صفحاتِ PDF: ۸۳–۱۱۶؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–53",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۷۴؛ گزارشِ مقدماتی کامل شد؛ شرح‌حالِ خانم اِمی فون ن. در دستِ تکمیل",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۱۱۸ (صفحاتِ PDF: ۸۳–۱۲۴؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–59",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۹۲؛ گزارشِ مقدماتی کامل شد؛ شرح‌حالِ خانم اِمی فون ن. در دستِ تکمیل",
   "chapters": [
     {
       "id": "prefaces",
@@ -4578,8 +4578,8 @@
     {
       "id": "case-emmy-von-n",
       "title_fa": "شرح‌حال‌ها — خانم اِمی فون ن.",
-      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۹۹–۱۱۰ (صفحاتِ PDF: ۱۰۵–۱۱۶)",
-      "english_reference": "Revised Standard Edition, Vol. 2, Case 2, pp. 44–53",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۹۹–۱۱۸ (صفحاتِ PDF: ۱۰۵–۱۲۴)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Case 2, pp. 44–59",
       "paragraphs": [
         {
           "id": "p45",
@@ -10894,6 +10894,4811 @@
           ],
           "notes": [
             "۳ (GW، ص. ۱۱۰ و بعد؛ RSE، ص. ۵۳، یادداشتِ ۱). ملچ‌ملوچِ تیک‌مانند و لکنتِ اسپاستیک دو نشانه با مناسبت‌های مشابه و سازوکارِ همانند بودند. فروید پیش‌تر در نوشتاری درباره‌ی درمانِ هیپنوتیزمی (۱۸۹۲–۹۳) به این سازوکار پرداخته و در ادامه نیز به آن بازمی‌گردد (RSE ص. ۸۱ و بعد)."
+          ]
+        },
+        {
+          "id": "p75",
+          "originalNumber": 75,
+          "de": "Da ich sie disponiert finde, mir Aufschlüsse zu geben, stelle ich die weitere Frage, welche Ereignisse ihres Lebens sie noch ferner derart erschreckt haben, daß sie die plastische Erinnerung an sie bewahrt hat. Sie antwortet mit einer Sammlung solcher Erlebnisse: Wie sie ein Jahr nach dem Tode ihrer Mutter bei einer ihr befreundeten Französin war und dort mit einem andern Mädchen ins nächste Zimmer geschickt wurde, um ein Lexikon zu holen und dann aus dem Bette eine Person sich erheben sah, die genau so aussah wie jene, die sie eben verlassen hatte. Sie blieb steif wie angewurzelt stehen. Später hörte sie, es sei eine hergerichtete Puppe gewesen. Ich erkläre diese Erscheinung für eine Halluzination, appelliere an ihre Aufklärung und ihr Gesicht glättet sich.",
+          "fa": "چون او را آماده‌ی روشنگری می‌یابم، این پرسشِ دیگر را طرح می‌کنم که کدام رویدادهای زندگی‌اش چنان او را هراسان کرده‌اند که خاطره‌ی مجسمِ آن‌ها را حفظ کرده است. با مجموعه‌ای از چنین تجربه‌هایی پاسخ می‌دهد: چگونه یک سال پس از مرگِ مادرش نزدِ بانویی فرانسوی که دوستش بود رفت و آنجا با دخترِ دیگری به اتاقِ مجاور فرستاده شد تا واژه‌نامه‌ای بیاورد، و سپس دید شخصی از بستر برمی‌خیزد که درست شبیهِ همان زنی بود که تازه ترکش کرده بود. خشک، گویی ریشه دوانده، بر جای ماند. بعدتر شنید که عروسکی آماده‌شده بوده است. این ظهور را توهم می‌خوانم، به فهمِ او متوسل می‌شوم و چهره‌اش آسوده می‌شود.",
+          "en": "Finding her disposed to be communicative, I asked her what further events in her life had frightened her so much that they had left her with plastic memories. She replied by giving me a collection of such experiences: – [1] How a year after her mother’s death, she was visiting a Frenchwoman who was a friend of hers, and had been sent into the next room with another girl to fetch a dictionary, and had then seen someone sit up in the bed who looked exactly like the woman she had just left behind in the other room. She went stiff all over and was rooted to the spot. She learnt afterwards that it was a specially arranged dummy. I said that what she saw had been a hallucination, and appealed to her good sense, and her face relaxed.",
+          "trilingual": [
+            {
+              "de": "disponiert",
+              "fa": "آماده‌ی",
+              "en": "disposed"
+            },
+            {
+              "de": "finde",
+              "fa": "می‌یابم",
+              "en": "Finding"
+            },
+            {
+              "de": "weitere",
+              "fa": "دیگر",
+              "en": "further"
+            },
+            {
+              "de": "Frage",
+              "fa": "پرسشِ",
+              "en": "asked"
+            },
+            {
+              "de": "Ereignisse",
+              "fa": "رویدادهای",
+              "en": "events"
+            },
+            {
+              "de": "Lebens",
+              "fa": "زندگی‌اش",
+              "en": "life"
+            },
+            {
+              "de": "erschreckt",
+              "fa": "هراسان",
+              "en": "frightened"
+            },
+            {
+              "de": "plastische",
+              "fa": "مجسمِ",
+              "en": "plastic"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memories"
+            },
+            {
+              "de": "antwortet",
+              "fa": "پاسخ",
+              "en": "replied"
+            },
+            {
+              "de": "Sammlung",
+              "fa": "مجموعه‌ای",
+              "en": "collection"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌هایی",
+              "en": "experiences"
+            },
+            {
+              "de": "Jahr",
+              "fa": "سال",
+              "en": "year"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Mutter",
+              "fa": "مادرش",
+              "en": "mother’s"
+            },
+            {
+              "de": "befreundeten",
+              "fa": "دوستش",
+              "en": "friend"
+            },
+            {
+              "de": "Französin",
+              "fa": "فرانسوی",
+              "en": "Frenchwoman"
+            },
+            {
+              "de": "andern",
+              "fa": "دیگری",
+              "en": "another"
+            },
+            {
+              "de": "Mädchen",
+              "fa": "دخترِ",
+              "en": "girl"
+            },
+            {
+              "de": "nächste",
+              "fa": "مجاور",
+              "en": "next"
+            },
+            {
+              "de": "Zimmer",
+              "fa": "اتاقِ",
+              "en": "room"
+            },
+            {
+              "de": "geschickt",
+              "fa": "فرستاده",
+              "en": "sent"
+            },
+            {
+              "de": "Lexikon",
+              "fa": "واژه‌نامه‌ای",
+              "en": "dictionary"
+            },
+            {
+              "de": "holen",
+              "fa": "بیاورد",
+              "en": "fetch"
+            },
+            {
+              "de": "Bette",
+              "fa": "بستر",
+              "en": "bed"
+            },
+            {
+              "de": "erheben",
+              "fa": "برمی‌خیزد",
+              "en": "sit up"
+            },
+            {
+              "de": "sah",
+              "fa": "دید",
+              "en": "seen"
+            },
+            {
+              "de": "genau",
+              "fa": "درست",
+              "en": "exactly"
+            },
+            {
+              "de": "verlassen",
+              "fa": "ترکش",
+              "en": "left",
+              "enOccurrence": 2
+            },
+            {
+              "de": "eben",
+              "fa": "تازه",
+              "en": "just"
+            },
+            {
+              "de": "steif",
+              "fa": "خشک",
+              "en": "stiff"
+            },
+            {
+              "de": "angewurzelt",
+              "fa": "ریشه دوانده",
+              "en": "rooted"
+            },
+            {
+              "de": "Später",
+              "fa": "بعدتر",
+              "en": "afterwards"
+            },
+            {
+              "de": "hergerichtete",
+              "fa": "آماده‌شده",
+              "en": "arranged"
+            },
+            {
+              "de": "Puppe",
+              "fa": "عروسکی",
+              "en": "dummy"
+            },
+            {
+              "de": "Halluzination",
+              "fa": "توهم",
+              "en": "hallucination"
+            },
+            {
+              "de": "appelliere",
+              "fa": "متوسل",
+              "en": "appealed"
+            },
+            {
+              "de": "Aufklärung",
+              "fa": "فهمِ",
+              "en": "good sense"
+            },
+            {
+              "de": "Gesicht",
+              "fa": "چهره‌اش",
+              "en": "face"
+            },
+            {
+              "de": "glättet",
+              "fa": "آسوده",
+              "en": "relaxed"
+            },
+            {
+              "de": "Aufschlüsse",
+              "fa": "روشنگری",
+              "en": "communicative"
+            },
+            {
+              "de": "welche",
+              "fa": "کدام",
+              "en": "what"
+            },
+            {
+              "de": "derart",
+              "fa": "چنان",
+              "en": "so much"
+            },
+            {
+              "de": "solcher",
+              "fa": "چنین",
+              "en": "such"
+            },
+            {
+              "de": "Wie",
+              "fa": "چگونه",
+              "en": "How"
+            },
+            {
+              "de": "ein",
+              "fa": "یک",
+              "en": "a",
+              "enOccurrence": 2
+            },
+            {
+              "de": "dann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "Person",
+              "fa": "شخصی",
+              "en": "someone"
+            },
+            {
+              "de": "aussah",
+              "fa": "شبیهِ",
+              "en": "looked"
+            },
+            {
+              "de": "hörte",
+              "fa": "شنید",
+              "en": "learnt"
+            },
+            {
+              "de": "erkläre",
+              "fa": "می‌خوانم",
+              "en": "said"
+            }
+          ]
+        },
+        {
+          "id": "p76",
+          "originalNumber": 76,
+          "de": "Wie sie ihren kranken Bruder gepflegt und er infolge des Morphins so gräßliche Anfälle bekam, in denen er sie erschreckte und anpackte. Ich merke, daß sie von diesem Erlebnisse schon heute früh gesprochen und frage sie darum zur Probe, wann dieses „Anpacken“ noch vorgekommen. Zu meiner freudigen Überraschung besinnt sie sich diesmal lange mit der Antwort und fragt endlich unsicher: Die Kleine? An die beiden anderen Anlässe (s. o.) kann sie sich gar nicht besinnen. Mein Verbot, das Auslöschen der Erinnerung, hat also gewirkt. Weiter: Wie sie ihren Bruder gepflegt und die Tante plötzlich den bleichen Kopf über den Paravent gestreckt, die gekommen war, um ihn zum katholischen Glauben zu bekehren. — Ich merke, daß ich hiemit an die Wurzel ihrer beständigen Furcht vor Überraschungen gekommen bin, und frage, wann sich solche noch zugetragen haben.",
+          "fa": "چگونه از برادرِ بیمارش پرستاری می‌کرده و او بر اثرِ مورفین چنان حملاتِ هولناکی داشته که در جریانِ آن‌ها وی را می‌ترسانده و می‌گرفته است. درمی‌یابم که همین امروز صبح از این تجربه سخن گفته و برای آزمودن از او می‌پرسم که این «گرفتن» دیگر چه زمانی رخ داده است. با شگفتیِ خوشایندی می‌بینم که این بار برای پاسخ‌دادن مدتِ زیادی تأمل می‌کند و سرانجام مردد می‌پرسد: دخترکم؟ دو مناسبتِ دیگر را (بنگرید به بالا) به‌هیچ‌وجه نمی‌تواند به یاد آورد. پس منعِ من، یعنی محوِ خاطره، اثر کرده است. بعد: چگونه از برادرش پرستاری می‌کرده و خاله‌اش ناگهان سرِ رنگ‌پریده‌اش را از بالای پرده‌ی حائل بیرون آورده است؛ آمده بود تا او را به مذهبِ کاتولیک بگرواند. ــ درمی‌یابم که بدین‌ترتیب به ریشه‌ی ترسِ همیشگی‌اش از غافلگیری‌ها رسیده‌ام و می‌پرسم چنین چیزهایی دیگر چه زمانی روی داده‌اند.",
+          "en": "[2] How she had nursed her sick brother and he had had such fearful attacks as a result of the morphine and had terrified her and seized hold of her. I remembered that she had already mentioned this experience this morning, and, as an experiment, I asked her on what other occasions this ‘seizing hold’ had happened. To my agreeable surprise she made a long pause this time before answering and then asked doubtfully ‘My little girl?’ She was quite unable to recall the other two occasions (see above [p. 52]). My prohibition – my expunging of her memories – had therefore been effective. – Further, [3] how, while she was nursing her brother, her aunt’s pale face had suddenly appeared over the top of the screen. She had come to convert him to Catholicism. I saw that I had come to the root of her constant fear of surprises, and I asked for further instances of this.",
+          "trilingual": [
+            {
+              "de": "kranken",
+              "fa": "بیمارش",
+              "en": "sick"
+            },
+            {
+              "de": "Bruder",
+              "fa": "برادرِ",
+              "en": "brother"
+            },
+            {
+              "de": "gepflegt",
+              "fa": "پرستاری",
+              "en": "nursed"
+            },
+            {
+              "de": "infolge",
+              "fa": "بر اثرِ",
+              "en": "as a result"
+            },
+            {
+              "de": "Morphins",
+              "fa": "مورفین",
+              "en": "morphine"
+            },
+            {
+              "de": "gräßliche",
+              "fa": "هولناکی",
+              "en": "fearful"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حملاتِ",
+              "en": "attacks"
+            },
+            {
+              "de": "erschreckte",
+              "fa": "می‌ترسانده",
+              "en": "terrified"
+            },
+            {
+              "de": "anpackte",
+              "fa": "می‌گرفته",
+              "en": "seized hold"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه",
+              "en": "experience"
+            },
+            {
+              "de": "früh",
+              "fa": "صبح",
+              "en": "morning"
+            },
+            {
+              "de": "Probe",
+              "fa": "آزمودن",
+              "en": "experiment"
+            },
+            {
+              "de": "frage",
+              "fa": "می‌پرسم",
+              "en": "asked"
+            },
+            {
+              "de": "Anpacken",
+              "fa": "گرفتن",
+              "en": "seizing hold"
+            },
+            {
+              "de": "vorgekommen",
+              "fa": "رخ داده",
+              "en": "happened"
+            },
+            {
+              "de": "freudigen",
+              "fa": "خوشایندی",
+              "en": "agreeable"
+            },
+            {
+              "de": "Überraschung",
+              "fa": "شگفتیِ",
+              "en": "surprise"
+            },
+            {
+              "de": "diesmal",
+              "fa": "این بار",
+              "en": "this time"
+            },
+            {
+              "de": "lange",
+              "fa": "مدتِ زیادی",
+              "en": "long"
+            },
+            {
+              "de": "Antwort",
+              "fa": "پاسخ‌دادن",
+              "en": "answering"
+            },
+            {
+              "de": "fragt",
+              "fa": "می‌پرسد",
+              "en": "asked"
+            },
+            {
+              "de": "unsicher",
+              "fa": "مردد",
+              "en": "doubtfully"
+            },
+            {
+              "de": "Kleine",
+              "fa": "دخترکم",
+              "en": "little girl"
+            },
+            {
+              "de": "beiden",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "anderen",
+              "fa": "دیگر",
+              "en": "other",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Anlässe",
+              "fa": "مناسبتِ",
+              "en": "occasions",
+              "enOccurrence": 2
+            },
+            {
+              "de": "besinnen",
+              "fa": "به یاد آورد",
+              "en": "recall"
+            },
+            {
+              "de": "Verbot",
+              "fa": "منعِ",
+              "en": "prohibition"
+            },
+            {
+              "de": "Auslöschen",
+              "fa": "محوِ",
+              "en": "expunging"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memories"
+            },
+            {
+              "de": "gewirkt",
+              "fa": "اثر کرده",
+              "en": "effective"
+            },
+            {
+              "de": "Weiter",
+              "fa": "بعد",
+              "en": "Further"
+            },
+            {
+              "de": "gepflegt",
+              "fa": "پرستاری",
+              "en": "nursing"
+            },
+            {
+              "de": "Bruder",
+              "fa": "برادرش",
+              "en": "brother"
+            },
+            {
+              "de": "Tante",
+              "fa": "خاله‌اش",
+              "en": "aunt’s"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "bleichen",
+              "fa": "رنگ‌پریده‌اش",
+              "en": "pale"
+            },
+            {
+              "de": "Kopf",
+              "fa": "سرِ",
+              "en": "face"
+            },
+            {
+              "de": "Paravent",
+              "fa": "پرده‌ی حائل",
+              "en": "screen"
+            },
+            {
+              "de": "gekommen",
+              "fa": "آمده",
+              "en": "come"
+            },
+            {
+              "de": "bekehren",
+              "fa": "بگرواند",
+              "en": "convert"
+            },
+            {
+              "de": "katholischen",
+              "fa": "کاتولیک",
+              "en": "Catholicism"
+            },
+            {
+              "de": "Wurzel",
+              "fa": "ریشه‌ی",
+              "en": "root"
+            },
+            {
+              "de": "beständigen",
+              "fa": "همیشگی‌اش",
+              "en": "constant"
+            },
+            {
+              "de": "Furcht",
+              "fa": "ترسِ",
+              "en": "fear"
+            },
+            {
+              "de": "Überraschungen",
+              "fa": "غافلگیری‌ها",
+              "en": "surprises"
+            },
+            {
+              "de": "frage",
+              "fa": "می‌پرسم",
+              "en": "asked"
+            },
+            {
+              "de": "merke",
+              "fa": "درمی‌یابم",
+              "en": "remembered"
+            },
+            {
+              "de": "gesprochen",
+              "fa": "سخن گفته",
+              "en": "mentioned"
+            },
+            {
+              "de": "wann",
+              "fa": "چه زمانی",
+              "en": "what"
+            },
+            {
+              "de": "besinnt",
+              "fa": "تأمل",
+              "en": "pause"
+            },
+            {
+              "de": "endlich",
+              "fa": "سرانجام",
+              "en": "then"
+            },
+            {
+              "de": "also",
+              "fa": "پس",
+              "en": "therefore"
+            },
+            {
+              "de": "Wie",
+              "fa": "چگونه",
+              "en": "How"
+            },
+            {
+              "de": "gestreckt",
+              "fa": "بیرون آورده",
+              "en": "appeared"
+            },
+            {
+              "de": "über",
+              "fa": "از بالای",
+              "en": "over"
+            },
+            {
+              "de": "merke",
+              "fa": "درمی‌یابم",
+              "en": "saw"
+            },
+            {
+              "de": "gekommen",
+              "fa": "رسیده‌ام",
+              "en": "come"
+            }
+          ]
+        },
+        {
+          "id": "p77",
+          "originalNumber": 77,
+          "de": "Wie sie zu Hause einen Freund hatten, der es liebte, sich ganz leise ins Zimmer zu schleichen, und dann plötzlich da stand; wie sie nach dem Tode der Mutter so krank wurde, in einen Badeort kam, und dort eine Geisteskranke durch Irrtum mehrmals bei Nacht in ihr Zimmer und bis an ihr Bett kam; und endlich wie auf ihrer Reise von Abbazia hieher ein fremder Mann viermal plötzlich ihre Coupetür aufmachte und sie jedesmal starr ansah. Sie erschrak darüber so sehr, daß sie den Schaffner rief.",
+          "fa": "چگونه در خانه دوستی داشتند که دوست داشت کاملاً بی‌صدا به اتاق بخزد و سپس ناگهان آنجا ظاهر شود؛ چگونه پس از مرگِ مادرش سخت بیمار شد و به تفرجگاهی درمانی رفت و آنجا زنی روان‌بیمار چندین بار شبانه به اشتباه واردِ اتاقش شد و تا کنارِ بسترش آمد؛ و سرانجام چگونه در سفر از آبازیا به اینجا مردی بیگانه چهار بار ناگهان درِ کوپه‌اش را گشود و هر بار خیره نگاهش کرد. چنان هراسان شد که مأمورِ قطار را صدا زد.",
+          "en": "She went on: How they had a friend staying at her home who liked slipping into the room very softly so that all of a sudden he was there; how she had been so ill after her mother’s death and had gone to a health resort and a lunatic had walked into her room several times at night by mistake and come right up to her bed; and lastly, how, on the journey here from Abbazia a strange man had four times opened the door of her compartment suddenly and had fixed his eyes on her each time with a stare. She was so much terrified that she sent for the conductor.",
+          "trilingual": [
+            {
+              "de": "Hause",
+              "fa": "خانه",
+              "en": "home"
+            },
+            {
+              "de": "Freund",
+              "fa": "دوستی",
+              "en": "friend"
+            },
+            {
+              "de": "liebte",
+              "fa": "دوست داشت",
+              "en": "liked"
+            },
+            {
+              "de": "leise",
+              "fa": "بی‌صدا",
+              "en": "softly"
+            },
+            {
+              "de": "Zimmer",
+              "fa": "اتاق",
+              "en": "room"
+            },
+            {
+              "de": "schleichen",
+              "fa": "بخزد",
+              "en": "slipping"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "all of a sudden"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Mutter",
+              "fa": "مادرش",
+              "en": "mother’s"
+            },
+            {
+              "de": "krank",
+              "fa": "بیمار",
+              "en": "ill"
+            },
+            {
+              "de": "Badeort",
+              "fa": "تفرجگاهی درمانی",
+              "en": "health resort"
+            },
+            {
+              "de": "Geisteskranke",
+              "fa": "روان‌بیمار",
+              "en": "lunatic"
+            },
+            {
+              "de": "Irrtum",
+              "fa": "اشتباه",
+              "en": "mistake"
+            },
+            {
+              "de": "mehrmals",
+              "fa": "چندین بار",
+              "en": "several times"
+            },
+            {
+              "de": "Nacht",
+              "fa": "شبانه",
+              "en": "night"
+            },
+            {
+              "de": "Zimmer",
+              "fa": "اتاقش",
+              "en": "room"
+            },
+            {
+              "de": "Bett",
+              "fa": "بسترش",
+              "en": "bed"
+            },
+            {
+              "de": "endlich",
+              "fa": "سرانجام",
+              "en": "lastly"
+            },
+            {
+              "de": "Reise",
+              "fa": "سفر",
+              "en": "journey"
+            },
+            {
+              "de": "Abbazia",
+              "fa": "آبازیا",
+              "en": "Abbazia"
+            },
+            {
+              "de": "hieher",
+              "fa": "اینجا",
+              "en": "here"
+            },
+            {
+              "de": "fremder",
+              "fa": "بیگانه",
+              "en": "strange"
+            },
+            {
+              "de": "Mann",
+              "fa": "مردی",
+              "en": "man"
+            },
+            {
+              "de": "viermal",
+              "fa": "چهار بار",
+              "en": "four times"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "Coupetür",
+              "fa": "درِ کوپه‌اش",
+              "en": "door of her compartment"
+            },
+            {
+              "de": "aufmachte",
+              "fa": "گشود",
+              "en": "opened"
+            },
+            {
+              "de": "jedesmal",
+              "fa": "هر بار",
+              "en": "each time"
+            },
+            {
+              "de": "starr",
+              "fa": "خیره",
+              "en": "stare"
+            },
+            {
+              "de": "erschrak",
+              "fa": "هراسان",
+              "en": "terrified"
+            },
+            {
+              "de": "Schaffner",
+              "fa": "مأمورِ قطار",
+              "en": "conductor"
+            },
+            {
+              "de": "rief",
+              "fa": "صدا زد",
+              "en": "sent for"
+            },
+            {
+              "de": "ganz",
+              "fa": "کاملاً",
+              "en": "very"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "kam",
+              "fa": "رفت",
+              "en": "gone"
+            },
+            {
+              "de": "dort",
+              "fa": "آنجا",
+              "en": "there"
+            },
+            {
+              "de": "kam",
+              "fa": "آمد",
+              "en": "come"
+            }
+          ]
+        },
+        {
+          "id": "p78",
+          "originalNumber": 78,
+          "de": "Ich verwische alle diese Erinnerungen, wecke sie auf und versichere ihr, daß sie diese Nacht gut schlafen werde, nachdem ich es unterlassen, ihr die entsprechende Suggestion in der Hypnose zu geben. Für die Besserung ihres Allgemeinzustandes zeugt ihre Bemerkung, sie habe heute nichts gelesen, sie lebe so in einem glücklichen Traum, sie, die sonst vor innerer Unruhe beständig etwas tun mußte.",
+          "fa": "همه‌ی این خاطرات را محو می‌کنم، او را بیدار می‌کنم و اطمینان می‌دهم که امشب خوب خواهد خوابید؛ چون از دادنِ تلقینِ مربوطه در هیپنوز غفلت کرده بودم. گواهِ بهبودِ وضعیتِ عمومی‌اش این گفته‌ی اوست که امروز چیزی نخوانده و چنان در رؤیایی خوش زندگی می‌کند؛ او که در غیرِ این صورت از بی‌قراریِ درونی دائماً ناچار بود کاری انجام دهد.",
+          "en": "I wiped out all these memories, woke her up and assured her she would sleep well tonight, having omitted to give her this suggestion in her hypnosis. The improvement of her general condition was shown by her remark that she had not done any reading today, she was living in such a happy dream – she, who always had to be doing something because of her inner unrest.",
+          "trilingual": [
+            {
+              "de": "verwische",
+              "fa": "محو",
+              "en": "wiped out"
+            },
+            {
+              "de": "alle",
+              "fa": "همه‌ی",
+              "en": "all"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطرات",
+              "en": "memories"
+            },
+            {
+              "de": "wecke",
+              "fa": "بیدار",
+              "en": "woke"
+            },
+            {
+              "de": "versichere",
+              "fa": "اطمینان",
+              "en": "assured"
+            },
+            {
+              "de": "Nacht",
+              "fa": "امشب",
+              "en": "tonight"
+            },
+            {
+              "de": "gut",
+              "fa": "خوب",
+              "en": "well"
+            },
+            {
+              "de": "schlafen",
+              "fa": "خواهد خوابید",
+              "en": "sleep"
+            },
+            {
+              "de": "unterlassen",
+              "fa": "غفلت",
+              "en": "omitted"
+            },
+            {
+              "de": "Suggestion",
+              "fa": "تلقینِ",
+              "en": "suggestion"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Besserung",
+              "fa": "بهبودِ",
+              "en": "improvement"
+            },
+            {
+              "de": "Allgemeinzustandes",
+              "fa": "وضعیتِ عمومی‌اش",
+              "en": "general condition"
+            },
+            {
+              "de": "Bemerkung",
+              "fa": "گفته‌ی",
+              "en": "remark"
+            },
+            {
+              "de": "heute",
+              "fa": "امروز",
+              "en": "today"
+            },
+            {
+              "de": "gelesen",
+              "fa": "نخوانده",
+              "en": "reading"
+            },
+            {
+              "de": "lebe",
+              "fa": "زندگی",
+              "en": "living"
+            },
+            {
+              "de": "glücklichen",
+              "fa": "خوش",
+              "en": "happy"
+            },
+            {
+              "de": "Traum",
+              "fa": "رؤیایی",
+              "en": "dream"
+            },
+            {
+              "de": "innerer",
+              "fa": "درونی",
+              "en": "inner"
+            },
+            {
+              "de": "Unruhe",
+              "fa": "بی‌قراریِ",
+              "en": "unrest"
+            },
+            {
+              "de": "beständig",
+              "fa": "دائماً",
+              "en": "always"
+            },
+            {
+              "de": "mußte",
+              "fa": "ناچار",
+              "en": "had to"
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "these"
+            },
+            {
+              "de": "zu geben",
+              "fa": "دادنِ",
+              "en": "give"
+            },
+            {
+              "de": "nichts",
+              "fa": "چیزی",
+              "en": "any"
+            },
+            {
+              "de": "etwas",
+              "fa": "کاری",
+              "en": "something"
+            },
+            {
+              "de": "tun",
+              "fa": "انجام دهد",
+              "en": "doing"
+            }
+          ]
+        },
+        {
+          "id": "p79",
+          "originalNumber": 79,
+          "de": "11. Mai früh. Auf heute ist das Zusammentreffen mit dem Gynäkologen Dr. N. . angesagt, der ihre älteste Tochter wegen ihrer menstrualen Beschwerden untersuchen soll. Ich finde Frau Emmy in ziemlicher Unruhe, die sich aber jetzt durch geringfügigere körperliche Zeichen äußert als früher; auch ruft sie von Zeit zu Zeit: Ich habe Angst, solche Angst, ich glaube, ich muß sterben. Wovor sie denn Angst habe, ob vor Dr. N. .? Sie wisse es nicht, sie habe nur Angst. In der Hypnose, die ich noch vor dem Eintreffen des Kollegen vornehme, gesteht sie, sie fürchte, mich durch eine Äußerung gestern während der Massage, die ihr unhöflich erschien, beleidigt zu haben. Auch fürchte sie sich vor allem Neuen, also auch vor dem neuen Doktor. Sie läßt sich beschwichtigen, fährt vor Dr. N. . zwar manchmal zusammen, benimmt sich aber sonst gut und zeigt weder Schnalzen noch Sprechhemmung. Nach seinem Fortgehen versetze ich sie neuerdings in Hypnose, um die etwaigen Reste der Erregung von seinem Besuche her wegzunehmen. Sie ist mit ihrem Benehmen selbst sehr zufrieden, setzt auf seine Behandlung große Hoffnungen, und ich suche ihr an diesem Beispiele zu zeigen, daß man sich vor dem Neuen nicht zu fürchten brauche, da es auch das Gute in sich schließe.¹",
+          "fa": "صبحِ یازدهمِ مه. دیدار با دکتر ن.، متخصصِ زنان، برای امروز تعیین شده است؛ او قرار است دخترِ بزرگ‌ترش را به‌سببِ ناراحتی‌های قاعدگی معاینه کند. خانم اِمی را در بی‌قراریِ نسبتاً زیادی می‌یابم که اکنون در نشانه‌های جسمانیِ خفیف‌تری از پیش بروز می‌یابد؛ گهگاه نیز فریاد می‌زند: می‌ترسم، چنان می‌ترسم که گمان می‌کنم باید بمیرم. از چه می‌ترسد؟ از دکتر ن.؟ نمی‌داند؛ فقط می‌ترسد. در هیپنوز که پیش از رسیدنِ همکارم انجام می‌دهم، اعتراف می‌کند که می‌ترسد با گفته‌ای در هنگامِ ماساژِ دیروز که به نظرش بی‌ادبانه آمده، به من اهانت کرده باشد. از هر چیزِ نو نیز می‌ترسد، پس از پزشکِ جدید هم. آرام می‌شود؛ هرچند چند بار در حضورِ دکتر ن. یکه می‌خورد، جز آن رفتارِ خوبی دارد و نه ملچ‌ملوچ نشان می‌دهد و نه بازداریِ گفتار. پس از رفتنِ او دوباره اِمی را به هیپنوز می‌برم تا بقایای احتمالیِ برانگیختگیِ ناشی از دیدارش را برطرف کنم. خودْ از رفتارش بسیار خشنود است، امیدهای بزرگی به درمانِ او بسته است و می‌کوشم با این نمونه به او نشان دهم که نیازی به ترس از چیزِ نو نیست، زیرا امرِ خوب را نیز دربرمی‌گیرد.¹",
+          "en": "May 11, morning. Today she had an appointment with Dr N., the gynaecologist, who is to examine her elder daughter about her menstrual troubles. I found Frau Emmy in a rather disturbed state, though this was expressed in slighter physical signs than formerly. She called out from time to time: ‘I’m afraid, so afraid, I think I shall die.’ I asked her what she was afraid of? Was it of Dr N.? She did not know, she said; she was just afraid. Under hypnosis, which I induced before my colleague arrived, she declared that she was afraid she had offended me by something she had said during the massage yesterday which seemed to her to have been impolite. She was frightened of anything new, too, and consequently of the new doctor. I was able to soothe her, and though she started once or twice in the presence of Dr N., she behaved very well apart from this and produced neither her clacking noises nor any inhibition of speech. After he had gone I put her under hypnosis once more, to remove any possible residue of the excitement caused by his visit. She herself was very much pleased with her behaviour and put great hopes in the treatment; and I tried to convince her from this example that there is no need to be afraid of what is new, since it also contains what is good.¹",
+          "trilingual": [
+            {
+              "de": "Mai",
+              "fa": "مه",
+              "en": "May"
+            },
+            {
+              "de": "früh",
+              "fa": "صبحِ",
+              "en": "morning"
+            },
+            {
+              "de": "heute",
+              "fa": "امروز",
+              "en": "Today"
+            },
+            {
+              "de": "Zusammentreffen",
+              "fa": "دیدار",
+              "en": "appointment"
+            },
+            {
+              "de": "Gynäkologen",
+              "fa": "متخصصِ زنان",
+              "en": "gynaecologist"
+            },
+            {
+              "de": "älteste",
+              "fa": "بزرگ‌ترش",
+              "en": "elder"
+            },
+            {
+              "de": "Tochter",
+              "fa": "دخترِ",
+              "en": "daughter"
+            },
+            {
+              "de": "menstrualen",
+              "fa": "قاعدگی",
+              "en": "menstrual"
+            },
+            {
+              "de": "Beschwerden",
+              "fa": "ناراحتی‌های",
+              "en": "troubles"
+            },
+            {
+              "de": "untersuchen",
+              "fa": "معاینه",
+              "en": "examine"
+            },
+            {
+              "de": "finde",
+              "fa": "می‌یابم",
+              "en": "found"
+            },
+            {
+              "de": "Emmy",
+              "fa": "اِمی",
+              "en": "Emmy"
+            },
+            {
+              "de": "Unruhe",
+              "fa": "بی‌قراریِ",
+              "en": "disturbed state"
+            },
+            {
+              "de": "geringfügigere",
+              "fa": "خفیف‌تری",
+              "en": "slighter"
+            },
+            {
+              "de": "körperliche",
+              "fa": "جسمانیِ",
+              "en": "physical"
+            },
+            {
+              "de": "Zeichen",
+              "fa": "نشانه‌های",
+              "en": "signs"
+            },
+            {
+              "de": "äußert",
+              "fa": "بروز",
+              "en": "expressed"
+            },
+            {
+              "de": "früher",
+              "fa": "پیش",
+              "en": "formerly"
+            },
+            {
+              "de": "ruft",
+              "fa": "فریاد",
+              "en": "called out"
+            },
+            {
+              "de": "Angst",
+              "fa": "می‌ترسم",
+              "en": "afraid"
+            },
+            {
+              "de": "glaube",
+              "fa": "گمان",
+              "en": "think"
+            },
+            {
+              "de": "sterben",
+              "fa": "بمیرم",
+              "en": "die"
+            },
+            {
+              "de": "Angst",
+              "fa": "می‌ترسم",
+              "en": "afraid",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "wisse",
+              "fa": "نمی‌داند",
+              "en": "know"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "just"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Eintreffen",
+              "fa": "رسیدنِ",
+              "en": "arrived"
+            },
+            {
+              "de": "Kollegen",
+              "fa": "همکارم",
+              "en": "colleague"
+            },
+            {
+              "de": "gesteht",
+              "fa": "اعتراف",
+              "en": "declared"
+            },
+            {
+              "de": "fürchte",
+              "fa": "می‌ترسد",
+              "en": "afraid",
+              "faOccurrence": 3,
+              "enOccurrence": 5
+            },
+            {
+              "de": "Äußerung",
+              "fa": "گفته‌ای",
+              "en": "said"
+            },
+            {
+              "de": "gestern",
+              "fa": "دیروز",
+              "en": "yesterday"
+            },
+            {
+              "de": "während",
+              "fa": "در هنگامِ",
+              "en": "during"
+            },
+            {
+              "de": "Massage",
+              "fa": "ماساژِ",
+              "en": "massage"
+            },
+            {
+              "de": "unhöflich",
+              "fa": "بی‌ادبانه",
+              "en": "impolite"
+            },
+            {
+              "de": "erschien",
+              "fa": "آمده",
+              "en": "seemed"
+            },
+            {
+              "de": "beleidigt",
+              "fa": "اهانت",
+              "en": "offended"
+            },
+            {
+              "de": "fürchte",
+              "fa": "می‌ترسد",
+              "en": "frightened",
+              "faOccurrence": 4
+            },
+            {
+              "de": "Neuen",
+              "fa": "نو",
+              "en": "new"
+            },
+            {
+              "de": "Doktor",
+              "fa": "پزشکِ",
+              "en": "doctor"
+            },
+            {
+              "de": "neuen",
+              "fa": "جدید",
+              "en": "new"
+            },
+            {
+              "de": "beschwichtigen",
+              "fa": "آرام",
+              "en": "soothe"
+            },
+            {
+              "de": "benimmt",
+              "fa": "رفتارِ",
+              "en": "behaved"
+            },
+            {
+              "de": "gut",
+              "fa": "خوبی",
+              "en": "well"
+            },
+            {
+              "de": "weder",
+              "fa": "نه",
+              "en": "neither"
+            },
+            {
+              "de": "Schnalzen",
+              "fa": "ملچ‌ملوچ",
+              "en": "clacking"
+            },
+            {
+              "de": "Sprechhemmung",
+              "fa": "بازداریِ گفتار",
+              "en": "inhibition of speech"
+            },
+            {
+              "de": "Fortgehen",
+              "fa": "رفتنِ",
+              "en": "gone"
+            },
+            {
+              "de": "neuerdings",
+              "fa": "دوباره",
+              "en": "once more"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Reste",
+              "fa": "بقایای",
+              "en": "residue"
+            },
+            {
+              "de": "etwaigen",
+              "fa": "احتمالیِ",
+              "en": "possible"
+            },
+            {
+              "de": "Erregung",
+              "fa": "برانگیختگیِ",
+              "en": "excitement"
+            },
+            {
+              "de": "Besuche",
+              "fa": "دیدارش",
+              "en": "visit"
+            },
+            {
+              "de": "wegzunehmen",
+              "fa": "برطرف",
+              "en": "remove"
+            },
+            {
+              "de": "Benehmen",
+              "fa": "رفتارش",
+              "en": "behaviour"
+            },
+            {
+              "de": "selbst",
+              "fa": "خودْ",
+              "en": "herself"
+            },
+            {
+              "de": "zufrieden",
+              "fa": "خشنود",
+              "en": "pleased"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمانِ",
+              "en": "treatment"
+            },
+            {
+              "de": "große",
+              "fa": "بزرگی",
+              "en": "great"
+            },
+            {
+              "de": "Hoffnungen",
+              "fa": "امیدهای",
+              "en": "hopes"
+            },
+            {
+              "de": "Beispiele",
+              "fa": "نمونه",
+              "en": "example"
+            },
+            {
+              "de": "Neuen",
+              "fa": "نو",
+              "en": "new"
+            },
+            {
+              "de": "Gute",
+              "fa": "خوب",
+              "en": "good"
+            },
+            {
+              "de": "Frau",
+              "fa": "خانم",
+              "en": "Frau"
+            },
+            {
+              "de": "ziemlicher",
+              "fa": "نسبتاً",
+              "en": "rather"
+            },
+            {
+              "de": "von Zeit zu Zeit",
+              "fa": "گهگاه",
+              "en": "from time to time"
+            },
+            {
+              "de": "muß",
+              "fa": "باید",
+              "en": "shall"
+            },
+            {
+              "de": "vornehme",
+              "fa": "انجام می‌دهم",
+              "en": "induced"
+            },
+            {
+              "de": "mich",
+              "fa": "من",
+              "en": "me"
+            },
+            {
+              "de": "allem",
+              "fa": "هر چیزِ",
+              "en": "anything"
+            },
+            {
+              "de": "also",
+              "fa": "پس",
+              "en": "consequently"
+            },
+            {
+              "de": "manchmal",
+              "fa": "چند بار",
+              "en": "once or twice"
+            },
+            {
+              "de": "zusammen",
+              "fa": "یکه می‌خورد",
+              "en": "started"
+            },
+            {
+              "de": "sonst",
+              "fa": "جز آن",
+              "en": "apart from this"
+            },
+            {
+              "de": "zeigt",
+              "fa": "نشان می‌دهد",
+              "en": "produced"
+            },
+            {
+              "de": "Nach",
+              "fa": "پس از",
+              "en": "After"
+            },
+            {
+              "de": "versetze",
+              "fa": "می‌برم",
+              "en": "put"
+            },
+            {
+              "de": "sehr",
+              "fa": "بسیار",
+              "en": "very much"
+            },
+            {
+              "de": "suche",
+              "fa": "می‌کوشم",
+              "en": "tried"
+            },
+            {
+              "de": "fürchten",
+              "fa": "ترس",
+              "en": "afraid"
+            },
+            {
+              "de": "brauche",
+              "fa": "نیازی",
+              "en": "need"
+            },
+            {
+              "de": "schließe",
+              "fa": "دربرمی‌گیرد",
+              "en": "contains"
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "also"
+            },
+            {
+              "de": "Angst",
+              "fa": "می‌ترسد",
+              "en": "afraid",
+              "deOccurrence": 4,
+              "faOccurrence": 2,
+              "enOccurrence": 4
+            },
+            {
+              "de": "vor",
+              "fa": "پیش از",
+              "en": "before",
+              "deOccurrence": 2
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۱۳؛ RSE، ص. ۵۴). همه‌ی این‌گونه تلقین‌های آموزش‌گرانه درباره‌ی خانم اِمی بی‌نتیجه ماندند، چنان‌که در ادامه آشکار شد."
+          ]
+        },
+        {
+          "id": "p80",
+          "originalNumber": 80,
+          "de": "Abends ist sie sehr heiter und entledigt sich vieler Bedenklichkeiten in dem Gespräche vor der Hypnose. In der Hypnose frage ich, welches Ereignis ihres Lebens die nachhaltigste Wirkung geübt habe und am öftesten als Erinnerung bei ihr auftauche. — Der Tod ihres Mannes. — Ich lasse mir dieses Erlebnis mit allen Einzelheiten von ihr erzählen, was sie mit den Zeichen tiefster Ergriffenheit tut, aber ohne alles Schnalzen und Stottern.",
+          "fa": "شامگاه بسیار شاد است و در گفت‌وگوی پیش از هیپنوز خود را از بسیاری ملاحظات و دغدغه‌ها رها می‌کند. در هیپنوز می‌پرسم کدام رویدادِ زندگی‌اش پایدارترین اثر را گذاشته و بیش‌ازهمه به‌صورتِ خاطره در او پدیدار می‌شود. ــ مرگِ شوهرش. ــ از او می‌خواهم این تجربه را با تمامیِ جزئیات روایت کند؛ با نشانه‌های عمیق‌ترین تأثر چنین می‌کند، اما بدونِ هیچ ملچ‌ملوچ و لکنتی.",
+          "en": "Evening. She was very lively and unburdened herself of a number of doubts and scruples during our conversation before the hypnosis. Under hypnosis I asked her what event in her life had produced the most lasting effect on her and came up most often in her memory. Her husband’s death, she said. I got her to describe this event to me in full detail, and this she did with every sign of deepest emotion but without any clacking or stammering: –",
+          "trilingual": [
+            {
+              "de": "Abends",
+              "fa": "شامگاه",
+              "en": "Evening"
+            },
+            {
+              "de": "sehr",
+              "fa": "بسیار",
+              "en": "very"
+            },
+            {
+              "de": "heiter",
+              "fa": "شاد",
+              "en": "lively"
+            },
+            {
+              "de": "entledigt",
+              "fa": "رها",
+              "en": "unburdened"
+            },
+            {
+              "de": "Bedenklichkeiten",
+              "fa": "ملاحظات و دغدغه‌ها",
+              "en": "doubts and scruples"
+            },
+            {
+              "de": "Gespräche",
+              "fa": "گفت‌وگوی",
+              "en": "conversation"
+            },
+            {
+              "de": "vor",
+              "fa": "پیش از",
+              "en": "before"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "frage",
+              "fa": "می‌پرسم",
+              "en": "asked"
+            },
+            {
+              "de": "Ereignis",
+              "fa": "رویدادِ",
+              "en": "event"
+            },
+            {
+              "de": "Lebens",
+              "fa": "زندگی‌اش",
+              "en": "life"
+            },
+            {
+              "de": "nachhaltigste",
+              "fa": "پایدارترین",
+              "en": "most lasting"
+            },
+            {
+              "de": "Wirkung",
+              "fa": "اثر",
+              "en": "effect"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memory"
+            },
+            {
+              "de": "auftauche",
+              "fa": "پدیدار",
+              "en": "came up"
+            },
+            {
+              "de": "Tod",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Mannes",
+              "fa": "شوهرش",
+              "en": "husband’s"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه",
+              "en": "event"
+            },
+            {
+              "de": "Einzelheiten",
+              "fa": "جزئیات",
+              "en": "detail"
+            },
+            {
+              "de": "erzählen",
+              "fa": "روایت",
+              "en": "describe"
+            },
+            {
+              "de": "Zeichen",
+              "fa": "نشانه‌های",
+              "en": "sign"
+            },
+            {
+              "de": "tiefster",
+              "fa": "عمیق‌ترین",
+              "en": "deepest"
+            },
+            {
+              "de": "Ergriffenheit",
+              "fa": "تأثر",
+              "en": "emotion"
+            },
+            {
+              "de": "ohne",
+              "fa": "بدونِ",
+              "en": "without"
+            },
+            {
+              "de": "Schnalzen",
+              "fa": "ملچ‌ملوچ",
+              "en": "clacking"
+            },
+            {
+              "de": "Stottern",
+              "fa": "لکنتی",
+              "en": "stammering"
+            },
+            {
+              "de": "vieler",
+              "fa": "بسیاری",
+              "en": "a number of"
+            },
+            {
+              "de": "welches",
+              "fa": "کدام",
+              "en": "what"
+            },
+            {
+              "de": "öftesten",
+              "fa": "بیش‌ازهمه",
+              "en": "most often"
+            }
+          ]
+        },
+        {
+          "id": "p81",
+          "originalNumber": 81,
+          "de": "Wie sie in einem Orte an der Riviera, den sie beide sehr liebten, einst über eine Brücke gegangen und er von einem Herzkrampf ergriffen, plötzlich umsank, einige Minuten wie leblos dalag, dann aber wohlbehalten aufstand. Wie dann kurze Zeit darauf, als sie im Wochenbette mit der Kleinen lag, der Mann, der an einem kleinen Tische vor ihrem Bette frühstückte und die Zeitung las, plötzlich aufstand, sie so eigentümlich ansah, einige Schritte machte und dann tot zu Boden fiel. Sie sei aus dem Bette; die herbeigeholten Ärzte hätten Belebungsversuche gemacht, die sie aus dem andern Zimmer mit angehört; aber es sei vergebens gewesen. Sie fährt dann fort: Und wie das Kind, das damals einige Wochen alt war, so krank geworden und durch sechs Monate krank geblieben sei, während welcher Zeit sie selbst mit heftigem Fieber bettlägerig war; — und nun folgen chronologisch geordnet ihre Beschwerden gegen dieses Kind, die mit ärgerlichem Gesichtsausdrucke rasch hervorgestoßen werden, wie wenn man von jemandem spricht, dessen man überdrüssig geworden ist. Es sei lange Zeit sehr eigentümlich gewesen, hätte immer geschrien und nicht geschlafen, eine Lähmung des linken Beines bekommen, an deren Heilung man fast verzweifelte; mit vier Jahren habe es Visionen gehabt, sei erst spät gegangen und habe spät gesprochen, so daß man es lange für idiotisch hielt; es habe nach der Aussage der Ärzte Gehirn- und Rückenmarksentzündung gehabt, und was nicht alles sonst. Ich unterbreche sie hier, weise darauf hin, daß dieses selbe Kind heute normal und blühend sei, und nehme ihr die Möglichkeit, alle diese traurigen Dinge wieder zu sehen, indem ich nicht nur die plastische Erinnerung verlösche, sondern die ganze Reminiszenz aus ihrem Gedächtnisse löse, als ob sie nie darin gewesen wäre. Ich verspreche ihr davon das Aufhören der Unglückserwartung, die sie beständig quält, und der Schmerzen im ganzen Körper, über die sie gerade während der Erzählung geklagt hatte, nachdem mehrere Tage von ihnen nicht die Rede gewesen war.¹",
+          "fa": "چگونه زمانی در محلی در ریویرا که هر دو بسیار دوستش داشتند از پلی می‌گذشتند و شوهرش دچارِ گرفتگیِ قلب شد، ناگهان فرو افتاد، چند دقیقه بی‌جان‌وار افتاده ماند، اما سپس سالم برخاست. چگونه اندکی بعد، هنگامی که پس از زایمانِ دخترک در بستر بود، شوهرش که پشتِ میزِ کوچکی پیشِ بسترش صبحانه می‌خورد و روزنامه می‌خواند، ناگهان برخاست، به‌طرزی عجیب به او نگریست، چند گام برداشت و سپس مرده بر زمین افتاد. او از بستر برخاست؛ پزشکانی که خبر کرده بودند برای احیایش کوشیدند و او از اتاقِ دیگر می‌شنید؛ اما بیهوده بود. سپس ادامه می‌دهد: و چگونه کودک، که آن زمان چند هفته بیشتر نداشت، سخت بیمار شد و شش ماه بیمار ماند که در این مدت خودش با تبی شدید بستری بود؛ ــ و اکنون شکایت‌هایش از این کودک به ترتیبِ زمانی می‌آیند، با حالتِ خشمگینِ چهره و با شتاب بر زبان رانده می‌شوند، همچون وقتی که از کسی سخن می‌گویند که از او به ستوه آمده‌اند. کودک مدت‌ها بسیار عجیب بوده، مدام فریاد می‌زده و نمی‌خوابیده، دچارِ فلجِ پای چپ شده که تقریباً از درمانش نومید شده بودند؛ در چهارسالگی رؤیت‌هایی داشته، دیر راه افتاده و دیر سخن گفته، چنان‌که مدت‌ها او را کم‌خرد می‌پنداشتند؛ بنا بر گفته‌ی پزشکان التهابِ مغز و نخاع داشته و جز این‌ها. در اینجا سخنش را قطع می‌کنم و یادآور می‌شوم که همین کودک امروز بهنجار و شاداب است؛ امکانِ دوباره دیدنِ همه‌ی این امورِ اندوهناک را از او می‌گیرم، نه‌فقط با محوِ خاطره‌ی مجسم، بلکه با زدودنِ تمامیِ یادمانده از حافظه‌اش، گویی هرگز در آن نبوده است. به او وعده می‌دهم که بدین‌وسیله انتظارِ بدبختی که پیوسته عذابش می‌دهد و دردهای سراسرِ بدنش که درست هنگامِ روایت از آن‌ها شکایت کرده بود، پس از آنکه چند روز سخنی از آن‌ها نرفته بود، پایان خواهند یافت.¹",
+          "en": "How, she began, they had been at a place on the Riviera of which they were both very fond, and while they were crossing a bridge he had suddenly sunk to the ground and lain there lifeless for a few minutes but had then got up again and seemed quite well; how, a short time afterwards, as she was lying in bed after her second confinement, her husband, who had been sitting at breakfast at a small table beside her bed, reading a newspaper, had got up all at once, looked at her so strangely, taken a few paces forward and then fallen down dead; she had got out of bed, and the doctors who were called in had made efforts to revive him which she had heard from the next room; but it had been in vain. And, she then went on to say, how the baby, which was then a few weeks old, had been seized with a serious illness which had lasted for six months, during which she herself had been in bed with a high fever. – And there now followed in chronological order her grievances against this child, which she threw out rapidly with an angry look on her face, in the way one would speak of someone who had become a nuisance. This child, she said, had been very peculiar for a long time; it had screamed all the time and did not sleep, and it had developed a paralysis of the left leg which there had seemed very little hope of curing. When it was four it had had visions; it had been late in learning to walk and to talk, so that for a long time it had been believed to be imbecile. According to the doctors it had had encephalitis and inflammation of the spinal cord and she did not know what else besides. I interrupted her here and pointed out to her that this same child was today a normal girl and in the bloom of health, and I made it impossible for her to see any of these melancholy things again, not only by wiping out her memories of them in their plastic form but by removing her whole recollection of them, as though they had never been present in her mind. I promised her that this would lead to her being freed from the expectation of misfortune which perpetually tormented her and from the pains all over her body, of which she had been complaining precisely during her narrative, after we had heard nothing of them for several days.¹",
+          "trilingual": [
+            {
+              "de": "Orte",
+              "fa": "محلی",
+              "en": "place"
+            },
+            {
+              "de": "Riviera",
+              "fa": "ریویرا",
+              "en": "Riviera"
+            },
+            {
+              "de": "beide",
+              "fa": "هر دو",
+              "en": "both"
+            },
+            {
+              "de": "liebten",
+              "fa": "دوستش داشتند",
+              "en": "fond"
+            },
+            {
+              "de": "Brücke",
+              "fa": "پلی",
+              "en": "bridge"
+            },
+            {
+              "de": "gegangen",
+              "fa": "می‌گذشتند",
+              "en": "crossing"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "umsank",
+              "fa": "فرو افتاد",
+              "en": "sunk"
+            },
+            {
+              "de": "Minuten",
+              "fa": "دقیقه",
+              "en": "minutes"
+            },
+            {
+              "de": "leblos",
+              "fa": "بی‌جان‌وار",
+              "en": "lifeless"
+            },
+            {
+              "de": "dalag",
+              "fa": "افتاده",
+              "en": "lain"
+            },
+            {
+              "de": "wohlbehalten",
+              "fa": "سالم",
+              "en": "well"
+            },
+            {
+              "de": "aufstand",
+              "fa": "برخاست",
+              "en": "got up"
+            },
+            {
+              "de": "kurze",
+              "fa": "اندکی",
+              "en": "short"
+            },
+            {
+              "de": "Wochenbette",
+              "fa": "پس از زایمانِ",
+              "en": "confinement"
+            },
+            {
+              "de": "lag",
+              "fa": "بود",
+              "en": "lying"
+            },
+            {
+              "de": "Mann",
+              "fa": "شوهرش",
+              "en": "husband",
+              "faOccurrence": 2
+            },
+            {
+              "de": "kleinen",
+              "fa": "کوچکی",
+              "en": "small"
+            },
+            {
+              "de": "Tische",
+              "fa": "میزِ",
+              "en": "table"
+            },
+            {
+              "de": "Bette",
+              "fa": "بسترش",
+              "en": "bed"
+            },
+            {
+              "de": "frühstückte",
+              "fa": "صبحانه",
+              "en": "breakfast"
+            },
+            {
+              "de": "Zeitung",
+              "fa": "روزنامه",
+              "en": "newspaper"
+            },
+            {
+              "de": "las",
+              "fa": "می‌خواند",
+              "en": "reading"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "all at once"
+            },
+            {
+              "de": "aufstand",
+              "fa": "برخاست",
+              "en": "got up"
+            },
+            {
+              "de": "eigentümlich",
+              "fa": "عجیب",
+              "en": "strangely"
+            },
+            {
+              "de": "ansah",
+              "fa": "نگریست",
+              "en": "looked"
+            },
+            {
+              "de": "Schritte",
+              "fa": "گام",
+              "en": "paces"
+            },
+            {
+              "de": "tot",
+              "fa": "مرده",
+              "en": "dead"
+            },
+            {
+              "de": "fiel",
+              "fa": "افتاد",
+              "en": "fallen"
+            },
+            {
+              "de": "Bette",
+              "fa": "بستر",
+              "en": "bed"
+            },
+            {
+              "de": "Ärzte",
+              "fa": "پزشکانی",
+              "en": "doctors"
+            },
+            {
+              "de": "Belebungsversuche",
+              "fa": "احیایش",
+              "en": "revive"
+            },
+            {
+              "de": "andern",
+              "fa": "دیگر",
+              "en": "next"
+            },
+            {
+              "de": "Zimmer",
+              "fa": "اتاقِ",
+              "en": "room"
+            },
+            {
+              "de": "angehört",
+              "fa": "می‌شنید",
+              "en": "heard"
+            },
+            {
+              "de": "vergebens",
+              "fa": "بیهوده",
+              "en": "in vain"
+            },
+            {
+              "de": "Kind",
+              "fa": "کودک",
+              "en": "baby"
+            },
+            {
+              "de": "damals",
+              "fa": "آن زمان",
+              "en": "then"
+            },
+            {
+              "de": "Wochen",
+              "fa": "هفته",
+              "en": "weeks"
+            },
+            {
+              "de": "krank",
+              "fa": "بیمار",
+              "en": "illness"
+            },
+            {
+              "de": "sechs",
+              "fa": "شش",
+              "en": "six"
+            },
+            {
+              "de": "Monate",
+              "fa": "ماه",
+              "en": "months"
+            },
+            {
+              "de": "selbst",
+              "fa": "خودش",
+              "en": "herself"
+            },
+            {
+              "de": "heftigem",
+              "fa": "شدید",
+              "en": "high"
+            },
+            {
+              "de": "Fieber",
+              "fa": "تبی",
+              "en": "fever"
+            },
+            {
+              "de": "bettlägerig",
+              "fa": "بستری",
+              "en": "in bed"
+            },
+            {
+              "de": "geordnet",
+              "fa": "ترتیبِ",
+              "en": "order"
+            },
+            {
+              "de": "Beschwerden",
+              "fa": "شکایت‌هایش",
+              "en": "grievances"
+            },
+            {
+              "de": "Kind",
+              "fa": "کودک",
+              "en": "child"
+            },
+            {
+              "de": "ärgerlichem",
+              "fa": "خشمگینِ",
+              "en": "angry"
+            },
+            {
+              "de": "Gesichtsausdrucke",
+              "fa": "حالتِ",
+              "en": "look"
+            },
+            {
+              "de": "rasch",
+              "fa": "شتاب",
+              "en": "rapidly"
+            },
+            {
+              "de": "hervorgestoßen",
+              "fa": "رانده",
+              "en": "threw out"
+            },
+            {
+              "de": "jemandem",
+              "fa": "کسی",
+              "en": "someone"
+            },
+            {
+              "de": "überdrüssig",
+              "fa": "به ستوه",
+              "en": "nuisance"
+            },
+            {
+              "de": "lange",
+              "fa": "مدت‌ها",
+              "en": "long time"
+            },
+            {
+              "de": "eigentümlich",
+              "fa": "عجیب",
+              "en": "peculiar"
+            },
+            {
+              "de": "geschrien",
+              "fa": "فریاد",
+              "en": "screamed"
+            },
+            {
+              "de": "immer",
+              "fa": "مدام",
+              "en": "all the time"
+            },
+            {
+              "de": "geschlafen",
+              "fa": "نمی‌خوابیده",
+              "en": "sleep"
+            },
+            {
+              "de": "Lähmung",
+              "fa": "فلجِ",
+              "en": "paralysis"
+            },
+            {
+              "de": "linken",
+              "fa": "چپ",
+              "en": "left"
+            },
+            {
+              "de": "Beines",
+              "fa": "پای",
+              "en": "leg"
+            },
+            {
+              "de": "Heilung",
+              "fa": "درمانش",
+              "en": "curing"
+            },
+            {
+              "de": "vier",
+              "fa": "چهارسالگی",
+              "en": "four"
+            },
+            {
+              "de": "Visionen",
+              "fa": "رؤیت‌هایی",
+              "en": "visions"
+            },
+            {
+              "de": "spät",
+              "fa": "دیر",
+              "en": "late"
+            },
+            {
+              "de": "gegangen",
+              "fa": "راه افتاده",
+              "en": "walk"
+            },
+            {
+              "de": "gesprochen",
+              "fa": "سخن گفته",
+              "en": "talk"
+            },
+            {
+              "de": "idiotisch",
+              "fa": "کم‌خرد",
+              "en": "imbecile"
+            },
+            {
+              "de": "Ärzte",
+              "fa": "پزشکان",
+              "en": "doctors"
+            },
+            {
+              "de": "unterbreche",
+              "fa": "قطع",
+              "en": "interrupted"
+            },
+            {
+              "de": "hier",
+              "fa": "اینجا",
+              "en": "here"
+            },
+            {
+              "de": "selbe",
+              "fa": "همین",
+              "en": "same"
+            },
+            {
+              "de": "Kind",
+              "fa": "کودک",
+              "en": "child",
+              "faOccurrence": 4,
+              "enOccurrence": 3
+            },
+            {
+              "de": "heute",
+              "fa": "امروز",
+              "en": "today"
+            },
+            {
+              "de": "normal",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "blühend",
+              "fa": "شاداب",
+              "en": "bloom of health"
+            },
+            {
+              "de": "traurigen",
+              "fa": "اندوهناک",
+              "en": "melancholy"
+            },
+            {
+              "de": "Dinge",
+              "fa": "امورِ",
+              "en": "things"
+            },
+            {
+              "de": "wieder",
+              "fa": "دوباره",
+              "en": "again"
+            },
+            {
+              "de": "sehen",
+              "fa": "دیدنِ",
+              "en": "see"
+            },
+            {
+              "de": "plastische",
+              "fa": "مجسم",
+              "en": "plastic"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memories"
+            },
+            {
+              "de": "verlösche",
+              "fa": "محوِ",
+              "en": "wiping out"
+            },
+            {
+              "de": "ganze",
+              "fa": "تمامیِ",
+              "en": "whole"
+            },
+            {
+              "de": "Reminiszenz",
+              "fa": "یادمانده",
+              "en": "recollection"
+            },
+            {
+              "de": "Gedächtnisse",
+              "fa": "حافظه‌اش",
+              "en": "mind"
+            },
+            {
+              "de": "löse",
+              "fa": "زدودنِ",
+              "en": "removing"
+            },
+            {
+              "de": "nie",
+              "fa": "هرگز",
+              "en": "never"
+            },
+            {
+              "de": "verspreche",
+              "fa": "وعده",
+              "en": "promised"
+            },
+            {
+              "de": "Unglückserwartung",
+              "fa": "انتظارِ بدبختی",
+              "en": "expectation of misfortune"
+            },
+            {
+              "de": "beständig",
+              "fa": "پیوسته",
+              "en": "perpetually"
+            },
+            {
+              "de": "quält",
+              "fa": "عذابش",
+              "en": "tormented"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردهای",
+              "en": "pains"
+            },
+            {
+              "de": "Körper",
+              "fa": "بدنش",
+              "en": "body"
+            },
+            {
+              "de": "gerade",
+              "fa": "درست",
+              "en": "precisely"
+            },
+            {
+              "de": "während",
+              "fa": "هنگامِ",
+              "en": "during"
+            },
+            {
+              "de": "Erzählung",
+              "fa": "روایت",
+              "en": "narrative"
+            },
+            {
+              "de": "geklagt",
+              "fa": "شکایت",
+              "en": "complaining"
+            },
+            {
+              "de": "mehrere",
+              "fa": "چند",
+              "en": "several"
+            },
+            {
+              "de": "Tage",
+              "fa": "روز",
+              "en": "days"
+            },
+            {
+              "de": "Wie",
+              "fa": "چگونه",
+              "en": "How"
+            },
+            {
+              "de": "Wie",
+              "fa": "چگونه",
+              "en": "how"
+            },
+            {
+              "de": "einige",
+              "fa": "چند",
+              "en": "few"
+            },
+            {
+              "de": "dann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "Zeit",
+              "fa": "بعد",
+              "en": "time afterwards"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "vor",
+              "fa": "پیشِ",
+              "en": "beside"
+            },
+            {
+              "de": "einige",
+              "fa": "چند",
+              "en": "few"
+            },
+            {
+              "de": "machte",
+              "fa": "برداشت",
+              "en": "taken"
+            },
+            {
+              "de": "herbeigeholten",
+              "fa": "خبر کرده بودند",
+              "en": "called in"
+            },
+            {
+              "de": "gemacht",
+              "fa": "کوشیدند",
+              "en": "efforts"
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "from"
+            },
+            {
+              "de": "fährt",
+              "fa": "ادامه",
+              "en": "went on"
+            },
+            {
+              "de": "einige",
+              "fa": "چند",
+              "en": "few"
+            },
+            {
+              "de": "geblieben",
+              "fa": "ماند",
+              "en": "lasted"
+            },
+            {
+              "de": "nun",
+              "fa": "اکنون",
+              "en": "now"
+            },
+            {
+              "de": "folgen",
+              "fa": "می‌آیند",
+              "en": "followed"
+            },
+            {
+              "de": "spricht",
+              "fa": "سخن می‌گویند",
+              "en": "speak"
+            },
+            {
+              "de": "Zeit",
+              "fa": "مدت‌ها",
+              "en": "long time"
+            },
+            {
+              "de": "bekommen",
+              "fa": "دچارِ",
+              "en": "developed"
+            },
+            {
+              "de": "hielt",
+              "fa": "می‌پنداشتند",
+              "en": "believed"
+            },
+            {
+              "de": "Aussage",
+              "fa": "گفته‌ی",
+              "en": "According"
+            },
+            {
+              "de": "weise",
+              "fa": "یادآور",
+              "en": "pointed out"
+            },
+            {
+              "de": "alle",
+              "fa": "همه‌ی",
+              "en": "any"
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "these"
+            },
+            {
+              "de": "nur",
+              "fa": "نه‌فقط",
+              "en": "only"
+            },
+            {
+              "de": "als ob",
+              "fa": "گویی",
+              "en": "as though"
+            },
+            {
+              "de": "ganzen",
+              "fa": "سراسرِ",
+              "en": "all over"
+            },
+            {
+              "de": "chronologisch",
+              "fa": "زمانی",
+              "en": "chronological",
+              "faOccurrence": 2
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۱۴؛ RSE، ص. ۵۵). گمان می‌کنم این بار در کوششِ خود زیاده رفتم. یک‌ونیم سال بعد، هنگامی که خانم اِمی را در وضعیتِ نسبتاً خوبی دیدم، شکایت داشت که برخی لحظه‌های بسیار مهمِ زندگی‌اش را تنها به‌صورتی بسیار مبهم به یاد می‌آورد. آن را دلیلِ تضعیفِ حافظه‌اش می‌دانست و من مراقب بودم علتِ این فراموشیِ خاص را به او نگویم. نتیجه‌ی قاطعِ درمان در این موضع احتمالاً به این سبب نیز بود که خاطره را بسیار مشروح‌تر از آنچه در یادداشت‌ها ثبت شده بود بازگفته بود، حال آنکه در مواردِ دیگر اغلب به اشاره‌ای صرف بسنده کرده بودم.",
+            "یادداشتِ تطبیقی: گرفتگیِ قلب (Herzkrampf) در متنِ آلمانی صریح است، اما در جمله‌ی متناظرِ RSE نیامده است."
+          ]
+        },
+        {
+          "id": "p82",
+          "originalNumber": 82,
+          "de": "Zu meiner Überraschung beginnt sie unmittelbar nach dieser meiner Suggestion von dem Fürsten L. . . zu reden, dessen Entweichung aus einem Irrenhause damals von sich reden machte, kramt neue Angstvorstellungen über Irrenhäuser aus, daß dort die Leute mit eiskalten Duschen auf den Kopf behandelt, in einen Apparat gesetzt und so lange gedreht würden, bis sie ruhig sind. Ich hatte sie vor drei Tagen, als sie über die Irrenhausfurcht zuerst klagte, nach der ersten Erzählung, daß die Kranken dort auf Sessel gebunden würden, unterbrochen. Ich merke, daß ich dadurch nichts erreiche, daß ich mir's doch nicht ersparen kann, sie in jedem Punkte bis zu Ende anzuhören. Nachdem dies nachgeholt ist, nehme ich ihr auch die neuen Schreckbilder weg, appelliere an ihre Aufklärung, und daß sie mir doch mehr glauben darf als dem dummen Mädchen, von dem sie die Schauergeschichten über die Einrichtung der Irrenhäuser hat. Da ich bei diesen Nachträgen doch gelegentlich etwas Stottern bemerke, frage ich sie von neuem, woher das Stottern rührt. — Keine Antwort. — Wissen Sie es nicht? — Nein. — Ja, warum nicht? — Warum? Weil ich nicht darf (was heftig und ärgerlich hervorgestoßen wird). Ich glaube in dieser Äußerung einen Erfolg meiner Suggestion zu sehen, sie äußert aber das Verlangen, aus der Hypnose geweckt zu werden, dem ich willfahre.¹",
+          "fa": "با شگفتیِ من، بلافاصله پس از این تلقینم، از شاهزاده ل. سخن آغاز می‌کند که گریزِ او از تیمارستان آن زمان بر سرِ زبان‌ها بود؛ تصوراتِ اضطراب‌آورِ تازه‌ای درباره‌ی تیمارستان‌ها بیرون می‌آورد: آنجا مردم را با دوش‌های یخ‌سرد بر سرشان درمان می‌کنند، در دستگاهی می‌نشانند و آن‌قدر می‌چرخانند تا آرام شوند. سه روز پیش، هنگامی که نخست از ترسِ تیمارستان شکایت کرد، پس از روایتِ نخستش که بیماران را آنجا به صندلی‌ها می‌بندند، سخنش را قطع کرده بودم. درمی‌یابم که از این طریق به هیچ چیز نمی‌رسم و نمی‌توانم خود را از شنیدنِ سخنانش در هر نکته تا پایان معاف کنم. پس از جبرانِ آن، تصاویرِ هراس‌آورِ تازه را نیز از او می‌گیرم، به فهمش متوسل می‌شوم و می‌گویم که باید بیشتر از آن دخترِ نادان که داستان‌های هولناکِ مربوط به نظامِ تیمارستان‌ها را از او شنیده، به من اعتماد کند. چون هنگامِ افزودنِ این مطالب گاه اندکی لکنت می‌بینم، از نو می‌پرسم که لکنت از کجا سرچشمه می‌گیرد. ــ بی‌پاسخ. ــ نمی‌دانید؟ ــ نه. ــ خب، چرا نه؟ ــ چرا؟ چون اجازه ندارم (که با شدت و خشم بر زبان رانده می‌شود). گمان می‌کنم در این گفته موفقیتِ تلقینم را می‌بینم، اما او خواهانِ بیدارشدن از هیپنوز می‌شود و خواسته‌اش را برآورده می‌کنم.¹",
+          "en": "To my surprise, after this suggestion of mine, she began without any transition speaking of Prince L., whose escape from an asylum was being talked about a great deal at the time. She brought out new fears about asylums – that people in them were treated with douches of ice-cold water on the head and put into an apparatus which turned them round and round till they were quiet. When, three days ago, she had first complained about her fear of asylums, I had interrupted her after her first story, that the patients were tied on to chairs. I now saw that I had gained nothing by this interruption and that I cannot evade listening to her stories in every detail to the very end. After these arrears had been made up, I took this fresh crop of fears from her as well. I appealed to her good sense and told her she really ought to believe me more than the silly girl from whom she had had the gruesome stories about the way in which asylums are run. As I noticed that she still stammered occasionally in telling me these further things, I asked her once more what the stammer came from. No reply. ‘Don’t you know?’ ‘No.’ ‘Why not?’ ‘Why not? Because I mayn’t!’ (She pronounced these words violently and angrily.) This declaration seemed to me to be evidence of the success of my suggestion, but she expressed a desire for me to wake her up from her hypnosis, and I did so.¹",
+          "trilingual": [
+            {
+              "de": "Überraschung",
+              "fa": "شگفتیِ",
+              "en": "surprise"
+            },
+            {
+              "de": "beginnt",
+              "fa": "آغاز",
+              "en": "began"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "Suggestion",
+              "fa": "تلقینم",
+              "en": "suggestion"
+            },
+            {
+              "de": "Fürsten",
+              "fa": "شاهزاده",
+              "en": "Prince"
+            },
+            {
+              "de": "reden",
+              "fa": "سخن",
+              "en": "speaking"
+            },
+            {
+              "de": "Entweichung",
+              "fa": "گریزِ",
+              "en": "escape"
+            },
+            {
+              "de": "Irrenhause",
+              "fa": "تیمارستان",
+              "en": "asylum"
+            },
+            {
+              "de": "damals",
+              "fa": "آن زمان",
+              "en": "at the time"
+            },
+            {
+              "de": "neue",
+              "fa": "تازه‌ای",
+              "en": "new"
+            },
+            {
+              "de": "Angstvorstellungen",
+              "fa": "تصوراتِ اضطراب‌آورِ",
+              "en": "fears"
+            },
+            {
+              "de": "Irrenhäuser",
+              "fa": "تیمارستان‌ها",
+              "en": "asylums"
+            },
+            {
+              "de": "Leute",
+              "fa": "مردم",
+              "en": "people"
+            },
+            {
+              "de": "eiskalten",
+              "fa": "یخ‌سرد",
+              "en": "ice-cold"
+            },
+            {
+              "de": "Duschen",
+              "fa": "دوش‌های",
+              "en": "douches"
+            },
+            {
+              "de": "Kopf",
+              "fa": "سرشان",
+              "en": "head"
+            },
+            {
+              "de": "behandelt",
+              "fa": "درمان",
+              "en": "treated"
+            },
+            {
+              "de": "Apparat",
+              "fa": "دستگاهی",
+              "en": "apparatus"
+            },
+            {
+              "de": "gedreht",
+              "fa": "می‌چرخانند",
+              "en": "turned"
+            },
+            {
+              "de": "ruhig",
+              "fa": "آرام",
+              "en": "quiet"
+            },
+            {
+              "de": "drei",
+              "fa": "سه",
+              "en": "three"
+            },
+            {
+              "de": "Tagen",
+              "fa": "روز",
+              "en": "days"
+            },
+            {
+              "de": "Irrenhausfurcht",
+              "fa": "ترسِ تیمارستان",
+              "en": "fear of asylums"
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "klagte",
+              "fa": "شکایت",
+              "en": "complained"
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستش",
+              "en": "first"
+            },
+            {
+              "de": "Erzählung",
+              "fa": "روایتِ",
+              "en": "story"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماران",
+              "en": "patients"
+            },
+            {
+              "de": "Sessel",
+              "fa": "صندلی‌ها",
+              "en": "chairs"
+            },
+            {
+              "de": "gebunden",
+              "fa": "می‌بندند",
+              "en": "tied"
+            },
+            {
+              "de": "unterbrochen",
+              "fa": "قطع",
+              "en": "interrupted"
+            },
+            {
+              "de": "nichts",
+              "fa": "هیچ چیز",
+              "en": "nothing"
+            },
+            {
+              "de": "Punkte",
+              "fa": "نکته",
+              "en": "detail"
+            },
+            {
+              "de": "Ende",
+              "fa": "پایان",
+              "en": "end"
+            },
+            {
+              "de": "anzuhören",
+              "fa": "شنیدنِ",
+              "en": "listening"
+            },
+            {
+              "de": "nachgeholt",
+              "fa": "جبرانِ",
+              "en": "made up"
+            },
+            {
+              "de": "neuen",
+              "fa": "تازه",
+              "en": "fresh"
+            },
+            {
+              "de": "Schreckbilder",
+              "fa": "تصاویرِ هراس‌آورِ",
+              "en": "fears"
+            },
+            {
+              "de": "appelliere",
+              "fa": "متوسل",
+              "en": "appealed"
+            },
+            {
+              "de": "Aufklärung",
+              "fa": "فهمش",
+              "en": "good sense"
+            },
+            {
+              "de": "mehr",
+              "fa": "بیشتر",
+              "en": "more"
+            },
+            {
+              "de": "glauben",
+              "fa": "اعتماد",
+              "en": "believe"
+            },
+            {
+              "de": "dummen",
+              "fa": "نادان",
+              "en": "silly"
+            },
+            {
+              "de": "Mädchen",
+              "fa": "دخترِ",
+              "en": "girl"
+            },
+            {
+              "de": "Schauergeschichten",
+              "fa": "داستان‌های هولناکِ",
+              "en": "gruesome stories"
+            },
+            {
+              "de": "Irrenhäuser",
+              "fa": "تیمارستان‌ها",
+              "en": "asylums"
+            },
+            {
+              "de": "gelegentlich",
+              "fa": "گاه",
+              "en": "occasionally"
+            },
+            {
+              "de": "Stottern",
+              "fa": "لکنت",
+              "en": "stammered"
+            },
+            {
+              "de": "frage",
+              "fa": "می‌پرسم",
+              "en": "asked"
+            },
+            {
+              "de": "neuem",
+              "fa": "از نو",
+              "en": "once more"
+            },
+            {
+              "de": "Stottern",
+              "fa": "لکنت",
+              "en": "stammer"
+            },
+            {
+              "de": "Antwort",
+              "fa": "بی‌پاسخ",
+              "en": "reply"
+            },
+            {
+              "de": "Nein",
+              "fa": "نه",
+              "en": "No",
+              "enOccurrence": 2
+            },
+            {
+              "de": "warum",
+              "fa": "چرا",
+              "en": "Why"
+            },
+            {
+              "de": "heftig",
+              "fa": "شدت",
+              "en": "violently"
+            },
+            {
+              "de": "ärgerlich",
+              "fa": "خشم",
+              "en": "angrily"
+            },
+            {
+              "de": "hervorgestoßen",
+              "fa": "رانده",
+              "en": "pronounced"
+            },
+            {
+              "de": "Äußerung",
+              "fa": "گفته",
+              "en": "declaration"
+            },
+            {
+              "de": "Erfolg",
+              "fa": "موفقیتِ",
+              "en": "success"
+            },
+            {
+              "de": "Suggestion",
+              "fa": "تلقینم",
+              "en": "suggestion"
+            },
+            {
+              "de": "Verlangen",
+              "fa": "خواهانِ",
+              "en": "desire"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "geweckt",
+              "fa": "بیدارشدن",
+              "en": "wake"
+            },
+            {
+              "de": "kramt",
+              "fa": "بیرون می‌آورد",
+              "en": "brought out"
+            },
+            {
+              "de": "dort",
+              "fa": "آنجا",
+              "en": "in them"
+            },
+            {
+              "de": "gesetzt",
+              "fa": "می‌نشانند",
+              "en": "put"
+            },
+            {
+              "de": "bis",
+              "fa": "تا",
+              "en": "till"
+            },
+            {
+              "de": "vor",
+              "fa": "پیش",
+              "en": "ago"
+            },
+            {
+              "de": "bemerke",
+              "fa": "می‌بینم",
+              "en": "noticed"
+            },
+            {
+              "de": "merke",
+              "fa": "درمی‌یابم",
+              "en": "saw"
+            },
+            {
+              "de": "dadurch",
+              "fa": "از این طریق",
+              "en": "this interruption"
+            },
+            {
+              "de": "ersparen",
+              "fa": "معاف",
+              "en": "evade"
+            },
+            {
+              "de": "kann",
+              "fa": "نمی‌توانم",
+              "en": "cannot"
+            },
+            {
+              "de": "jedem",
+              "fa": "هر",
+              "en": "every"
+            },
+            {
+              "de": "nehme",
+              "fa": "می‌گیرم",
+              "en": "took"
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "as well"
+            },
+            {
+              "de": "darf",
+              "fa": "باید",
+              "en": "ought to"
+            },
+            {
+              "de": "Einrichtung",
+              "fa": "نظامِ",
+              "en": "run"
+            },
+            {
+              "de": "rührt",
+              "fa": "سرچشمه می‌گیرد",
+              "en": "came from"
+            },
+            {
+              "de": "Wissen",
+              "fa": "نمی‌دانید",
+              "en": "know"
+            },
+            {
+              "de": "Warum",
+              "fa": "چرا",
+              "en": "Why"
+            },
+            {
+              "de": "darf",
+              "fa": "اجازه ندارم",
+              "en": "mayn’t"
+            },
+            {
+              "de": "glaube",
+              "fa": "گمان",
+              "en": "seemed"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۱۵؛ RSE، ص. ۵۶). تازه روزِ بعد این صحنه‌ی کوچک را فهمیدم. سرشتِ سرکشِ او که هم در بیداری و هم در خوابِ مصنوعی علیه هر اجبار برمی‌آشفت، از این خشمگین شده بود که روایتش را پایان‌یافته انگاشتم و با تلقینِ پایانی قطعش کردم. شواهدِ دیگری داشتم که کارم را در آگاهیِ هیپنوتیزمی‌اش نقادانه زیر نظر می‌گرفت. احتمالاً می‌خواست مرا به‌خاطرِ قطعِ روایتش، مانندِ دفعه‌ی پیش درباره‌ی تیمارستان، سرزنش کند، اما جرئت نکرد و آن افزوده‌ها را بدونِ آشکارکردنِ پیوندِ اندیشه‌ها مطرح کرد. روزِ بعد تذکری سرزنش‌آمیز خطایم را روشن ساخت."
+          ]
+        },
+        {
+          "id": "p83",
+          "originalNumber": 83,
+          "de": "12. Mai. Sie hat wider mein Erwarten kurz und schlecht geschlafen. Ich finde sie in großer Angst, übrigens ohne die gewohnten körperlichen Zeichen derselben. Sie will nicht sagen, was ihr ist; nur daß sie schlecht geträumt hat und noch immer dieselben Dinge sieht. „Wie gräßlich, wenn die lebendig werden sollten.“ Während der Massage macht sie einiges durch Fragen ab, wird dann heiter, erzählt von ihrem Verkehre auf ihrem Witwensitze an der Ostsee, von den bedeutenden Männern, die sie aus der benachbarten Stadt als Gäste zu laden pflegt u. dgl.",
+          "fa": "دوازدهمِ مه. برخلافِ انتظارم کوتاه و بد خوابیده است. او را در اضطرابی شدید می‌یابم، البته بدونِ نشانه‌های جسمانیِ همیشگیِ آن. نمی‌خواهد بگوید چه بر او می‌گذرد؛ فقط اینکه بد خواب دیده و هنوز همان چیزها را می‌بیند. «چه هولناک می‌شد اگر زنده می‌شدند.» هنگامِ ماساژ با پرسش‌هایی چند نکته را رفع‌ورجوع می‌کند، سپس شاد می‌شود و از معاشرت‌هایش در اقامتگاهِ دورانِ بیوگی‌اش در کنارِ دریای بالتیک و از مردانِ سرشناسی می‌گوید که معمولاً از شهرِ همجوار به مهمانی دعوت می‌کند و جز آن.",
+          "en": "May 12 [morning]. Contrary to my expectation, she had slept badly and only for a short time. I found her in a state of great anxiety, though, incidentally, without showing her usual physical signs of it. She would not say what the matter was, but only that she had had bad dreams and kept seeing the same things. ‘How dreadful it would be’, she said, ‘if they were to come to life.’ During the massage she dealt with a few points in reply to questions. She then became cheerful; she told me about her social life at her dower house on the Baltic,² of the important people whom she entertains from the neighbouring town, and so on.",
+          "trilingual": [
+            {
+              "de": "Mai",
+              "fa": "مه",
+              "en": "May"
+            },
+            {
+              "de": "wider",
+              "fa": "برخلافِ",
+              "en": "Contrary"
+            },
+            {
+              "de": "Erwarten",
+              "fa": "انتظارم",
+              "en": "expectation"
+            },
+            {
+              "de": "kurz",
+              "fa": "کوتاه",
+              "en": "short"
+            },
+            {
+              "de": "schlecht",
+              "fa": "بد",
+              "en": "badly"
+            },
+            {
+              "de": "geschlafen",
+              "fa": "خوابیده",
+              "en": "slept"
+            },
+            {
+              "de": "finde",
+              "fa": "می‌یابم",
+              "en": "found"
+            },
+            {
+              "de": "großer",
+              "fa": "شدید",
+              "en": "great"
+            },
+            {
+              "de": "Angst",
+              "fa": "اضطرابی",
+              "en": "anxiety"
+            },
+            {
+              "de": "ohne",
+              "fa": "بدونِ",
+              "en": "without"
+            },
+            {
+              "de": "gewohnten",
+              "fa": "همیشگیِ",
+              "en": "usual"
+            },
+            {
+              "de": "körperlichen",
+              "fa": "جسمانیِ",
+              "en": "physical"
+            },
+            {
+              "de": "Zeichen",
+              "fa": "نشانه‌های",
+              "en": "signs"
+            },
+            {
+              "de": "sagen",
+              "fa": "بگوید",
+              "en": "say"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "geträumt",
+              "fa": "خواب دیده",
+              "en": "dreams"
+            },
+            {
+              "de": "schlecht",
+              "fa": "بد",
+              "en": "bad"
+            },
+            {
+              "de": "Dinge",
+              "fa": "چیزها",
+              "en": "things"
+            },
+            {
+              "de": "sieht",
+              "fa": "می‌بیند",
+              "en": "seeing"
+            },
+            {
+              "de": "dieselben",
+              "fa": "همان",
+              "en": "same"
+            },
+            {
+              "de": "gräßlich",
+              "fa": "هولناک",
+              "en": "dreadful"
+            },
+            {
+              "de": "lebendig",
+              "fa": "زنده",
+              "en": "life"
+            },
+            {
+              "de": "Während",
+              "fa": "هنگامِ",
+              "en": "During"
+            },
+            {
+              "de": "Massage",
+              "fa": "ماساژ",
+              "en": "massage"
+            },
+            {
+              "de": "Fragen",
+              "fa": "پرسش‌هایی",
+              "en": "questions"
+            },
+            {
+              "de": "einiges",
+              "fa": "چند نکته",
+              "en": "a few points"
+            },
+            {
+              "de": "heiter",
+              "fa": "شاد",
+              "en": "cheerful"
+            },
+            {
+              "de": "erzählt",
+              "fa": "می‌گوید",
+              "en": "told"
+            },
+            {
+              "de": "Verkehre",
+              "fa": "معاشرت‌هایش",
+              "en": "social life"
+            },
+            {
+              "de": "Ostsee",
+              "fa": "دریای بالتیک",
+              "en": "Baltic"
+            },
+            {
+              "de": "bedeutenden",
+              "fa": "سرشناسی",
+              "en": "important"
+            },
+            {
+              "de": "benachbarten",
+              "fa": "همجوار",
+              "en": "neighbouring"
+            },
+            {
+              "de": "Stadt",
+              "fa": "شهرِ",
+              "en": "town"
+            },
+            {
+              "de": "laden",
+              "fa": "دعوت",
+              "en": "entertains"
+            },
+            {
+              "de": "noch immer",
+              "fa": "هنوز",
+              "en": "kept"
+            },
+            {
+              "de": "wird",
+              "fa": "می‌شود",
+              "en": "became"
+            }
+          ],
+          "notes": [
+            "۲ (RSE، ص. ۵۶). ارجاع به یادداشتِ ۳، ص. ۴۶."
+          ]
+        },
+        {
+          "id": "p84",
+          "originalNumber": 84,
+          "de": "Hypnose. Sie hat schrecklich geträumt, die Stuhlbeine und Sessellehnen waren alle Schlangen, ein Ungeheuer mit einem Geierschnabel hat auf sie losgehackt und sie am ganzen Körper angefressen, andere wilde Tiere sind auf sie losgesprungen u. dgl. Dann übergeht sie sofort auf andere Tierdelirien, die sie aber durch den Zusatz auszeichnet: Das war wirklich (kein Traum). Wie sie (früher einmal) nach einem Knäuel Wolle greifen wollte, und der war eine Maus und lief weg, wie auf einem Spaziergange eine große Kröte plötzlich auf sie losgesprungen usw. Ich merke, daß mein generelles Verbot nichts gefruchtet hat, und daß ich ihr solche Angsteindrücke einzeln abnehmen muß.¹",
+          "fa": "هیپنوز. خوابِ هولناکی دیده است: پایه‌های صندلی و تکیه‌گاه‌های آن همه مار بودند، هیولایی با منقارِ کرکس به او نوک می‌زد و سراسرِ بدنش را می‌خورد، حیواناتِ وحشیِ دیگر به سویش می‌جستند و جز آن. سپس بی‌درنگ به هذیان‌های حیوانیِ دیگری می‌پردازد که با این افزوده متمایزشان می‌کند: این واقعی بود (نه رؤیا). چگونه (پیش‌تر یک بار) خواست کلافِ پشمی بردارد و آن موشی بود و گریخت؛ چگونه در گردشِ پیاده وزغِ بزرگی ناگهان به سویش جست و جز آن. درمی‌یابم که منعِ کلی‌ام اثری نکرده و باید چنین تأثراتِ اضطراب‌آوری را یک‌به‌یک از او بگیرم.¹",
+          "en": "Hypnosis. She had had some fearful dreams. The legs and arms of the chairs were all turned into snakes; a monster with a vulture’s beak was tearing and eating at her all over her body; other wild animals leapt upon her, etc. She then passed on to other animal deliria, which, however, she qualified with the addition ‘That was real’ (not a dream): how (on an earlier occasion) she had been going to pick up a ball of wool, and it was a mouse and ran away; how she had been on a walk, and a big toad suddenly jumped out at her, and so on. I saw that my general prohibition had been ineffective and that I should have to take her frightening impressions away from her one by one.¹",
+          "trilingual": [
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "Hypnosis"
+            },
+            {
+              "de": "schrecklich",
+              "fa": "هولناکی",
+              "en": "fearful"
+            },
+            {
+              "de": "geträumt",
+              "fa": "خوابِ",
+              "en": "dreams"
+            },
+            {
+              "de": "Stuhlbeine",
+              "fa": "پایه‌های صندلی",
+              "en": "legs"
+            },
+            {
+              "de": "Sessellehnen",
+              "fa": "تکیه‌گاه‌های",
+              "en": "arms"
+            },
+            {
+              "de": "alle",
+              "fa": "همه",
+              "en": "all"
+            },
+            {
+              "de": "Schlangen",
+              "fa": "مار",
+              "en": "snakes"
+            },
+            {
+              "de": "Ungeheuer",
+              "fa": "هیولایی",
+              "en": "monster"
+            },
+            {
+              "de": "Geierschnabel",
+              "fa": "منقارِ کرکس",
+              "en": "vulture’s beak"
+            },
+            {
+              "de": "losgehackt",
+              "fa": "نوک می‌زد",
+              "en": "tearing"
+            },
+            {
+              "de": "Körper",
+              "fa": "بدنش",
+              "en": "body"
+            },
+            {
+              "de": "angefressen",
+              "fa": "می‌خورد",
+              "en": "eating"
+            },
+            {
+              "de": "andere",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "wilde",
+              "fa": "وحشیِ",
+              "en": "wild"
+            },
+            {
+              "de": "Tiere",
+              "fa": "حیواناتِ",
+              "en": "animals"
+            },
+            {
+              "de": "losgesprungen",
+              "fa": "می‌جستند",
+              "en": "leapt"
+            },
+            {
+              "de": "Dann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "übergeht",
+              "fa": "می‌پردازد",
+              "en": "passed on"
+            },
+            {
+              "de": "andere",
+              "fa": "دیگری",
+              "en": "other"
+            },
+            {
+              "de": "Tierdelirien",
+              "fa": "هذیان‌های حیوانیِ",
+              "en": "animal deliria"
+            },
+            {
+              "de": "Zusatz",
+              "fa": "افزوده",
+              "en": "addition"
+            },
+            {
+              "de": "auszeichnet",
+              "fa": "متمایزشان",
+              "en": "qualified"
+            },
+            {
+              "de": "wirklich",
+              "fa": "واقعی",
+              "en": "real"
+            },
+            {
+              "de": "Traum",
+              "fa": "رؤیا",
+              "en": "dream"
+            },
+            {
+              "de": "früher",
+              "fa": "پیش‌تر",
+              "en": "earlier"
+            },
+            {
+              "de": "Knäuel",
+              "fa": "کلافِ",
+              "en": "ball"
+            },
+            {
+              "de": "Wolle",
+              "fa": "پشمی",
+              "en": "wool"
+            },
+            {
+              "de": "greifen",
+              "fa": "بردارد",
+              "en": "pick up"
+            },
+            {
+              "de": "Maus",
+              "fa": "موشی",
+              "en": "mouse"
+            },
+            {
+              "de": "lief",
+              "fa": "گریخت",
+              "en": "ran away"
+            },
+            {
+              "de": "Spaziergange",
+              "fa": "گردشِ پیاده",
+              "en": "walk"
+            },
+            {
+              "de": "Kröte",
+              "fa": "وزغِ",
+              "en": "toad"
+            },
+            {
+              "de": "große",
+              "fa": "بزرگی",
+              "en": "big"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "losgesprungen",
+              "fa": "جست",
+              "en": "jumped"
+            },
+            {
+              "de": "merke",
+              "fa": "درمی‌یابم",
+              "en": "saw"
+            },
+            {
+              "de": "generelles",
+              "fa": "کلی‌ام",
+              "en": "general"
+            },
+            {
+              "de": "Verbot",
+              "fa": "منعِ",
+              "en": "prohibition"
+            },
+            {
+              "de": "gefruchtet",
+              "fa": "اثری نکرده",
+              "en": "ineffective"
+            },
+            {
+              "de": "Angsteindrücke",
+              "fa": "تأثراتِ اضطراب‌آوری",
+              "en": "frightening impressions"
+            },
+            {
+              "de": "einzeln",
+              "fa": "یک‌به‌یک",
+              "en": "one by one"
+            },
+            {
+              "de": "abnehmen",
+              "fa": "بگیرم",
+              "en": "take"
+            },
+            {
+              "de": "ganzen",
+              "fa": "سراسرِ",
+              "en": "all over"
+            },
+            {
+              "de": "kein",
+              "fa": "نه",
+              "en": "not"
+            },
+            {
+              "de": "wollte",
+              "fa": "خواست",
+              "en": "going"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۱۶؛ RSE، ص. ۵۷). متأسفانه در این مورد از پژوهش درباره‌ی معنای حیوان‌بینی غفلت کردم؛ مثلاً اینکه چه چیزی در ترس از حیوانات وحشتِ آغازین بود، چنان‌که بسیاری از روان‌نژندان از جوانی دارند، و چه چیزی نمادپردازی بود."
+          ]
+        },
+        {
+          "id": "p85",
+          "originalNumber": 85,
+          "de": "Auf irgend einem Wege kam ich dann dazu, sie zu fragen, warum sie auch Magenschmerzen bekommen habe und woher diese stammen. Ich glaube, Magenschmerzen begleiteten bei ihr jeden Anfall von Zoopsie. Ihre ziemlich unwillige Antwort war, das wisse sie nicht. Ich gab ihr auf, sich bis morgen daran zu erinnern. Nun sagte sie recht mürrisch, ich solle nicht immer fragen, woher das und jenes komme, sondern sie erzählen lassen, was sie mir zu sagen habe. Ich gehe darauf ein, und sie setzt ohne Einleitung fort:",
+          "fa": "به نحوی فرصتی پیش آمد تا از او بپرسم چرا دردهای معده نیز دارد و منشأِ آن‌ها چیست. گمان می‌کنم در او دردهای معده با هر حمله‌ی حیوان‌بینی همراه بودند. پاسخِ نسبتاً بی‌میلانه‌اش این بود که نمی‌داند. به او تکلیف کردم تا فردا آن را به یاد آورد. اکنون با لحنی کاملاً عبوس گفت که نباید مدام از منشأِ این و آن بپرسم، بلکه باید بگذارم آنچه را می‌خواهد به من بگوید روایت کند. می‌پذیرم و او بدونِ مقدمه ادامه می‌دهد:",
+          "en": "I took an opportunity of asking her, too, why she had gastric pains and what they came from. (I believe that all her attacks of zoöpsia [animal hallucinations] are accompanied by gastric pains.) Her answer, which she gave rather grudgingly, was that she did not know. I requested her to remember by tomorrow. She then said in a definitely grumbling tone that I was not to keep on asking her where this and that came from, but to let her tell me what she had to say. I fell in with this, and she went on without preface:",
+          "trilingual": [
+            {
+              "de": "fragen",
+              "fa": "بپرسم",
+              "en": "asking"
+            },
+            {
+              "de": "warum",
+              "fa": "چرا",
+              "en": "why"
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "too"
+            },
+            {
+              "de": "Magenschmerzen",
+              "fa": "دردهای معده",
+              "en": "gastric pains"
+            },
+            {
+              "de": "glaube",
+              "fa": "گمان",
+              "en": "believe"
+            },
+            {
+              "de": "Magenschmerzen",
+              "fa": "دردهای معده",
+              "en": "gastric pains"
+            },
+            {
+              "de": "begleiteten",
+              "fa": "همراه",
+              "en": "accompanied"
+            },
+            {
+              "de": "jeden",
+              "fa": "هر",
+              "en": "all"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌ی",
+              "en": "attacks"
+            },
+            {
+              "de": "Zoopsie",
+              "fa": "حیوان‌بینی",
+              "en": "zoöpsia"
+            },
+            {
+              "de": "ziemlich",
+              "fa": "نسبتاً",
+              "en": "rather"
+            },
+            {
+              "de": "unwillige",
+              "fa": "بی‌میلانه‌اش",
+              "en": "grudgingly"
+            },
+            {
+              "de": "Antwort",
+              "fa": "پاسخِ",
+              "en": "answer"
+            },
+            {
+              "de": "wisse",
+              "fa": "نمی‌داند",
+              "en": "know"
+            },
+            {
+              "de": "morgen",
+              "fa": "فردا",
+              "en": "tomorrow"
+            },
+            {
+              "de": "erinnern",
+              "fa": "به یاد آورد",
+              "en": "remember"
+            },
+            {
+              "de": "Nun",
+              "fa": "اکنون",
+              "en": "then"
+            },
+            {
+              "de": "sagte",
+              "fa": "گفت",
+              "en": "said"
+            },
+            {
+              "de": "mürrisch",
+              "fa": "عبوس",
+              "en": "grumbling"
+            },
+            {
+              "de": "immer",
+              "fa": "مدام",
+              "en": "keep on"
+            },
+            {
+              "de": "fragen",
+              "fa": "بپرسم",
+              "en": "asking"
+            },
+            {
+              "de": "woher",
+              "fa": "منشأِ",
+              "en": "where"
+            },
+            {
+              "de": "erzählen",
+              "fa": "روایت",
+              "en": "tell"
+            },
+            {
+              "de": "sagen",
+              "fa": "بگوید",
+              "en": "say"
+            },
+            {
+              "de": "ohne",
+              "fa": "بدونِ",
+              "en": "without"
+            },
+            {
+              "de": "Einleitung",
+              "fa": "مقدمه",
+              "en": "preface"
+            },
+            {
+              "de": "fort",
+              "fa": "ادامه",
+              "en": "went on"
+            },
+            {
+              "de": "woher",
+              "fa": "منشأِ",
+              "en": "came from"
+            },
+            {
+              "de": "auf",
+              "fa": "تکلیف",
+              "en": "requested"
+            },
+            {
+              "de": "bis",
+              "fa": "تا",
+              "en": "by"
+            },
+            {
+              "de": "recht",
+              "fa": "کاملاً",
+              "en": "definitely"
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but"
+            },
+            {
+              "de": "gehe",
+              "fa": "می‌پذیرم",
+              "en": "fell in"
+            },
+            {
+              "de": "was",
+              "fa": "آنچه",
+              "en": "what"
+            }
+          ]
+        },
+        {
+          "id": "p86",
+          "originalNumber": 86,
+          "de": "Wie sie ihn herausgetragen haben, habe ich nicht glauben können, daß er tot ist. (Sie spricht also wieder von ihrem Manne, und ich erkenne jetzt als Grund ihrer Verstimmung, daß sie unter dem zurückgehaltenen Reste dieser Geschichte gelitten hat.) Und dann habe sie durch drei Jahre das Kind gehaßt, weil sie sich immer gesagt, sie hätte den Mann gesund pflegen können, wenn sie nicht des Kindes wegen zu Bette gelegen wäre. Und dann habe sie nach dem Tode ihres Mannes nur Kränkungen und Aufregungen gehabt. Seine Verwandten, die stets gegen die Heirat waren und sich dann darüber ärgerten, daß sie so glücklich lebten, hätten ausgesprengt, daß sie selbst ihn vergiftet, so daß sie eine Untersuchung verlangen wollte. Durch einen abscheulichen Winkelschreiber hätten die Verwandten ihr alle möglichen Prozesse angehängt. Der Schurke schickte Agenten herum, die gegen sie hetzten, ließ schmähende Artikel gegen sie in die Lokalzeitungen aufnehmen und schickte ihr dann die Ausschnitte zu. Von daher stamme ihre Leutescheu und ihr Haß gegen alle fremden Menschen. Nach den beschwichtigenden Worten, die ich an ihre Erzählung knüpfe, erklärt sie sich für erleichtert.",
+          "fa": "وقتی او را بیرون بردند نتوانستم باور کنم که مرده است. (پس دوباره از شوهرش سخن می‌گوید؛ و اکنون درمی‌یابم علتِ ملالش این بوده که از بخشِ باقیمانده و ناگفته‌ی این داستان رنج برده است.) و سپس سه سال از کودک نفرت داشت، زیرا مدام به خود می‌گفت که اگر به‌خاطرِ کودک در بستر نمی‌بود، می‌توانست با پرستاری شوهرش را به سلامت بازگرداند. و پس از مرگِ شوهر جز آزردگی‌ها و برانگیختگی‌ها نداشت. خویشاوندانِ شوهر که همواره با ازدواج مخالف بودند و بعد از اینکه آن دو چنین خوشبخت زندگی می‌کردند خشمگین می‌شدند، شایع کرده بودند که خودْ او را مسموم کرده است؛ ازاین‌رو می‌خواست خواستارِ تحقیق شود. خویشاوندان با کمکِ قلم‌به‌مزدِ نفرت‌انگیزی انواعِ دعاوی را علیه او به راه انداخته بودند. آن فرومایه مأمورانی به اطراف می‌فرستاد که علیه او تحریک می‌کردند؛ می‌گذاشت مقاله‌های افترا‌آمیز علیه او در روزنامه‌های محلی چاپ شوند و سپس بریده‌هایشان را برایش می‌فرستاد. مردم‌گریزی و نفرتش از تمامیِ بیگانگان از آنجا سرچشمه می‌گیرد. پس از کلماتِ آرامش‌بخشی که بر روایتش می‌افزایم، می‌گوید آسوده‌تر شده است.",
+          "en": "‘When they carried him out, I could not believe he was dead.’ (So she was talking of her husband again, and I saw now that the cause of her ill-humour was that she had been suffering from the residues of this story which had been kept back.) After this, she said, she had hated her child for three years, because she always told herself that she might have been able to nurse her husband back to health if she had not been in bed on account of the child. And then after her husband’s death there had been nothing but insults and agitations. His relatives, who had always been against the marriage and had then been angry because they had been so happy together, had spread a rumour that she had poisoned him, so that she had wanted to demand an inquiry.² Her relatives had involved her in all kinds of legal proceedings with the help of a shady journalist. The wretch had sent round agents to stir people up against her. He got the local papers to print libellous articles about her, and then sent her the cuttings. This had been the origin of her unsociability and her hatred of all strangers. After I had spoken some calming words about what she had told me, she said she felt easier.",
+          "trilingual": [
+            {
+              "de": "herausgetragen",
+              "fa": "بیرون بردند",
+              "en": "carried him out"
+            },
+            {
+              "de": "glauben",
+              "fa": "باور",
+              "en": "believe"
+            },
+            {
+              "de": "tot",
+              "fa": "مرده",
+              "en": "dead"
+            },
+            {
+              "de": "spricht",
+              "fa": "سخن",
+              "en": "talking"
+            },
+            {
+              "de": "wieder",
+              "fa": "دوباره",
+              "en": "again"
+            },
+            {
+              "de": "Manne",
+              "fa": "شوهرش",
+              "en": "husband"
+            },
+            {
+              "de": "jetzt",
+              "fa": "اکنون",
+              "en": "now"
+            },
+            {
+              "de": "Grund",
+              "fa": "علتِ",
+              "en": "cause"
+            },
+            {
+              "de": "Verstimmung",
+              "fa": "ملالش",
+              "en": "ill-humour"
+            },
+            {
+              "de": "zurückgehaltenen",
+              "fa": "ناگفته‌ی",
+              "en": "kept back"
+            },
+            {
+              "de": "Reste",
+              "fa": "باقیمانده",
+              "en": "residues"
+            },
+            {
+              "de": "Geschichte",
+              "fa": "داستان",
+              "en": "story"
+            },
+            {
+              "de": "gelitten",
+              "fa": "رنج",
+              "en": "suffering"
+            },
+            {
+              "de": "drei",
+              "fa": "سه",
+              "en": "three"
+            },
+            {
+              "de": "Jahre",
+              "fa": "سال",
+              "en": "years"
+            },
+            {
+              "de": "Kind",
+              "fa": "کودک",
+              "en": "child"
+            },
+            {
+              "de": "gehaßt",
+              "fa": "نفرت",
+              "en": "hated"
+            },
+            {
+              "de": "immer",
+              "fa": "مدام",
+              "en": "always"
+            },
+            {
+              "de": "gesund",
+              "fa": "سلامت",
+              "en": "health"
+            },
+            {
+              "de": "pflegen",
+              "fa": "پرستاری",
+              "en": "nurse"
+            },
+            {
+              "de": "Mann",
+              "fa": "شوهرش",
+              "en": "husband"
+            },
+            {
+              "de": "Kindes",
+              "fa": "کودک",
+              "en": "child"
+            },
+            {
+              "de": "Bette",
+              "fa": "بستر",
+              "en": "bed"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Mannes",
+              "fa": "شوهر",
+              "en": "husband’s"
+            },
+            {
+              "de": "Kränkungen",
+              "fa": "آزردگی‌ها",
+              "en": "insults"
+            },
+            {
+              "de": "Aufregungen",
+              "fa": "برانگیختگی‌ها",
+              "en": "agitations"
+            },
+            {
+              "de": "Verwandten",
+              "fa": "خویشاوندانِ",
+              "en": "relatives"
+            },
+            {
+              "de": "stets",
+              "fa": "همواره",
+              "en": "always"
+            },
+            {
+              "de": "Heirat",
+              "fa": "ازدواج",
+              "en": "marriage"
+            },
+            {
+              "de": "ärgerten",
+              "fa": "خشمگین",
+              "en": "angry"
+            },
+            {
+              "de": "glücklich",
+              "fa": "خوشبخت",
+              "en": "happy"
+            },
+            {
+              "de": "ausgesprengt",
+              "fa": "شایع",
+              "en": "spread a rumour"
+            },
+            {
+              "de": "vergiftet",
+              "fa": "مسموم",
+              "en": "poisoned"
+            },
+            {
+              "de": "Untersuchung",
+              "fa": "تحقیق",
+              "en": "inquiry"
+            },
+            {
+              "de": "verlangen",
+              "fa": "خواستارِ",
+              "en": "demand"
+            },
+            {
+              "de": "Winkelschreiber",
+              "fa": "قلم‌به‌مزدِ",
+              "en": "journalist"
+            },
+            {
+              "de": "Verwandten",
+              "fa": "خویشاوندان",
+              "en": "relatives"
+            },
+            {
+              "de": "Prozesse",
+              "fa": "دعاوی",
+              "en": "legal proceedings"
+            },
+            {
+              "de": "Schurke",
+              "fa": "فرومایه",
+              "en": "wretch"
+            },
+            {
+              "de": "Agenten",
+              "fa": "مأمورانی",
+              "en": "agents"
+            },
+            {
+              "de": "hetzten",
+              "fa": "تحریک",
+              "en": "stir"
+            },
+            {
+              "de": "schmähende",
+              "fa": "افترا‌آمیز",
+              "en": "libellous"
+            },
+            {
+              "de": "Artikel",
+              "fa": "مقاله‌های",
+              "en": "articles"
+            },
+            {
+              "de": "Lokalzeitungen",
+              "fa": "روزنامه‌های محلی",
+              "en": "local papers"
+            },
+            {
+              "de": "Ausschnitte",
+              "fa": "بریده‌هایشان",
+              "en": "cuttings"
+            },
+            {
+              "de": "Leutescheu",
+              "fa": "مردم‌گریزی",
+              "en": "unsociability"
+            },
+            {
+              "de": "Haß",
+              "fa": "نفرتش",
+              "en": "hatred"
+            },
+            {
+              "de": "fremden",
+              "fa": "بیگانگان",
+              "en": "strangers"
+            },
+            {
+              "de": "beschwichtigenden",
+              "fa": "آرامش‌بخشی",
+              "en": "calming"
+            },
+            {
+              "de": "Worten",
+              "fa": "کلماتِ",
+              "en": "words"
+            },
+            {
+              "de": "erleichtert",
+              "fa": "آسوده‌تر",
+              "en": "easier"
+            },
+            {
+              "de": "Wie",
+              "fa": "وقتی",
+              "en": "When"
+            },
+            {
+              "de": "können",
+              "fa": "نتوانستم",
+              "en": "could not"
+            },
+            {
+              "de": "also",
+              "fa": "پس",
+              "en": "So"
+            },
+            {
+              "de": "erkenne",
+              "fa": "درمی‌یابم",
+              "en": "saw"
+            },
+            {
+              "de": "weil",
+              "fa": "زیرا",
+              "en": "because"
+            },
+            {
+              "de": "gesagt",
+              "fa": "می‌گفت",
+              "en": "told"
+            },
+            {
+              "de": "wenn",
+              "fa": "اگر",
+              "en": "if"
+            },
+            {
+              "de": "wegen",
+              "fa": "به‌خاطرِ",
+              "en": "on account of"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "nur",
+              "fa": "جز",
+              "en": "nothing but"
+            },
+            {
+              "de": "gegen",
+              "fa": "مخالف",
+              "en": "against"
+            },
+            {
+              "de": "wollte",
+              "fa": "می‌خواست",
+              "en": "wanted"
+            },
+            {
+              "de": "alle möglichen",
+              "fa": "انواعِ",
+              "en": "all kinds"
+            },
+            {
+              "de": "angehängt",
+              "fa": "به راه انداخته",
+              "en": "involved"
+            },
+            {
+              "de": "schickte",
+              "fa": "می‌فرستاد",
+              "en": "sent"
+            },
+            {
+              "de": "gegen",
+              "fa": "علیه",
+              "en": "against"
+            },
+            {
+              "de": "aufnehmen",
+              "fa": "چاپ",
+              "en": "print"
+            },
+            {
+              "de": "schickte",
+              "fa": "می‌فرستاد",
+              "en": "sent"
+            },
+            {
+              "de": "stamme",
+              "fa": "سرچشمه می‌گیرد",
+              "en": "origin"
+            },
+            {
+              "de": "alle",
+              "fa": "تمامیِ",
+              "en": "all"
+            },
+            {
+              "de": "Nach",
+              "fa": "پس از",
+              "en": "After"
+            },
+            {
+              "de": "erklärt",
+              "fa": "می‌گوید",
+              "en": "said"
+            }
+          ],
+          "notes": [
+            "۲. RSE، ص. ۵۷: او برای نبشِ قبر و کالبدگشایی درخواست داد. پس از موافقت معلوم شد فرزندانِ ازدواجِ نخستِ شوهر با همکاریِ پلیس پیش‌تر کالبدگشایی کرده بودند و اثری از سم پیدا نشده بود.",
+            "یادداشتِ تطبیقی: در GW، خویشاوندانِ مرد در جمله‌ی بعد نیز منظورند؛ RSE در آن جمله ضمیرِ «خویشاوندانِ او [زن]» (Her relatives) را به کار برده است."
+          ]
+        },
+        {
+          "id": "p87",
+          "originalNumber": 87,
+          "de": "13. Mai. Sie hat wieder wenig geschlafen vor Magenschmerzen, gestern kein Nachtmahl genommen, klagt auch über Schmerzen im rechten Arme. Ihre Stimmung ist aber gut, sie ist heiter und behandelt mich seit gestern mit besonderer Auszeichnung. Sie fragt mich nach meinem Urteile über die verschiedensten Dinge, die ihr wichtig erscheinen, und gerät in eine ganz unverhältnismäßige Erregung, wenn ich z. B. nach den Tüchern, die bei der Massage benötigt werden, suchen muß u. dgl. Schnalzen und Gesichtstic treten häufig auf.",
+          "fa": "سیزدهمِ مه. باز به‌سببِ دردهای معده اندکی خوابیده، دیروز شام نخورده و از دردهایی در بازوی راست نیز شکایت دارد. اما خلقش خوب است؛ شاد است و از دیروز با احترامی خاص با من رفتار می‌کند. نظرم را درباره‌ی گوناگون‌ترین چیزهایی که به نظرش مهم می‌آیند می‌پرسد و دچارِ برانگیختگی‌ای کاملاً نامتناسب می‌شود، مثلاً وقتی ناچارم حوله‌های لازم برای ماساژ را بجویم و جز آن. ملچ‌ملوچ و تیکِ چهره مکرراً رخ می‌دهند.",
+          "en": "May 13 [morning]. Once again she had slept badly, owing to gastric pains. She had not eaten any supper. She also complained of pains in her right arm. But she was in a good mood; she was cheerful, and, since yesterday, has treated me with special distinction. She asked me my opinion about all sorts of things that seemed to her important, and became quite unreasonably agitated, for instance, when I had to look for the towels needed in massage, and so on. Her clacking and facial tic were frequent.",
+          "trilingual": [
+            {
+              "de": "Mai",
+              "fa": "مه",
+              "en": "May"
+            },
+            {
+              "de": "wieder",
+              "fa": "باز",
+              "en": "again"
+            },
+            {
+              "de": "geschlafen",
+              "fa": "خوابیده",
+              "en": "slept"
+            },
+            {
+              "de": "Magenschmerzen",
+              "fa": "دردهای معده",
+              "en": "gastric pains"
+            },
+            {
+              "de": "Nachtmahl",
+              "fa": "شام",
+              "en": "supper"
+            },
+            {
+              "de": "genommen",
+              "fa": "نخورده",
+              "en": "eaten"
+            },
+            {
+              "de": "klagt",
+              "fa": "شکایت",
+              "en": "complained"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردهایی",
+              "en": "pains"
+            },
+            {
+              "de": "rechten",
+              "fa": "راست",
+              "en": "right"
+            },
+            {
+              "de": "Arme",
+              "fa": "بازوی",
+              "en": "arm"
+            },
+            {
+              "de": "Stimmung",
+              "fa": "خلقش",
+              "en": "mood"
+            },
+            {
+              "de": "gut",
+              "fa": "خوب",
+              "en": "good"
+            },
+            {
+              "de": "heiter",
+              "fa": "شاد",
+              "en": "cheerful"
+            },
+            {
+              "de": "behandelt",
+              "fa": "رفتار",
+              "en": "treated"
+            },
+            {
+              "de": "seit",
+              "fa": "از",
+              "en": "since"
+            },
+            {
+              "de": "gestern",
+              "fa": "دیروز",
+              "en": "yesterday"
+            },
+            {
+              "de": "besonderer",
+              "fa": "خاص",
+              "en": "special"
+            },
+            {
+              "de": "Auszeichnung",
+              "fa": "احترامی",
+              "en": "distinction"
+            },
+            {
+              "de": "fragt",
+              "fa": "می‌پرسد",
+              "en": "asked"
+            },
+            {
+              "de": "Urteile",
+              "fa": "نظرم",
+              "en": "opinion"
+            },
+            {
+              "de": "Dinge",
+              "fa": "چیزهایی",
+              "en": "things"
+            },
+            {
+              "de": "wichtig",
+              "fa": "مهم",
+              "en": "important"
+            },
+            {
+              "de": "erscheinen",
+              "fa": "می‌آیند",
+              "en": "seemed"
+            },
+            {
+              "de": "ganz",
+              "fa": "کاملاً",
+              "en": "quite"
+            },
+            {
+              "de": "unverhältnismäßige",
+              "fa": "نامتناسب",
+              "en": "unreasonably"
+            },
+            {
+              "de": "Erregung",
+              "fa": "برانگیختگی‌ای",
+              "en": "agitated"
+            },
+            {
+              "de": "Tüchern",
+              "fa": "حوله‌های",
+              "en": "towels"
+            },
+            {
+              "de": "Massage",
+              "fa": "ماساژ",
+              "en": "massage"
+            },
+            {
+              "de": "benötigt",
+              "fa": "لازم",
+              "en": "needed"
+            },
+            {
+              "de": "suchen",
+              "fa": "بجویم",
+              "en": "look for"
+            },
+            {
+              "de": "Schnalzen",
+              "fa": "ملچ‌ملوچ",
+              "en": "clacking"
+            },
+            {
+              "de": "Gesichtstic",
+              "fa": "تیکِ چهره",
+              "en": "facial tic"
+            },
+            {
+              "de": "häufig",
+              "fa": "مکرراً",
+              "en": "frequent"
+            }
+          ]
+        },
+        {
+          "id": "p88",
+          "originalNumber": 88,
+          "de": "Hypnose: Gestern abends ist ihr plötzlich der Grund eingefallen, weshalb kleine Tiere, die sie sehe, so ins Riesige wachsen. Das sei ihr das erstemal in einer Theatervorstellung in D. . . geschehen, wo eine riesig große Eidechse auf der Bühne war. Diese Erinnerung habe sie gestern auch so sehr gepeinigt.¹",
+          "fa": "هیپنوز: دیروز شامگاه ناگهان علتِ اینکه چرا حیواناتِ کوچکی که می‌بیند تا اندازه‌ی غول‌آسا رشد می‌کنند به یادش آمده است. نخستین بار در اجرای نمایشی در د. این امر برایش رخ داد که مارمولکی بسیار بزرگ بر صحنه بود. این خاطره نیز دیروز بسیار عذابش داده است.¹",
+          "en": "Hypnosis. Yesterday evening it had suddenly occurred to her why the small animals she saw grew so enormous. It happened to her for the first time at D—— during a theatrical performance in which a huge lizard appeared on the stage. This memory had tormented her a great deal yesterday as well.¹",
+          "trilingual": [
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "Hypnosis"
+            },
+            {
+              "de": "Gestern",
+              "fa": "دیروز",
+              "en": "Yesterday"
+            },
+            {
+              "de": "abends",
+              "fa": "شامگاه",
+              "en": "evening"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "eingefallen",
+              "fa": "به یادش آمده",
+              "en": "occurred"
+            },
+            {
+              "de": "weshalb",
+              "fa": "چرا",
+              "en": "why"
+            },
+            {
+              "de": "kleine",
+              "fa": "کوچکی",
+              "en": "small"
+            },
+            {
+              "de": "Tiere",
+              "fa": "حیواناتِ",
+              "en": "animals"
+            },
+            {
+              "de": "sehe",
+              "fa": "می‌بیند",
+              "en": "saw"
+            },
+            {
+              "de": "Riesige",
+              "fa": "غول‌آسا",
+              "en": "enormous"
+            },
+            {
+              "de": "wachsen",
+              "fa": "رشد",
+              "en": "grew"
+            },
+            {
+              "de": "erstemal",
+              "fa": "نخستین بار",
+              "en": "first time"
+            },
+            {
+              "de": "Theatervorstellung",
+              "fa": "اجرای نمایشی",
+              "en": "theatrical performance"
+            },
+            {
+              "de": "geschehen",
+              "fa": "رخ داد",
+              "en": "happened"
+            },
+            {
+              "de": "riesig",
+              "fa": "بسیار بزرگ",
+              "en": "huge"
+            },
+            {
+              "de": "Eidechse",
+              "fa": "مارمولکی",
+              "en": "lizard"
+            },
+            {
+              "de": "Bühne",
+              "fa": "صحنه",
+              "en": "stage"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memory"
+            },
+            {
+              "de": "gestern",
+              "fa": "دیروز",
+              "en": "yesterday"
+            },
+            {
+              "de": "gepeinigt",
+              "fa": "عذابش",
+              "en": "tormented"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۱۷؛ RSE، ص. ۵۸). نشانه‌ی بصریِ خاطره‌ی مارمولکِ بزرگ قطعاً فقط به‌واسطه‌ی هم‌زمانی با عاطفه‌ای شدید که حینِ نمایش تجربه کرده بود چنین اهمیتی یافت. چنان‌که پیش‌تر اذعان کردم، در درمانِ این بیمار اغلب به سطحی‌ترین کشف‌ها بسنده کردم، و در این مورد نیز بیشتر نکاویدم. ــ ماکروپسیِ هیستریک (بزرگ‌بینی) نیز به ذهن می‌آید. خانم اِمی شدیداً نزدیک‌بین و دچارِ آستیگماتیسم بود و توهماتش احتمالاً اغلب از وضوحِ کمِ ادراک‌های بصری‌اش برانگیخته می‌شدند."
+          ]
+        },
+        {
+          "id": "p89",
+          "originalNumber": 89,
+          "de": "Daß das Schnalzen wiedergekehrt, rühre daher, daß sie gestern Unterleibsschmerzen gehabt und sich bemüht, dieselben nicht durch Seufzer zu verraten. Von dem eigentlichen Anlasse des Schnalzens (vgl. S. 110) weiß sie nichts. Sie erinnert sich auch, daß ich ihr die Aufgabe gestellt, herauszufinden, woher die Magenschmerzen stammen. Sie wisse es aber nicht, bittet mich, ihr zu helfen. Ich meine, ob sie sich nicht einmal nach großen Aufregungen zum Essen genötigt. Das trifft zu. Nach dem Tode ihres Mannes entbehrte sie eine lange Zeit hindurch jeder Eßlust, aß nur aus Pflichtgefühl, und damals begannen wirklich die Magenschmerzen. — Ich nehme jetzt die Magenschmerzen durch einige Striche über das Epigastrium weg. Sie beginnt dann spontan von dem zu sprechen, was sie am meisten affiziert hat: „Ich habe gesagt, daß ich die Kleine nicht geliebt habe. Ich muß aber hinzufügen, daß man es an meinem Benehmen nicht merken konnte. Ich habe alles getan, was notwendig war. Ich mache mir jetzt noch Vorwürfe, daß ich die Ältere lieber habe.“",
+          "fa": "بازگشتِ ملچ‌ملوچ از آن رو بوده که دیروز دردهای زیرِ شکم داشته و کوشیده است آن‌ها را با آه‌کشیدن آشکار نکند. از مناسبتِ اصلیِ ملچ‌ملوچ (نک. ص. ۱۱۰) چیزی نمی‌داند. همچنین به یاد دارد که وظیفه‌ای به او سپرده بودم تا منشأِ دردهای معده را کشف کند. اما نمی‌داند و از من می‌خواهد یاری‌اش کنم. می‌پرسم آیا زمانی پس از برانگیختگی‌های شدید خود را به خوردن وادار نکرده است. همین‌طور است. پس از مرگِ شوهرش مدتی طولانی هیچ اشتهایی به غذا نداشت، فقط از احساسِ وظیفه می‌خورد و دردهای معده واقعاً همان زمان آغاز شدند. ــ اکنون دردهای معده را با چند بار دست‌کشیدن بر ناحیه‌ی اپی‌گاستر برطرف می‌کنم. سپس خودانگیخته درباره‌ی آنچه بیش از هر چیزی متأثرش کرده سخن آغاز می‌کند: «گفتم که دخترکم را دوست نداشته‌ام. اما باید بیفزایم که از رفتارم نمی‌شد متوجه شد. همه‌ی کارهای لازم را انجام دادم. هنوز خود را سرزنش می‌کنم که دخترِ بزرگ‌تر را بیشتر دوست دارم.»",
+          "en": "The reason for the reappearance of the clacking was that yesterday she had abdominal pains and had tried not to show it by groaning. She knew nothing of the true precipitating cause of the clacking (see p. 49). She remembered, too, that I had instructed her to discover the origin of her gastric pains. She did not know it, however, and asked me to help her. I asked whether, perhaps, on some occasion after a great excitement, she had forced herself to eat. She confirmed this. After her husband’s death she had for a long time lost her appetite completely and had only eaten from a sense of duty; and her gastric pains had in fact begun at that time. I then removed her gastric pains by stroking her a few times across the epigastrium. She then began of her own accord to talk about the things that had most affected her. ‘I have told you,’ she said, ‘that I was not fond of the child. But I ought to add that one could not have guessed it from my behaviour. I did everything that was necessary. Even now I reproach myself for being fonder of the elder one.’",
+          "trilingual": [
+            {
+              "de": "Schnalzen",
+              "fa": "ملچ‌ملوچ",
+              "en": "clacking"
+            },
+            {
+              "de": "wiedergekehrt",
+              "fa": "بازگشتِ",
+              "en": "reappearance"
+            },
+            {
+              "de": "gestern",
+              "fa": "دیروز",
+              "en": "yesterday"
+            },
+            {
+              "de": "Unterleibsschmerzen",
+              "fa": "دردهای زیرِ شکم",
+              "en": "abdominal pains"
+            },
+            {
+              "de": "bemüht",
+              "fa": "کوشیده",
+              "en": "tried"
+            },
+            {
+              "de": "Seufzer",
+              "fa": "آه‌کشیدن",
+              "en": "groaning"
+            },
+            {
+              "de": "verraten",
+              "fa": "آشکار",
+              "en": "show"
+            },
+            {
+              "de": "eigentlichen",
+              "fa": "اصلیِ",
+              "en": "true"
+            },
+            {
+              "de": "Anlasse",
+              "fa": "مناسبتِ",
+              "en": "precipitating cause"
+            },
+            {
+              "de": "Schnalzens",
+              "fa": "ملچ‌ملوچ",
+              "en": "clacking"
+            },
+            {
+              "de": "erinnert",
+              "fa": "به یاد دارد",
+              "en": "remembered"
+            },
+            {
+              "de": "herauszufinden",
+              "fa": "کشف",
+              "en": "discover"
+            },
+            {
+              "de": "Magenschmerzen",
+              "fa": "دردهای معده",
+              "en": "gastric pains"
+            },
+            {
+              "de": "bittet",
+              "fa": "می‌خواهد",
+              "en": "asked"
+            },
+            {
+              "de": "helfen",
+              "fa": "یاری‌اش",
+              "en": "help"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "großen",
+              "fa": "شدید",
+              "en": "great"
+            },
+            {
+              "de": "Aufregungen",
+              "fa": "برانگیختگی‌های",
+              "en": "excitement"
+            },
+            {
+              "de": "Essen",
+              "fa": "خوردن",
+              "en": "eat"
+            },
+            {
+              "de": "genötigt",
+              "fa": "وادار",
+              "en": "forced"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Mannes",
+              "fa": "شوهرش",
+              "en": "husband’s"
+            },
+            {
+              "de": "lange",
+              "fa": "طولانی",
+              "en": "long"
+            },
+            {
+              "de": "Eßlust",
+              "fa": "اشتهایی",
+              "en": "appetite"
+            },
+            {
+              "de": "aß",
+              "fa": "می‌خورد",
+              "en": "eaten"
+            },
+            {
+              "de": "Pflichtgefühl",
+              "fa": "احساسِ وظیفه",
+              "en": "sense of duty"
+            },
+            {
+              "de": "damals",
+              "fa": "همان زمان",
+              "en": "at that time"
+            },
+            {
+              "de": "wirklich",
+              "fa": "واقعاً",
+              "en": "in fact"
+            },
+            {
+              "de": "begannen",
+              "fa": "آغاز",
+              "en": "begun"
+            },
+            {
+              "de": "Magenschmerzen",
+              "fa": "دردهای معده",
+              "en": "gastric pains"
+            },
+            {
+              "de": "Magenschmerzen",
+              "fa": "دردهای معده",
+              "en": "gastric pains"
+            },
+            {
+              "de": "Striche",
+              "fa": "دست‌کشیدن",
+              "en": "stroking"
+            },
+            {
+              "de": "Epigastrium",
+              "fa": "اپی‌گاستر",
+              "en": "epigastrium"
+            },
+            {
+              "de": "weg",
+              "fa": "برطرف",
+              "en": "removed"
+            },
+            {
+              "de": "beginnt",
+              "fa": "آغاز",
+              "en": "began"
+            },
+            {
+              "de": "spontan",
+              "fa": "خودانگیخته",
+              "en": "of her own accord"
+            },
+            {
+              "de": "sprechen",
+              "fa": "سخن",
+              "en": "talk"
+            },
+            {
+              "de": "affiziert",
+              "fa": "متأثرش",
+              "en": "affected"
+            },
+            {
+              "de": "gesagt",
+              "fa": "گفتم",
+              "en": "told"
+            },
+            {
+              "de": "Kleine",
+              "fa": "دخترکم",
+              "en": "child"
+            },
+            {
+              "de": "geliebt",
+              "fa": "دوست نداشته‌ام",
+              "en": "fond"
+            },
+            {
+              "de": "hinzufügen",
+              "fa": "بیفزایم",
+              "en": "add"
+            },
+            {
+              "de": "Benehmen",
+              "fa": "رفتارم",
+              "en": "behaviour"
+            },
+            {
+              "de": "merken",
+              "fa": "متوجه",
+              "en": "guessed"
+            },
+            {
+              "de": "alles",
+              "fa": "همه‌ی",
+              "en": "everything"
+            },
+            {
+              "de": "notwendig",
+              "fa": "لازم",
+              "en": "necessary"
+            },
+            {
+              "de": "Vorwürfe",
+              "fa": "سرزنش",
+              "en": "reproach"
+            },
+            {
+              "de": "Ältere",
+              "fa": "بزرگ‌تر",
+              "en": "elder"
+            },
+            {
+              "de": "auch",
+              "fa": "همچنین",
+              "en": "too"
+            },
+            {
+              "de": "woher",
+              "fa": "منشأِ",
+              "en": "origin"
+            },
+            {
+              "de": "meine",
+              "fa": "می‌پرسم",
+              "en": "asked"
+            },
+            {
+              "de": "einmal",
+              "fa": "زمانی",
+              "en": "occasion"
+            },
+            {
+              "de": "Zeit",
+              "fa": "مدتی",
+              "en": "time"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "einige",
+              "fa": "چند بار",
+              "en": "a few times"
+            },
+            {
+              "de": "jetzt",
+              "fa": "اکنون",
+              "en": "then"
+            },
+            {
+              "de": "dann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "meisten",
+              "fa": "بیش از هر چیزی",
+              "en": "most"
+            },
+            {
+              "de": "muß",
+              "fa": "باید",
+              "en": "ought"
+            },
+            {
+              "de": "getan",
+              "fa": "انجام دادم",
+              "en": "did"
+            },
+            {
+              "de": "noch",
+              "fa": "هنوز",
+              "en": "Even now"
+            },
+            {
+              "de": "lieber",
+              "fa": "بیشتر دوست دارم",
+              "en": "fonder"
+            },
+            {
+              "de": "weiß",
+              "fa": "نمی‌داند",
+              "en": "nothing",
+              "faOccurrence": 1
+            },
+            {
+              "de": "wisse",
+              "fa": "نمی‌داند",
+              "en": "know",
+              "faOccurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "p90",
+          "originalNumber": 90,
+          "de": "14. Mai. Sie ist wohl und heiter, hat bis halb acht Uhr früh geschlafen, klagt nur über etwas Schmerzen im Radialisgebiete der Hand, Kopf- und Gesichtsschmerzen. Das Aussprechen vor der Hypnose gewinnt immer mehr an Bedeutung. Sie hat heute fast nichts Gräßliches vorzubringen. Sie beklagt sich über Schmerz und Gefühllosigkeit im rechten Beine, erzählt, daß sie 1871 eine Unterleibsentzündung durchgemacht, dann, kaum erholt, ihren kranken Bruder gepflegt und dabei die Schmerzen bekommen, die selbst zeitweise eine Lähmung des rechten Fußes herbeiführten.",
+          "fa": "چهاردهمِ مه. حالش خوب و شاد است، تا ساعتِ هفت‌ونیمِ صبح خوابیده و فقط از اندکی درد در ناحیه‌ی رادیالِ دست و دردهای سر و صورت شکایت دارد. بیانِ مطالب پیش از هیپنوز هرچه بیشتر اهمیت می‌یابد. امروز تقریباً هیچ چیزِ هولناکی برای گفتن ندارد. از درد و بی‌حسیِ پای راست شکایت دارد و روایت می‌کند که در ۱۸۷۱ التهابِ زیرِ شکم را از سر گذراند و سپس هنوز به‌سختی بهبود یافته بود که از برادرِ بیمارش پرستاری کرد و در آن هنگام دردهایی پدید آمدند که گاه حتی به فلجِ موقتیِ پای راست انجامیدند.",
+          "en": "May 14 [morning]. She was well and cheerful and had slept till 7.30 this morning. She only complained of slight pains in the radial region of her hand and in her head and face. What she tells me before the hypnosis becomes more and more significant. Today she had scarcely anything dreadful to produce. She complained of pains and loss of sensation in her right leg. She told me that she had had an attack of abdominal inflammation in 1871; when she had hardly recovered from this, she had nursed her sick brother, and it was then that the pains first came on. They had even led to a temporary paralysis of her right leg.",
+          "trilingual": [
+            {
+              "de": "Mai",
+              "fa": "مه",
+              "en": "May"
+            },
+            {
+              "de": "wohl",
+              "fa": "خوب",
+              "en": "well"
+            },
+            {
+              "de": "heiter",
+              "fa": "شاد",
+              "en": "cheerful"
+            },
+            {
+              "de": "früh",
+              "fa": "صبح",
+              "en": "morning"
+            },
+            {
+              "de": "geschlafen",
+              "fa": "خوابیده",
+              "en": "slept"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "klagt",
+              "fa": "شکایت",
+              "en": "complained"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "درد",
+              "en": "pains"
+            },
+            {
+              "de": "Radialisgebiete",
+              "fa": "ناحیه‌ی رادیالِ",
+              "en": "radial region"
+            },
+            {
+              "de": "Hand",
+              "fa": "دست",
+              "en": "hand"
+            },
+            {
+              "de": "Kopf",
+              "fa": "سر",
+              "en": "head"
+            },
+            {
+              "de": "vor",
+              "fa": "پیش از",
+              "en": "before"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "mehr",
+              "fa": "بیشتر",
+              "en": "more"
+            },
+            {
+              "de": "Bedeutung",
+              "fa": "اهمیت",
+              "en": "significant"
+            },
+            {
+              "de": "heute",
+              "fa": "امروز",
+              "en": "Today"
+            },
+            {
+              "de": "fast",
+              "fa": "تقریباً",
+              "en": "scarcely"
+            },
+            {
+              "de": "Gräßliches",
+              "fa": "هولناکی",
+              "en": "dreadful"
+            },
+            {
+              "de": "beklagt",
+              "fa": "شکایت",
+              "en": "complained"
+            },
+            {
+              "de": "Schmerz",
+              "fa": "درد",
+              "en": "pains"
+            },
+            {
+              "de": "Gefühllosigkeit",
+              "fa": "بی‌حسیِ",
+              "en": "loss of sensation"
+            },
+            {
+              "de": "rechten",
+              "fa": "راست",
+              "en": "right"
+            },
+            {
+              "de": "Beine",
+              "fa": "پای",
+              "en": "leg"
+            },
+            {
+              "de": "erzählt",
+              "fa": "روایت",
+              "en": "told"
+            },
+            {
+              "de": "Unterleibsentzündung",
+              "fa": "التهابِ زیرِ شکم",
+              "en": "abdominal inflammation"
+            },
+            {
+              "de": "kaum",
+              "fa": "به‌سختی",
+              "en": "hardly"
+            },
+            {
+              "de": "erholt",
+              "fa": "بهبود",
+              "en": "recovered"
+            },
+            {
+              "de": "kranken",
+              "fa": "بیمارش",
+              "en": "sick"
+            },
+            {
+              "de": "Bruder",
+              "fa": "برادرِ",
+              "en": "brother"
+            },
+            {
+              "de": "gepflegt",
+              "fa": "پرستاری",
+              "en": "nursed"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردهایی",
+              "en": "pains"
+            },
+            {
+              "de": "zeitweise",
+              "fa": "موقتیِ",
+              "en": "temporary"
+            },
+            {
+              "de": "Lähmung",
+              "fa": "فلجِ",
+              "en": "paralysis"
+            },
+            {
+              "de": "rechten",
+              "fa": "راست",
+              "en": "right"
+            },
+            {
+              "de": "Fußes",
+              "fa": "پای",
+              "en": "leg"
+            },
+            {
+              "de": "herbeiführten",
+              "fa": "انجامیدند",
+              "en": "led"
+            },
+            {
+              "de": "bis",
+              "fa": "تا",
+              "en": "till"
+            },
+            {
+              "de": "halb acht",
+              "fa": "هفت‌ونیمِ",
+              "en": "7.30"
+            },
+            {
+              "de": "etwas",
+              "fa": "اندکی",
+              "en": "slight"
+            },
+            {
+              "de": "dabei",
+              "fa": "در آن هنگام",
+              "en": "then"
+            },
+            {
+              "de": "selbst",
+              "fa": "حتی",
+              "en": "even"
+            },
+            {
+              "de": "Gesichtsschmerzen",
+              "fa": "صورت",
+              "en": "face"
+            }
+          ]
+        },
+        {
+          "id": "p91",
+          "originalNumber": 91,
+          "de": "In der Hypnose frage ich, ob es ihr jetzt schon möglich sein werde, sich unter Menschen zu bewegen, oder ob die Furcht noch überwiege. Sie meint, es sei ihr noch unangenehm, wenn jemand hinter ihr oder knapp neben ihr steht, erzählt in diesem Zusammenhange noch Fälle von unangenehmen Überraschungen durch plötzlich auftauchende Personen. So seien einmal, als sie auf Rügen einen Spaziergang mit ihren Töchtern gemacht, zwei verdächtig aussehende Individuen hinter einem Gebüsche hervorgekommen und hätten sie insultiert. In Abbazia sei auf einem abendlichen Spaziergange plötzlich ein Bettler hinter einem Steine hervorgetreten, der dann vor ihr niedergekniet. Es soll ein harmloser Wahnsinniger gewesen sein; ferner erzählt sie von einem nächtlichen Einbruche in ihrem isoliert stehenden Schlosse, der sie sehr erschreckt hat.",
+          "fa": "در هیپنوز می‌پرسم آیا اکنون برایش ممکن است در میانِ مردم رفت‌وآمد کند یا ترس همچنان چیره است. می‌گوید هنوز برایش ناخوشایند است که کسی پشتِ سرش یا درست کنارش بایستد؛ در این زمینه مواردِ دیگری از غافلگیری‌های ناخوشایند به‌سببِ اشخاصی که ناگهان پدیدار می‌شوند روایت می‌کند. مثلاً یک بار که در روگن با دخترانش به گردشِ پیاده رفته بود، دو فردِ مشکوک‌نما از پشتِ بوته‌ای بیرون آمدند و به آنان اهانت کردند. در آبازیا طیِ گردشِ شامگاهی، گدایی ناگهان از پشتِ سنگی بیرون آمده و سپس پیشِ رویش زانو زده بود. ظاهراً دیوانه‌ای بی‌آزار بوده است؛ همچنین از ورودِ غیرمجازِ شبانه به عمارتِ دورافتاده‌اش روایت می‌کند که او را بسیار هراسان کرده بود.",
+          "en": "During the hypnosis I asked her whether it would now be possible for her to take part in social life or whether she was still too much afraid. She said it was still disagreeable to have anyone standing behind her or just beside her. In this connection she told me of some more occasions on which she had been disagreeably surprised by someone suddenly appearing. Once, for instance, when she had been going for a walk with her daughters on the island of Rügen, two suspicious-looking individuals had come out from some bushes and insulted them. In Abbazia, while she was out for a walk one evening, a beggar had suddenly emerged from behind a rock and had knelt down in front of her. It seems that he was a harmless lunatic. Lastly, she told me of how her isolated country house had been broken into at night, which had very much alarmed her.",
+          "trilingual": [
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "frage",
+              "fa": "می‌پرسم",
+              "en": "asked"
+            },
+            {
+              "de": "jetzt",
+              "fa": "اکنون",
+              "en": "now"
+            },
+            {
+              "de": "möglich",
+              "fa": "ممکن",
+              "en": "possible"
+            },
+            {
+              "de": "Furcht",
+              "fa": "ترس",
+              "en": "afraid"
+            },
+            {
+              "de": "noch",
+              "fa": "همچنان",
+              "en": "still"
+            },
+            {
+              "de": "meint",
+              "fa": "می‌گوید",
+              "en": "said"
+            },
+            {
+              "de": "noch",
+              "fa": "هنوز",
+              "en": "still"
+            },
+            {
+              "de": "unangenehm",
+              "fa": "ناخوشایند",
+              "en": "disagreeable"
+            },
+            {
+              "de": "jemand",
+              "fa": "کسی",
+              "en": "anyone"
+            },
+            {
+              "de": "knapp",
+              "fa": "درست",
+              "en": "just"
+            },
+            {
+              "de": "neben",
+              "fa": "کنارش",
+              "en": "beside"
+            },
+            {
+              "de": "steht",
+              "fa": "بایستد",
+              "en": "standing"
+            },
+            {
+              "de": "Zusammenhange",
+              "fa": "زمینه",
+              "en": "connection"
+            },
+            {
+              "de": "erzählt",
+              "fa": "روایت",
+              "en": "told"
+            },
+            {
+              "de": "Fälle",
+              "fa": "مواردِ",
+              "en": "occasions"
+            },
+            {
+              "de": "unangenehmen",
+              "fa": "ناخوشایند",
+              "en": "disagreeably"
+            },
+            {
+              "de": "Überraschungen",
+              "fa": "غافلگیری‌های",
+              "en": "surprised"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "auftauchende",
+              "fa": "پدیدار",
+              "en": "appearing"
+            },
+            {
+              "de": "einmal",
+              "fa": "یک بار",
+              "en": "Once"
+            },
+            {
+              "de": "Rügen",
+              "fa": "روگن",
+              "en": "Rügen"
+            },
+            {
+              "de": "Spaziergang",
+              "fa": "گردشِ پیاده",
+              "en": "walk"
+            },
+            {
+              "de": "Töchtern",
+              "fa": "دخترانش",
+              "en": "daughters"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "verdächtig",
+              "fa": "مشکوک‌نما",
+              "en": "suspicious-looking"
+            },
+            {
+              "de": "Individuen",
+              "fa": "فردِ",
+              "en": "individuals"
+            },
+            {
+              "de": "Gebüsche",
+              "fa": "بوته‌ای",
+              "en": "bushes"
+            },
+            {
+              "de": "hervorgekommen",
+              "fa": "بیرون آمدند",
+              "en": "come out"
+            },
+            {
+              "de": "insultiert",
+              "fa": "اهانت",
+              "en": "insulted"
+            },
+            {
+              "de": "Abbazia",
+              "fa": "آبازیا",
+              "en": "Abbazia"
+            },
+            {
+              "de": "abendlichen",
+              "fa": "شامگاهی",
+              "en": "evening"
+            },
+            {
+              "de": "Spaziergange",
+              "fa": "گردشِ",
+              "en": "walk"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "Bettler",
+              "fa": "گدایی",
+              "en": "beggar"
+            },
+            {
+              "de": "Steine",
+              "fa": "سنگی",
+              "en": "rock"
+            },
+            {
+              "de": "hervorgetreten",
+              "fa": "بیرون آمده",
+              "en": "emerged"
+            },
+            {
+              "de": "niedergekniet",
+              "fa": "زانو زده",
+              "en": "knelt down"
+            },
+            {
+              "de": "harmloser",
+              "fa": "بی‌آزار",
+              "en": "harmless"
+            },
+            {
+              "de": "Wahnsinniger",
+              "fa": "دیوانه‌ای",
+              "en": "lunatic"
+            },
+            {
+              "de": "ferner",
+              "fa": "همچنین",
+              "en": "Lastly"
+            },
+            {
+              "de": "erzählt",
+              "fa": "روایت",
+              "en": "told"
+            },
+            {
+              "de": "nächtlichen",
+              "fa": "شبانه",
+              "en": "night"
+            },
+            {
+              "de": "Einbruche",
+              "fa": "ورودِ غیرمجازِ",
+              "en": "broken into"
+            },
+            {
+              "de": "isoliert",
+              "fa": "دورافتاده‌اش",
+              "en": "isolated"
+            },
+            {
+              "de": "Schlosse",
+              "fa": "عمارتِ",
+              "en": "country house"
+            },
+            {
+              "de": "erschreckt",
+              "fa": "هراسان",
+              "en": "alarmed"
+            },
+            {
+              "de": "vor",
+              "fa": "پیشِ رویش",
+              "en": "in front of her"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "sehr",
+              "fa": "بسیار",
+              "en": "very much"
+            },
+            {
+              "de": "gemacht",
+              "fa": "رفته بود",
+              "en": "going"
+            },
+            {
+              "de": "hinter",
+              "fa": "پشتِ",
+              "en": "behind",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "hinter",
+              "fa": "پشتِ",
+              "en": "behind",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "p92",
+          "originalNumber": 92,
+          "de": "Es ist aber leicht zu merken, daß diese Furcht vor Menschen wesentlich auf die Verfolgungen zurückgeht, denen sie nach dem Tode ihres Mannes ausgesetzt war.¹",
+          "fa": "اما به‌آسانی می‌توان دریافت که این ترس از مردم اساساً به آزارهایی بازمی‌گردد که پس از مرگِ شوهرش در معرضِ آن‌ها بود.¹",
+          "en": "It is easy to see, however, that the essential origin of this fear of people was the persecution to which she had been subjected after her husband’s death.¹",
+          "trilingual": [
+            {
+              "de": "leicht",
+              "fa": "به‌آسانی",
+              "en": "easy"
+            },
+            {
+              "de": "merken",
+              "fa": "دریافت",
+              "en": "see"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "Furcht",
+              "fa": "ترس",
+              "en": "fear"
+            },
+            {
+              "de": "Menschen",
+              "fa": "مردم",
+              "en": "people"
+            },
+            {
+              "de": "wesentlich",
+              "fa": "اساساً",
+              "en": "essential"
+            },
+            {
+              "de": "Verfolgungen",
+              "fa": "آزارهایی",
+              "en": "persecution"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Mannes",
+              "fa": "شوهرش",
+              "en": "husband’s"
+            },
+            {
+              "de": "ausgesetzt",
+              "fa": "در معرضِ",
+              "en": "subjected"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۱۸؛ RSE، ص. ۵۹). آن زمان متمایل بودم برای همه‌ی نشانه‌های هیستری منشأیی روانی فرض کنم. امروز گرایشِ این زنِ پرهیزگار از نظرِ جنسی به اضطراب را به‌نحوی روان‌نژندانه توضیح می‌دادم (روان‌نژندیِ اضطراب)."
           ]
         }
       ]
