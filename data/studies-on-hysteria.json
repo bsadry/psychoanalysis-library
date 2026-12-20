@@ -4,8 +4,8 @@
   "title_en": "Studies on Hysteria",
   "year": "1895",
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۸۰ (صفحاتِ PDF: ۸۳–۸۶؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces to the First and Second Editions, pp. xxvii–xxix",
-  "status": "در دستِ تکمیل؛ پیشگفتارهای چاپِ اول و دوم، بندهای ۱ تا ۵؛ نوشته‌ی مشترکِ یوزف بروئر و زیگموند فروید",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–5",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۱۱؛ نوشته‌ی مشترکِ یوزف بروئر و زیگموند فروید",
   "chapters": [
     {
       "id": "prefaces",
@@ -241,6 +241,458 @@
           ],
           "notes": [
             "۱. پیشگفتارِ بروئر بر چاپِ دوم، که در GW به‌صورتِ پانویسِ پیشگفتارِ فروید آمده است:\nDas Interesse, welches in steigendem Maße der Psychoanalyse entgegengebracht wird, scheint sich jetzt auch den „Studien über Hysterie“ zuzuwenden. Der Verleger wünscht eine Neuauflage des vergriffenen Buches. Es erscheint nun hier in unverändertem Neudrucke, obwohl die Anschauungen und Methoden, welche in der ersten Auflage dargestellt wurden, seitdem eine weit- und tiefgehende Entwicklung erfahren haben. Was mich selbst betrifft, so habe ich mich seit damals mit dem Gegenstande nicht aktiv beschäftigt, habe keinen Anteil an seiner bedeutsamen Entwicklung und wüßte dem 1895 Gegebenen nichts Neues hinzuzufügen. So konnte ich nur wünschen, daß meine beiden in dem Buche enthaltenen Abhandlungen bei der Neuauflage desselben in unverändertem Abdrucke wieder erscheinen mögen.\nعلاقه‌ای که به‌نحوی فزاینده به روان‌کاوی معطوف می‌شود، اکنون ظاهراً به «مطالعاتی درباره‌ی هیستری» نیز روی آورده است. ناشر خواهانِ چاپِ تازه‌ای از کتابی است که نسخه‌های آن به اتمام رسیده‌اند. اکنون کتاب بدونِ تغییر تجدید چاپ می‌شود، هرچند دیدگاه‌ها و روش‌هایی که در چاپِ نخست عرضه شدند، از آن زمان تحولی دامنه‌دار و عمیق از سر گذرانده‌اند. در موردِ خودم، از آن هنگام به این موضوع فعالانه نپرداخته‌ام، در تحولِ مهمِ آن سهمی نداشته‌ام و چیز تازه‌ای نمی‌شناسم که بر آنچه در ۱۸۹۵ ارائه شد، بیفزایم. ازاین‌رو تنها می‌توانستم خواستارِ آن باشم که دو نوشتارِ من در این کتاب، در چاپِ تازه‌ی آن بی‌تغییر بازنشر شوند.\nدر RSE، پیشگفتارِ بروئر مستقل و پیش از پیشگفتارِ فروید چاپ شده است (جلد ۲، ص. xxix).\nRSE: The interest which, to an ever-increasing degree, is being directed to psychoanalysis seems now to be extending to these Studies on Hysteria. The publisher desires to bring out a new edition of the book, which is at present out of print. It appears now in a reprint, without any alterations, though the opinions and methods which were put forward in the first edition have since undergone far-reaching and profound developments. So far as I personally am concerned, I have since that time had no active dealings with the subject; I have had no part in its important development and I could add nothing fresh to what was written in 1895. So I have been able to do no more than express a wish that my two contributions to the volume should be reprinted without alteration."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preliminary-I",
+      "title_fa": "گزارشِ مقدماتی — بخش I",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۸۱–۸۴ (صفحاتِ PDF: ۸۷–۹۰)",
+      "english_reference": "Revised Standard Edition, Vol. 2, pp. 3–5",
+      "paragraphs": [
+        {
+          "id": "p6",
+          "originalNumber": 6,
+          "de": "ÜBER DEN PSYCHISCHEN MECHANISMUS HYSTERISCHER PHÄNOMENE\nVorläufige Mitteilung¹\nI\n\nAngeregt durch eine zufällige Beobachtung forschen wir seit einer Reihe von Jahren bei den verschiedensten Formen und Symptomen der Hysterie nach der Veranlassung, dem Vorgange, welcher das betreffende Phänomen zum ersten Male, oft vor vielen Jahren, hervorgerufen hat. In der großen Mehrzahl der Fälle gelingt es nicht, durch das einfache, wenn auch noch so eingehende Krankenexamen, diesen Ausgangspunkt klarzustellen, teilweise, weil es sich oft um Erlebnisse handelt, deren Besprechung den Kranken unangenehm ist, hauptsächlich aber, weil sie sich wirklich nicht daran erinnern, oft den ursächlichen Zusammenhang des veranlassenden Vorganges und des pathologischen Phänomens nicht ahnen. Meistens ist es nötig, die Kranken zu hypnotisieren und in der Hypnose die Erinnerungen jener Zeit, wo das Symptom zum ersten Male auftrat, wachzurufen; dann gelingt es, jenen Zusammenhang aufs deutlichste und überzeugendste darzulegen.",
+          "fa": "درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک\nگزارشِ مقدماتی¹\nI\n\nبا انگیزه‌ای که مشاهده‌ای اتفاقی در ما برانگیخت، از چندین سال پیش پژوهش می‌کنیم درباره‌ی متنوع‌ترین صورت‌ها و نشانه‌های هیستری، تا عاملِ برانگیزاننده، یعنی رخدادی را بیابیم که پدیده‌ی موردِ نظر را نخستین بار، اغلب سال‌ها پیش، برانگیخته است. در اکثریتِ قریب به اتفاقِ موارد، نمی‌توان با صرفِ پرسش از بیمار، هرچند دقیق باشد، این نقطه‌ی آغاز را روشن کرد؛ تا حدی از آن رو که اغلب پای تجربه‌هایی در میان است که سخن گفتن از آن‌ها برای بیمار ناخوشایند است، اما عمدتاً از آن رو که بیماران به‌راستی آن‌ها را به یاد نمی‌آورند و اغلب از پیوندِ علّیِ رخدادِ برانگیزاننده و پدیده‌ی مرضی هیچ تصوری ندارند. اغلب لازم است بیماران را هیپنوتیزم کنیم و در حالتِ هیپنوز، خاطراتِ زمانی را که نشانه نخستین بار پدیدار شد، بیدار کنیم؛ آنگاه می‌توان آن پیوند را به روشن‌ترین و قانع‌کننده‌ترین وجه نشان داد.",
+          "en": "ON THE PSYCHICAL MECHANISM OF HYSTERICAL PHENOMENA: PRELIMINARY COMMUNICATION (1893)¹\n(Breuer & Freud)\ni\n\nA chance observation has led us, over a number of years, to investigate a great variety of different forms and symptoms of hysteria, with a view to discovering their precipitating cause – the event which provoked the first occurrence, often many years earlier, of the phenomenon in question. In the great majority of cases it is not possible to establish the point of origin by a simple interrogation of the patient, however thoroughly it may be carried out. This is in part because what is in question is often some experience which the patient dislikes discussing; but principally because he is genuinely unable to recollect it and often has no suspicion of the causal connection between the precipitating event and the pathological phenomenon. As a rule it is necessary to hypnotize the patient and to arouse his memories under hypnosis of the time at which the symptom made its first appearance; when this has been done, it becomes possible to demonstrate the connection in the clearest and most convincing fashion.",
+          "trilingual": [
+            {
+              "de": "ÜBER DEN PSYCHISCHEN MECHANISMUS HYSTERISCHER PHÄNOMENE\nVorläufige Mitteilung¹\nI",
+              "fa": "درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک\nگزارشِ مقدماتی¹\nI",
+              "en": "ON THE PSYCHICAL MECHANISM OF HYSTERICAL PHENOMENA: PRELIMINARY COMMUNICATION (1893)¹\n(Breuer & Freud)\ni"
+            },
+            {
+              "de": "Angeregt durch eine zufällige Beobachtung",
+              "fa": "با انگیزه‌ای که مشاهده‌ای اتفاقی در ما برانگیخت،",
+              "en": "A chance observation has led us,"
+            },
+            {
+              "de": "forschen wir seit einer Reihe von Jahren",
+              "fa": "از چندین سال پیش پژوهش می‌کنیم",
+              "en": "over a number of years, to investigate"
+            },
+            {
+              "de": "bei den verschiedensten Formen und Symptomen der Hysterie",
+              "fa": "درباره‌ی متنوع‌ترین صورت‌ها و نشانه‌های هیستری،",
+              "en": "a great variety of different forms and symptoms of hysteria,"
+            },
+            {
+              "de": "nach der Veranlassung, dem Vorgange,",
+              "fa": "تا عاملِ برانگیزاننده، یعنی رخدادی را بیابیم",
+              "en": "with a view to discovering their precipitating cause – the event"
+            },
+            {
+              "de": "welcher das betreffende Phänomen zum ersten Male, oft vor vielen Jahren, hervorgerufen hat.",
+              "fa": "که پدیده‌ی موردِ نظر را نخستین بار، اغلب سال‌ها پیش، برانگیخته است.",
+              "en": "which provoked the first occurrence, often many years earlier, of the phenomenon in question."
+            },
+            {
+              "de": "In der großen Mehrzahl der Fälle",
+              "fa": "در اکثریتِ قریب به اتفاقِ موارد،",
+              "en": "In the great majority of cases"
+            },
+            {
+              "de": "gelingt es nicht,",
+              "fa": "نمی‌توان",
+              "en": "it is not possible"
+            },
+            {
+              "de": "durch das einfache, wenn auch noch so eingehende Krankenexamen, diesen Ausgangspunkt klarzustellen,",
+              "fa": "با صرفِ پرسش از بیمار، هرچند دقیق باشد، این نقطه‌ی آغاز را روشن کرد؛",
+              "en": "to establish the point of origin by a simple interrogation of the patient, however thoroughly it may be carried out."
+            },
+            {
+              "de": "teilweise, weil es sich oft um Erlebnisse handelt, deren Besprechung den Kranken unangenehm ist,",
+              "fa": "تا حدی از آن رو که اغلب پای تجربه‌هایی در میان است که سخن گفتن از آن‌ها برای بیمار ناخوشایند است،",
+              "en": "This is in part because what is in question is often some experience which the patient dislikes discussing;"
+            },
+            {
+              "de": "hauptsächlich aber, weil sie sich wirklich nicht daran erinnern,",
+              "fa": "اما عمدتاً از آن رو که بیماران به‌راستی آن‌ها را به یاد نمی‌آورند",
+              "en": "but principally because he is genuinely unable to recollect it"
+            },
+            {
+              "de": "oft den ursächlichen Zusammenhang des veranlassenden Vorganges und des pathologischen Phänomens nicht ahnen.",
+              "fa": "و اغلب از پیوندِ علّیِ رخدادِ برانگیزاننده و پدیده‌ی مرضی هیچ تصوری ندارند.",
+              "en": "and often has no suspicion of the causal connection between the precipitating event and the pathological phenomenon."
+            },
+            {
+              "de": "Meistens ist es nötig, die Kranken zu hypnotisieren",
+              "fa": "اغلب لازم است بیماران را هیپنوتیزم کنیم",
+              "en": "As a rule it is necessary to hypnotize the patient"
+            },
+            {
+              "de": "und in der Hypnose die Erinnerungen jener Zeit, wo das Symptom zum ersten Male auftrat, wachzurufen;",
+              "fa": "و در حالتِ هیپنوز، خاطراتِ زمانی را که نشانه نخستین بار پدیدار شد، بیدار کنیم؛",
+              "en": "and to arouse his memories under hypnosis of the time at which the symptom made its first appearance;"
+            },
+            {
+              "de": "dann gelingt es, jenen Zusammenhang aufs deutlichste und überzeugendste darzulegen.",
+              "fa": "آنگاه می‌توان آن پیوند را به روشن‌ترین و قانع‌کننده‌ترین وجه نشان داد.",
+              "en": "when this has been done, it becomes possible to demonstrate the connection in the clearest and most convincing fashion."
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ GW: Diese aus dem „Neurologischen Zentralblatt“, 1895, wieder abgedruckte Arbeit ist — vgl. oben S. 76 — von Breuer und Freud. — این نوشتار که از Neurologisches Zentralblatt بازچاپ شده است، تألیفِ مشترکِ بروئر و فروید است. در GW سال ۱۸۹۵ آمده، اما چاپِ مستقلِ نخست در سالِ ۱۸۹۳ بوده است (مطابقِ پیشگفتارِ چاپِ نخست و یادداشتِ RSE)."
+          ]
+        },
+        {
+          "id": "p7",
+          "originalNumber": 7,
+          "de": "Diese Methode der Untersuchung hat uns in einer großen Zahl von Fällen Resultate ergeben, die in theoretischer wie in praktischer Hinsicht wertvoll erscheinen.",
+          "fa": "این روشِ پژوهش در شمارِ زیادی از موارد نتایجی برای ما به بار آورده است که هم از حیثِ نظری و هم از حیثِ عملی ارزشمند می‌نمایند.",
+          "en": "This method of examination has in a large number of cases produced results which seem to be of value alike from a theoretical and a practical point of view.",
+          "trilingual": [
+            {
+              "de": "Diese Methode der Untersuchung",
+              "fa": "این روشِ پژوهش",
+              "en": "This method of examination"
+            },
+            {
+              "de": "hat uns in einer großen Zahl von Fällen Resultate ergeben,",
+              "fa": "در شمارِ زیادی از موارد نتایجی برای ما به بار آورده است",
+              "en": "has in a large number of cases produced results"
+            },
+            {
+              "de": "die in theoretischer wie in praktischer Hinsicht wertvoll erscheinen.",
+              "fa": "که هم از حیثِ نظری و هم از حیثِ عملی ارزشمند می‌نمایند.",
+              "en": "which seem to be of value alike from a theoretical and a practical point of view."
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "originalNumber": 8,
+          "de": "In theoretischer Hinsicht, weil sie uns bewiesen haben, daß das akzidentelle Moment weit über das bekannte und anerkannte Maß hinaus bestimmend ist für die Pathologie der Hysterie. Daß es bei „traumatischer“ Hysterie der Unfall ist, welcher das Syndrom hervorgerufen hat, ist ja selbstverständlich, und wenn bei hysterischen Anfällen aus den Äußerungen der Kranken zu entnehmen ist, daß sie in jedem Anfall immer wieder denselben Vorgang halluzinieren, der die erste Attacke hervorgerufen hat, so liegt auch hier der ursächliche Zusammenhang klar zutage. Dunkler ist der Sachverhalt bei den anderen Phänomenen.",
+          "fa": "از حیثِ نظری، زیرا به ما ثابت کرده‌اند که عاملِ اتفاقی بسی بیش از آن اندازه که شناخته و پذیرفته شده است،در آسیب‌شناسیِ هیستری تعیین‌کننده است. بدیهی است که در هیستریِ «تروماتیک»، سانحه است که سندرم را برانگیخته است؛ و اگر در حملاتِ هیستریک از گفته‌های بیماران بتوان دریافت که در هر حمله پیوسته همان رخداد را به‌صورتِ توهم تجربه می‌کنند که نخستین حمله را برانگیخته بود، در اینجا نیز پیوندِ علّی آشکار است. در موردِ دیگر پدیده‌ها وضع مبهم‌تر است.",
+          "en": "They are valuable theoretically because they have taught us that external events determine the pathology of hysteria to an extent far greater than is known and recognized. It is of course obvious that in cases of ‘traumatic’ hysteria what provokes the symptoms is the accident. The causal connection is equally evident in hysterical attacks when it is possible to gather from the patient’s utterances that in each attack he is hallucinating the same event which provoked the first one. The situation is more obscure in the case of other phenomena.",
+          "trilingual": [
+            {
+              "de": "In theoretischer Hinsicht, weil sie uns bewiesen haben,",
+              "fa": "از حیثِ نظری، زیرا به ما ثابت کرده‌اند",
+              "en": "They are valuable theoretically because they have taught us"
+            },
+            {
+              "de": "daß das akzidentelle Moment",
+              "fa": "که عاملِ اتفاقی",
+              "en": "that external events"
+            },
+            {
+              "de": "weit über das bekannte und anerkannte Maß hinaus bestimmend ist für die Pathologie der Hysterie.",
+              "fa": "بسی بیش از آن اندازه که شناخته و پذیرفته شده است،در آسیب‌شناسیِ هیستری تعیین‌کننده است.",
+              "en": "determine the pathology of hysteria to an extent far greater than is known and recognized."
+            },
+            {
+              "de": "Daß es bei „traumatischer“ Hysterie der Unfall ist, welcher das Syndrom hervorgerufen hat, ist ja selbstverständlich,",
+              "fa": "بدیهی است که در هیستریِ «تروماتیک»، سانحه است که سندرم را برانگیخته است؛",
+              "en": "It is of course obvious that in cases of ‘traumatic’ hysteria what provokes the symptoms is the accident."
+            },
+            {
+              "de": "und wenn bei hysterischen Anfällen aus den Äußerungen der Kranken zu entnehmen ist, daß sie in jedem Anfall immer wieder denselben Vorgang halluzinieren, der die erste Attacke hervorgerufen hat, so liegt auch hier der ursächliche Zusammenhang klar zutage.",
+              "fa": "و اگر در حملاتِ هیستریک از گفته‌های بیماران بتوان دریافت که در هر حمله پیوسته همان رخداد را به‌صورتِ توهم تجربه می‌کنند که نخستین حمله را برانگیخته بود، در اینجا نیز پیوندِ علّی آشکار است.",
+              "en": "The causal connection is equally evident in hysterical attacks when it is possible to gather from the patient’s utterances that in each attack he is hallucinating the same event which provoked the first one."
+            },
+            {
+              "de": "Dunkler ist der Sachverhalt bei den anderen Phänomenen.",
+              "fa": "در موردِ دیگر پدیده‌ها وضع مبهم‌تر است.",
+              "en": "The situation is more obscure in the case of other phenomena."
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "originalNumber": 9,
+          "de": "Unsere Erfahrungen haben uns aber gezeigt, daß die verschiedensten Symptome, welche für spontane, sozusagen idiopathische Leistungen der Hysterie gelten, in ebenso stringentem Zusammenhange mit dem veranlassenden Trauma stehen, wie die oben genannten, in dieser Beziehung durchsichtigen Phänomene. Wir haben Neuralgien wie Anästhesien der verschiedensten Art und von oft jahrelanger Dauer, Kontrakturen und Lähmungen, hysterische Anfälle und epileptoide Konvulsionen, die alle Beobachter für echte Epilepsie gehalten hatten, petit mal und ticartige Affektionen, dauerndes Erbrechen und Anorexie bis zur Nahrungsverweigerung, die verschiedensten Sehstörungen, immer wiederkehrende Gesichtshalluzinationen u. dgl. m. auf solche veranlassende Momente zurückführen können. Das Mißverhältnis zwischen dem jahrelang dauernden hysterischen Symptom und der einmaligen Veranlassung ist dasselbe, wie wir es bei der traumatischen Neurose regelmäßig zu sehen gewohnt sind; ganz häufig sind es Ereignisse aus der Kinderzeit, die für alle folgenden Jahre ein mehr minder schweres Krankheitsphänomen hergestellt haben.",
+          "fa": "اما تجربه‌های ما به ما نشان داده‌اند که متنوع‌ترین نشانه‌ها، که فرآورده‌های خودانگیخته و به‌اصطلاح ایدیوپاتیکِ هیستری به شمار می‌آیند، با ترومای برانگیزاننده پیوندی به همان اندازه محکم دارند که پدیده‌های یادشده‌ی پیشین، که از این حیث روشن‌اند. ما توانسته‌ایم دردهای عصبی و بی‌حسی‌هایی از متنوع‌ترین انواع که اغلب سال‌ها دوام داشته‌اند، انقباض‌های پایدارِ عضلانی و فلج‌ها، حملاتِ هیستریک و تشنج‌های شبه‌صرعی که همه‌ی مشاهده‌گران آن‌ها را صرعِ واقعی پنداشته بودند، صرعِ کوچک و عارضه‌های تیک‌مانند، استفراغِ مداوم و بی‌اشتهایی تا حدِ امتناع از خوردنِ غذا، متنوع‌ترین اختلالاتِ بینایی، توهماتِ دیداریِ مکرر و مانندِ آن را به چنین عواملِ برانگیزاننده‌ای بازگردانیم. عدمِ تناسبِ میانِ نشانه‌ی هیستریکی که سال‌ها دوام می‌آورد و عاملِ برانگیزاننده‌ی یک‌باره، همان است که عادت داریم در روان‌نژندیِ تروماتیک به‌طورِ منظم مشاهده کنیم؛ بسی پیش می‌آید که رخدادهایی از دورانِ کودکی‌اند که برای همه‌ی سال‌های پس از آن، پدیده‌ای مرضی با شدتی کم‌وبیش زیاد پدید آورده‌اند.",
+          "en": "Our experiences have shown us, however, that the most various symptoms, which are ostensibly spontaneous and, as one might say, idiopathic products of hysteria, are just as strictly related to the precipitating trauma as the phenomena to which we have just alluded and which exhibit the connection quite clearly. The symptoms which we have been able to trace back to precipitating factors of this sort include neuralgias and anaesthesias of very various kinds, many of which had persisted for years, contractures and paralyses, hysterical attacks and epileptoid convulsions, which every observer regarded as true epilepsy, petit mal and disorders in the nature of tic, chronic vomiting and anorexia, carried to the pitch of rejection of all nourishment, various forms of disturbance of vision, constantly recurrent visual hallucinations, etc. The disproportion between the many years’ duration of the hysterical symptom and the single occurrence which provoked it is what we are accustomed invariably to find in traumatic neuroses. Quite frequently it is some event in childhood that sets up a more or less severe symptom which persists during the years that follow.",
+          "trilingual": [
+            {
+              "de": "Unsere Erfahrungen haben uns aber gezeigt,",
+              "fa": "اما تجربه‌های ما به ما نشان داده‌اند",
+              "en": "Our experiences have shown us, however,"
+            },
+            {
+              "de": "daß die verschiedensten Symptome,",
+              "fa": "که متنوع‌ترین نشانه‌ها،",
+              "en": "that the most various symptoms,"
+            },
+            {
+              "de": "welche für spontane, sozusagen idiopathische Leistungen der Hysterie gelten,",
+              "fa": "که فرآورده‌های خودانگیخته و به‌اصطلاح ایدیوپاتیکِ هیستری به شمار می‌آیند،",
+              "en": "which are ostensibly spontaneous and, as one might say, idiopathic products of hysteria,"
+            },
+            {
+              "de": "in ebenso stringentem Zusammenhange mit dem veranlassenden Trauma stehen,",
+              "fa": "با ترومای برانگیزاننده پیوندی به همان اندازه محکم دارند",
+              "en": "are just as strictly related to the precipitating trauma"
+            },
+            {
+              "de": "wie die oben genannten, in dieser Beziehung durchsichtigen Phänomene.",
+              "fa": "که پدیده‌های یادشده‌ی پیشین، که از این حیث روشن‌اند.",
+              "en": "as the phenomena to which we have just alluded and which exhibit the connection quite clearly."
+            },
+            {
+              "de": "Wir haben Neuralgien wie Anästhesien der verschiedensten Art und von oft jahrelanger Dauer,",
+              "fa": "ما توانسته‌ایم دردهای عصبی و بی‌حسی‌هایی از متنوع‌ترین انواع که اغلب سال‌ها دوام داشته‌اند،",
+              "en": "The symptoms which we have been able to trace back to precipitating factors of this sort include neuralgias and anaesthesias of very various kinds, many of which had persisted for years,"
+            },
+            {
+              "de": "Kontrakturen und Lähmungen,",
+              "fa": "انقباض‌های پایدارِ عضلانی و فلج‌ها،",
+              "en": "contractures and paralyses,"
+            },
+            {
+              "de": "hysterische Anfälle und epileptoide Konvulsionen, die alle Beobachter für echte Epilepsie gehalten hatten,",
+              "fa": "حملاتِ هیستریک و تشنج‌های شبه‌صرعی که همه‌ی مشاهده‌گران آن‌ها را صرعِ واقعی پنداشته بودند،",
+              "en": "hysterical attacks and epileptoid convulsions, which every observer regarded as true epilepsy,"
+            },
+            {
+              "de": "petit mal und ticartige Affektionen,",
+              "fa": "صرعِ کوچک و عارضه‌های تیک‌مانند،",
+              "en": "petit mal and disorders in the nature of tic,"
+            },
+            {
+              "de": "dauerndes Erbrechen und Anorexie bis zur Nahrungsverweigerung,",
+              "fa": "استفراغِ مداوم و بی‌اشتهایی تا حدِ امتناع از خوردنِ غذا،",
+              "en": "chronic vomiting and anorexia, carried to the pitch of rejection of all nourishment,"
+            },
+            {
+              "de": "die verschiedensten Sehstörungen, immer wiederkehrende Gesichtshalluzinationen u. dgl. m.",
+              "fa": "متنوع‌ترین اختلالاتِ بینایی، توهماتِ دیداریِ مکرر و مانندِ آن را",
+              "en": "various forms of disturbance of vision, constantly recurrent visual hallucinations, etc."
+            },
+            {
+              "de": "Das Mißverhältnis zwischen dem jahrelang dauernden hysterischen Symptom und der einmaligen Veranlassung",
+              "fa": "عدمِ تناسبِ میانِ نشانه‌ی هیستریکی که سال‌ها دوام می‌آورد و عاملِ برانگیزاننده‌ی یک‌باره،",
+              "en": "The disproportion between the many years’ duration of the hysterical symptom and the single occurrence which provoked it"
+            },
+            {
+              "de": "ist dasselbe, wie wir es bei der traumatischen Neurose regelmäßig zu sehen gewohnt sind;",
+              "fa": "همان است که عادت داریم در روان‌نژندیِ تروماتیک به‌طورِ منظم مشاهده کنیم؛",
+              "en": "is what we are accustomed invariably to find in traumatic neuroses."
+            },
+            {
+              "de": "ganz häufig sind es Ereignisse aus der Kinderzeit,",
+              "fa": "بسی پیش می‌آید که رخدادهایی از دورانِ کودکی‌اند",
+              "en": "Quite frequently it is some event in childhood"
+            },
+            {
+              "de": "die für alle folgenden Jahre ein mehr minder schweres Krankheitsphänomen hergestellt haben.",
+              "fa": "که برای همه‌ی سال‌های پس از آن، پدیده‌ای مرضی با شدتی کم‌وبیش زیاد پدید آورده‌اند.",
+              "en": "that sets up a more or less severe symptom which persists during the years that follow."
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "originalNumber": 10,
+          "de": "Oft ist der Zusammenhang so klar, daß es vollständig ersichtlich ist, wieso der veranlassende Vorfall eben dieses und kein anderes Phänomen erzeugt hat. Dieses ist dann durch die Veranlassung in völlig klarer Weise determiniert. So, um das banalste Beispiel zu nehmen, wenn ein schmerzlicher Affekt, der während des Essens entsteht, aber unterdrückt wird, dann Übelkeit und Erbrechen erzeugt und dieses als hysterisches Erbrechen monatelang andauert. Ein Mädchen, das in qualvoller Angst an einem Krankenbette wacht, verfällt in einen Dämmerzustand und hat eine schreckhafte Halluzination, während ihr der rechte Arm, über der Sessellehne hängend, einschläft: es entwickelt sich daraus eine Parese dieses Armes mit Kontraktur und Anästhesie. Sie will beten und findet keine Worte; endlich gelingt es ihr, ein englisches Kindergebet zu sprechen. Als sich später eine schwere höchst komplizierte Hysterie entwickelt, spricht, schreibt und versteht sie nur Englisch, während ihr die Muttersprache durch 1½ Jahre unverständlich ist. — Ein schwerkrankes Kind ist endlich eingeschlafen, die Mutter spannt alle Willenskraft an, um sich ruhig zu verhalten und es nicht zu wecken; gerade infolge dieses Vorsatzes macht sie („hysterischer Gegenwille“!) ein schnalzendes Geräusch mit der Zunge. Dieses wiederholt sich später bei einer anderen Gelegenheit, wobei sie sich gleichfalls absolut ruhig verhalten will, und es entwickelt sich daraus ein Tic, der als Zungenschnalzen durch viele Jahre jede Aufregung begleitet. — Ein hochintelligenter Mann assistiert, während seinem Bruder das ankylosierte Hüftgelenk in der Narkose gestreckt wird. Im Augenblicke, wo das Gelenk krachend nachgibt, empfindet er heftigen Schmerz im eigenen Hüftgelenke, der fast ein Jahr andauert u. dgl. m.",
+          "fa": "اغلب پیوند چنان روشن است که کاملاً آشکار است چرا رخدادِ برانگیزاننده دقیقاً همین پدیده را، و نه پدیده‌ای دیگر را، پدید آورده است. در این صورت، پدیده به‌نحوی کاملاً روشن به‌واسطه‌ی عاملِ برانگیزاننده تعیین شده است. برای آوردنِ پیش‌پاافتاده‌ترین مثال، هنگامی که عاطفه‌ای دردناک در حینِ غذا خوردن پدید می‌آید، اما مهار می‌شود، سپس تهوع و استفراغ ایجاد می‌کند و این استفراغ به‌صورتِ استفراغِ هیستریک ماه‌ها دوام می‌آورد. دختری که با اضطرابی عذاب‌آور بر بالینِ بیماری بیدار مانده است، به حالتی نیمه‌هوشیار فرومی‌رود و توهمی هراس‌آور دارد، درحالی‌که بازوی راستش، آویخته بر پشتیِ صندلی، به خواب می‌رود: از آن، ضعفِ حرکتیِ همان بازو، همراه با انقباضِ پایدارِ عضلانی و بی‌حسی، پدید می‌آید. می‌خواهد دعا کند و واژه‌ای نمی‌یابد؛ سرانجام موفق می‌شود دعایی کودکانه به انگلیسی بخواند. هنگامی که بعدتر هیستری‌ای شدید و بسیار پیچیده پدید می‌آید، فقط به انگلیسی سخن می‌گوید، می‌نویسد و می‌فهمد، درحالی‌که زبانِ مادری‌اش به‌مدتِ یک سال و نیم برایش نامفهوم است. — کودکی سخت بیمار سرانجام به خواب رفته است؛ مادر همه‌ی نیرویِ اراده‌اش را به کار می‌گیرد تا آرام بماند و او را بیدار نکند؛ درست در نتیجه‌ی همین قصد، با زبانش صدایی شبیهِ تق‌تق درمی‌آورد («ضداراده‌ی هیستریک»!). این امر بعدتر در موقعیتی دیگر که در آن نیز می‌خواهد کاملاً آرام بماند، تکرار می‌شود، و از آن تیکی پدید می‌آید که به‌صورتِ تق‌تق کردن با زبان، تا سال‌ها با هر برانگیختگی همراه است. — مردی بسیار باهوش حضور دارد، درحالی‌که مفصلِ رانِ برادرش را که دچارِ آنکیلوز شده است، تحتِ بیهوشی می‌کشند. در لحظه‌ای که مفصل با صدایی شبیهِ تق باز می‌شود، در مفصلِ رانِ خودش دردی شدید احساس می‌کند که تقریباً یک سال دوام می‌آورد؛ و مثال‌هایی از این دست.",
+          "en": "The connection is often so clear that it is quite evident how it was that the precipitating event produced this particular phenomenon rather than any other. In that case the symptom has quite obviously been determined by the precipitating cause. We may take as a very commonplace instance a painful [schmerzlicher] emotion arising during a meal but suppressed at the time, and then producing nausea and vomiting which persists for months in the form of hysterical vomiting. A girl, watching beside a sick-bed in a torment of anxiety, fell into a twilight state and had a terrifying hallucination, while her right arm, which was hanging over the back of her chair, went to sleep; from this there developed a paresis of the same arm accompanied by contracture and anaesthesia. She tried to pray but could find no words; at length she succeeded in repeating a children’s prayer in English. When subsequently a severe and highly complicated hysteria developed, she could only speak, write and understand English, while her native language remained unintelligible to her for eighteen months.¹ – The mother of a very sick child, which had at last fallen asleep, concentrated her whole willpower on keeping still so as not to waken it. Precisely on account of her intention she made a ‘clacking’ noise with her tongue. (An instance of ‘hysterical counterwill’.) This noise was repeated on a subsequent occasion on which she wished to keep perfectly still; and from it there developed a tic which, in the form of a clacking with the tongue, occurred over a period of many years whenever she felt excited.² – A highly intelligent man was present while his brother had an ankylosed hip joint extended under an anaesthetic. At the instant at which the joint gave way with a crack, he felt a violent pain in his own hip joint, which persisted for nearly a year. – Further instances could be quoted.",
+          "trilingual": [
+            {
+              "de": "Oft ist der Zusammenhang so klar,",
+              "fa": "اغلب پیوند چنان روشن است",
+              "en": "The connection is often so clear"
+            },
+            {
+              "de": "daß es vollständig ersichtlich ist, wieso der veranlassende Vorfall eben dieses und kein anderes Phänomen erzeugt hat.",
+              "fa": "که کاملاً آشکار است چرا رخدادِ برانگیزاننده دقیقاً همین پدیده را، و نه پدیده‌ای دیگر را، پدید آورده است.",
+              "en": "that it is quite evident how it was that the precipitating event produced this particular phenomenon rather than any other."
+            },
+            {
+              "de": "Dieses ist dann durch die Veranlassung in völlig klarer Weise determiniert.",
+              "fa": "در این صورت، پدیده به‌نحوی کاملاً روشن به‌واسطه‌ی عاملِ برانگیزاننده تعیین شده است.",
+              "en": "In that case the symptom has quite obviously been determined by the precipitating cause."
+            },
+            {
+              "de": "So, um das banalste Beispiel zu nehmen,",
+              "fa": "برای آوردنِ پیش‌پاافتاده‌ترین مثال،",
+              "en": "We may take as a very commonplace instance"
+            },
+            {
+              "de": "wenn ein schmerzlicher Affekt, der während des Essens entsteht, aber unterdrückt wird,",
+              "fa": "هنگامی که عاطفه‌ای دردناک در حینِ غذا خوردن پدید می‌آید، اما مهار می‌شود،",
+              "en": "a painful [schmerzlicher] emotion arising during a meal but suppressed at the time,"
+            },
+            {
+              "de": "dann Übelkeit und Erbrechen erzeugt und dieses als hysterisches Erbrechen monatelang andauert.",
+              "fa": "سپس تهوع و استفراغ ایجاد می‌کند و این استفراغ به‌صورتِ استفراغِ هیستریک ماه‌ها دوام می‌آورد.",
+              "en": "and then producing nausea and vomiting which persists for months in the form of hysterical vomiting."
+            },
+            {
+              "de": "Ein Mädchen, das in qualvoller Angst an einem Krankenbette wacht,",
+              "fa": "دختری که با اضطرابی عذاب‌آور بر بالینِ بیماری بیدار مانده است،",
+              "en": "A girl, watching beside a sick-bed in a torment of anxiety,"
+            },
+            {
+              "de": "verfällt in einen Dämmerzustand und hat eine schreckhafte Halluzination,",
+              "fa": "به حالتی نیمه‌هوشیار فرومی‌رود و توهمی هراس‌آور دارد،",
+              "en": "fell into a twilight state and had a terrifying hallucination,"
+            },
+            {
+              "de": "während ihr der rechte Arm, über der Sessellehne hängend, einschläft:",
+              "fa": "درحالی‌که بازوی راستش، آویخته بر پشتیِ صندلی، به خواب می‌رود:",
+              "en": "while her right arm, which was hanging over the back of her chair, went to sleep;"
+            },
+            {
+              "de": "es entwickelt sich daraus eine Parese dieses Armes mit Kontraktur und Anästhesie.",
+              "fa": "از آن، ضعفِ حرکتیِ همان بازو، همراه با انقباضِ پایدارِ عضلانی و بی‌حسی، پدید می‌آید.",
+              "en": "from this there developed a paresis of the same arm accompanied by contracture and anaesthesia."
+            },
+            {
+              "de": "Sie will beten und findet keine Worte;",
+              "fa": "می‌خواهد دعا کند و واژه‌ای نمی‌یابد؛",
+              "en": "She tried to pray but could find no words;"
+            },
+            {
+              "de": "endlich gelingt es ihr, ein englisches Kindergebet zu sprechen.",
+              "fa": "سرانجام موفق می‌شود دعایی کودکانه به انگلیسی بخواند.",
+              "en": "at length she succeeded in repeating a children’s prayer in English."
+            },
+            {
+              "de": "Als sich später eine schwere höchst komplizierte Hysterie entwickelt,",
+              "fa": "هنگامی که بعدتر هیستری‌ای شدید و بسیار پیچیده پدید می‌آید،",
+              "en": "When subsequently a severe and highly complicated hysteria developed,"
+            },
+            {
+              "de": "spricht, schreibt und versteht sie nur Englisch,",
+              "fa": "فقط به انگلیسی سخن می‌گوید، می‌نویسد و می‌فهمد،",
+              "en": "she could only speak, write and understand English,"
+            },
+            {
+              "de": "während ihr die Muttersprache durch 1½ Jahre unverständlich ist.",
+              "fa": "درحالی‌که زبانِ مادری‌اش به‌مدتِ یک سال و نیم برایش نامفهوم است.",
+              "en": "while her native language remained unintelligible to her for eighteen months.¹"
+            },
+            {
+              "de": "— Ein schwerkrankes Kind ist endlich eingeschlafen, die Mutter spannt alle Willenskraft an, um sich ruhig zu verhalten und es nicht zu wecken;",
+              "fa": "— کودکی سخت بیمار سرانجام به خواب رفته است؛ مادر همه‌ی نیرویِ اراده‌اش را به کار می‌گیرد تا آرام بماند و او را بیدار نکند؛",
+              "en": "– The mother of a very sick child, which had at last fallen asleep, concentrated her whole willpower on keeping still so as not to waken it."
+            },
+            {
+              "de": "gerade infolge dieses Vorsatzes macht sie („hysterischer Gegenwille“!) ein schnalzendes Geräusch mit der Zunge.",
+              "fa": "درست در نتیجه‌ی همین قصد، با زبانش صدایی شبیهِ تق‌تق درمی‌آورد («ضداراده‌ی هیستریک»!).",
+              "en": "Precisely on account of her intention she made a ‘clacking’ noise with her tongue. (An instance of ‘hysterical counterwill’.)"
+            },
+            {
+              "de": "Dieses wiederholt sich später bei einer anderen Gelegenheit, wobei sie sich gleichfalls absolut ruhig verhalten will,",
+              "fa": "این امر بعدتر در موقعیتی دیگر که در آن نیز می‌خواهد کاملاً آرام بماند، تکرار می‌شود،",
+              "en": "This noise was repeated on a subsequent occasion on which she wished to keep perfectly still;"
+            },
+            {
+              "de": "und es entwickelt sich daraus ein Tic,",
+              "fa": "و از آن تیکی پدید می‌آید",
+              "en": "and from it there developed a tic"
+            },
+            {
+              "de": "der als Zungenschnalzen durch viele Jahre jede Aufregung begleitet.",
+              "fa": "که به‌صورتِ تق‌تق کردن با زبان، تا سال‌ها با هر برانگیختگی همراه است.",
+              "en": "which, in the form of a clacking with the tongue, occurred over a period of many years whenever she felt excited.²"
+            },
+            {
+              "de": "— Ein hochintelligenter Mann assistiert,",
+              "fa": "— مردی بسیار باهوش حضور دارد،",
+              "en": "– A highly intelligent man was present"
+            },
+            {
+              "de": "während seinem Bruder das ankylosierte Hüftgelenk in der Narkose gestreckt wird.",
+              "fa": "درحالی‌که مفصلِ رانِ برادرش را که دچارِ آنکیلوز شده است، تحتِ بیهوشی می‌کشند.",
+              "en": "while his brother had an ankylosed hip joint extended under an anaesthetic."
+            },
+            {
+              "de": "Im Augenblicke, wo das Gelenk krachend nachgibt,",
+              "fa": "در لحظه‌ای که مفصل با صدایی شبیهِ تق باز می‌شود،",
+              "en": "At the instant at which the joint gave way with a crack,"
+            },
+            {
+              "de": "empfindet er heftigen Schmerz im eigenen Hüftgelenke,",
+              "fa": "در مفصلِ رانِ خودش دردی شدید احساس می‌کند",
+              "en": "he felt a violent pain in his own hip joint,"
+            },
+            {
+              "de": "der fast ein Jahr andauert u. dgl. m.",
+              "fa": "که تقریباً یک سال دوام می‌آورد؛ و مثال‌هایی از این دست.",
+              "en": "which persisted for nearly a year. – Further instances could be quoted."
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE: بیمارِ یادشده موضوعِ نخستین شرح‌حال (آنا اُ.) است؛ RSE، جلد ۲، ص. ۱۹ به بعد. شرح‌حالِ بروئر در GW حذف شده است.",
+            "۲. یادداشتِ RSE: این بیمار موضوعِ دومین شرح‌حال (خانم امی فون ن.) است؛ ص. ۴۴ به بعد. این رخدادها همچنین در «موردی از درمانِ هیپنوتیزمی» (۱۸۹۲–۹۳)، همراه با مفهومِ «ضداراده‌ی هیستریک»، بررسی شده‌اند؛ RSE، جلدِ ۱، ص. ۱۴۵ به بعد."
+          ]
+        },
+        {
+          "id": "p11",
+          "originalNumber": 11,
+          "de": "In anderen Fällen ist der Zusammenhang nicht so einfach; es besteht nur eine sozusagen symbolische Beziehung zwischen der Veranlassung und dem pathologischen Phänomen, wie der Gesunde sie wohl auch im Traume bildet, wenn etwa zu seelischem Schmerze sich eine Neuralgie gesellt oder Erbrechen zu dem Affekte moralischen Ekels. Wir haben Kranke studiert, welche von einer solchen Symbolisierung den ausgiebigsten Gebrauch zu machen pflegten. — In noch anderen Fällen ist eine derartige Determination zunächst nicht dem Verständnis offen; hieher gehören gerade die typischen hysterischen Symptome, wie Hemianästhesie und Gesichtsfeldeinengung, epileptiforme Konvulsionen u. dgl. m. Die Darlegung unserer Anschauungen über diese Gruppe müssen wir der ausführlicheren Besprechung des Gegenstandes vorbehalten.",
+          "fa": "در مواردی دیگر، پیوند چنین ساده نیست؛ تنها رابطه‌ای به‌اصطلاح نمادین برقرار است میانِ عاملِ برانگیزاننده و پدیده‌ی مرضی، از آن دست که شخصِ سالم نیز در رؤیا برقرار می‌کند؛ مثلاً هنگامی که دردی عصبی با دردی روانی همراه می‌شود، یا استفراغ با عاطفه‌ی انزجارِ اخلاقی. بیمارانی را مطالعه کرده‌ایم که از چنین نمادسازی‌ای بیشترین بهره را می‌گرفتند. — در مواردی دیگر نیز، چنین تعیین‌کنندگی‌ای در وهله‌ی نخست قابلِ فهم نیست؛ دقیقاً نشانه‌های نوعیِ هیستری به این دسته تعلق دارند، از جمله نیمه‌بی‌حسی، تنگ‌شدگیِ میدانِ دید، تشنج‌های صرع‌مانند و مانندِ آن. شرحِ دیدگاه‌های خود درباره‌ی این گروه را باید به بحثی مفصل‌تر درباره‌ی موضوع موکول کنیم.",
+          "en": "In other cases the connection is not so simple. It consists only in what might be called a ‘symbolic’ relation between the precipitating cause and the pathological phenomenon – a relation such as healthy people form in dreams. For instance, a neuralgia may follow upon mental pain or vomiting upon a feeling of moral disgust. We have studied patients who used to make the most copious use of this sort of symbolization.³ In still other cases it is not possible to understand at first sight how they can be determined in the manner we have suggested. It is precisely the typical hysterical symptoms which fall into this class, such as hemianaesthesia, contraction of the field of vision, epileptiform convulsions, and so on. An explanation of our views on this group must be reserved for a fuller discussion of the subject.",
+          "trilingual": [
+            {
+              "de": "In anderen Fällen ist der Zusammenhang nicht so einfach;",
+              "fa": "در مواردی دیگر، پیوند چنین ساده نیست؛",
+              "en": "In other cases the connection is not so simple."
+            },
+            {
+              "de": "es besteht nur eine sozusagen symbolische Beziehung",
+              "fa": "تنها رابطه‌ای به‌اصطلاح نمادین برقرار است",
+              "en": "It consists only in what might be called a ‘symbolic’ relation"
+            },
+            {
+              "de": "zwischen der Veranlassung und dem pathologischen Phänomen,",
+              "fa": "میانِ عاملِ برانگیزاننده و پدیده‌ی مرضی،",
+              "en": "between the precipitating cause and the pathological phenomenon"
+            },
+            {
+              "de": "wie der Gesunde sie wohl auch im Traume bildet,",
+              "fa": "از آن دست که شخصِ سالم نیز در رؤیا برقرار می‌کند؛",
+              "en": "– a relation such as healthy people form in dreams."
+            },
+            {
+              "de": "wenn etwa zu seelischem Schmerze sich eine Neuralgie gesellt oder Erbrechen zu dem Affekte moralischen Ekels.",
+              "fa": "مثلاً هنگامی که دردی عصبی با دردی روانی همراه می‌شود، یا استفراغ با عاطفه‌ی انزجارِ اخلاقی.",
+              "en": "For instance, a neuralgia may follow upon mental pain or vomiting upon a feeling of moral disgust."
+            },
+            {
+              "de": "Wir haben Kranke studiert,",
+              "fa": "بیمارانی را مطالعه کرده‌ایم",
+              "en": "We have studied patients"
+            },
+            {
+              "de": "welche von einer solchen Symbolisierung den ausgiebigsten Gebrauch zu machen pflegten.",
+              "fa": "که از چنین نمادسازی‌ای بیشترین بهره را می‌گرفتند.",
+              "en": "who used to make the most copious use of this sort of symbolization.³"
+            },
+            {
+              "de": "— In noch anderen Fällen ist eine derartige Determination zunächst nicht dem Verständnis offen;",
+              "fa": "— در مواردی دیگر نیز، چنین تعیین‌کنندگی‌ای در وهله‌ی نخست قابلِ فهم نیست؛",
+              "en": "In still other cases it is not possible to understand at first sight how they can be determined in the manner we have suggested."
+            },
+            {
+              "de": "hieher gehören gerade die typischen hysterischen Symptome,",
+              "fa": "دقیقاً نشانه‌های نوعیِ هیستری به این دسته تعلق دارند،",
+              "en": "It is precisely the typical hysterical symptoms which fall into this class,"
+            },
+            {
+              "de": "wie Hemianästhesie und Gesichtsfeldeinengung, epileptiforme Konvulsionen u. dgl. m.",
+              "fa": "از جمله نیمه‌بی‌حسی، تنگ‌شدگیِ میدانِ دید، تشنج‌های صرع‌مانند و مانندِ آن.",
+              "en": "such as hemianaesthesia, contraction of the field of vision, epileptiform convulsions, and so on."
+            },
+            {
+              "de": "Die Darlegung unserer Anschauungen über diese Gruppe müssen wir",
+              "fa": "شرحِ دیدگاه‌های خود درباره‌ی این گروه را باید",
+              "en": "An explanation of our views on this group must be reserved"
+            },
+            {
+              "de": "der ausführlicheren Besprechung des Gegenstandes vorbehalten.",
+              "fa": "به بحثی مفصل‌تر درباره‌ی موضوع موکول کنیم.",
+              "en": "for a fuller discussion of the subject."
+            }
+          ],
+          "notes": [
+            "۳. یادداشتِ RSE: بنگرید به گزارشِ خانم سسیلیه م.، RSE، جلدِ ۲، ص. ۱۵۶ به بعد."
           ]
         }
       ]
