@@ -5268,6 +5268,46 @@
               "de": "wahrscheinlich",
               "fa": "احتمالاً",
               "en": "probably"
+            },
+            {
+              "de": "wehrt",
+              "deOccurrence": 1,
+              "fa": "دفاع می‌کند",
+              "faOccurrence": 1,
+              "en": "keeping",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Einmengung",
+              "deOccurrence": 1,
+              "fa": "دخالتِ",
+              "faOccurrence": 1,
+              "en": "intruding",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Fremden",
+              "deOccurrence": 1,
+              "fa": "امرِ بیگانه",
+              "faOccurrence": 1,
+              "en": "material",
+              "enOccurrence": 1
+            },
+            {
+              "de": "mit",
+              "deOccurrence": 3,
+              "fa": "با",
+              "faOccurrence": 3,
+              "en": "with",
+              "enOccurrence": 2
+            },
+            {
+              "de": "dieser",
+              "deOccurrence": 1,
+              "fa": "این",
+              "faOccurrence": 2,
+              "en": "this",
+              "enOccurrence": 1
             }
           ],
           "notes": [
