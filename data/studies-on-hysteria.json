@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۹۶ (صفحاتِ PDF: ۸۳–۱۰۲؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–15",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۴۱؛ گزارشِ مقدماتی، بخش IV کامل شد",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۱۰۳ (صفحاتِ PDF: ۸۳–۱۰۹؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–47",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۵۶؛ گزارشِ مقدماتی کامل شد؛ شرح‌حالِ خانم اِمی فون ن. در دستِ تکمیل",
   "chapters": [
     {
       "id": "prefaces",
@@ -4111,6 +4111,2315 @@
           ],
           "notes": [
             "۲. یادداشتِ RSE (ص. ۱۵): پیش‌نویسِ مقدماتیِ این بحث درباره‌ی حملاتِ هیستریک در نوامبرِ ۱۸۹۲ نوشته شد و پس از مرگ منتشر گردید (Breuer & Freud, 1940d). فروید بسیار بعدتر در نوشتاری درباره‌ی حملاتِ هیستریک (1909a)، RSE، جلد ۹، ص. ۲۰۱ و بعد، به این موضوع پرداخت."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preliminary-V",
+      "title_fa": "گزارشِ مقدماتی — بخش V",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۹۷–۹۸ (صفحاتِ PDF: ۱۰۳–۱۰۴)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Preliminary Communication pp. 15–16",
+      "paragraphs": [
+        {
+          "id": "p42",
+          "originalNumber": 42,
+          "de": "Es ist nun verständlich, wieso die hier von uns dargelegte Methode der Psychotherapie heilend wirkt. Sie hebt die Wirksamkeit der ursprünglich nicht abreagierten Vorstellung dadurch auf, daß sie dem eingeklemmten Affekte derselben den Ablauf durch die Rede gestattet, und bringt sie zur assoziativen Korrektur, indem sie dieselbe ins normale Bewußtsein zieht (in leichterer Hypnose) oder durch ärztliche Suggestion aufhebt, wie es im Somnambulismus mit Amnesie geschieht.",
+          "fa": "اکنون فهم‌پذیر است که چرا روشِ روان‌درمانی‌ای که در اینجا شرح دادیم اثرِ شفابخش دارد. این روشْ اثربخشیِ تصوری را که در آغاز واکنش‌زدایی نشده بود، بدین‌طریق زایل می‌سازد که به عاطفه‌ی محبوسِ آن اجازه‌ی جریان‌یافتن از طریقِ گفتار را می‌دهد، و تصور را با کشاندنِ آن به آگاهیِ بهنجار (در هیپنوزِ خفیف‌تر) یا با زایل‌کردنِ آن از طریقِ تلقینِ پزشکی، چنان‌که در خوابگردیِ همراه با فراموشی رخ می‌دهد، به تصحیحِ تداعی‌گرانه می‌رساند.",
+          "en": "It will now be understood how it is that the psychotherapeutic procedure which we have described in these pages has a curative effect. It brings to an end the operative force of the idea which was not abreacted in the first instance, by allowing its strangulated affect to find a way out through speech; and it subjects it to associative correction by introducing it into normal consciousness (under light hypnosis) or by removing it through the physician’s suggestion, as is done in somnambulism accompanied by amnesia.",
+          "trilingual": [
+            {
+              "de": "Methode",
+              "fa": "روشِ",
+              "en": "procedure"
+            },
+            {
+              "de": "Psychotherapie",
+              "fa": "روان‌درمانی‌ای",
+              "en": "psychotherapeutic"
+            },
+            {
+              "de": "heilend",
+              "fa": "شفابخش",
+              "en": "curative"
+            },
+            {
+              "de": "Wirksamkeit",
+              "fa": "اثربخشیِ",
+              "en": "operative force"
+            },
+            {
+              "de": "ursprünglich",
+              "fa": "در آغاز",
+              "en": "first instance"
+            },
+            {
+              "de": "abreagierten",
+              "fa": "واکنش‌زدایی",
+              "en": "abreacted"
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصوری",
+              "en": "idea"
+            },
+            {
+              "de": "eingeklemmten",
+              "fa": "محبوسِ",
+              "en": "strangulated"
+            },
+            {
+              "de": "Affekte",
+              "fa": "عاطفه‌ی",
+              "en": "affect"
+            },
+            {
+              "de": "Ablauf",
+              "fa": "جریان‌یافتن",
+              "en": "way out"
+            },
+            {
+              "de": "Rede",
+              "fa": "گفتار",
+              "en": "speech"
+            },
+            {
+              "de": "assoziativen",
+              "fa": "تداعی‌گرانه",
+              "en": "associative"
+            },
+            {
+              "de": "Korrektur",
+              "fa": "تصحیحِ",
+              "en": "correction"
+            },
+            {
+              "de": "normale",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهیِ",
+              "en": "consciousness"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوزِ",
+              "en": "hypnosis"
+            },
+            {
+              "de": "ärztliche",
+              "fa": "پزشکی",
+              "en": "physician’s"
+            },
+            {
+              "de": "Suggestion",
+              "fa": "تلقینِ",
+              "en": "suggestion"
+            },
+            {
+              "de": "Somnambulismus",
+              "fa": "خوابگردیِ",
+              "en": "somnambulism"
+            },
+            {
+              "de": "Amnesie",
+              "fa": "فراموشی",
+              "en": "amnesia"
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "originalNumber": 43,
+          "de": "Wir halten den therapeutischen Gewinn bei Anwendung dieses Verfahrens für einen bedeutenden. Natürlich heilen wir nicht die Hysterie, soweit sie Disposition ist, wir leisten ja nichts gegen die Wiederkehr hypnoider Zustände. Auch während des produktiven Stadiums einer akuten Hysterie kann unser Verfahren nicht verhüten, daß die mühsam beseitigten Phänomene alsbald durch neue ersetzt werden. Ist aber dieses akute Stadium abgelaufen und erübrigen noch die Reste desselben als hysterische Dauersymptome und Anfälle, so beseitigt unsere Methode dieselben häufig und für immer, weil radikal, und scheint uns hierin die Wirksamkeit der direkten suggestiven Aufhebung, wie sie jetzt von den Psychotherapeuten geübt wird, weit zu übertreffen.",
+          "fa": "بهره‌ی درمانیِ حاصل از به‌کارگیریِ این روش را چشمگیر می‌دانیم. البته هیستری را تا آنجا که آمادگی است درمان نمی‌کنیم؛ زیرا در برابرِ بازگشتِ حالاتِ هیپنوئید کاری از ما ساخته نیست. در مرحله‌ی مولدِ هیستریِ حاد نیز روشِ ما نمی‌تواند مانعِ آن شود که پدیده‌هایی که با مشقت برطرف شده‌اند، بلافاصله با پدیده‌های تازه جایگزین شوند. اما اگر این مرحله‌ی حاد سپری شده باشد و بقایای آن به‌صورتِ نشانه‌های پایدارِ هیستریک و حملات باقی بمانند، روشِ ما اغلب آن‌ها را برای همیشه برطرف می‌سازد، زیرا ریشه‌ای است؛ و به نظرِ ما از این حیث، اثربخشیِ رفعِ مستقیم از طریقِ تلقین را که اکنون روان‌درمانگران به کار می‌برند، بسیار پشتِ سر می‌گذارد.",
+          "en": "In our opinion the therapeutic advantages of this procedure are considerable. It is of course true that we do not cure hysteria insofar as it is a matter of disposition. We can do nothing against the recurrence of hypnoid states. Moreover, during the productive stage of an acute hysteria our procedure cannot prevent the phenomena which have been so laboriously removed from being at once replaced by fresh ones. But once this acute stage is past, any residues which may be left in the form of chronic symptoms or attacks are often removed, and permanently so, by our method, because it is a radical one; in this respect it seems to us far superior in its efficacy to removal through direct suggestion, as it is practised today by psychotherapists.",
+          "trilingual": [
+            {
+              "de": "therapeutischen",
+              "fa": "درمانیِ",
+              "en": "therapeutic"
+            },
+            {
+              "de": "Gewinn",
+              "fa": "بهره‌ی",
+              "en": "advantages"
+            },
+            {
+              "de": "Verfahrens",
+              "fa": "روش",
+              "en": "procedure"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "Disposition",
+              "fa": "آمادگی",
+              "en": "disposition"
+            },
+            {
+              "de": "Wiederkehr",
+              "fa": "بازگشتِ",
+              "en": "recurrence"
+            },
+            {
+              "de": "hypnoider",
+              "fa": "هیپنوئید",
+              "en": "hypnoid"
+            },
+            {
+              "de": "Zustände",
+              "fa": "حالاتِ",
+              "en": "states"
+            },
+            {
+              "de": "produktiven",
+              "fa": "مولدِ",
+              "en": "productive"
+            },
+            {
+              "de": "Stadiums",
+              "fa": "مرحله‌ی",
+              "en": "stage"
+            },
+            {
+              "de": "akuten",
+              "fa": "حاد",
+              "en": "acute"
+            },
+            {
+              "de": "Phänomene",
+              "fa": "پدیده‌هایی",
+              "en": "phenomena"
+            },
+            {
+              "de": "mühsam",
+              "fa": "مشقت",
+              "en": "laboriously"
+            },
+            {
+              "de": "ersetzt",
+              "fa": "جایگزین",
+              "en": "replaced"
+            },
+            {
+              "de": "akute",
+              "fa": "حاد",
+              "en": "acute"
+            },
+            {
+              "de": "Stadium",
+              "fa": "مرحله‌ی",
+              "en": "stage"
+            },
+            {
+              "de": "Reste",
+              "fa": "بقایای",
+              "en": "residues"
+            },
+            {
+              "de": "Dauersymptome",
+              "fa": "نشانه‌های پایدارِ",
+              "en": "chronic symptoms"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حملات",
+              "en": "attacks"
+            },
+            {
+              "de": "Methode",
+              "fa": "روشِ",
+              "en": "method"
+            },
+            {
+              "de": "radikal",
+              "fa": "ریشه‌ای",
+              "en": "radical"
+            },
+            {
+              "de": "Wirksamkeit",
+              "fa": "اثربخشیِ",
+              "en": "efficacy"
+            },
+            {
+              "de": "direkten",
+              "fa": "مستقیم",
+              "en": "direct"
+            },
+            {
+              "de": "suggestiven",
+              "fa": "تلقین",
+              "en": "suggestion"
+            },
+            {
+              "de": "Aufhebung",
+              "fa": "رفعِ",
+              "en": "removal"
+            },
+            {
+              "de": "Psychotherapeuten",
+              "fa": "روان‌درمانگران",
+              "en": "psychotherapists"
+            },
+            {
+              "de": "heilen",
+              "fa": "درمان",
+              "en": "cure"
+            },
+            {
+              "de": "verhüten",
+              "fa": "مانعِ",
+              "en": "prevent"
+            },
+            {
+              "de": "alsbald",
+              "fa": "بلافاصله",
+              "en": "at once"
+            },
+            {
+              "de": "neue",
+              "fa": "تازه",
+              "en": "fresh"
+            },
+            {
+              "de": "abgelaufen",
+              "fa": "سپری",
+              "en": "past"
+            },
+            {
+              "de": "häufig",
+              "fa": "اغلب",
+              "en": "often"
+            },
+            {
+              "de": "immer",
+              "fa": "همیشه",
+              "en": "permanently"
+            },
+            {
+              "de": "jetzt",
+              "fa": "اکنون",
+              "en": "today"
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "originalNumber": 44,
+          "de": "Wenn wir in der Aufdeckung des psychischen Mechanismus hysterischer Phänomene einen Schritt weiter auf der Bahn gemacht haben, die zuerst Charcot so erfolgreich mit der Erklärung und experimentellen Nachahmung hysterotraumatischer Lähmungen betreten hat, so verhehlen wir uns doch nicht, daß damit eben nur der Mechanismus hysterischer Symptome und nicht die inneren Ursachen der Hysterie unserer Kenntnis näher gerückt worden sind. Wir haben die Ätiologie der Hysterie nur gestreift und eigentlich nur die Ursachen der akquirierten Formen, die Bedeutung des akzidentellen Momentes für die Neurose beleuchten können.\n\nWien, Dezember 1892.",
+          "fa": "اگر در کشفِ سازوکارِ روانیِ پدیده‌های هیستریک گامی دیگر در مسیری برداشته‌ایم که نخست شارکو با تبیین و تقلیدِ آزمایشیِ فلج‌های هیستروتروماتیک چنین موفقیت‌آمیز بدان وارد شد، بااین‌حال بر خود پوشیده نمی‌داریم که بدین‌ترتیب تنها سازوکارِ نشانه‌های هیستریک، و نه عللِ درونیِ هیستری، به شناختِ ما نزدیک‌تر شده‌اند. تنها اشاره‌ای گذرا به سبب‌شناسیِ هیستری کرده‌ایم و در واقع فقط توانسته‌ایم عللِ صورت‌های اکتسابی، یعنی اهمیتِ عاملِ اتفاقی برای روان‌نژندی، را روشن کنیم.\n\nوین، دسامبرِ ۱۸۹۲.",
+          "en": "If by uncovering the psychical mechanism of hysterical phenomena we have taken a step forward along the path first traced so successfully by Charcot with his explanation and artificial imitation of hysterotraumatic paralyses, we cannot conceal from ourselves that this has brought us nearer to an understanding only of the mechanism of hysterical symptoms and not of the internal causes of hysteria. We have done no more than touch upon the aetiology of hysteria and in fact have been able to throw light only on its acquired forms – on the bearing of accidental factors on the neurosis.\n\nVienna, December, 1892",
+          "trilingual": [
+            {
+              "de": "Aufdeckung",
+              "fa": "کشفِ",
+              "en": "uncovering"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Mechanismus",
+              "fa": "سازوکارِ",
+              "en": "mechanism"
+            },
+            {
+              "de": "hysterischer",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Phänomene",
+              "fa": "پدیده‌های",
+              "en": "phenomena"
+            },
+            {
+              "de": "Charcot",
+              "fa": "شارکو",
+              "en": "Charcot"
+            },
+            {
+              "de": "Erklärung",
+              "fa": "تبیین",
+              "en": "explanation"
+            },
+            {
+              "de": "experimentellen",
+              "fa": "آزمایشیِ",
+              "en": "artificial"
+            },
+            {
+              "de": "Nachahmung",
+              "fa": "تقلیدِ",
+              "en": "imitation"
+            },
+            {
+              "de": "hysterotraumatischer",
+              "fa": "هیستروتروماتیک",
+              "en": "hysterotraumatic"
+            },
+            {
+              "de": "Lähmungen",
+              "fa": "فلج‌های",
+              "en": "paralyses"
+            },
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌های",
+              "en": "symptoms"
+            },
+            {
+              "de": "inneren",
+              "fa": "درونیِ",
+              "en": "internal"
+            },
+            {
+              "de": "Ursachen",
+              "fa": "عللِ",
+              "en": "causes"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "Ätiologie",
+              "fa": "سبب‌شناسیِ",
+              "en": "aetiology"
+            },
+            {
+              "de": "akquirierten",
+              "fa": "اکتسابی",
+              "en": "acquired"
+            },
+            {
+              "de": "Formen",
+              "fa": "صورت‌های",
+              "en": "forms"
+            },
+            {
+              "de": "akzidentellen",
+              "fa": "اتفاقی",
+              "en": "accidental"
+            },
+            {
+              "de": "Momentes",
+              "fa": "عاملِ",
+              "en": "factors"
+            },
+            {
+              "de": "Neurose",
+              "fa": "روان‌نژندی",
+              "en": "neurosis"
+            },
+            {
+              "de": "Wien",
+              "fa": "وین",
+              "en": "Vienna"
+            },
+            {
+              "de": "Dezember",
+              "fa": "دسامبرِ",
+              "en": "December"
+            },
+            {
+              "de": "Schritt",
+              "fa": "گامی",
+              "en": "step"
+            },
+            {
+              "de": "Bahn",
+              "fa": "مسیری",
+              "en": "path"
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "erfolgreich",
+              "fa": "موفقیت‌آمیز",
+              "en": "successfully"
+            },
+            {
+              "de": "Kenntnis",
+              "fa": "شناختِ",
+              "en": "understanding"
+            },
+            {
+              "de": "näher",
+              "fa": "نزدیک‌تر",
+              "en": "nearer"
+            },
+            {
+              "de": "Mechanismus",
+              "fa": "سازوکارِ",
+              "en": "mechanism"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-emmy-von-n",
+      "title_fa": "شرح‌حال‌ها — خانم اِمی فون ن.",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۹۹–۱۰۳ (صفحاتِ PDF: ۱۰۵–۱۰۹)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Case 2, pp. 44–47",
+      "paragraphs": [
+        {
+          "id": "p45",
+          "originalNumber": 45,
+          "de": "KRANKENGESCHICHTEN\n\nA\nFrau Emmy v. N., vierzig Jahre, aus Livland\n\nAm 1. Mai 1889 wurde ich der Arzt einer etwa vierzigjährigen Dame, deren Leiden wie deren Persönlichkeit mir so viel Interesse einflößten, daß ich ihr einen großen Teil meiner Zeit widmete und mir ihre Herstellung zur Aufgabe machte. Sie war Hysterika, mit größter Leichtigkeit in Somnambulismus zu versetzen, und als ich dies merkte, entschloß ich mich, das Breuersche Verfahren der Ausforschung in der Hypnose bei ihr anzuwenden, das ich aus den Mitteilungen Breuers über die Heilungsgeschichte seiner ersten Patientin kannte. Es war mein erster Versuch in der Handhabung dieser therapeutischen Methode, ich war noch weit davon entfernt, dieselbe zu beherrschen, und habe in der Tat die Analyse der Krankheitssymptome weder weit genug getrieben noch sie genügend planmäßig verfolgt. Vielleicht wird es mir am besten gelingen, den Zustand der Kranken und mein ärztliches Vorgehen anschaulich zu machen, wenn ich die Aufzeichnungen wiedergebe, die ich mir in den ersten drei Wochen der Behandlung allabendlich gemacht habe. Wo mir nachherige Erfahrung ein besseres Verständnis ermöglicht hat, werde ich es in Noten und Zwischenbemerkungen zum Ausdrucke bringen:",
+          "fa": "شرح‌حال‌ها\n\nالف ـ خانم اِمی فون ن.، چهل‌ساله، از لیوونیا\n\nدر اولِ مهِ ۱۸۸۹ پزشکِ بانویی تقریباً چهل‌ساله شدم که رنج و شخصیتش چنان علاقه‌ام را برانگیختند که بخشِ بزرگی از وقتم را به او اختصاص دادم و اعاده‌ی سلامتِ او را وظیفه‌ی خود ساختم. او زنی هیستریک بود که با نهایتِ سهولت می‌شد به خوابگردی درآوردش؛ و هنگامی که متوجهِ این امر شدم، تصمیم گرفتم روشِ بروئر برای کاوش در هیپنوز را درباره‌ی او به کار گیرم، روشی که از گزارش‌های بروئر درباره‌ی تاریخچه‌ی درمانِ نخستین بیمارش می‌شناختم. این نخستین کوششِ من در به‌کارگیریِ این روشِ درمانی بود؛ هنوز از تسلط بر آن بسیار دور بودم و در واقع تحلیلِ نشانه‌های بیماری را نه به اندازه‌ی کافی پیش بردم و نه به‌نحوی به اندازه‌ی کافی نظام‌مند دنبال کردم. شاید بهترین راه برای آنکه بتوانم وضعیتِ بیمار و رویه‌ی پزشکیِ خود را به‌صورتی ملموس نشان دهم، بازآوردنِ یادداشت‌هایی باشد که طیِ سه هفته‌ی نخستِ درمان، هر شب نوشته‌ام. هر جا تجربه‌ی بعدی فهمِ بهتری را برایم ممکن ساخته است، آن را در پانویس‌ها و توضیحاتِ میان‌متنی بیان خواهم کرد:",
+          "en": "CASE HISTORIES\n\nCASE 2\nFRAU EMMY VON N., AGE 40, FROM LIVONIA¹ (FREUD)\n\nOn May 1, 1889,² I took on the case of a lady of about forty years of age, whose symptoms and personality interested me so greatly that I devoted a large part of my time to her and determined to do all I could for her recovery. She was a hysteric and could be put into a state of somnambulism with the greatest ease; and when I became aware of this I decided that I would make use of Breuer’s technique of investigation under hypnosis, which I had come to know from the account he had given me of the successful treatment of his first patient. This was my first attempt at handling that therapeutic method [pp. 92 n. 3 and 253 below]. I was still far from having mastered it; in fact I did not carry the analysis³ of the symptoms far enough, nor pursue it systematically enough. I shall perhaps be able best to give a picture of the patient’s condition and my medical procedure by reproducing the notes which I made each evening during the first three weeks of the treatment. Wherever later experience has brought me a better understanding, I shall embody it in footnotes and interpolated comments.",
+          "trilingual": [
+            {
+              "de": "Mai",
+              "fa": "مهِ",
+              "en": "May"
+            },
+            {
+              "de": "Dame",
+              "fa": "بانویی",
+              "en": "lady"
+            },
+            {
+              "de": "Leiden",
+              "fa": "رنج",
+              "en": "symptoms"
+            },
+            {
+              "de": "Persönlichkeit",
+              "fa": "شخصیتش",
+              "en": "personality"
+            },
+            {
+              "de": "Interesse",
+              "fa": "علاقه‌ام",
+              "en": "interested"
+            },
+            {
+              "de": "Herstellung",
+              "fa": "اعاده‌ی سلامتِ",
+              "en": "recovery"
+            },
+            {
+              "de": "Hysterika",
+              "fa": "هیستریک",
+              "en": "hysteric"
+            },
+            {
+              "de": "Leichtigkeit",
+              "fa": "سهولت",
+              "en": "ease"
+            },
+            {
+              "de": "Somnambulismus",
+              "fa": "خوابگردی",
+              "en": "somnambulism"
+            },
+            {
+              "de": "Breuersche",
+              "fa": "بروئر",
+              "en": "Breuer’s"
+            },
+            {
+              "de": "Ausforschung",
+              "fa": "کاوش",
+              "en": "investigation"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Mitteilungen",
+              "fa": "گزارش‌های",
+              "en": "account"
+            },
+            {
+              "de": "Heilungsgeschichte",
+              "fa": "تاریخچه‌ی درمانِ",
+              "en": "successful treatment"
+            },
+            {
+              "de": "Patientin",
+              "fa": "بیمارش",
+              "en": "patient"
+            },
+            {
+              "de": "Versuch",
+              "fa": "کوششِ",
+              "en": "attempt"
+            },
+            {
+              "de": "therapeutischen",
+              "fa": "درمانی",
+              "en": "therapeutic"
+            },
+            {
+              "de": "Methode",
+              "fa": "روشِ",
+              "en": "method"
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیلِ",
+              "en": "analysis"
+            },
+            {
+              "de": "Krankheitssymptome",
+              "fa": "نشانه‌های بیماری",
+              "en": "symptoms"
+            },
+            {
+              "de": "planmäßig",
+              "fa": "نظام‌مند",
+              "en": "systematically"
+            },
+            {
+              "de": "Zustand",
+              "fa": "وضعیتِ",
+              "en": "condition"
+            },
+            {
+              "de": "ärztliches",
+              "fa": "پزشکیِ",
+              "en": "medical"
+            },
+            {
+              "de": "Vorgehen",
+              "fa": "رویه‌ی",
+              "en": "procedure"
+            },
+            {
+              "de": "Aufzeichnungen",
+              "fa": "یادداشت‌هایی",
+              "en": "notes"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمان",
+              "en": "treatment"
+            },
+            {
+              "de": "Erfahrung",
+              "fa": "تجربه‌ی",
+              "en": "experience"
+            },
+            {
+              "de": "Verständnis",
+              "fa": "فهمِ",
+              "en": "understanding"
+            },
+            {
+              "de": "Noten",
+              "fa": "پانویس‌ها",
+              "en": "footnotes"
+            },
+            {
+              "de": "Zwischenbemerkungen",
+              "fa": "توضیحاتِ میان‌متنی",
+              "en": "interpolated comments"
+            },
+            {
+              "de": "KRANKENGESCHICHTEN",
+              "fa": "شرح‌حال‌ها",
+              "en": "CASE HISTORIES"
+            },
+            {
+              "de": "Livland",
+              "fa": "لیوونیا",
+              "en": "LIVONIA"
+            },
+            {
+              "de": "vierzigjährigen",
+              "fa": "چهل‌ساله",
+              "en": "forty"
+            },
+            {
+              "de": "Zeit",
+              "fa": "وقتم",
+              "en": "time"
+            },
+            {
+              "de": "Teil",
+              "fa": "بخشِ",
+              "en": "part"
+            },
+            {
+              "de": "großen",
+              "fa": "بزرگی",
+              "en": "large"
+            },
+            {
+              "de": "widmete",
+              "fa": "اختصاص",
+              "en": "devoted"
+            },
+            {
+              "de": "merkte",
+              "fa": "متوجهِ",
+              "en": "aware"
+            },
+            {
+              "de": "entschloß",
+              "fa": "تصمیم",
+              "en": "decided"
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first"
+            },
+            {
+              "de": "kannte",
+              "fa": "می‌شناختم",
+              "en": "know"
+            },
+            {
+              "de": "erster",
+              "fa": "نخستین",
+              "en": "first"
+            },
+            {
+              "de": "weit",
+              "fa": "دور",
+              "en": "far"
+            },
+            {
+              "de": "beherrschen",
+              "fa": "تسلط",
+              "en": "mastered"
+            },
+            {
+              "de": "genügend",
+              "fa": "کافی",
+              "en": "enough"
+            },
+            {
+              "de": "verfolgt",
+              "fa": "دنبال",
+              "en": "pursue"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "en": "patient’s"
+            },
+            {
+              "de": "drei",
+              "fa": "سه",
+              "en": "three"
+            },
+            {
+              "de": "Wochen",
+              "fa": "هفته‌ی",
+              "en": "weeks"
+            },
+            {
+              "de": "allabendlich",
+              "fa": "هر شب",
+              "en": "each evening"
+            },
+            {
+              "de": "nachherige",
+              "fa": "بعدی",
+              "en": "later"
+            },
+            {
+              "de": "besseres",
+              "fa": "بهتری",
+              "en": "better"
+            },
+            {
+              "de": "größter",
+              "fa": "نهایتِ",
+              "en": "greatest"
+            },
+            {
+              "de": "Frau",
+              "fa": "خانم",
+              "en": "FRAU"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE (ص. ۴۴): فروید پیش‌تر به این شرح‌حال در «درمانِ موفقیت‌آمیز به‌وسیله‌ی هیپنوتیزم» (۱۸۹۲–۹۳؛ RSE 1, 151 f.) و در نخستین سخنرانیِ پنج سخنرانی (RSE 11, 17) اشاره کرده بود. جزئیاتِ زندگینامه‌ایِ یادداشت‌های ویراستاران عمدتاً از Andersson (1979) گرفته شده‌اند.",
+            "۲. ترتیبِ زمانیِ شرح‌حال در متن ناسازگار است؛ تاریخ‌های نسخه‌های آلمانی در ترجمه حفظ شده‌اند، اما نیازمندِ تصحیح‌اند؛ بنگرید به پیوست A، ص. ۳۰۹ و بعد.",
+            "۳. فروید پیش‌تر در نوشتارِ روان‌نژندی‌های دفاعی (۱۸۹۴، RSE 3) اصطلاحِ تحلیل و تحلیلِ روانی، روان‌شناختی و هیپنوتیزمی را به‌کار برده بود. صورتِ فعلیِ آن در گزارشِ مقدماتی (۱۸۹۳، ص. ۷) آمده است. اصطلاحِ روان‌کاوی را بعدتر در نوشتارِ فرانسویِ سبب‌شناسیِ روان‌نژندی‌ها (۱۸۹۶، RSE 3) معرفی کرد."
+          ]
+        },
+        {
+          "id": "p46",
+          "originalNumber": 46,
+          "de": "1. Mai 1889. Ich finde eine noch jugendlich aussehende Frau mit feinen, charakteristisch geschnittenen Gesichtszügen auf dem Diwan liegend, eine Lederrolle unter dem Nacken. Ihr Gesicht hat einen gespannten, schmerzhaften Ausdruck, die Augen sind zusammengekniffen, der Blick gesenkt, die Stirne stark gerunzelt, die Nasolabialfalten vertieft. Sie spricht wie mühselig, mit leiser Stimme, gelegentlich durch spastische Sprachstockung bis zum Stottern unterbrochen. Dabei hält sie die Finger ineinander verschränkt, die eine unaufhörliche athetoseartige Unruhe zeigen. Häufige ticartige Zuckungen im Gesichte und an den Halsmuskeln, wobei einzelne, besonders der rechte Sternokleidomastoideus plastisch vorspringen. Ferner unterbricht sie sich häufig in der Rede, um ein eigentümliches Schnalzen hervorzubringen, das ich nicht nachahmen kann.¹",
+          "fa": "اولِ مهِ ۱۸۸۹. زنی را که هنوز جوان می‌نماید و خطوطِ ظریف و متمایزِ چهره دارد، بر روی تختی می‌یابم که بالشتکی چرمی زیرِ گردنش گذاشته است. چهره‌اش حالتی پرتنش و دردناک دارد؛ چشمانش را تنگ کرده، نگاهش پایین افتاده، پیشانی‌اش به‌شدت چین خورده و چین‌های نازولبیالْ عمیق شده‌اند. گویی با مشقت و با صدایی آهسته سخن می‌گوید، که گاه با وقفه‌ی اسپاستیکِ گفتار تا حدِ لکنت قطع می‌شود. در این حال، انگشتانش را در هم قفل کرده است که بی‌قراریِ بی‌وقفه‌ی آتتوزمانندی نشان می‌دهند. پرش‌های تیک‌مانندِ مکرر در چهره و عضلاتِ گردن دیده می‌شود؛ برخی از عضلات، به‌ویژه استرنوکلیدوماستوئیدِ راست، به‌شکلی برجسته بیرون می‌زنند. افزون بر این، غالباً گفتارش را قطع می‌کند تا صدای ملچ‌ملوچِ خاصی تولید کند که نمی‌توانم تقلیدش کنم.¹",
+          "en": "May 1, 1889. This lady, when I first saw her, was lying on a sofa with her head resting on a leather cushion. She still looked young and had finely cut features, full of character. Her face bore a strained and painful expression, her eyelids were drawn together and her eyes cast down; there was a heavy frown on her forehead and the nasolabial folds were deep. She spoke in a low voice as though with difficulty and her speech was from time to time subject to spastic interruptions amounting to a stammer. She kept her fingers, which exhibited a ceaseless agitation resembling athetosis, tightly clasped together. There were frequent convulsive tic-like movements of her face and the muscles of her neck, during which some of them, especially the right sterno-cleido-mastoid, stood out prominently. Furthermore she frequently interrupted her remarks by producing a curious ‘clacking’ sound from her mouth which defies imitation.¹",
+          "trilingual": [
+            {
+              "de": "Diwan",
+              "fa": "تختی",
+              "en": "sofa"
+            },
+            {
+              "de": "Lederrolle",
+              "fa": "بالشتکی چرمی",
+              "en": "leather cushion"
+            },
+            {
+              "de": "jugendlich",
+              "fa": "جوان",
+              "en": "young"
+            },
+            {
+              "de": "Gesichtszügen",
+              "fa": "خطوطِ",
+              "en": "features"
+            },
+            {
+              "de": "gespannten",
+              "fa": "پرتنش",
+              "en": "strained"
+            },
+            {
+              "de": "schmerzhaften",
+              "fa": "دردناک",
+              "en": "painful"
+            },
+            {
+              "de": "Ausdruck",
+              "fa": "حالتی",
+              "en": "expression"
+            },
+            {
+              "de": "Augen",
+              "fa": "چشمانش",
+              "en": "eyes"
+            },
+            {
+              "de": "Stirne",
+              "fa": "پیشانی‌اش",
+              "en": "forehead"
+            },
+            {
+              "de": "Nasolabialfalten",
+              "fa": "چین‌های نازولبیالْ",
+              "en": "nasolabial folds"
+            },
+            {
+              "de": "mühselig",
+              "fa": "مشقت",
+              "en": "difficulty"
+            },
+            {
+              "de": "Stimme",
+              "fa": "صدایی",
+              "en": "voice"
+            },
+            {
+              "de": "spastische",
+              "fa": "اسپاستیکِ",
+              "en": "spastic"
+            },
+            {
+              "de": "Sprachstockung",
+              "fa": "وقفه‌ی",
+              "en": "interruptions"
+            },
+            {
+              "de": "Stottern",
+              "fa": "لکنت",
+              "en": "stammer"
+            },
+            {
+              "de": "Finger",
+              "fa": "انگشتانش",
+              "en": "fingers"
+            },
+            {
+              "de": "athetoseartige",
+              "fa": "آتتوزمانندی",
+              "en": "athetosis"
+            },
+            {
+              "de": "Unruhe",
+              "fa": "بی‌قراریِ",
+              "en": "agitation"
+            },
+            {
+              "de": "unaufhörliche",
+              "fa": "بی‌وقفه‌ی",
+              "en": "ceaseless"
+            },
+            {
+              "de": "ticartige",
+              "fa": "تیک‌مانندِ",
+              "en": "tic-like"
+            },
+            {
+              "de": "Zuckungen",
+              "fa": "پرش‌های",
+              "en": "movements"
+            },
+            {
+              "de": "Gesichte",
+              "fa": "چهره",
+              "en": "face"
+            },
+            {
+              "de": "Halsmuskeln",
+              "fa": "عضلاتِ گردن",
+              "en": "muscles of her neck"
+            },
+            {
+              "de": "rechte",
+              "fa": "راست",
+              "en": "right"
+            },
+            {
+              "de": "Sternokleidomastoideus",
+              "fa": "استرنوکلیدوماستوئیدِ",
+              "en": "sterno-cleido-mastoid"
+            },
+            {
+              "de": "Rede",
+              "fa": "گفتارش",
+              "en": "remarks"
+            },
+            {
+              "de": "Schnalzen",
+              "fa": "ملچ‌ملوچِ",
+              "en": "clacking"
+            },
+            {
+              "de": "nachahmen",
+              "fa": "تقلیدش",
+              "en": "imitation"
+            },
+            {
+              "de": "feinen",
+              "fa": "ظریف",
+              "en": "finely"
+            },
+            {
+              "de": "Gesicht",
+              "fa": "چهره‌اش",
+              "en": "face"
+            },
+            {
+              "de": "leiser",
+              "fa": "آهسته",
+              "en": "low"
+            },
+            {
+              "de": "gelegentlich",
+              "fa": "گاه",
+              "en": "from time to time"
+            },
+            {
+              "de": "vertieft",
+              "fa": "عمیق",
+              "en": "deep"
+            },
+            {
+              "de": "Häufige",
+              "fa": "مکرر",
+              "en": "frequent"
+            },
+            {
+              "de": "besonders",
+              "fa": "به‌ویژه",
+              "en": "especially"
+            },
+            {
+              "de": "eigentümliches",
+              "fa": "خاصی",
+              "en": "curious"
+            },
+            {
+              "de": "häufig",
+              "fa": "غالباً",
+              "en": "frequently"
+            },
+            {
+              "de": "unterbricht",
+              "fa": "قطع",
+              "en": "interrupted"
+            }
+          ],
+          "notes": [
+            "۱. این صدا از چند آوا تشکیل می‌شد؛ همکارانِ آشنا با شکار که آن را شنیدند، صداهای پایانی‌اش را با آوازِ جفت‌خواهیِ سیاه‌خروس مقایسه کردند. یادداشتِ RSE: Fisher (1955) آن را تیکی توصیف می‌کند که با صدای تق و فش پایان می‌یابد."
+          ]
+        },
+        {
+          "id": "p47",
+          "originalNumber": 47,
+          "de": "Was sie spricht, ist durchaus zusammenhängend und bezeugt offenbar eine nicht gewöhnliche Bildung und Intelligenz. Um so befremdender ist es, daß sie alle paar Minuten plötzlich abbricht, das Gesicht zum Ausdrucke des Grausens und Ekels verzieht, die Hand mit gespreizten und gekrümmten Fingern gegen mich ausstreckt und dabei mit veränderter angsterfüllter Stimme die Worte ruft: „Seien Sie still — reden Sie nichts — rühren Sie mich nicht an!“ Sie steht wahrscheinlich unter dem Eindrucke einer wiederkehrenden grauenvollen Halluzination und wehrt die Einmengung des Fremden mit dieser Formel ab.² Diese Einschaltung schließt dann ebenso plötzlich ab, und die Kranke setzt ihre Rede fort, ohne die eben vorhandene Erregung weiterzuspinnen, ohne ihr Benehmen zu erklären oder zu entschuldigen, also wahrscheinlich ohne die Unterbrechung selbst bemerkt zu haben.¹",
+          "fa": "آنچه می‌گوید کاملاً منسجم است و آشکارا از فرهنگ و هوشی نامعمول حکایت دارد. ازاین‌رو شگفت‌آورتر است که هر چند دقیقه ناگهان سخنش را قطع می‌کند، چهره‌اش را به حالتِ وحشت و انزجار درمی‌آورد، دستش را با انگشتانِ گشوده و خمیده به سویم دراز می‌کند و در این حال با صدایی دگرگون‌شده و آکنده از اضطراب فریاد می‌زند: «ساکت باشید ــ چیزی نگویید ــ به من دست نزنید!» احتمالاً تحتِ تأثیرِ توهمی وحشتناک و بازگشت‌کننده است و با این عبارتْ از دخالتِ امرِ بیگانه دفاع می‌کند.² این میان‌گذاری سپس به همان اندازه ناگهانی پایان می‌یابد و بیمار گفتارِ خود را ادامه می‌دهد، بی‌آنکه برانگیختگیِ لحظه‌ایِ پیشین را پی بگیرد، بی‌آنکه رفتارش را شرح دهد یا بابتِ آن عذر بخواهد؛ پس احتمالاً خودِ وقفه را نیز متوجه نشده است.¹",
+          "en": "What she told me was perfectly coherent and revealed an unusual degree of education and intelligence. This made it seem all the more strange when every two or three minutes she suddenly broke off, contorted her face into an expression of horror and disgust, stretched out her hand towards me, spreading and crooking her fingers, and exclaimed, in a changed voice, charged with anxiety: ‘Keep still! – Don’t say anything! – Don’t touch me!’ She was probably under the influence of some recurrent hallucination² of a horrifying kind and was keeping the intruding material at bay with this formula.³ These interpolations came to an end with equal suddenness and the patient took up what she had been saying, without pursuing her momentary excitement any further, and without explaining or apologizing for her behaviour – probably, therefore, without herself having noticed the interpolation.⁴",
+          "trilingual": [
+            {
+              "de": "zusammenhängend",
+              "fa": "منسجم",
+              "en": "coherent"
+            },
+            {
+              "de": "Bildung",
+              "fa": "فرهنگ",
+              "en": "education"
+            },
+            {
+              "de": "Intelligenz",
+              "fa": "هوشی",
+              "en": "intelligence"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "suddenly"
+            },
+            {
+              "de": "Gesicht",
+              "fa": "چهره‌اش",
+              "en": "face"
+            },
+            {
+              "de": "Grausens",
+              "fa": "وحشت",
+              "en": "horror"
+            },
+            {
+              "de": "Ekels",
+              "fa": "انزجار",
+              "en": "disgust"
+            },
+            {
+              "de": "Hand",
+              "fa": "دستش",
+              "en": "hand"
+            },
+            {
+              "de": "Fingern",
+              "fa": "انگشتانِ",
+              "en": "fingers"
+            },
+            {
+              "de": "gespreizten",
+              "fa": "گشوده",
+              "en": "spreading"
+            },
+            {
+              "de": "gekrümmten",
+              "fa": "خمیده",
+              "en": "crooking"
+            },
+            {
+              "de": "angsterfüllter",
+              "fa": "اضطراب",
+              "en": "anxiety"
+            },
+            {
+              "de": "Stimme",
+              "fa": "صدایی",
+              "en": "voice"
+            },
+            {
+              "de": "wiederkehrenden",
+              "fa": "بازگشت‌کننده",
+              "en": "recurrent"
+            },
+            {
+              "de": "Halluzination",
+              "fa": "توهمی",
+              "en": "hallucination"
+            },
+            {
+              "de": "Formel",
+              "fa": "عبارتْ",
+              "en": "formula"
+            },
+            {
+              "de": "Einschaltung",
+              "fa": "میان‌گذاری",
+              "en": "interpolations"
+            },
+            {
+              "de": "Kranke",
+              "fa": "بیمار",
+              "en": "patient"
+            },
+            {
+              "de": "Erregung",
+              "fa": "برانگیختگیِ",
+              "en": "excitement"
+            },
+            {
+              "de": "Benehmen",
+              "fa": "رفتارش",
+              "en": "behaviour"
+            },
+            {
+              "de": "Unterbrechung",
+              "fa": "وقفه",
+              "en": "interpolation"
+            },
+            {
+              "de": "spricht",
+              "fa": "می‌گوید",
+              "en": "told"
+            },
+            {
+              "de": "durchaus",
+              "fa": "کاملاً",
+              "en": "perfectly"
+            },
+            {
+              "de": "gewöhnliche",
+              "fa": "نامعمول",
+              "en": "unusual"
+            },
+            {
+              "de": "befremdender",
+              "fa": "شگفت‌آورتر",
+              "en": "strange"
+            },
+            {
+              "de": "Minuten",
+              "fa": "دقیقه",
+              "en": "minutes"
+            },
+            {
+              "de": "abbricht",
+              "fa": "قطع",
+              "en": "broke off"
+            },
+            {
+              "de": "Ausdrucke",
+              "fa": "حالتِ",
+              "en": "expression"
+            },
+            {
+              "de": "ausstreckt",
+              "fa": "دراز",
+              "en": "stretched"
+            },
+            {
+              "de": "veränderter",
+              "fa": "دگرگون‌شده",
+              "en": "changed"
+            },
+            {
+              "de": "ruft",
+              "fa": "فریاد",
+              "en": "exclaimed"
+            },
+            {
+              "de": "still",
+              "fa": "ساکت",
+              "en": "still"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "احتمالاً",
+              "en": "probably"
+            },
+            {
+              "de": "Eindrucke",
+              "fa": "تأثیرِ",
+              "en": "influence"
+            },
+            {
+              "de": "grauenvollen",
+              "fa": "وحشتناک",
+              "en": "horrifying"
+            },
+            {
+              "de": "erklären",
+              "fa": "شرح",
+              "en": "explaining"
+            },
+            {
+              "de": "entschuldigen",
+              "fa": "عذر",
+              "en": "apologizing"
+            },
+            {
+              "de": "bemerkt",
+              "fa": "متوجه",
+              "en": "noticed"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "احتمالاً",
+              "en": "probably"
+            }
+          ],
+          "notes": [
+            "۲ (GW، ص. ۱۰۰؛ RSE، ص. ۴۵، یادداشتِ ۳). این کلمات در واقع یک عبارتِ محافظت‌کننده بودند که بعدتر توضیح داده می‌شود. فروید بعدها عباراتی مشابه نزدِ زنی ملانکولیک مشاهده کرد که می‌کوشید با آن‌ها افکارِ عذاب‌آورش را مهار کند؛ آرزوهای رخدادِ بد برای شوهر و مادرش، کفرگویی و جز آن. یادداشتِ ۲ RSE نیز به ص. ۲۰، پانویسِ ۱ ارجاع می‌دهد.",
+            "۱ (GW، ص. ۱۰۱؛ RSE، ص. ۴۵، یادداشتِ ۴). سخن از هذیانِ هیستریکی بود که با حالتِ بهنجارِ آگاهی تناوب داشت؛ همان‌طور که تیکِ واقعی در حرکتی ارادی جای می‌گیرد، بی‌آنکه آن را مختل کند یا با آن درآمیزد."
+          ]
+        },
+        {
+          "id": "p48",
+          "originalNumber": 48,
+          "de": "Von ihren Verhältnissen erfahre ich folgendes: Ihre Familie stammt aus Mitteldeutschland, ist seit zwei Generationen in den russischen Ostseeprovinzen ansässig und dort reich begütert. Sie waren vierzehn Kinder, sie selbst das dreizehnte davon, es sind nur noch vier am Leben. Sie wurde von einer übertatkräftigen, strengen Mutter sorgfältig, aber mit viel Zwang erzogen. Mit dreiundzwanzig Jahren heiratete sie einen hochbegabten und tüchtigen Mann, der sich als Großindustrieller eine hervorragende Stellung erworben hatte, aber viel älter war als sie. Er starb nach kurzer Ehe plötzlich am Herzschlage. Dieses Ereignis sowie die Erziehung ihrer beiden jetzt sechzehn und vierzehn Jahre alten Mädchen, die vielfach kränklich waren und an nervösen Störungen litten, bezeichnet sie als die Ursachen ihrer Krankheit. Seit dem Tode ihres Mannes vor vierzehn Jahren ist sie in schwankender Intensität immer krank gewesen. Vor vier Jahren hat eine Massagekur in Verbindung mit elektrischen Bädern ihr vorübergehend Erleichterung gebracht, sonst blieben alle ihre Bemühungen, ihre Gesundheit wieder zu gewinnen, erfolglos. Sie ist viel gereist und hat zahlreiche und lebhafte Interessen. Gegenwärtig bewohnt sie einen Herrensitz an der Ostsee in der Nähe einer großen Stadt. Seit Monaten wieder schwer leidend, verstimmt und schlaflos, von Schmerzen gequält, hat sie in Abbazia vergebens Besserung gesucht, ist seit sechs Wochen in Wien, bisher in Behandlung eines hervorragenden Arztes.",
+          "fa": "درباره‌ی اوضاعِ زندگی‌اش چنین درمی‌یابم: خانواده‌اش از آلمانِ مرکزی می‌آیند، از دو نسل پیش در استان‌های بالتیکِ روسیه ساکن‌اند و در آنجا املاکِ فراوانی دارند. چهارده فرزند بودند که او سیزدهمین‌شان بود؛ تنها چهار تن هنوز زنده‌اند. مادری بیش‌ازحد فعال و سختگیر با دقت، اما با اجبارِ بسیار، او را پرورش داده بود. در بیست‌وسه‌سالگی با مردی بسیار بااستعداد و توانا ازدواج کرد که به‌عنوانِ صنعتگری بزرگ موقعیتی ممتاز کسب کرده بود، اما بسیار از او مسن‌تر بود. پس از ازدواجی کوتاه، مرد ناگهان بر اثرِ حمله‌ی قلبی درگذشت. او این رخداد و نیز تربیتِ دو دخترش را که اکنون شانزده و چهارده سال دارند و اغلب بیمارگونه بودند و از اختلالاتِ عصبی رنج می‌بردند، عللِ بیماریِ خود می‌داند. از مرگِ شوهرش در چهارده سال پیش، همواره با شدتی متغیر بیمار بوده است. چهار سال پیش دوره‌ای ماساژدرمانی همراه با حمام‌های برقی موقتاً موجبِ تسکینش شد؛ جز آن، تمامِ کوشش‌هایش برای بازیافتنِ سلامتْ بی‌نتیجه ماندند. بسیار سفر کرده و علایقِ متعدد و پرشوری دارد. اکنون در عمارتی اعیانی در ساحلِ بالتیک، نزدیکِ شهری بزرگ زندگی می‌کند. از ماه‌ها پیش باز به‌شدت رنجور، بدخلق و بی‌خواب و از دردها معذب است؛ بیهوده در آبازیا به دنبالِ بهبودی بوده، شش هفته است در وین به سر می‌برد و تا کنون تحتِ درمانِ پزشکی برجسته بوده است.",
+          "en": "I learnt what follows of her circumstances. Her family came from Central Germany, but had been settled for two generations in the Baltic provinces of Russia, where it possessed large estates. She was one of fourteen children,⁵ of which she herself was the thirteenth. Only four of them survived. She was brought up carefully, but under strict discipline [Zwang]ᵀ by an over-energetic and severe mother. When she was twenty-three she married an extremely gifted and able man who had made a high position for himself as an industrialist on a large scale, but was much older than her.¹ After a short marriage he died of a heart attack.² To this event, together with the task of bringing up her two daughters, now sixteen and fourteen years old, who were often ailing and suffered from nervous troubles, she attributed her own illness. Since her husband’s death, fourteen years ago, she had been constantly ill with varying degrees of severity. Four years ago her condition was temporarily improved by a course of massage combined with electric baths. Apart from this, all her efforts to regain her health have been unsuccessful. She has travelled a great deal and has many lively interests. She lives at present in a country seat on the Baltic near a large town.³ For several months she has once more been very ill, suffering from depression and insomnia, and tormented with pains; she went to Abbazia⁴ in the vain hope of improvement, and for the last six weeks has been in Vienna, up till now in the care of a physician of outstanding merit.",
+          "trilingual": [
+            {
+              "de": "Familie",
+              "fa": "خانواده‌اش",
+              "en": "family"
+            },
+            {
+              "de": "Mitteldeutschland",
+              "fa": "آلمانِ مرکزی",
+              "en": "Central Germany"
+            },
+            {
+              "de": "Generationen",
+              "fa": "نسل",
+              "en": "generations"
+            },
+            {
+              "de": "Ostseeprovinzen",
+              "fa": "استان‌های بالتیکِ",
+              "en": "Baltic provinces"
+            },
+            {
+              "de": "Kinder",
+              "fa": "فرزند",
+              "en": "children"
+            },
+            {
+              "de": "Mutter",
+              "fa": "مادری",
+              "en": "mother"
+            },
+            {
+              "de": "strengen",
+              "fa": "سختگیر",
+              "en": "severe"
+            },
+            {
+              "de": "Zwang",
+              "fa": "اجبارِ",
+              "en": "discipline"
+            },
+            {
+              "de": "Großindustrieller",
+              "fa": "صنعتگری بزرگ",
+              "en": "industrialist"
+            },
+            {
+              "de": "hochbegabten",
+              "fa": "بااستعداد",
+              "en": "gifted"
+            },
+            {
+              "de": "Ehe",
+              "fa": "ازدواجی",
+              "en": "marriage"
+            },
+            {
+              "de": "Herzschlage",
+              "fa": "حمله‌ی قلبی",
+              "en": "heart attack"
+            },
+            {
+              "de": "Ereignis",
+              "fa": "رخداد",
+              "en": "event"
+            },
+            {
+              "de": "Erziehung",
+              "fa": "تربیتِ",
+              "en": "bringing up"
+            },
+            {
+              "de": "Mädchen",
+              "fa": "دخترش",
+              "en": "daughters"
+            },
+            {
+              "de": "kränklich",
+              "fa": "بیمارگونه",
+              "en": "ailing"
+            },
+            {
+              "de": "nervösen",
+              "fa": "عصبی",
+              "en": "nervous"
+            },
+            {
+              "de": "Störungen",
+              "fa": "اختلالاتِ",
+              "en": "troubles"
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماریِ",
+              "en": "illness"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Intensität",
+              "fa": "شدتی",
+              "en": "severity"
+            },
+            {
+              "de": "Massagekur",
+              "fa": "ماساژدرمانی",
+              "en": "course of massage"
+            },
+            {
+              "de": "elektrischen",
+              "fa": "برقی",
+              "en": "electric"
+            },
+            {
+              "de": "Bädern",
+              "fa": "حمام‌های",
+              "en": "baths"
+            },
+            {
+              "de": "vorübergehend",
+              "fa": "موقتاً",
+              "en": "temporarily"
+            },
+            {
+              "de": "Gesundheit",
+              "fa": "سلامتْ",
+              "en": "health"
+            },
+            {
+              "de": "erfolglos",
+              "fa": "بی‌نتیجه",
+              "en": "unsuccessful"
+            },
+            {
+              "de": "Interessen",
+              "fa": "علایقِ",
+              "en": "interests"
+            },
+            {
+              "de": "Herrensitz",
+              "fa": "عمارتی اعیانی",
+              "en": "country seat"
+            },
+            {
+              "de": "Ostsee",
+              "fa": "بالتیک",
+              "en": "Baltic"
+            },
+            {
+              "de": "verstimmt",
+              "fa": "بدخلق",
+              "en": "depression"
+            },
+            {
+              "de": "schlaflos",
+              "fa": "بی‌خواب",
+              "en": "insomnia"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردها",
+              "en": "pains"
+            },
+            {
+              "de": "Abbazia",
+              "fa": "آبازیا",
+              "en": "Abbazia"
+            },
+            {
+              "de": "Besserung",
+              "fa": "بهبودی",
+              "en": "improvement"
+            },
+            {
+              "de": "Wien",
+              "fa": "وین",
+              "en": "Vienna"
+            },
+            {
+              "de": "Arztes",
+              "fa": "پزشکی",
+              "en": "physician"
+            },
+            {
+              "de": "Verhältnissen",
+              "fa": "اوضاعِ",
+              "en": "circumstances"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "vierzehn",
+              "fa": "چهارده",
+              "en": "fourteen"
+            },
+            {
+              "de": "dreizehnte",
+              "fa": "سیزدهمین‌شان",
+              "en": "thirteenth"
+            },
+            {
+              "de": "vier",
+              "fa": "چهار",
+              "en": "four"
+            },
+            {
+              "de": "sorgfältig",
+              "fa": "دقت",
+              "en": "carefully"
+            },
+            {
+              "de": "übertatkräftigen",
+              "fa": "بیش‌ازحد فعال",
+              "en": "over-energetic"
+            },
+            {
+              "de": "dreiundzwanzig",
+              "fa": "بیست‌وسه‌سالگی",
+              "en": "twenty-three"
+            },
+            {
+              "de": "heiratete",
+              "fa": "ازدواج",
+              "en": "married"
+            },
+            {
+              "de": "tüchtigen",
+              "fa": "توانا",
+              "en": "able"
+            },
+            {
+              "de": "Mann",
+              "fa": "مردی",
+              "en": "man"
+            },
+            {
+              "de": "Stellung",
+              "fa": "موقعیتی",
+              "en": "position"
+            },
+            {
+              "de": "älter",
+              "fa": "مسن‌تر",
+              "en": "older"
+            },
+            {
+              "de": "kurzer",
+              "fa": "کوتاه",
+              "en": "short"
+            },
+            {
+              "de": "starb",
+              "fa": "درگذشت",
+              "en": "died"
+            },
+            {
+              "de": "sechzehn",
+              "fa": "شانزده",
+              "en": "sixteen"
+            },
+            {
+              "de": "vierzehn",
+              "fa": "چهارده",
+              "en": "fourteen"
+            },
+            {
+              "de": "Mannes",
+              "fa": "شوهرش",
+              "en": "husband’s"
+            },
+            {
+              "de": "Jahren",
+              "fa": "سال",
+              "en": "years"
+            },
+            {
+              "de": "schwankender",
+              "fa": "متغیر",
+              "en": "varying"
+            },
+            {
+              "de": "immer",
+              "fa": "همواره",
+              "en": "constantly"
+            },
+            {
+              "de": "krank",
+              "fa": "بیمار",
+              "en": "ill"
+            },
+            {
+              "de": "Bemühungen",
+              "fa": "کوشش‌هایش",
+              "en": "efforts"
+            },
+            {
+              "de": "gereist",
+              "fa": "سفر",
+              "en": "travelled"
+            },
+            {
+              "de": "zahlreiche",
+              "fa": "متعدد",
+              "en": "many"
+            },
+            {
+              "de": "lebhafte",
+              "fa": "پرشوری",
+              "en": "lively"
+            },
+            {
+              "de": "Gegenwärtig",
+              "fa": "اکنون",
+              "en": "at present"
+            },
+            {
+              "de": "Nähe",
+              "fa": "نزدیکِ",
+              "en": "near"
+            },
+            {
+              "de": "Stadt",
+              "fa": "شهری",
+              "en": "town"
+            },
+            {
+              "de": "Monaten",
+              "fa": "ماه‌ها",
+              "en": "months"
+            },
+            {
+              "de": "vergebens",
+              "fa": "بیهوده",
+              "en": "vain"
+            },
+            {
+              "de": "sechs",
+              "fa": "شش",
+              "en": "six"
+            },
+            {
+              "de": "Wochen",
+              "fa": "هفته",
+              "en": "weeks"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمانِ",
+              "en": "care"
+            },
+            {
+              "de": "hervorragenden",
+              "fa": "برجسته",
+              "en": "outstanding"
+            },
+            {
+              "de": "russischen",
+              "fa": "روسیه",
+              "en": "Russia"
+            }
+          ],
+          "notes": [
+            "۵ (RSE، ص. ۴۵). مطابقِ پژوهشِ Andersson (1979)، در واقع سیزده فرزند بودند؛ خانواده در سوئیس زندگی می‌کرد، نه روسیه، و یکی از نیاکانش از پادشاهِ آلمان لقبِ شوالیه گرفته بود. فروید جزئیاتی را برای حفظِ هویتِ بیمار تغییر داد.",
+            "۱ (RSE، ص. ۴۶). شوهر چهل سال از او بزرگ‌تر بود. پس از مرگش فرزندانِ ازدواجِ پیشین، که از همسرِ جدیدش مسن‌تر بودند، او را به مسموم‌کردنِ شوهر متهم کردند. این اتهامِ بی‌اساس دهه‌ها تداوم داشت؛ بنگرید به ص. ۵۷.",
+            "۲. Herzschlage: در SE به‌اشتباه به سکته‌ی مغزی ترجمه شده بود.",
+            "۳. در واقع قصری کنارِ دریاچه‌ای در سوئیس بود که بعدتر با D—— نامیده می‌شود.",
+            "۴. تفرجگاهی که در آن زمان متعلق به اتریش و در ساحلِ آدریاتیک بود."
+          ]
+        },
+        {
+          "id": "p49",
+          "originalNumber": 49,
+          "de": "Meinen Vorschlag, sich von den beiden Mädchen, die ihre Gouvernante haben, zu trennen und in ein Sanatorium einzutreten, in dem ich sie täglich sehen kann, nimmt sie ohne ein Wort der Einwendung an.",
+          "fa": "پیشنهادم را که از دو دخترش، که مربیِ سرخانه‌ی خود را دارند، جدا شود و واردِ آسایشگاهی شود که بتوانم هر روز او را در آنجا ببینم، بی‌هیچ کلامِ اعتراضی می‌پذیرد.",
+          "en": "I suggested that she should separate from the two girls, who had their governess, and go into a nursing home, where I could see her every day. This she agreed to without raising the slightest objection.",
+          "trilingual": [
+            {
+              "de": "Vorschlag",
+              "fa": "پیشنهادم",
+              "en": "suggested"
+            },
+            {
+              "de": "Mädchen",
+              "fa": "دخترش",
+              "en": "girls"
+            },
+            {
+              "de": "Gouvernante",
+              "fa": "مربیِ سرخانه‌ی",
+              "en": "governess"
+            },
+            {
+              "de": "trennen",
+              "fa": "جدا",
+              "en": "separate"
+            },
+            {
+              "de": "Sanatorium",
+              "fa": "آسایشگاهی",
+              "en": "nursing home"
+            },
+            {
+              "de": "täglich",
+              "fa": "هر روز",
+              "en": "every day"
+            },
+            {
+              "de": "Einwendung",
+              "fa": "اعتراضی",
+              "en": "objection"
+            },
+            {
+              "de": "beiden",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "nimmt",
+              "fa": "می‌پذیرد",
+              "en": "agreed"
+            }
+          ]
+        },
+        {
+          "id": "p50",
+          "originalNumber": 50,
+          "de": "Am 2. Mai abends besuche ich sie im Sanatorium. Es fällt mir auf, daß sie jedesmal so heftig zusammenschrickt, sobald die Türe unerwartet aufgeht. Ich veranlasse daher, daß die besuchenden Hausärzte und das Wartepersonal kräftig anklopfen und nicht eher eintreten, als bis sie „Herein“ gerufen hat. Trotzdem grinst und zuckt sie noch jedesmal, wenn jemand eintritt.",
+          "fa": "شامگاهِ دومِ مه در آسایشگاه به دیدنش می‌روم. توجهم جلب می‌شود به اینکه هر بار که در به‌طورِ غیرمنتظره‌ای باز می‌شود، به‌شدت یکه می‌خورد. ازاین‌رو ترتیبی می‌دهم که پزشکانِ مقیم و کارکنانِ مراقبت در هنگامِ دیدار محکم در بزنند و تا وقتی که او نگفته است «بفرمایید»، وارد نشوند. بااین‌حال هنوز هر بار که کسی وارد می‌شود چهره‌اش را درهم می‌کشد و می‌پرد.",
+          "en": "On the evening of May 2 I visited her in the nursing home. I noticed that she started violently whenever the door opened unexpectedly. I therefore arranged that the nurses and the house physicians, when they visited her, should give a loud knock at her door and not enter till she had told them to come in. But even so, she still made a grimace and gave a jump every time anyone entered.",
+          "trilingual": [
+            {
+              "de": "Sanatorium",
+              "fa": "آسایشگاه",
+              "en": "nursing home"
+            },
+            {
+              "de": "abends",
+              "fa": "شامگاهِ",
+              "en": "evening"
+            },
+            {
+              "de": "zusammenschrickt",
+              "fa": "یکه می‌خورد",
+              "en": "started"
+            },
+            {
+              "de": "heftig",
+              "fa": "به‌شدت",
+              "en": "violently"
+            },
+            {
+              "de": "unerwartet",
+              "fa": "غیرمنتظره‌ای",
+              "en": "unexpectedly"
+            },
+            {
+              "de": "Hausärzte",
+              "fa": "پزشکانِ مقیم",
+              "en": "house physicians"
+            },
+            {
+              "de": "Wartepersonal",
+              "fa": "کارکنانِ مراقبت",
+              "en": "nurses"
+            },
+            {
+              "de": "anklopfen",
+              "fa": "در بزنند",
+              "en": "knock"
+            },
+            {
+              "de": "grinst",
+              "fa": "درهم می‌کشد",
+              "en": "grimace"
+            },
+            {
+              "de": "zuckt",
+              "fa": "می‌پرد",
+              "en": "jump"
+            },
+            {
+              "de": "Türe",
+              "fa": "در",
+              "en": "door"
+            },
+            {
+              "de": "aufgeht",
+              "fa": "باز",
+              "en": "opened"
+            },
+            {
+              "de": "besuche",
+              "fa": "دیدنش",
+              "en": "visited"
+            },
+            {
+              "de": "eintreten",
+              "fa": "وارد",
+              "en": "enter"
+            },
+            {
+              "de": "jedesmal",
+              "fa": "هر بار",
+              "en": "every time"
+            },
+            {
+              "de": "jemand",
+              "fa": "کسی",
+              "en": "anyone"
+            },
+            {
+              "de": "noch",
+              "fa": "هنوز",
+              "en": "still"
+            }
+          ]
+        },
+        {
+          "id": "p51",
+          "originalNumber": 51,
+          "de": "Ihre Hauptklage bezieht sich heute auf Kälteempfindung und Schmerzen im rechten Beine, die vom Rücken oberhalb des Darmbeinkammes ausgehen. Ich ordne warme Bäder an und werde sie zweimal täglich am ganzen Körper massieren.",
+          "fa": "شکایتِ اصلی‌اش امروز به احساسِ سرما و دردهایی در پای راست مربوط می‌شود که از پشت، بالای تاجِ خاصره، سرچشمه می‌گیرند. حمام‌های گرم تجویز می‌کنم و روزی دو بار تمامِ بدنش را ماساژ خواهم داد.",
+          "en": "Her chief complaint today was of sensations of cold and pain in her left leg which proceeded from her back above the iliac crest. I ordered her to be given warm baths and I shall massage her whole body twice a day.",
+          "trilingual": [
+            {
+              "de": "Hauptklage",
+              "fa": "شکایتِ اصلی‌اش",
+              "en": "chief complaint"
+            },
+            {
+              "de": "Kälteempfindung",
+              "fa": "احساسِ سرما",
+              "en": "sensations of cold"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردهایی",
+              "en": "pain"
+            },
+            {
+              "de": "Beine",
+              "fa": "پای",
+              "en": "leg"
+            },
+            {
+              "de": "Rücken",
+              "fa": "پشت",
+              "en": "back"
+            },
+            {
+              "de": "Darmbeinkammes",
+              "fa": "تاجِ خاصره",
+              "en": "iliac crest"
+            },
+            {
+              "de": "Bäder",
+              "fa": "حمام‌های",
+              "en": "baths"
+            },
+            {
+              "de": "warme",
+              "fa": "گرم",
+              "en": "warm"
+            },
+            {
+              "de": "Körper",
+              "fa": "بدنش",
+              "en": "body"
+            },
+            {
+              "de": "massieren",
+              "fa": "ماساژ",
+              "en": "massage"
+            }
+          ],
+          "notes": [
+            "یادداشتِ تطبیقی: در متنِ آلمانیِ GW ص. ۱۰۲ «پای راست» (rechten Beine) و در RSE ص. ۴۶ «پای چپ» (left leg) آمده است. ترجمه‌ی فارسی مطابقِ متنِ آلمانی است."
+          ]
+        },
+        {
+          "id": "p52",
+          "originalNumber": 52,
+          "de": "Sie ist ausgezeichnet zur Hypnose geeignet. Ich halte ihr einen Finger vor, rufe ihr zu: Schlafen Sie! und sie sinkt mit dem Ausdrucke von Betäubung und Verworrenheit zurück. Ich suggeriere Schlaf, Besserung aller Symptome u. dgl., was sie mit geschlossenen Augen, aber unverkennbar gespannter Aufmerksamkeit anhört, und wobei ihre Miene sich allmählich glättet und einen friedlichen Ausdruck annimmt. Nach dieser ersten Hypnose bleibt eine dunkle Erinnerung an meine Worte; schon nach der zweiten tritt vollkommener Somnambulismus (Amnesie) ein. Ich hatte ihr angekündigt, daß ich sie hypnotisieren würde, worauf sie ohne Widerstand einging. Sie ist noch nie hypnotisiert worden, ich darf aber annehmen, daß sie über Hypnose gelesen hat, wiewohl ich nicht weiß, welche Vorstellung über den hypnotischen Zustand sie mitbrachte.¹",
+          "fa": "او برای هیپنوز فوق‌العاده مستعد است. انگشتی را در برابرش می‌گیرم و به او می‌گویم: بخوابید! و او با حالتی از گیجی و آشفتگی به عقب می‌افتد. خواب، بهبودِ همه‌ی نشانه‌ها و مانندِ آن را تلقین می‌کنم که با چشمانِ بسته، اما با توجهی آشکارا متمرکز، گوش می‌دهد؛ در این حال، چهره‌اش به‌تدریج آرام می‌شود و حالتی صلح‌آمیز می‌یابد. پس از این نخستین هیپنوز، خاطره‌ای مبهم از کلماتم باقی می‌ماند؛ اما پس از دومین هیپنوز، خوابگردیِ کامل (فراموشی) رخ می‌دهد. پیش‌تر به او گفته بودم که هیپنوتیزمش خواهم کرد و او بدونِ مقاومت پذیرفته بود. او هرگز هیپنوتیزم نشده است، اما می‌توانم فرض کنم درباره‌ی هیپنوز خوانده است؛ هرچند نمی‌دانم چه تصوری از حالتِ هیپنوتیزمی با خود آورده بود.¹",
+          "en": "She is an excellent subject for hypnotism. I had only to hold up a finger in front of her and order her to go to sleep, and she sank back with a dazed and confused look. I suggested that she should sleep well, that all her symptoms should get better, and so on. She heard all this with closed eyes but with unmistakably concentrated attention; and her features gradually relaxed and took on a peaceful appearance. After this first hypnosis she retained a dim memory of my words; but already at the second there was complete somnambulism (with amnesia). I had warned her that I proposed to hypnotize her, to which she raised no difficulty. She has not previously been hypnotized, but it is safe to suppose that she has read about hypnotism, though I cannot tell what notions she may have about the hypnotic state.¹",
+          "trilingual": [
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnotism"
+            },
+            {
+              "de": "Finger",
+              "fa": "انگشتی",
+              "en": "finger"
+            },
+            {
+              "de": "Betäubung",
+              "fa": "گیجی",
+              "en": "dazed"
+            },
+            {
+              "de": "Verworrenheit",
+              "fa": "آشفتگی",
+              "en": "confused"
+            },
+            {
+              "de": "suggeriere",
+              "fa": "تلقین",
+              "en": "suggested"
+            },
+            {
+              "de": "Schlaf",
+              "fa": "خواب",
+              "en": "sleep"
+            },
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌ها",
+              "en": "symptoms"
+            },
+            {
+              "de": "Augen",
+              "fa": "چشمانِ",
+              "en": "eyes"
+            },
+            {
+              "de": "Aufmerksamkeit",
+              "fa": "توجهی",
+              "en": "attention"
+            },
+            {
+              "de": "gespannter",
+              "fa": "متمرکز",
+              "en": "concentrated"
+            },
+            {
+              "de": "Miene",
+              "fa": "چهره‌اش",
+              "en": "features"
+            },
+            {
+              "de": "friedlichen",
+              "fa": "صلح‌آمیز",
+              "en": "peaceful"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ای",
+              "en": "memory"
+            },
+            {
+              "de": "dunkle",
+              "fa": "مبهم",
+              "en": "dim"
+            },
+            {
+              "de": "Somnambulismus",
+              "fa": "خوابگردیِ",
+              "en": "somnambulism"
+            },
+            {
+              "de": "Amnesie",
+              "fa": "فراموشی",
+              "en": "amnesia"
+            },
+            {
+              "de": "hypnotisieren",
+              "fa": "هیپنوتیزمش",
+              "en": "hypnotize"
+            },
+            {
+              "de": "Widerstand",
+              "fa": "مقاومت",
+              "en": "difficulty"
+            },
+            {
+              "de": "hypnotisiert",
+              "fa": "هیپنوتیزم",
+              "en": "hypnotized"
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصوری",
+              "en": "notions"
+            },
+            {
+              "de": "hypnotischen",
+              "fa": "هیپنوتیزمی",
+              "en": "hypnotic"
+            },
+            {
+              "de": "Zustand",
+              "fa": "حالتِ",
+              "en": "state"
+            },
+            {
+              "de": "ausgezeichnet",
+              "fa": "فوق‌العاده",
+              "en": "excellent"
+            },
+            {
+              "de": "Schlafen",
+              "fa": "بخوابید",
+              "en": "sleep"
+            },
+            {
+              "de": "sinkt",
+              "fa": "می‌افتد",
+              "en": "sank"
+            },
+            {
+              "de": "Besserung",
+              "fa": "بهبودِ",
+              "en": "get better"
+            },
+            {
+              "de": "geschlossenen",
+              "fa": "بسته",
+              "en": "closed"
+            },
+            {
+              "de": "unverkennbar",
+              "fa": "آشکارا",
+              "en": "unmistakably"
+            },
+            {
+              "de": "allmählich",
+              "fa": "به‌تدریج",
+              "en": "gradually"
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first"
+            },
+            {
+              "de": "Worte",
+              "fa": "کلماتم",
+              "en": "words"
+            },
+            {
+              "de": "zweiten",
+              "fa": "دومین",
+              "en": "second"
+            },
+            {
+              "de": "vollkommener",
+              "fa": "کامل",
+              "en": "complete"
+            },
+            {
+              "de": "gelesen",
+              "fa": "خوانده",
+              "en": "read"
+            },
+            {
+              "de": "annehmen",
+              "fa": "فرض",
+              "en": "suppose"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnotism"
+            }
+          ],
+          "notes": [
+            "۱. هنگامِ بیدارشدن از هیپنوز هر بار لحظه‌ای آشفته به اطراف نگاه می‌کرد، سپس چشمش را به من می‌دوخت، گویی به خود می‌آمد؛ عینکی را که پیش از خواب برداشته بود به چشم می‌زد و آنگاه شاد و کاملاً حاضر بود. با آنکه در طیِ درمان، که در سالِ نخست هفت هفته و سالِ بعد هشت هفته طول کشید، درباره‌ی هر موضوعی با هم سخن می‌گفتیم و تقریباً هر روز دو بار او را می‌خواباندم، هرگز پرسش یا توضیحی درباره‌ی هیپنوز خطاب به من مطرح نکرد و به نظر می‌رسید در بیداری تا حدِ امکان این واقعیت را نادیده می‌گیرد که هیپنوتیزم می‌شود."
+          ]
+        },
+        {
+          "id": "p53",
+          "originalNumber": 53,
+          "de": "Die Behandlung mit warmen Bädern, zweimaliger Massage und hypnotischer Suggestion wurde in den nächsten Tagen fortgesetzt. Sie schlief gut, erholte sich zusehends, brachte den größeren Teil des Tages in ruhiger Krankenlage zu. Es war ihr nicht untersagt, ihre Kinder zu sehen, zu lesen und ihre Korrespondenz zu besorgen.",
+          "fa": "در روزهای بعد درمان با حمام‌های گرم، دو نوبت ماساژ و تلقینِ هیپنوتیزمی ادامه یافت. خوب می‌خوابید، به‌وضوح بهبود می‌یافت و بخشِ عمده‌ی روز را در آرامش در بستر می‌گذراند. از دیدنِ فرزندانش، مطالعه و رسیدگی به مکاتباتش منع نشده بود.",
+          "en": "This treatment by warm baths, massage twice a day and hypnotic suggestion was continued for the next few days. She slept well, got visibly better, and passed most of the day lying quietly in bed. She was not forbidden to see her children, to read, or to deal with her correspondence.",
+          "trilingual": [
+            {
+              "de": "Behandlung",
+              "fa": "درمان",
+              "en": "treatment"
+            },
+            {
+              "de": "Bädern",
+              "fa": "حمام‌های",
+              "en": "baths"
+            },
+            {
+              "de": "warmen",
+              "fa": "گرم",
+              "en": "warm"
+            },
+            {
+              "de": "Massage",
+              "fa": "ماساژ",
+              "en": "massage"
+            },
+            {
+              "de": "hypnotischer",
+              "fa": "هیپنوتیزمی",
+              "en": "hypnotic"
+            },
+            {
+              "de": "Suggestion",
+              "fa": "تلقینِ",
+              "en": "suggestion"
+            },
+            {
+              "de": "schlief",
+              "fa": "می‌خوابید",
+              "en": "slept"
+            },
+            {
+              "de": "zusehends",
+              "fa": "به‌وضوح",
+              "en": "visibly"
+            },
+            {
+              "de": "erholte",
+              "fa": "بهبود",
+              "en": "better"
+            },
+            {
+              "de": "ruhiger",
+              "fa": "آرامش",
+              "en": "quietly"
+            },
+            {
+              "de": "Kinder",
+              "fa": "فرزندانش",
+              "en": "children"
+            },
+            {
+              "de": "lesen",
+              "fa": "مطالعه",
+              "en": "read"
+            },
+            {
+              "de": "Korrespondenz",
+              "fa": "مکاتباتش",
+              "en": "correspondence"
+            }
+          ]
+        },
+        {
+          "id": "p54",
+          "originalNumber": 54,
+          "de": "Am 8. Mai morgens unterhält sie mich, anscheinend ganz normal, von gräulichen Tiergeschichten. Sie hat in der Frankfurter Zeitung, die vor ihr auf dem Tische liegt, gelesen, daß ein Lehrling einen Knaben gebunden und ihm eine weiße Maus in den Mund gesteckt; der sei vor Schreck darüber gestorben. Dr. K . . . habe ihr erzählt, daß er eine ganze Kiste voll weißer Ratten nach Tiflis geschickt. Dabei treten alle Zeichen des Grausens höchst plastisch hervor. Sie krampft mehrmals nacheinander mit der Hand. — „Seien Sie still, reden Sie nichts, rühren Sie mich nicht an! — Wenn so ein Tier im Bette wäre! (Grausen.) Denken Sie sich, wenn das ausgepackt wird! Es ist eine tote Ratte darunter, eine an-ge-nagte!“",
+          "fa": "صبحِ هشتمِ مه، ظاهراً کاملاً بهنجار، مرا با داستان‌های هولناکِ حیوانات سرگرم می‌کند. در روزنامه‌ی فرانکفورتر تسایتونگ، که پیشِ رویش بر میز قرار دارد، خوانده است که شاگردی پسرکی را بسته و موشِ سفیدی در دهانش گذاشته است؛ پسرک بر اثرِ هراس از آن مرده است. دکتر ک. به او گفته است که جعبه‌ای پر از موش‌های صحراییِ سفید به تفلیس فرستاده است. در این ضمن تمامیِ نشانه‌های وحشت بسیار زنده نمایان می‌شوند. چندین بارِ پیاپی دستش را منقبض می‌کند. ــ «ساکت باشید، چیزی نگویید، به من دست نزنید! ــ اگر چنین حیوانی در بستر باشد! (وحشت.) تصور کنید هنگامی که بسته را باز کنند! موشِ صحراییِ مرده‌ای میانِ آن‌هاست، یکی که جوـیـده شده!»",
+          "en": "May 8, morning. She entertained me, in an apparently quite normal state, with gruesome stories about animals. She had read in the Frankfurter Zeitung, which lay on the table in front of her, a story of how an apprentice had tied up a boy and put a white mouse into his mouth. The boy had died of fright. Dr K. had told her that he had sent a whole case of white rats to Tiflis. As she told me this she demonstrated every sign of horror. She clenched and unclenched her hand several times. ‘Keep still! – Don’t say anything! – Don’t touch me! – Supposing a creature like that was in the bed!’ (She shuddered.) ‘Only think, when it’s unpacked! There’s a dead rat in among them – one that’s been gn-aw-aw-ed at!’",
+          "trilingual": [
+            {
+              "de": "normal",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Frankfurter Zeitung",
+              "fa": "فرانکفورتر تسایتونگ",
+              "en": "Frankfurter Zeitung"
+            },
+            {
+              "de": "Tische",
+              "fa": "میز",
+              "en": "table"
+            },
+            {
+              "de": "Lehrling",
+              "fa": "شاگردی",
+              "en": "apprentice"
+            },
+            {
+              "de": "Knaben",
+              "fa": "پسرکی",
+              "en": "boy"
+            },
+            {
+              "de": "Maus",
+              "fa": "موشِ",
+              "en": "mouse"
+            },
+            {
+              "de": "weiße",
+              "fa": "سفیدی",
+              "en": "white"
+            },
+            {
+              "de": "Mund",
+              "fa": "دهانش",
+              "en": "mouth"
+            },
+            {
+              "de": "Schreck",
+              "fa": "هراس",
+              "en": "fright"
+            },
+            {
+              "de": "Kiste",
+              "fa": "جعبه‌ای",
+              "en": "case"
+            },
+            {
+              "de": "Ratten",
+              "fa": "موش‌های صحراییِ",
+              "en": "rats"
+            },
+            {
+              "de": "Tiflis",
+              "fa": "تفلیس",
+              "en": "Tiflis"
+            },
+            {
+              "de": "Zeichen",
+              "fa": "نشانه‌های",
+              "en": "sign"
+            },
+            {
+              "de": "Grausens",
+              "fa": "وحشت",
+              "en": "horror"
+            },
+            {
+              "de": "Hand",
+              "fa": "دستش",
+              "en": "hand"
+            },
+            {
+              "de": "krampft",
+              "fa": "منقبض",
+              "en": "clenched"
+            },
+            {
+              "de": "Tier",
+              "fa": "حیوانی",
+              "en": "creature"
+            },
+            {
+              "de": "Bette",
+              "fa": "بستر",
+              "en": "bed"
+            },
+            {
+              "de": "tote",
+              "fa": "مرده‌ای",
+              "en": "dead"
+            },
+            {
+              "de": "Ratte",
+              "fa": "موشِ صحراییِ",
+              "en": "rat"
+            },
+            {
+              "de": "morgens",
+              "fa": "صبحِ",
+              "en": "morning"
+            },
+            {
+              "de": "anscheinend",
+              "fa": "ظاهراً",
+              "en": "apparently"
+            },
+            {
+              "de": "ganz",
+              "fa": "کاملاً",
+              "en": "quite"
+            },
+            {
+              "de": "unterhält",
+              "fa": "سرگرم",
+              "en": "entertained"
+            },
+            {
+              "de": "gelesen",
+              "fa": "خوانده",
+              "en": "read"
+            },
+            {
+              "de": "gebunden",
+              "fa": "بسته",
+              "en": "tied up"
+            },
+            {
+              "de": "gestorben",
+              "fa": "مرده",
+              "en": "died"
+            },
+            {
+              "de": "weißer",
+              "fa": "سفید",
+              "en": "white"
+            },
+            {
+              "de": "geschickt",
+              "fa": "فرستاده",
+              "en": "sent"
+            },
+            {
+              "de": "mehrmals",
+              "fa": "چندین بارِ",
+              "en": "several times"
+            },
+            {
+              "de": "still",
+              "fa": "ساکت",
+              "en": "still"
+            },
+            {
+              "de": "ausgepackt",
+              "fa": "باز",
+              "en": "unpacked"
+            },
+            {
+              "de": "Denken",
+              "fa": "تصور",
+              "en": "think"
+            },
+            {
+              "de": "gräulichen",
+              "fa": "هولناکِ",
+              "en": "gruesome"
+            }
+          ]
+        },
+        {
+          "id": "p55",
+          "originalNumber": 55,
+          "de": "In der Hypnose bemühe ich mich, diese Tierhalluzinationen zu verscheuchen. Während sie schläft, nehme ich die Frankfurter Zeitung zur Hand; ich finde in der Tat die Geschichte der Mißhandlung eines Lehrbuben, aber ohne Beimengung von Mäusen oder Ratten. Das hat sie also während des Lesens hinzudeliriert.",
+          "fa": "در هیپنوز می‌کوشم این توهماتِ حیوانی را از میان ببرم. درحالی‌که خوابیده است روزنامه‌ی فرانکفورتر تسایتونگ را برمی‌دارم؛ در واقع داستانِ بدرفتاری با پسرکی شاگرد را می‌یابم، اما بدونِ هیچ اشاره‌ای به موش‌ها یا موش‌های صحرایی. پس در هنگامِ خواندن، این عناصر را از طریقِ هذیان بر متن افزوده است.",
+          "en": "During the hypnosis I tried to disperse these animal hallucinations. While she was asleep I picked up the Frankfurter Zeitung. I found the anecdote about the boy being maltreated, but without any reference to mice or rats. So she had introduced these from her delirium while she was reading.",
+          "trilingual": [
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Tierhalluzinationen",
+              "fa": "توهماتِ حیوانی",
+              "en": "animal hallucinations"
+            },
+            {
+              "de": "verscheuchen",
+              "fa": "از میان ببرم",
+              "en": "disperse"
+            },
+            {
+              "de": "Frankfurter Zeitung",
+              "fa": "فرانکفورتر تسایتونگ",
+              "en": "Frankfurter Zeitung"
+            },
+            {
+              "de": "Geschichte",
+              "fa": "داستانِ",
+              "en": "anecdote"
+            },
+            {
+              "de": "Mißhandlung",
+              "fa": "بدرفتاری",
+              "en": "maltreated"
+            },
+            {
+              "de": "Lehrbuben",
+              "fa": "پسرکی شاگرد",
+              "en": "boy"
+            },
+            {
+              "de": "Mäusen",
+              "fa": "موش‌ها",
+              "en": "mice"
+            },
+            {
+              "de": "Ratten",
+              "fa": "موش‌های صحرایی",
+              "en": "rats"
+            },
+            {
+              "de": "hinzudeliriert",
+              "fa": "هذیان",
+              "en": "delirium"
+            },
+            {
+              "de": "Lesens",
+              "fa": "خواندن",
+              "en": "reading"
+            }
+          ]
+        },
+        {
+          "id": "p56",
+          "originalNumber": 56,
+          "de": "Am Abend erzählte ich ihr von unserer Unterhaltung über die weißen Mäuse. Sie weiß nichts davon, ist sehr erstaunt und lacht herzlich.¹",
+          "fa": "شامگاه گفت‌وگوی‌مان درباره‌ی موش‌های سفید را برایش بازگفتم. چیزی از آن نمی‌داند، بسیار شگفت‌زده است و از تهِ دل می‌خندد.¹",
+          "en": "(I told her in the evening of our conversation about the white mice. She knew nothing of it, was very much astonished and laughed heartily.²)",
+          "trilingual": [
+            {
+              "de": "Abend",
+              "fa": "شامگاه",
+              "en": "evening"
+            },
+            {
+              "de": "Unterhaltung",
+              "fa": "گفت‌وگوی‌مان",
+              "en": "conversation"
+            },
+            {
+              "de": "weißen",
+              "fa": "سفید",
+              "en": "white"
+            },
+            {
+              "de": "Mäuse",
+              "fa": "موش‌های",
+              "en": "mice"
+            },
+            {
+              "de": "erstaunt",
+              "fa": "شگفت‌زده",
+              "en": "astonished"
+            },
+            {
+              "de": "lacht",
+              "fa": "می‌خندد",
+              "en": "laughed"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۰۳؛ RSE، ص. ۴۷، یادداشتِ ۲). چنین داخل‌شدنِ ناگهانیِ هذیان در حالتِ بیداری برای او نامعمول نبود و بعدها هم در حضورِ من بارها تکرار شد. معمولاً شکایت داشت که در گفتگو پاسخ‌های بسیار نامعقول می‌دهد و اطرافیان نمی‌فهمند. نخستین بار که پرسیدم چند سال دارد، کاملاً جدی پاسخ داد: من زنی از قرنِ گذشته‌ام. هفته‌ها بعد توضیح داد که در هذیان به کمدِ قدیمیِ زیبایی فکر می‌کرد که در سفر، به‌سببِ علاقه‌اش به مبلمانِ عتیقه، خریده بود. وقتی سؤالِ سنش موضوعِ تاریخ‌ها را به میان آورد، پاسخِ او به آن کمد اشاره داشت."
           ]
         }
       ]
