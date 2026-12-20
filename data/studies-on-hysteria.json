@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۸۹ (صفحاتِ PDF: ۸۳–۹۵؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–9",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۲؛ گزارشِ مقدماتی، بخش II در دستِ تکمیل",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۹۲ (صفحاتِ PDF: ۸۳–۹۸؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–12",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۳۲؛ گزارشِ مقدماتی، بخش III کامل شد",
   "chapters": [
     {
       "id": "prefaces",
@@ -50,6 +50,43 @@
           "notes": [
             "۱. Über den psychischen Mechanismus hysterischer Phänomene. Neurologisches Zentralblatt 1893, Nr. 1 und 2. — درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک؛ نشریه‌ی Neurologisches Zentralblatt، سالِ ۱۸۹۳، شماره‌های ۱ و ۲.",
             "یادداشتِ ویراستارانِ GW، پیش از پیشگفتار: Auch in dieser Gesamtausgabe sind die nur von Breuer herrührenden Arbeiten (d. h. die Krankengeschichte Frl. Anna O. … und die Arbeit „Theoretisches“) weggelassen worden; für die Aufnahme des von beiden Verfassern gemeinsam geschriebenen, einleitenden Teils wurde seinerzeit die Genehmigung des Herrn Dr. Josef Breuer eingeholt. — در این مجموعه‌ی کامل نیز آثارِ صرفاً تألیف‌شده به‌دستِ بروئر (یعنی شرح‌حالِ دوشیزه آنا اُ. و نوشتارِ «مباحثِ نظری») حذف شده‌اند؛ در آن زمان برای گنجاندنِ بخشِ مقدماتی‌ای که هر دو مؤلف مشترکاً نوشته بودند، اجازه‌ی آقای دکتر یوزف بروئر اخذ شد."
+          ],
+          "trilingual": [
+            {
+              "de": "VORWORT ZUR ERSTEN AUFLAGE",
+              "fa": "پیشگفتارِ چاپِ نخست",
+              "en": "PREFACE TO THE FIRST EDITION"
+            },
+            {
+              "de": "neue Methode",
+              "fa": "روشی نو",
+              "en": "new method"
+            },
+            {
+              "de": "Erforschung und Behandlung",
+              "fa": "پژوهش و درمانِ",
+              "en": "examining and treating"
+            },
+            {
+              "de": "hysterischer Phänomene",
+              "fa": "پدیده‌های هیستریک",
+              "en": "hysterical phenomena"
+            },
+            {
+              "de": "Vorläufigen Mitteilung",
+              "fa": "گزارشی مقدماتی",
+              "en": "Preliminary Communication"
+            },
+            {
+              "de": "theoretischen Anschauungen",
+              "fa": "دیدگاه‌های نظری‌ای",
+              "en": "theoretical conclusions"
+            },
+            {
+              "de": "These",
+              "fa": "تزّی",
+              "en": "thesis"
+            }
           ]
         },
         {
@@ -111,6 +148,78 @@
               "de": "Pathogenese der Hysterie",
               "fa": "بیماری‌زاییِ هیستری"
             }
+          ],
+          "trilingual": [
+            {
+              "de": "Krankenbeobachtungen",
+              "fa": "مشاهداتِ بالینی",
+              "en": "case histories"
+            },
+            {
+              "de": "wissenschaftlichen Rücksichten",
+              "fa": "ملاحظاتِ علمی",
+              "en": "scientific grounds"
+            },
+            {
+              "de": "Privatpraxis",
+              "fa": "طبابتِ خصوصی",
+              "en": "private practice"
+            },
+            {
+              "de": "Vertrauensmißbrauch",
+              "fa": "سوءاستفاده‌ای سنگین از اعتمادِ آنان",
+              "en": "grave breach of confidence"
+            },
+            {
+              "de": "Arzte",
+              "fa": "پزشک",
+              "en": "physician"
+            },
+            {
+              "de": "sexualen und ehelichen Verhältnisse",
+              "fa": "مناسباتِ جنسی و زناشویی",
+              "en": "sexual and marital relations"
+            },
+            {
+              "de": "ätiologische Bedeutung",
+              "fa": "اهمیتِ سبب‌شناختی",
+              "en": "aetiological part"
+            },
+            {
+              "de": "Sexualität",
+              "fa": "جنسیت",
+              "en": "sexuality"
+            },
+            {
+              "de": "psychischer Traumen",
+              "fa": "تروماهای روانی",
+              "en": "psychical traumas"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاع",
+              "en": "defence"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانیِ",
+              "en": "repressing"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصورات",
+              "en": "ideas"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهی",
+              "en": "consciousness"
+            },
+            {
+              "de": "Pathogenese der Hysterie",
+              "fa": "بیماری‌زاییِ هیستری",
+              "en": "pathogenesis of hysteria"
+            }
           ]
         },
         {
@@ -144,6 +253,38 @@
               "de": "Neurologen",
               "fa": "متخصصِ اعصاب"
             }
+          ],
+          "trilingual": [
+            {
+              "de": "Krankengeschichten",
+              "fa": "شرح‌حال‌های بالینی",
+              "en": "case histories"
+            },
+            {
+              "de": "theoretischer Erörterungen",
+              "fa": "مباحثِ نظری",
+              "en": "theoretical reflections"
+            },
+            {
+              "de": "therapeutischen Schlußkapitel",
+              "fa": "فصلِ پایانیِ مختصِ درمان",
+              "en": "final chapter on therapeutics"
+            },
+            {
+              "de": "Technik",
+              "fa": "فنِ",
+              "en": "technique"
+            },
+            {
+              "de": "kathartischen Methode",
+              "fa": "روشِ کاتارتیک",
+              "en": "cathartic method"
+            },
+            {
+              "de": "Neurologen",
+              "fa": "متخصصِ اعصاب",
+              "en": "neurologist"
+            }
           ]
         },
         {
@@ -176,6 +317,38 @@
             {
               "de": "Deutungen und Vermutungen",
               "fa": "تفسیرها و حدس‌های‌شان"
+            }
+          ],
+          "trilingual": [
+            {
+              "de": "Schwanken der Auffassung",
+              "fa": "تزلزلِ دیدگاه",
+              "en": "fluctuation in our views"
+            },
+            {
+              "de": "Tatsachen",
+              "fa": "واقعیات",
+              "en": "facts"
+            },
+            {
+              "de": "Grundanschauungen",
+              "fa": "دیدگاه‌های بنیادین",
+              "en": "basic reading"
+            },
+            {
+              "de": "Deutungen und Vermutungen",
+              "fa": "تفسیرها و حدس‌های‌شان",
+              "en": "interpretations and conjectures"
+            },
+            {
+              "de": "J. Breuer",
+              "fa": "ی. بروئر",
+              "en": "J. Breuer"
+            },
+            {
+              "de": "S. Freud",
+              "fa": "س. فروید",
+              "en": "S. Freud"
             }
           ]
         },
@@ -241,6 +414,63 @@
           ],
           "notes": [
             "۱. پیشگفتارِ بروئر بر چاپِ دوم، که در GW به‌صورتِ پانویسِ پیشگفتارِ فروید آمده است:\nDas Interesse, welches in steigendem Maße der Psychoanalyse entgegengebracht wird, scheint sich jetzt auch den „Studien über Hysterie“ zuzuwenden. Der Verleger wünscht eine Neuauflage des vergriffenen Buches. Es erscheint nun hier in unverändertem Neudrucke, obwohl die Anschauungen und Methoden, welche in der ersten Auflage dargestellt wurden, seitdem eine weit- und tiefgehende Entwicklung erfahren haben. Was mich selbst betrifft, so habe ich mich seit damals mit dem Gegenstande nicht aktiv beschäftigt, habe keinen Anteil an seiner bedeutsamen Entwicklung und wüßte dem 1895 Gegebenen nichts Neues hinzuzufügen. So konnte ich nur wünschen, daß meine beiden in dem Buche enthaltenen Abhandlungen bei der Neuauflage desselben in unverändertem Abdrucke wieder erscheinen mögen.\nعلاقه‌ای که به‌نحوی فزاینده به روان‌کاوی معطوف می‌شود، اکنون ظاهراً به «مطالعاتی درباره‌ی هیستری» نیز روی آورده است. ناشر خواهانِ چاپِ تازه‌ای از کتابی است که نسخه‌های آن به اتمام رسیده‌اند. اکنون کتاب بدونِ تغییر تجدید چاپ می‌شود، هرچند دیدگاه‌ها و روش‌هایی که در چاپِ نخست عرضه شدند، از آن زمان تحولی دامنه‌دار و عمیق از سر گذرانده‌اند. در موردِ خودم، از آن هنگام به این موضوع فعالانه نپرداخته‌ام، در تحولِ مهمِ آن سهمی نداشته‌ام و چیز تازه‌ای نمی‌شناسم که بر آنچه در ۱۸۹۵ ارائه شد، بیفزایم. ازاین‌رو تنها می‌توانستم خواستارِ آن باشم که دو نوشتارِ من در این کتاب، در چاپِ تازه‌ی آن بی‌تغییر بازنشر شوند.\nدر RSE، پیشگفتارِ بروئر مستقل و پیش از پیشگفتارِ فروید چاپ شده است (جلد ۲، ص. xxix).\nRSE: The interest which, to an ever-increasing degree, is being directed to psychoanalysis seems now to be extending to these Studies on Hysteria. The publisher desires to bring out a new edition of the book, which is at present out of print. It appears now in a reprint, without any alterations, though the opinions and methods which were put forward in the first edition have since undergone far-reaching and profound developments. So far as I personally am concerned, I have since that time had no active dealings with the subject; I have had no part in its important development and I could add nothing fresh to what was written in 1895. So I have been able to do no more than express a wish that my two contributions to the volume should be reprinted without alteration."
+          ],
+          "trilingual": [
+            {
+              "de": "VORWORT ZUR ZWEITEN AUFLAGE",
+              "fa": "پیشگفتارِ چاپِ دوم",
+              "en": "PREFACE TO THE SECOND EDITION"
+            },
+            {
+              "de": "Irrtümer",
+              "fa": "خطا",
+              "en": "errors"
+            },
+            {
+              "de": "Katharsis",
+              "fa": "کاتارسیس",
+              "en": "catharsis"
+            },
+            {
+              "de": "psychosexuellen Momente",
+              "fa": "عواملِ روانی‌ـ‌جنسی",
+              "en": "psychosexual factors"
+            },
+            {
+              "de": "Infantilismus",
+              "fa": "صبغه‌ی کودکانه",
+              "en": "infantilism"
+            },
+            {
+              "de": "Träume",
+              "fa": "رؤیاها",
+              "en": "dreams"
+            },
+            {
+              "de": "Symbolik des Unbewußten",
+              "fa": "نمادپردازیِ ناآگاه",
+              "en": "unconscious symbolism"
+            },
+            {
+              "de": "Psychoanalyse",
+              "fa": "روان‌کاوی",
+              "en": "psychoanalysis"
+            },
+            {
+              "de": "Studien über Hysterie",
+              "fa": "مطالعاتی درباره‌ی هیستری",
+              "en": "Studies on Hysteria"
+            },
+            {
+              "de": "Wien",
+              "fa": "وین",
+              "en": "Vienna"
+            },
+            {
+              "de": "Freud",
+              "fa": "فروید",
+              "en": "Freud"
+            }
           ]
         }
       ]
@@ -1103,8 +1333,8 @@
     {
       "id": "preliminary-II",
       "title_fa": "گزارشِ مقدماتی — بخش II",
-      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۸۶–۸۹ (صفحاتِ PDF: ۹۲–۹۵)",
-      "english_reference": "Revised Standard Edition, Vol. 2, Preliminary Communication pp. 7–9",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۸۶–۹۰ (صفحاتِ PDF: ۹۲–۹۶)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Preliminary Communication pp. 7–10",
       "paragraphs": [
         {
           "id": "p17",
@@ -1117,6 +1347,16 @@
               "de": "Usur",
               "fa": "فرسایشی",
               "en": "wearing-away process"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌هایی",
+              "en": "events experienced"
+            },
+            {
+              "de": "Erinnerungen an sie",
+              "fa": "خاطراتِ آن‌ها",
+              "en": "their recollection"
             }
           ]
         },
@@ -1161,6 +1401,86 @@
               "de": "affektive Betonung",
               "fa": "برجستگیِ عاطفیِ",
               "en": "affective tone"
+            },
+            {
+              "de": "Verblassen",
+              "fa": "رنگ‌باختن",
+              "en": "fading"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memory"
+            },
+            {
+              "de": "affizierende Ereignis",
+              "fa": "رخدادِ برانگیزاننده‌ی عاطفه",
+              "en": "event that provokes an affect"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنش",
+              "en": "reaction"
+            },
+            {
+              "de": "Affekte",
+              "fa": "عواطف",
+              "en": "affects"
+            },
+            {
+              "de": "Weinen",
+              "fa": "گریستن",
+              "en": "tears"
+            },
+            {
+              "de": "Racheakt",
+              "fa": "عملِ انتقام‌جویانه",
+              "en": "acts of revenge"
+            },
+            {
+              "de": "unterdrückt",
+              "fa": "سرکوب",
+              "en": "suppressed"
+            },
+            {
+              "de": "Affekt",
+              "fa": "عاطفه",
+              "en": "affect"
+            },
+            {
+              "de": "Beleidigung",
+              "fa": "اهانتی",
+              "en": "injury"
+            },
+            {
+              "de": "psychischen und körperlichen Folgen",
+              "fa": "پیامدهای روانی و جسمانی",
+              "en": "psychical and bodily consequences"
+            },
+            {
+              "de": "Trauma",
+              "fa": "تروما",
+              "en": "trauma"
+            },
+            {
+              "de": "adäquate Reaktion",
+              "fa": "واکنشی متناسب",
+              "en": "adequate reaction"
+            },
+            {
+              "de": "Surrogat",
+              "fa": "بدیلی",
+              "en": "substitute"
+            },
+            {
+              "de": "Reflex",
+              "fa": "بازتابِ",
+              "en": "reflex"
+            },
+            {
+              "de": "Beichte",
+              "fa": "اعتراف",
+              "en": "confession"
             }
           ],
           "notes": [
@@ -1210,6 +1530,46 @@
               "de": "begleitenden Affekt",
               "fa": "عاطفه‌ی همراه",
               "en": "accompanying affect"
+            },
+            {
+              "de": "Gesunden",
+              "fa": "فردِ سالم",
+              "en": "normal person"
+            },
+            {
+              "de": "Erinnerung daran",
+              "fa": "خاطره‌ی آن",
+              "en": "memory of such a trauma"
+            },
+            {
+              "de": "Erlebnissen",
+              "fa": "تجربه‌های",
+              "en": "experiences"
+            },
+            {
+              "de": "Wiederholung",
+              "fa": "تکرارِ",
+              "en": "repetition"
+            },
+            {
+              "de": "Kränkung",
+              "fa": "رنجیدگیْ",
+              "en": "humiliation"
+            },
+            {
+              "de": "Gefahr",
+              "fa": "خطر",
+              "en": "danger"
+            },
+            {
+              "de": "Rettung",
+              "fa": "نجات‌یافتن",
+              "en": "rescue"
+            },
+            {
+              "de": "Leistungen der Assoziation",
+              "fa": "کارکردهای تداعی",
+              "en": "process of association"
             }
           ]
         },
@@ -1229,6 +1589,36 @@
               "de": "Vorstellungen",
               "fa": "تصوراتی",
               "en": "ideas"
+            },
+            {
+              "de": "Verwischen",
+              "fa": "محوشدنِ",
+              "en": "effacement"
+            },
+            {
+              "de": "Eindrücke",
+              "fa": "تأثرات",
+              "en": "impressions"
+            },
+            {
+              "de": "Abblassen",
+              "fa": "رنگ‌باختنِ",
+              "en": "fading"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطرات",
+              "en": "memories"
+            },
+            {
+              "de": "affektiv",
+              "fa": "عاطفی",
+              "en": "affectively"
+            },
+            {
+              "de": "usuriert",
+              "fa": "می‌فرساید",
+              "en": "wears away"
             }
           ]
         },
@@ -1263,6 +1653,31 @@
               "de": "Hypnose",
               "fa": "هیپنوز",
               "en": "hypnosis"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطراتی",
+              "en": "memories"
+            },
+            {
+              "de": "Frische",
+              "fa": "تازگی‌ای",
+              "en": "freshness"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌ها",
+              "en": "experiences"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماران",
+              "en": "patients"
+            },
+            {
+              "de": "Lebhaftigkeit",
+              "fa": "زنده‌بودنِ",
+              "en": "vividness"
             }
           ]
         },
@@ -1321,7 +1736,750 @@
               "de": "Affektkraft",
               "fa": "نیروی عاطفیِ",
               "en": "affective strength"
+            },
+            {
+              "de": "erregt",
+              "fa": "برانگیخته",
+              "en": "excited"
+            },
+            {
+              "de": "Tagebuch",
+              "fa": "دفترِ خاطراتِ",
+              "en": "diary"
+            },
+            {
+              "de": "halluzinatorischer Deutlichkeit",
+              "fa": "وضوحی توهمی",
+              "en": "hallucinatory clarity"
+            },
+            {
+              "de": "Ereignisse",
+              "fa": "رخدادهای",
+              "en": "events"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطراتِ منفردِ",
+              "en": "memories"
+            },
+            {
+              "de": "Intaktheit",
+              "fa": "دست‌نخوردگی",
+              "en": "intact"
+            },
+            {
+              "de": "sinnlicher Stärke",
+              "fa": "نیروی حسیِ",
+              "en": "sensory force"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌های تازه",
+              "en": "new experiences"
             }
+          ]
+        },
+        {
+          "id": "p23",
+          "originalNumber": 23,
+          "de": "Den Grund hiefür können wir nur darin suchen, daß diese Erinnerungen in allen oben erörterten Beziehungen zur Usur eine Ausnahmsstellung einnehmen. Es zeigt sich nämlich, daß diese Erinnerungen Traumen entsprechen, welche nicht genügend „abreagiert“ worden sind, und bei näherem Eingehen auf die Gründe, welche dieses verhindert haben, können wir mindestens zwei Reihen von Bedingungen auffinden, unter denen die Reaktion auf das Trauma unterblieben ist.",
+          "fa": "علتِ این امر را تنها در این می‌توان جست که این خاطرات، از حیثِ همه‌ی مناسباتی که در بالا درباره‌ی فرسایش بررسی کردیم، جایگاهی استثنایی دارند. زیرا آشکار می‌شود که این خاطراتْ متناظر با تروماهایی هستند که به اندازه‌ی کافی «واکنش‌زدایی» نشده‌اند؛ و با بررسیِ دقیق‌ترِ عللی که مانعِ آن شده‌اند، دست‌کم دو دسته از شرایط را می‌توانیم بیابیم که تحتِ آن‌ها واکنش به تروما صورت نگرفته است.",
+          "en": "This can only be explained on the view that these memories constitute an exception in their relation to all the wearing-away processes which we have discussed above. It appears, that is to say, that these memories correspond to traumas that have not been sufficiently abreacted; and if we enter more closely into the reasons which have prevented this, we find at least two sets of conditions under which the reaction to the trauma fails to occur.",
+          "trilingual": [
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطرات",
+              "en": "memories"
+            },
+            {
+              "de": "Usur",
+              "fa": "فرسایش",
+              "en": "wearing-away processes"
+            },
+            {
+              "de": "Ausnahmsstellung",
+              "fa": "جایگاهی استثنایی",
+              "en": "exception"
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماهایی",
+              "en": "traumas"
+            },
+            {
+              "de": "abreagiert",
+              "fa": "واکنش‌زدایی",
+              "en": "abreacted"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنش",
+              "en": "reaction"
+            },
+            {
+              "de": "Trauma",
+              "fa": "تروما",
+              "en": "trauma"
+            },
+            {
+              "de": "Bedingungen",
+              "fa": "شرایط",
+              "en": "conditions"
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "originalNumber": 24,
+          "de": "Zur ersten Gruppe rechnen wir jene Fälle, in denen die Kranken auf psychische Traumen nicht reagiert haben, weil die Natur des Traumas eine Reaktion ausschloß, wie beim unersetzlich erscheinenden Verlust einer geliebten Person, oder weil die sozialen Verhältnisse eine Reaktion unmöglich machten, oder weil es sich um Dinge handelte, die der Kranke vergessen wollte, die er darum absichtlich aus seinem bewußten Denken verdrängte, hemmte und unterdrückte. Gerade solche peinliche Dinge findet man dann in der Hypnose als Grundlage hysterischer Phänomene (hysterische Delirien der Heiligen und Nonnen, der enthaltsamen Frauen, der wohlerzogenen Kinder).",
+          "fa": "در دسته‌ی نخست، مواردی را قرار می‌دهیم که بیماران به تروماهای روانی واکنش نشان نداده‌اند، زیرا ماهیتِ تروما هر واکنشی را منتفی می‌کرد، مانندِ فقدانِ ظاهراً جبران‌ناپذیرِ شخصی محبوب؛ یا زیرا مناسباتِ اجتماعی واکنش را ناممکن می‌ساخت؛ یا زیرا پای اموری در میان بود که بیمار می‌خواست فراموش‌شان کند و ازاین‌رو عامدانه آن‌ها را از تفکرِ آگاهانه‌ی خود واپس می‌راند، بازمی‌داشت و سرکوب می‌کرد. درست چنین امورِ دردآوری را سپس در هیپنوز به‌منزله‌ی بنیادِ پدیده‌های هیستریک می‌یابیم (هذیان‌های هیستریکِ قدیسان و راهبه‌ها، زنانِ پرهیزگار و کودکانِ نیک‌تربیت).",
+          "en": "In the first group are those cases in which the patients have not reacted to a psychical trauma because the nature of the trauma excluded a reaction, as in the case of the apparently irreparable loss of a loved person or because social circumstances made a reaction impossible or because it was a question of things which the patient wished to forget, and therefore intentionally repressed¹ from his conscious thought and inhibited [hemmte]ᵀ and suppressed. It is precisely distressing things of this kind that, under hypnosis, we find are the basis of hysterical phenomena (e.g. hysterical deliria in saints and nuns, continent women and well-brought-up children).",
+          "trilingual": [
+            {
+              "de": "psychische Traumen",
+              "fa": "تروماهای روانی",
+              "en": "psychical trauma"
+            },
+            {
+              "de": "Verlust",
+              "fa": "فقدانِ",
+              "en": "loss"
+            },
+            {
+              "de": "geliebten Person",
+              "fa": "شخصی محبوب",
+              "en": "loved person"
+            },
+            {
+              "de": "sozialen Verhältnisse",
+              "fa": "مناسباتِ اجتماعی",
+              "en": "social circumstances"
+            },
+            {
+              "de": "vergessen",
+              "fa": "فراموش‌شان",
+              "en": "forget"
+            },
+            {
+              "de": "absichtlich",
+              "fa": "عامدانه",
+              "en": "intentionally"
+            },
+            {
+              "de": "bewußten Denken",
+              "fa": "تفکرِ آگاهانه‌ی",
+              "en": "conscious thought"
+            },
+            {
+              "de": "verdrängte",
+              "fa": "واپس می‌راند",
+              "en": "repressed"
+            },
+            {
+              "de": "hemmte",
+              "fa": "بازمی‌داشت",
+              "en": "inhibited"
+            },
+            {
+              "de": "unterdrückte",
+              "fa": "سرکوب می‌کرد",
+              "en": "suppressed"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "hysterischer Phänomene",
+              "fa": "پدیده‌های هیستریک",
+              "en": "hysterical phenomena"
+            },
+            {
+              "de": "hysterische Delirien",
+              "fa": "هذیان‌های هیستریکِ",
+              "en": "hysterical deliria"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ ویراستارانِ RSE (ص. ۹): این نخستین ظهورِ واژه‌ی verdrängte (واپس‌رانده) در معنایی است که بعدها معنای روان‌کاوانه‌ی آن شد. مفهومِ آن، نه خودِ اصطلاح، پیش‌تر در پیش‌نویسِ مشترکِ بروئر و فروید در نوامبرِ ۱۸۹۲ (1940d) به‌کار رفته بود. اولین کاربردِ منتشرشده‌ی خودِ فروید در بخشِ اولِ مقاله‌ی روان‌نژندی‌های دفاعی (1894a) بود؛ در مطالعاتی درباره‌ی هیستری نیز بارها آمده است (از جمله ص. ۱۰۲ و ۱۳۰). در آن زمان واپس‌رانی معادلِ دفاع (Abwehr) بود؛ چنان‌که در پیشگفتارِ چاپِ نخست (ص. xxvii) آمده است، هرچند واژه‌ی دفاع در گزارشِ مقدماتی نیامده است. بروئر نیز هر دو اصطلاح را در فصلِ نظری به کار می‌برد (ص. ۱۹۱ و ۲۱۹). قیدِ عامدانه (absichtlich) یا ارادی (willkürlich) در کاربردهای آغازین، به وجودِ انگیزه اشاره دارد و لزوماً متضمنِ قصدِ آگاهانه نیست. فروید در ۱۸۹۴ از کوششِ ارادی با انگیزه‌ای مشخص سخن می‌گوید (RSE 3, 44) و در ۱۸۹۶ سازوکارِ روانیِ دفاع را صراحتاً ناآگاه می‌خواند (RSE 3, 173). درباره‌ی منشأ مفهومِ واپس‌رانی نیز بنگرید به مقدمه‌ی ویراستاران، ص. xxii."
+          ]
+        },
+        {
+          "id": "p25",
+          "originalNumber": 25,
+          "de": "Die zweite Reihe von Bedingungen wird nicht durch den Inhalt der Erinnerungen, sondern durch die psychischen Zustände bestimmt, mit welchen die entsprechenden Erlebnisse beim Kranken zusammengetroffen haben. Als Veranlassung hysterischer Symptome findet man nämlich in der Hypnose auch Vorstellungen, welche, an sich nicht bedeutungsvoll, ihre Erhaltung dem Umstände danken, daß sie in schweren lähmenden Affekten, wie z. B. Schreck, entstanden sind, oder direkt in abnormen psychischen Zuständen, wie im halbhypnotischen Dämmerzustande des Wachträumens, in Autohypnosen u. dgl. Hier ist es die Natur dieser Zustände, welche eine Reaktion auf das Geschehnis unmöglich machte.",
+          "fa": "دسته‌ی دومِ شرایطْ نه با محتوای خاطرات، بلکه با حالاتِ روانی‌ای تعیین می‌شود که تجربه‌های مربوطه در بیمار با آن‌ها مقارن شده‌اند. زیرا در هیپنوز به‌منزله‌ی موجبِ نشانه‌های هیستریک، تصوراتی را نیز می‌یابیم که فی‌نفسه واجدِ اهمیت نیستند، اما حفظ‌شدنِ خود را مدیونِ آن‌اند که در عواطفِ شدیدِ فلج‌کننده، مانندِ هراس، یا مستقیماً در حالاتِ روانیِ نابهنجار، مانندِ حالتِ نیمه‌هیپنوتیکِ گرگ‌ومیشِ رؤیابافی در بیداری، خودهیپنوزها و مانندِ آن پدید آمده‌اند. در اینجا ماهیتِ این حالات بود که واکنش به رخداد را ناممکن ساخت.",
+          "en": "The second group of conditions are determined, not by the content of the memories but by the psychical states in which the patient received the experiences in question. For we find, under hypnosis, among the causes of hysterical symptoms ideas which are not in themselves significant, but whose persistence is due to the fact that they originated during the prevalence of severely paralysing affects, such as fright, or during positively abnormal psychical states, such as the semi-hypnotic twilight state of daydreaming, autohypnoses, and so on. In such cases it is the nature of the states which makes a reaction to the event impossible.",
+          "trilingual": [
+            {
+              "de": "Inhalt der Erinnerungen",
+              "fa": "محتوای خاطرات",
+              "en": "content of the memories"
+            },
+            {
+              "de": "psychischen Zustände",
+              "fa": "حالاتِ روانی‌ای",
+              "en": "psychical states"
+            },
+            {
+              "de": "hysterischer Symptome",
+              "fa": "نشانه‌های هیستریک",
+              "en": "hysterical symptoms"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصوراتی",
+              "en": "ideas"
+            },
+            {
+              "de": "Erhaltung",
+              "fa": "حفظ‌شدنِ",
+              "en": "persistence"
+            },
+            {
+              "de": "lähmenden Affekten",
+              "fa": "عواطفِ شدیدِ فلج‌کننده",
+              "en": "paralysing affects"
+            },
+            {
+              "de": "Schreck",
+              "fa": "هراس",
+              "en": "fright"
+            },
+            {
+              "de": "abnormen psychischen Zuständen",
+              "fa": "حالاتِ روانیِ نابهنجار",
+              "en": "abnormal psychical states"
+            },
+            {
+              "de": "halbhypnotischen Dämmerzustande",
+              "fa": "حالتِ نیمه‌هیپنوتیکِ گرگ‌ومیشِ",
+              "en": "semi-hypnotic twilight state"
+            },
+            {
+              "de": "Wachträumens",
+              "fa": "رؤیابافی در بیداری",
+              "en": "daydreaming"
+            },
+            {
+              "de": "Autohypnosen",
+              "fa": "خودهیپنوزها",
+              "en": "autohypnoses"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنش",
+              "en": "reaction"
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "originalNumber": 26,
+          "de": "Beiderlei Bedingungen können natürlich auch zusammentreffen und treffen in der Tat oftmals zusammen. Dies ist der Fall, wenn ein an sich wirksames Trauma in einen Zustand von schwerem, lähmendem Affekt oder von verändertem Bewußtsein fällt; es scheint aber auch so zuzugehen, daß durch das psychische Trauma bei vielen Personen einer jener abnormen Zustände hervorgerufen wird, welcher dann seinerseits die Reaktion unmöglich macht.",
+          "fa": "البته هر دو گونه‌ی شرایط می‌توانند با یکدیگر مقارن شوند و در واقع اغلب چنین می‌شود. این امر هنگامی رخ می‌دهد که ترومایی فی‌نفسه مؤثر با حالتِ عاطفه‌ای شدید و فلج‌کننده یا با آگاهیِ تغییر‌یافته مقارن شود؛ اما ظاهراً چنین نیز رخ می‌دهد که ترومای روانی در بسیاری از اشخاص یکی از آن حالاتِ نابهنجار را برمی‌انگیزد که آن حالت نیز به نوبه‌ی خود واکنش را ناممکن می‌سازد.",
+          "en": "Both kinds of conditions may, of course, be simultaneously present, and this, in fact, often occurs. It is so when a trauma which is operative in itself takes place while a severely paralysing affect prevails or during a modified state of consciousness. But it also seems to be true that in many people a psychical trauma produces one of these abnormal states, which, in turn, makes reaction impossible.",
+          "trilingual": [
+            {
+              "de": "Bedingungen",
+              "fa": "شرایط",
+              "en": "conditions"
+            },
+            {
+              "de": "wirksames Trauma",
+              "fa": "ترومایی فی‌نفسه مؤثر",
+              "en": "trauma which is operative in itself"
+            },
+            {
+              "de": "schwerem, lähmendem Affekt",
+              "fa": "عاطفه‌ای شدید و فلج‌کننده",
+              "en": "severely paralysing affect"
+            },
+            {
+              "de": "verändertem Bewußtsein",
+              "fa": "آگاهیِ تغییر‌یافته",
+              "en": "modified state of consciousness"
+            },
+            {
+              "de": "psychische Trauma",
+              "fa": "ترومای روانی",
+              "en": "psychical trauma"
+            },
+            {
+              "de": "abnormen Zustände",
+              "fa": "حالاتِ نابهنجار",
+              "en": "abnormal states"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنش",
+              "en": "reaction"
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "originalNumber": 27,
+          "de": "Beiden Gruppen von Bedingungen ist aber gemeinsam, daß die nicht durch Reaktion erledigten psychischen Traumen auch der Erledigung durch assoziative Verarbeitung entbehren müssen. In der ersten Gruppe ist es der Vorsatz des Kranken, welcher die peinlichen Erlebnisse vergessen will und dieselben somit möglichst von der Assoziation ausschließt, in der zweiten Gruppe gelingt diese assoziative Verarbeitung darum nicht, weil zwischen dem normalen Bewußtseinszustand und den pathologischen, in denen diese Vorstellungen entstanden sind, eine ausgiebige assoziative Verknüpfung nicht besteht. Wir werden sofort Anlaß haben, auf diese Verhältnisse weiter einzugehen.",
+          "fa": "اما وجهِ مشترکِ هر دو دسته از شرایط آن است که تروماهای روانی‌ای که از طریقِ واکنش فیصله نیافته‌اند، باید از فیصله‌یابی از طریقِ پردازشِ تداعی‌گرانه نیز محروم بمانند. در دسته‌ی نخست، قصدِ بیمارْ عاملِ این امر است؛ او می‌خواهد تجربه‌های دردآور را فراموش کند و ازاین‌رو تا حدِ امکان آن‌ها را از تداعی کنار می‌گذارد؛ در دسته‌ی دوم، این پردازشِ تداعی‌گرانه از آن رو موفق نمی‌شود که میانِ حالتِ بهنجارِ آگاهی و حالاتِ مرضی‌ای که این تصورات در آن‌ها پدید آمده‌اند، پیوندِ تداعی‌گرانه‌ی گسترده‌ای برقرار نیست. به‌زودی فرصت خواهیم یافت تا به این مناسبات بیشتر بپردازیم.",
+          "en": "Both of these groups of conditions, however, have in common the fact that the psychical traumas which have not been disposed of by reaction cannot be disposed of either by being worked over by means of association. In the first group the patient is determined to forget the distressing experiences and accordingly excludes them so far as possible from association; while in the second group the associative working over fails to occur because there is no extensive associative connection between the normal state of consciousness and the pathological ones in which the ideas made their appearance. We shall have occasion immediately to enter further into this matter.",
+          "trilingual": [
+            {
+              "de": "psychischen Traumen",
+              "fa": "تروماهای روانی‌ای",
+              "en": "psychical traumas"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنش",
+              "en": "reaction"
+            },
+            {
+              "de": "assoziative Verarbeitung",
+              "fa": "پردازشِ تداعی‌گرانه",
+              "en": "being worked over by means of association"
+            },
+            {
+              "de": "peinlichen Erlebnisse",
+              "fa": "تجربه‌های دردآور",
+              "en": "distressing experiences"
+            },
+            {
+              "de": "vergessen",
+              "fa": "فراموش",
+              "en": "forget"
+            },
+            {
+              "de": "Assoziation",
+              "fa": "تداعی",
+              "en": "association"
+            },
+            {
+              "de": "normalen Bewußtseinszustand",
+              "fa": "حالتِ بهنجارِ آگاهی",
+              "en": "normal state of consciousness"
+            },
+            {
+              "de": "pathologischen",
+              "fa": "مرضی‌ای",
+              "en": "pathological"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصورات",
+              "en": "ideas"
+            },
+            {
+              "de": "assoziative Verknüpfung",
+              "fa": "پیوندِ تداعی‌گرانه‌ی",
+              "en": "associative connection"
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "originalNumber": 28,
+          "de": "Man darf also sagen, daß die pathogen gewordenen Vorstellungen sich darum so frisch und affektkräftig erhalten, weil ihnen die normale Usur durch Abreagieren und durch Reproduktion in Zuständen ungehemmter Assoziation versagt ist.",
+          "fa": "پس رواست بگوییم تصوراتی که بیماری‌زا شده‌اند، از آن رو چنین تازه و واجدِ نیروی عاطفی باقی می‌مانند که از فرسایشِ بهنجار از طریقِ واکنش‌زدایی و بازتولید در حالاتِ تداعیِ بازداری‌نشده محروم‌اند.",
+          "en": "It may therefore be said that the ideas which have become pathological have persisted with such freshness and affective strength because they have been denied [versagt]ᵀ the normal wearing-away processes by means of abreaction and reproduction in states of uninhibited association.",
+          "trilingual": [
+            {
+              "de": "pathogen gewordenen Vorstellungen",
+              "fa": "تصوراتی که بیماری‌زا شده‌اند",
+              "en": "ideas which have become pathological"
+            },
+            {
+              "de": "affektkräftig",
+              "fa": "نیروی عاطفی",
+              "en": "affective strength"
+            },
+            {
+              "de": "Usur",
+              "fa": "فرسایشِ",
+              "en": "wearing-away processes"
+            },
+            {
+              "de": "Abreagieren",
+              "fa": "واکنش‌زدایی",
+              "en": "abreaction"
+            },
+            {
+              "de": "Reproduktion",
+              "fa": "بازتولید",
+              "en": "reproduction"
+            },
+            {
+              "de": "ungehemmter Assoziation",
+              "fa": "تداعیِ بازداری‌نشده",
+              "en": "uninhibited association"
+            },
+            {
+              "de": "versagt",
+              "fa": "محروم‌اند",
+              "en": "denied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preliminary-III",
+      "title_fa": "گزارشِ مقدماتی — بخش III",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۹۰–۹۲ (صفحاتِ PDF: ۹۶–۹۸)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Preliminary Communication pp. 10–12",
+      "paragraphs": [
+        {
+          "id": "p29",
+          "originalNumber": 29,
+          "de": "Als wir die Bedingungen mitteilten, welche nach unseren Erfahrungen dafür maßgebend sind, daß sich aus psychischen Traumen hysterische Phänomene entwickeln, mußten wir bereits von abnormen Zuständen des Bewußtseins sprechen, in denen solche pathogene Vorstellungen entstehen, und mußten die Tatsache hervorheben, daß die Erinnerung an das wirksame psychische Trauma nicht im normalen Gedächtnisse des Kranken, sondern im Gedächtnisse des Hypnotisierten zu finden ist. Je mehr wir uns nun mit diesen Phänomenen beschäftigten, desto sicherer wurde unsere Überzeugung, jene Spaltung des Bewußtseins, die bei den bekannten klassischen Fällen als double conscience so auffällig ist, bestehe in rudimentärer Weise bei jeder Hysterie, die Neigung zu dieser Dissoziation und damit zum Auftreten abnormer Bewußtseinszustände, die wir als „hypnoide“ zusammenfassen wollen, sei das Grundphänomen dieser Neurose. Wir treffen in dieser Anschauung mit Binet und den beiden Janet zusammen, über deren höchst merkwürdige Befunde bei Anästhetischen uns übrigens die Erfahrung mangelt.",
+          "fa": "هنگامی که شرایطی را گزارش کردیم که بنا بر تجربه‌های ما برای پدیدآمدنِ پدیده‌های هیستریک از تروماهای روانی تعیین‌کننده‌اند، از پیش ناگزیر شدیم از حالاتِ نابهنجارِ آگاهی سخن بگوییم که در آن‌ها چنین تصوراتِ بیماری‌زایی پدید می‌آیند؛ و ناگزیر شدیم این واقعیت را برجسته کنیم که خاطره‌ی ترومای روانیِ مؤثر، نه در حافظه‌ی بهنجارِ بیمار، بلکه در حافظه‌ی شخصِ هیپنوتیزم‌شده یافت می‌شود. هرچه بیشتر به این پدیده‌ها پرداختیم، یقینِ ما استوارتر شد که آن شکافتگیِ آگاهی، که در مواردِ کلاسیکِ شناخته‌شده به‌صورتِ آگاهیِ دوگانه (double conscience) بسیار چشمگیر است، در هر هیستری به‌صورتی ابتدایی وجود دارد؛ و اینکه گرایش به این گسستگی و بدین‌سان به ظهورِ حالاتِ نابهنجارِ آگاهی، که می‌خواهیم آن‌ها را تحتِ عنوانِ «هیپنوئید» گرد آوریم، پدیده‌ی بنیادیِ این روان‌نژندی است. در این دیدگاه با بینه و هر دو ژانه توافق داریم؛ هرچند در موردِ یافته‌های بسیار شگفت‌آورِ آنان نزدِ مبتلایان به بی‌حسی، تجربه‌ای نداریم.",
+          "en": "We have stated the conditions which, as our experience shows, are responsible for the development of hysterical phenomena from psychical traumas. In so doing, we have already been obliged to speak of abnormal states of consciousness in which these pathogenic ideas arise, and to emphasize the fact that the recollection of the operative psychical trauma is not to be found in the patient’s normal memory but in his memory when he is hypnotized. The longer we have been occupied with these phenomena the more we have become convinced that the splitting of consciousness which is so striking in the well-known classical cases under the form of ‘double conscience’¹ is present to a rudimentary degree in every hysteria, and that a tendency to such a dissociation, and with it the emergence of abnormal states of consciousness (which we shall bring together under the term ‘hypnoid’) is the basic phenomenon of this neurosis. In these views we concur with Binet and the two Janets,² though we have had no experience of the remarkable findings they have made on anaesthetic patients.",
+          "trilingual": [
+            {
+              "de": "psychischen Traumen",
+              "fa": "تروماهای روانی",
+              "en": "psychical traumas"
+            },
+            {
+              "de": "hysterische Phänomene",
+              "fa": "پدیده‌های هیستریک",
+              "en": "hysterical phenomena"
+            },
+            {
+              "de": "abnormen Zuständen des Bewußtseins",
+              "fa": "حالاتِ نابهنجارِ آگاهی",
+              "en": "abnormal states of consciousness"
+            },
+            {
+              "de": "pathogene Vorstellungen",
+              "fa": "تصوراتِ بیماری‌زایی",
+              "en": "pathogenic ideas"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "recollection"
+            },
+            {
+              "de": "wirksame psychische Trauma",
+              "fa": "ترومای روانیِ مؤثر",
+              "en": "operative psychical trauma"
+            },
+            {
+              "de": "normalen Gedächtnisse",
+              "fa": "حافظه‌ی بهنجارِ",
+              "en": "normal memory"
+            },
+            {
+              "de": "Hypnotisierten",
+              "fa": "هیپنوتیزم‌شده",
+              "en": "hypnotized"
+            },
+            {
+              "de": "Spaltung des Bewußtseins",
+              "fa": "شکافتگیِ آگاهی",
+              "en": "splitting of consciousness"
+            },
+            {
+              "de": "double conscience",
+              "fa": "آگاهیِ دوگانه",
+              "en": "double conscience"
+            },
+            {
+              "de": "rudimentärer",
+              "fa": "ابتدایی",
+              "en": "rudimentary"
+            },
+            {
+              "de": "Dissoziation",
+              "fa": "گسستگی",
+              "en": "dissociation"
+            },
+            {
+              "de": "hypnoide",
+              "fa": "هیپنوئید",
+              "en": "hypnoid"
+            },
+            {
+              "de": "Grundphänomen",
+              "fa": "پدیده‌ی بنیادیِ",
+              "en": "basic phenomenon"
+            },
+            {
+              "de": "Neurose",
+              "fa": "روان‌نژندی",
+              "en": "neurosis"
+            },
+            {
+              "de": "Binet",
+              "fa": "بینه",
+              "en": "Binet"
+            },
+            {
+              "de": "Janet",
+              "fa": "ژانه",
+              "en": "Janets"
+            },
+            {
+              "de": "Anästhetischen",
+              "fa": "مبتلایان به بی‌حسی",
+              "en": "anaesthetic patients"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE (ص. ۱۱): اصطلاحِ فرانسوی به معنای آگاهیِ دوگانه.",
+            "۲. یادداشتِ RSE: پی‌یر و ژول ژانه."
+          ]
+        },
+        {
+          "id": "p30",
+          "originalNumber": 30,
+          "de": "Wir möchten also dem oft ausgesprochenen Satze: „Die Hypnose ist artefizielle Hysterie“ einen andern an die Seite stellen: Grundlage und Bedingung der Hysterie ist die Existenz von hypnoiden Zuständen. Diese hypnoiden Zustände stimmen, bei aller Verschiedenheit, untereinander und mit der Hypnose in dem einen Punkte überein, daß die in ihnen auftauchenden Vorstellungen sehr intensiv, aber von dem Assoziativverkehr mit dem übrigen Bewußtseinsinhalt abgesperrt sind. Untereinander sind diese hypnoiden Zustände assoziierbar, und deren Vorstellungsinhalt mag auf diesem Wege verschieden hohe Grade von psychischer Organisation erreichen. Im übrigen dürfte ja die Natur dieser Zustände und der Grad ihrer Abschließung von den übrigen Bewußtseinsvorgängen in ähnlicher Weise variieren, wie wir es bei der Hypnose sehen, die sich von leichter Somnolenz bis zum Somnambulismus, von der vollen Erinnerung bis zur absoluten Amnesie erstreckt.",
+          "fa": "پس مایلیم در کنارِ گزاره‌ی بارها بیان‌شده‌ی «هیپنوزْ هیستریِ مصنوعی است»، گزاره‌ی دیگری قرار دهیم: مبنا و شرطِ هیستری، وجودِ حالاتِ هیپنوئید است. این حالاتِ هیپنوئید، با وجودِ همه‌ی تفاوت‌هایشان، با یکدیگر و با هیپنوز در یک نکته اشتراک دارند: تصوراتی که در آن‌ها پدیدار می‌شوند بسیار شدیدند، اما از مراوده‌ی تداعی‌گرانه با باقیِ محتوای آگاهی جدا شده‌اند. این حالاتِ هیپنوئید با یکدیگر تداعی‌پذیرند و محتوای تصوریِ آن‌ها ممکن است از این راه به درجاتِ متفاوتی از سازمان‌یافتگیِ روانی برسد. گذشته از این، ماهیتِ این حالات و درجه‌ی جداییِ آن‌ها از دیگر فرایندهای آگاهی احتمالاً به همان شیوه‌ای تغییر می‌کند که در هیپنوز می‌بینیم؛ هیپنوزی که از خواب‌آلودگیِ خفیف تا خوابگردی، و از یادآوریِ کامل تا فراموشیِ مطلق امتداد دارد.",
+          "en": "We should like to balance the familiar thesis that hypnosis is an artificial hysteria by another – the basis and sine qua non of hysteria is the existence of hypnoid states. These hypnoid states share with one another and with hypnosis, however much they may differ in other respects, one common feature: the ideas which emerge in them are very intense but are cut off from associative communication with the rest of the content of consciousness. Associations may take place between these hypnoid states, and their ideational content can in this way reach a more or less high degree of psychical organization. Moreover, the nature of these states and the extent to which they are cut off from the remaining conscious processes must be supposed to vary just as happens in hypnosis, which ranges from a light drowsiness to somnambulism, from complete recollection to total amnesia.",
+          "trilingual": [
+            {
+              "de": "artefizielle Hysterie",
+              "fa": "هیستریِ مصنوعی",
+              "en": "artificial hysteria"
+            },
+            {
+              "de": "Grundlage und Bedingung",
+              "fa": "مبنا و شرطِ",
+              "en": "basis and sine qua non"
+            },
+            {
+              "de": "hypnoiden Zuständen",
+              "fa": "حالاتِ هیپنوئید",
+              "en": "hypnoid states"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوزْ",
+              "en": "hypnosis"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصوراتی",
+              "en": "ideas"
+            },
+            {
+              "de": "Assoziativverkehr",
+              "fa": "مراوده‌ی تداعی‌گرانه",
+              "en": "associative communication"
+            },
+            {
+              "de": "Bewußtseinsinhalt",
+              "fa": "محتوای آگاهی",
+              "en": "content of consciousness"
+            },
+            {
+              "de": "Vorstellungsinhalt",
+              "fa": "محتوای تصوریِ",
+              "en": "ideational content"
+            },
+            {
+              "de": "psychischer Organisation",
+              "fa": "سازمان‌یافتگیِ روانی",
+              "en": "psychical organization"
+            },
+            {
+              "de": "Bewußtseinsvorgängen",
+              "fa": "فرایندهای آگاهی",
+              "en": "conscious processes"
+            },
+            {
+              "de": "Somnolenz",
+              "fa": "خواب‌آلودگیِ",
+              "en": "drowsiness"
+            },
+            {
+              "de": "Somnambulismus",
+              "fa": "خوابگردی",
+              "en": "somnambulism"
+            },
+            {
+              "de": "vollen Erinnerung",
+              "fa": "یادآوریِ کامل",
+              "en": "complete recollection"
+            },
+            {
+              "de": "absoluten Amnesie",
+              "fa": "فراموشیِ مطلق",
+              "en": "total amnesia"
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "originalNumber": 31,
+          "de": "Bestehen solche hypnoide Zustände schon vor der manifesten Erkrankung, so geben sie den Boden ab, auf welchem der Affekt die pathogene Erinnerung mit ihren somatischen Folgeerscheinungen ansiedelt. Dies Verhalten entspricht der disponierten Hysterie. Es ergibt sich aber aus unseren Beobachtungen, daß ein schweres Trauma (wie das der traumatischen Neurose), eine mühevolle Unterdrückung (etwa des Sexualaffektes) auch bei dem sonst freien Menschen eine Abspaltung von Vorstellungsgruppen bewerkstelligen kann, und dies wäre der Mechanismus der psychisch akquirierten Hysterie. Zwischen den Extremen dieser beiden Formen muß man eine Reihe gelten lassen, innerhalb welcher die Leichtigkeit der Dissoziation bei dem betreffenden Individuum und die Affektgröße des Traumas in entgegengesetztem Sinne variieren.",
+          "fa": "اگر چنین حالاتِ هیپنوئیدی پیش از بیماریِ آشکار وجود داشته باشند، زمینه‌ای فراهم می‌کنند که عاطفهْ خاطره‌ی بیماری‌زا را با پدیده‌های جسمانیِ پیامدِ آن در خود مستقر می‌سازد. این وضعْ متناظر با هیستریِ مبتنی بر آمادگی است. اما از مشاهداتِ ما برمی‌آید که ترومایی شدید (مانندِ ترومای روان‌نژندیِ تروماتیک)، یا سرکوبی پرمشقت (مثلاً سرکوبِ عاطفه‌ی جنسی)، حتی در انسانی که از جهاتِ دیگر مبراست، می‌تواند جداییِ گروه‌های تصورات را پدید آورد؛ و این سازوکارِ هیستریِ اکتسابیِ روانی خواهد بود. میانِ دو حدِ نهاییِ این دو صورت باید طیفی را پذیرفت که در آن سهولتِ گسستگی در فردِ مربوطه و مقدارِ عاطفیِ تروما در جهت‌های مخالف تغییر می‌کنند.",
+          "en": "If hypnoid states of this kind are already present before the onset of the manifest illness, they provide the soil in which the affect plants the pathogenic memory with its consequent somatic phenomena. This corresponds to dispositional hysteria. We have found, however, that a severe trauma (such as occurs in a traumatic neurosis) or a laborious suppression (as of a sexual affect, for instance) can bring about a splitting off of groups of ideas even in people who are in other respects unaffected; and this would be the mechanism of psychically acquired hysteria. Between the extremes of these two forms we must assume the existence of a series of cases within which the liability to dissociation in the subject and the affective magnitude of the trauma vary inversely.",
+          "trilingual": [
+            {
+              "de": "hypnoide Zustände",
+              "fa": "حالاتِ هیپنوئیدی",
+              "en": "hypnoid states"
+            },
+            {
+              "de": "manifesten Erkrankung",
+              "fa": "بیماریِ آشکار",
+              "en": "manifest illness"
+            },
+            {
+              "de": "Affekt",
+              "fa": "عاطفهْ",
+              "en": "affect"
+            },
+            {
+              "de": "pathogene Erinnerung",
+              "fa": "خاطره‌ی بیماری‌زا",
+              "en": "pathogenic memory"
+            },
+            {
+              "de": "somatischen Folgeerscheinungen",
+              "fa": "پدیده‌های جسمانیِ پیامدِ آن",
+              "en": "consequent somatic phenomena"
+            },
+            {
+              "de": "disponierten Hysterie",
+              "fa": "هیستریِ مبتنی بر آمادگی",
+              "en": "dispositional hysteria"
+            },
+            {
+              "de": "schweres Trauma",
+              "fa": "ترومایی شدید",
+              "en": "severe trauma"
+            },
+            {
+              "de": "traumatischen Neurose",
+              "fa": "روان‌نژندیِ تروماتیک",
+              "en": "traumatic neurosis"
+            },
+            {
+              "de": "mühevolle Unterdrückung",
+              "fa": "سرکوبی پرمشقت",
+              "en": "laborious suppression"
+            },
+            {
+              "de": "Sexualaffektes",
+              "fa": "عاطفه‌ی جنسی",
+              "en": "sexual affect"
+            },
+            {
+              "de": "Abspaltung",
+              "fa": "جداییِ",
+              "en": "splitting off"
+            },
+            {
+              "de": "Vorstellungsgruppen",
+              "fa": "گروه‌های تصورات",
+              "en": "groups of ideas"
+            },
+            {
+              "de": "psychisch akquirierten Hysterie",
+              "fa": "هیستریِ اکتسابیِ روانی",
+              "en": "psychically acquired hysteria"
+            },
+            {
+              "de": "Dissoziation",
+              "fa": "گسستگی",
+              "en": "dissociation"
+            },
+            {
+              "de": "Affektgröße",
+              "fa": "مقدارِ عاطفیِ",
+              "en": "affective magnitude"
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "originalNumber": 32,
+          "de": "Wir wissen nichts Neues darüber zu sagen, worin die disponierenden hypnoiden Zustände begründet sind. Sie entwickeln sich oft, sollten wir meinen, aus dem auch bei Gesunden so häufigen „Tagträumen“, zu dem z. B. die weiblichen Handarbeiten so viel Anlaß bieten. Die Frage, weshalb die „pathologischen Assoziationen“, die sich in solchen Zuständen bilden, so feste sind und die somatischen Vorgänge so viel stärker beeinflussen, als wir es sonst von Vorstellungen gewohnt sind, fällt zusammen mit dem Probleme der Wirksamkeit hypnotischer Suggestionen überhaupt. Unsere Erfahrungen bringen hierüber nichts Neues; sie beleuchten dagegen den Widerspruch zwischen dem Satze: „Hysterie ist eine Psychose“, und der Tatsache, daß man unter den Hysterischen die geistig klarsten, willensstärksten, charaktervollsten und kritischsten Menschen finden kann. In diesen Fällen ist solche Charakteristik richtig für das wache Denken des Menschen; in seinen hypnoiden Zuständen ist er alieniert, wie wir es alle im Traume sind. Aber während unsere Traumpsychosen unseren Wachzustand nicht beeinflussen, ragen die Produkte der hypnoiden Zustände als hysterische Phänomene ins wache Leben hinein.",
+          "fa": "درباره‌ی اینکه حالاتِ هیپنوئیدِ مستعدکننده بر چه چیزی مبتنی‌اند، سخنِ تازه‌ای نداریم. گمان می‌کنیم که این حالات اغلب از «رؤیابافی‌های روزانه» سرچشمه می‌گیرند که حتی در افرادِ سالم چنین فراوان‌اند و مثلاً کارهای دستیِ زنان زمینه‌ی بسیاری برای آن‌ها فراهم می‌آورد. این پرسش که چرا «تداعی‌های مرضی» تشکیل‌شده در چنین حالاتی تا این اندازه پایدارند و فرایندهای جسمانی را بسیار شدیدتر از آنچه معمولاً از تصورات انتظار داریم متأثر می‌سازند، با مسئله‌ی اثربخشیِ تلقین‌های هیپنوتیزمی به‌طورِ کلی منطبق است. تجربه‌های ما در این‌باره چیزِ تازه‌ای به همراه ندارند؛ در عوض تعارضِ میانِ گزاره‌ی «هیستریْ یک روان‌پریشی است» و این واقعیت را روشن می‌سازند که در میانِ افرادِ هیستریک می‌توان انسان‌هایی با روشن‌ترین ذهن، نیرومندترین اراده، استوارترین شخصیت و بیشترین تواناییِ انتقادی یافت. در این موارد، چنین توصیفی در موردِ تفکرِ بیدارِ انسان صادق است؛ در حالاتِ هیپنوئیدِ خودْ او ازخودبیگانه است، همان‌گونه که همه‌ی ما در رؤیا چنینیم. اما درحالی‌که روان‌پریشی‌های رؤیاییِ ما حالتِ بیداری‌مان را متأثر نمی‌سازند، فرآورده‌های حالاتِ هیپنوئید، به‌صورتِ پدیده‌های هیستریک، به زندگیِ بیدار راه می‌یابند.",
+          "en": "We have nothing new to say on the question of the origin of these dispositional hypnoid states. They often, it would seem, grow out of the daydreams which are so common even in healthy people and to which needlework and similar occupations render women especially prone. Why it is that the ‘pathological associations’ brought about in these states are so stable and why they have so much more influence on somatic processes than ideas are usually found to do – these questions coincide with the general problem of the effectiveness of hypnotic suggestions. Our observations contribute nothing fresh on this subject. But they throw a light on the contradiction between the dictum ‘hysteria is a psychosis’ and the fact that among hysterics may be found people of the clearest intellect, strongest will, greatest character and highest critical power. This characterization holds good of their waking thoughts; but in their hypnoid states they are insane, as we all are in dreams. Whereas, however, our dream psychoses have no effect upon our waking state, the products of hypnoid states intrude into waking life in the form of hysterical symptoms.¹",
+          "trilingual": [
+            {
+              "de": "disponierenden hypnoiden Zustände",
+              "fa": "حالاتِ هیپنوئیدِ مستعدکننده",
+              "en": "dispositional hypnoid states"
+            },
+            {
+              "de": "Tagträumen",
+              "fa": "رؤیابافی‌های روزانه",
+              "en": "daydreams"
+            },
+            {
+              "de": "pathologischen Assoziationen",
+              "fa": "تداعی‌های مرضی",
+              "en": "pathological associations"
+            },
+            {
+              "de": "somatischen Vorgänge",
+              "fa": "فرایندهای جسمانی",
+              "en": "somatic processes"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصورات",
+              "en": "ideas"
+            },
+            {
+              "de": "hypnotischer Suggestionen",
+              "fa": "تلقین‌های هیپنوتیزمی",
+              "en": "hypnotic suggestions"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستریْ",
+              "en": "hysteria"
+            },
+            {
+              "de": "Psychose",
+              "fa": "روان‌پریشی",
+              "en": "psychosis"
+            },
+            {
+              "de": "Hysterischen",
+              "fa": "افرادِ هیستریک",
+              "en": "hysterics"
+            },
+            {
+              "de": "wache Denken",
+              "fa": "تفکرِ بیدارِ",
+              "en": "waking thoughts"
+            },
+            {
+              "de": "alieniert",
+              "fa": "ازخودبیگانه",
+              "en": "insane"
+            },
+            {
+              "de": "Traumpsychosen",
+              "fa": "روان‌پریشی‌های رؤیاییِ",
+              "en": "dream psychoses"
+            },
+            {
+              "de": "Wachzustand",
+              "fa": "حالتِ بیداری‌مان",
+              "en": "waking state"
+            },
+            {
+              "de": "hysterische Phänomene",
+              "fa": "پدیده‌های هیستریک",
+              "en": "hysterical symptoms"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE (ص. ۱۲): پیش‌نویسِ مقدماتیِ این بخش از نوشتار در یادداشتی که پس از مرگ منتشر شده (Freud, 1941b [1892]) و عنوانِ «III» دارد باقی مانده است؛ RSE، جلد ۱، ص. ۱۷۷ و بعد."
           ]
         }
       ]
