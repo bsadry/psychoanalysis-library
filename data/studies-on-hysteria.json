@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۸۰ (صفحاتِ PDF: ۸۳–۸۶؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–7",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۱۶؛ گزارشِ مقدماتی، بخش I کامل شد",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۸۹ (صفحاتِ PDF: ۸۳–۹۵؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–9",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۲؛ گزارشِ مقدماتی، بخش II در دستِ تکمیل",
   "chapters": [
     {
       "id": "prefaces",
@@ -1095,6 +1095,232 @@
               "de": "Reminiszenzen",
               "fa": "خاطراتِ گذشته",
               "en": "reminiscences"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preliminary-II",
+      "title_fa": "گزارشِ مقدماتی — بخش II",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۸۶–۸۹ (صفحاتِ PDF: ۹۲–۹۵)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Preliminary Communication pp. 7–9",
+      "paragraphs": [
+        {
+          "id": "p17",
+          "originalNumber": 17,
+          "de": "Es erscheint zunächst wunderlich, daß längst vergangene Erlebnisse so intensiv wirken sollen; daß die Erinnerungen an sie nicht der Usur unterliegen sollen, der wir doch alle unsere Erinnerungen verfallen sehen. Vielleicht gewinnen wir durch folgende Erwägungen einiges Verständnis für diese Tatsachen.",
+          "fa": "در نگاهِ نخست شگفت‌آور می‌نماید که تجربه‌هایی که دیری از آن‌ها گذشته است، چنین شدید اثر بگذارند؛ و خاطراتِ آن‌ها دستخوشِ فرسایشی نشوند که همه‌ی خاطراتِ خود را گرفتارِ آن می‌بینیم. شاید با ملاحظاتِ زیر بتوانیم تا اندازه‌ای به فهمِ این واقعیات دست یابیم.",
+          "en": "At first sight it seems extraordinary that events experienced so long ago should continue to operate so intensely – that their recollection should not be liable to the wearing-away process to which, after all, we see all our memories succumb. The following considerations may perhaps make this a little more intelligible.",
+          "trilingual": [
+            {
+              "de": "Usur",
+              "fa": "فرسایشی",
+              "en": "wearing-away process"
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "originalNumber": 18,
+          "de": "Das Verblassen oder Affektloswerden einer Erinnerung hängt von mehreren Faktoren ab. Vor allem ist dafür von Wichtigkeit, ob auf das affizierende Ereignis energisch reagiert wurde oder nicht. Wir verstehen hier unter Reaktion die ganze Reihe willkürlicher und unwillkürlicher Reflexe, in denen sich erfahrungsgemäß die Affekte entladen: vom Weinen bis zum Racheakt. Erfolgt diese Reaktion in genügendem Ausmaße, so schwindet dadurch ein großer Teil des Affektes; unsere Sprache bezeugt diese Tatsache der täglichen Beobachtung durch die Ausdrücke „sich austoben, ausweinen“ u. dgl. Wird die Reaktion unterdrückt, so bleibt der Affekt mit der Erinnerung verbunden. Eine Beleidigung, die vergolten ist, wenn auch nur durch Worte, wird anders erinnert, als eine, die hingenommen werden mußte. Die Sprache anerkennt auch diesen Unterschied in den psychischen und körperlichen Folgen und bezeichnet höchst charakteristischerweise eben das schweigend erduldete Leiden als „Kränkung“. — Die Reaktion des Geschädigten auf das Trauma hat eigentlich nur dann eine völlig „kathartische“ Wirkung, wenn sie eine adäquate Reaktion ist, wie die Rache. Aber in der Sprache findet der Mensch ein Surrogat für die Tat, mit dessen Hilfe der Affekt nahezu ebenso „abreagiert“ werden kann. In anderen Fällen ist das Reden eben selbst der adäquate Reflex, als Klage und als Aussprache für die Pein eines Geheimnisses (Beichte!). Wenn solche Reaktion durch Tat, Worte, in leichtesten Fällen durch Weinen nicht erfolgt, so behält die Erinnerung an den Vorfall zunächst die affektive Betonung.",
+          "fa": "رنگ‌باختن یا بی‌عاطفه‌شدنِ یک خاطره به عواملِ متعددی بستگی دارد. پیش از هر چیز، در این امر مهم است که آیا به رخدادِ برانگیزاننده‌ی عاطفه واکنشی نیرومند نشان داده شده است یا نه. در اینجا از واکنشْ تمامیِ رشته‌ی بازتاب‌های ارادی و غیرارادی‌ای را مراد می‌کنیم که بنا بر تجربه، عواطف در آن‌ها تخلیه می‌شوند: از گریستن تا عملِ انتقام‌جویانه. اگر این واکنش به اندازه‌ی کافی صورت گیرد، بخشِ بزرگی از عاطفه بدین‌وسیله محو می‌شود؛ زبانِ ما با تعبیرهایی چون «خشمِ خود را بیرون ریختن، سیر گریستن» و مانندِ آن، بر این واقعیتِ مشهودِ روزمره گواهی می‌دهد. اگر واکنش سرکوب شود، عاطفه همچنان با خاطره پیوسته می‌ماند. اهانتی که تلافی شده است، ولو تنها با کلمات، به شیوه‌ای متفاوت از اهانتی به یاد آورده می‌شود که ناگزیر باید تحمل می‌شد. زبان این تفاوت را در پیامدهای روانی و جسمانی نیز به رسمیت می‌شناسد و به‌نحوی بسیار گویا، درست همان رنجی را که در سکوت تحمل شده است «رنجیدگی» می‌نامد. ــ واکنشِ آسیب‌دیده به تروما در واقع تنها هنگامی اثری کاملاً «کاتارتیک» دارد که واکنشی متناسب باشد، مانندِ انتقام. اما انسان در زبان بدیلی برای عمل می‌یابد که به یاریِ آن عاطفه را تقریباً به همان اندازه می‌توان «واکنش‌زدایی» کرد. در مواردِ دیگر، خودِ سخن‌گفتنْ بازتابِ متناسب است، به‌صورتِ شکوه یا به‌بیان‌آوردنِ رنجِ ناشی از رازی (اعتراف!). اگر چنین واکنشی از طریقِ عمل، کلمات یا در خفیف‌ترین موارد از طریقِ گریستن رخ ندهد، خاطره‌ی رخداد در وهله‌ی نخست برجستگیِ عاطفیِ خود را حفظ می‌کند.",
+          "en": "The fading of a memory or the losing of its affect depends on various factors. The most important of these is whether there has been an energetic reaction to the event that provokes an affect. By ‘reaction’ we here understand the whole class of voluntary and involuntary reflexes – from tears to acts of revenge – in which, as experience shows us, the affects are discharged [entladen]ᵀ. If this reaction takes place to a sufficient amount a large part of the affect disappears as a result. Linguistic usage bears witness to this fact of daily observation by such phrases as ‘to cry oneself out’ [‘sich ausweinen’], and to ‘blow off steam’ [‘sich austoben’, literally ‘to rage oneself out’]. If the reaction is suppressed, the affect remains attached to the memory. An injury that has been repaid, even if only in words, is recollected quite differently from one that has had to be accepted. Language recognizes this distinction, too, in its psychical and bodily consequences; it very characteristically describes an injury that has been suffered in silence as ‘a mortification’ [‘Kränkung’, literally ‘making ill’]. – The injured person’s reaction to the trauma only exercises a completely ‘cathartic’ effect if it is an adequate reaction – as, for instance, revenge. But language serves as a substitute for action [die Tat]ᵗ; by its help, an affect can be ‘abreacted’ almost as effectively.¹ In other cases speaking is itself the adequate reflex, when, for instance, it is a lamentation or giving utterance to a tormenting secret, e.g. a confession. If there is no such reaction, whether in deeds or words, or in the mildest cases in tears, any recollection of the event retains its affective tone to begin with.",
+          "trilingual": [
+            {
+              "de": "Affektloswerden",
+              "fa": "بی‌عاطفه‌شدنِ",
+              "en": "losing of its affect"
+            },
+            {
+              "de": "willkürlicher und unwillkürlicher Reflexe",
+              "fa": "بازتاب‌های ارادی و غیرارادی‌ای",
+              "en": "voluntary and involuntary reflexes"
+            },
+            {
+              "de": "entladen",
+              "fa": "تخلیه",
+              "en": "discharged"
+            },
+            {
+              "de": "Kränkung",
+              "fa": "رنجیدگی",
+              "en": "mortification"
+            },
+            {
+              "de": "kathartische",
+              "fa": "کاتارتیک",
+              "en": "cathartic"
+            },
+            {
+              "de": "abreagiert",
+              "fa": "واکنش‌زدایی",
+              "en": "abreacted"
+            },
+            {
+              "de": "affektive Betonung",
+              "fa": "برجستگیِ عاطفیِ",
+              "en": "affective tone"
+            }
+          ],
+          "notes": [
+            "۱. یادداشتِ RSE (ص. ۸): اصطلاحاتِ «کاتارسیس» و «واکنش‌زدایی» برای نخستین بار در متنی منتشرشده، در همین عبارت ظاهر شدند. فروید پیش‌تر در نامه‌ای به فلیس به تاریخِ ۲۸ ژوئنِ ۱۸۹۲، در اشاره به همین نوشتار، اصطلاحِ «واکنش‌زدایی» را به کار برده بود (Freud, 1950a, Letter 9)."
+          ]
+        },
+        {
+          "id": "p19",
+          "originalNumber": 19,
+          "de": "Das „Abreagieren“ ist indes nicht die einzige Art der Erledigung, welche dem normalen psychischen Mechanismus des Gesunden zur Verfügung steht, wenn er ein psychisches Trauma erfahren hat. Die Erinnerung daran tritt, auch wenn sie nicht abreagiert wurde, in den großen Komplex der Assoziation ein, sie rangiert dann neben anderen, vielleicht ihr widersprechenden Erlebnissen, erleidet eine Korrektur durch andere Vorstellungen. Nach einem Unfälle z. B. gesellt sich zu der Erinnerung an die Gefahr und zu der (abgeschwächten) Wiederholung des Schreckens die Erinnerung des weiteren Verlaufes, der Rettung, das Bewußtsein der jetzigen Sicherheit. Die Erinnerung an eine Kränkung wird korrigiert durch Richtigstellung der Tatsachen, durch Erwägungen der eigenen Würde u. dgl., und so gelingt es dem normalen Menschen, durch Leistungen der Assoziation den begleitenden Affekt zum Verschwinden zu bringen.",
+          "fa": "بااین‌حال، «واکنش‌زدایی» تنها شیوه‌ی فیصله‌دادن نیست که پس از تجربه‌ی یک ترومای روانی در اختیارِ سازوکارِ روانیِ بهنجارِ فردِ سالم قرار دارد. خاطره‌ی آن، حتی اگر واکنش‌زدایی نشده باشد، به مجموعه‌ی بزرگِ تداعی‌ها وارد می‌شود، سپس در کنارِ تجربه‌های دیگری قرار می‌گیرد که شاید با آن متناقض باشند، و از رهگذرِ تصوراتِ دیگر تصحیح می‌شود. برای مثال، پس از سانحه‌ای، خاطره‌ی سیرِ بعدیِ رخدادها و نجات‌یافتن، و آگاهی از امنیتِ کنونی، به خاطره‌ی خطر و تکرارِ (تضعیف‌شده‌ی) هراس ملحق می‌شوند. خاطره‌ی رنجیدگیْ با تصحیحِ واقعیات و ملاحظه‌ی شأنِ خود و مانندِ آن تصحیح می‌شود؛ و بدین‌سان انسانِ بهنجار موفق می‌شود با کارکردهای تداعی، عاطفه‌ی همراه را ناپدید سازد.",
+          "en": "‘Abreaction’, however, is not the only method of dealing with the situation that is open to a normal person who has experienced a psychical trauma. A memory of such a trauma, even if it has not been abreacted, enters the great complex of associations [Assoziation]ᵀ, it comes alongside other experiences, which may contradict it, and is subjected to rectification by other ideas [Vorstellungen]. After an accident, for instance, the memory of the danger and the (mitigated) repetition of the fright becomes associated with the memory of what happened afterwards – rescue and the consciousness of present safety. Again, a person’s memory of a humiliation is corrected by his putting the facts right, by considering his own worth, etc. In this way a normal person is able to bring about the disappearance of the accompanying affect through the process of association.",
+          "trilingual": [
+            {
+              "de": "Abreagieren",
+              "fa": "واکنش‌زدایی",
+              "en": "Abreaction",
+              "faOccurrence": 1
+            },
+            {
+              "de": "psychisches Trauma",
+              "fa": "ترومای روانی",
+              "en": "psychical trauma"
+            },
+            {
+              "de": "Assoziation",
+              "fa": "تداعی‌ها",
+              "en": "associations",
+              "deOccurrence": 1
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصوراتِ",
+              "en": "ideas"
+            },
+            {
+              "de": "Schreckens",
+              "fa": "هراس",
+              "en": "fright"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهی",
+              "en": "consciousness"
+            },
+            {
+              "de": "begleitenden Affekt",
+              "fa": "عاطفه‌ی همراه",
+              "en": "accompanying affect"
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "originalNumber": 20,
+          "de": "Dazu tritt dann jenes allgemeine Verwischen der Eindrücke, jenes Abblassen der Erinnerungen, welches wir „vergessen“ nennen, und das vor allem die affektiv nicht mehr wirksamen Vorstellungen usuriert.",
+          "fa": "سپس آن محوشدنِ عمومیِ تأثرات، آن رنگ‌باختنِ خاطرات، که «فراموش‌کردن» می‌نامیمش، به این امر افزوده می‌شود؛ فرایندی که بیش از هر چیز تصوراتی را می‌فرساید که دیگر از حیثِ عاطفی مؤثر نیستند.",
+          "en": "To this we must add the general effacement of impressions, the fading of memories which we name ‘forgetting’ and which wears away those ideas in particular that are no longer affectively operative.",
+          "trilingual": [
+            {
+              "de": "vergessen",
+              "fa": "فراموش‌کردن",
+              "en": "forgetting"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "تصوراتی",
+              "en": "ideas"
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "originalNumber": 21,
+          "de": "Aus unseren Beobachtungen geht nun hervor, daß jene Erinnerungen, welche zu Veranlassungen hysterischer Phänomene geworden sind, sich in wunderbarer Frische und mit ihrer vollen Affektbetonung durch lange Zeit erhalten haben. Wir müssen aber als eine weitere auffällige und späterhin verwertbare Tatsache erwähnen, daß die Kranken nicht etwa über diese Erinnerungen wie über andere ihres Lebens verfügen. Im Gegenteil, diese Erlebnisse fehlen dem Gedächtnisse der Kranken in ihrem gewöhnlichen psychischen Zustande völlig oder sind nur höchst summarisch darin vorhanden. Erst wenn man die Kranken in der Hypnose befragt, stellen sich diese Erinnerungen mit der unverminderten Lebhaftigkeit frischer Geschehnisse ein.",
+          "fa": "اکنون از مشاهداتِ ما چنین برمی‌آید که آن خاطراتی که موجبِ پدیده‌های هیستریک شده‌اند، به‌مدتی طولانی با تازگی‌ای شگفت‌آور و با تمامیِ برجستگیِ عاطفیِ خود حفظ شده‌اند. اما باید به واقعیتِ چشمگیرِ دیگری که بعدتر می‌توان از آن بهره برد، اشاره کنیم: بیماران به این خاطرات همچون دیگر خاطراتِ زندگیِ خود دسترسی ندارند. برعکس، این تجربه‌ها در حالتِ روانیِ معمولِ بیمارانْ یکسره از حافظه‌ی آنان غایب‌اند یا تنها به‌صورتی بسیار اجمالی در آن حضور دارند. تنها هنگامی که از بیماران در هیپنوز پرسش می‌شود، این خاطرات با زنده‌بودنِ کاهش‌نیافته‌ی رخدادهای تازه پدیدار می‌شوند.",
+          "en": "Our observations have shown, on the other hand, that the memories which have become the determinants of hysterical phenomena persist for a long time with astonishing freshness and with the whole of their affective colouring. We must, however, mention another remarkable fact, which we shall later be able to turn to account, namely, that these memories, unlike other memories of their past lives, are not at the patients’ disposal. On the contrary, these experiences are completely absent from the patients’ memory when they are in a normal psychical state, or are only present in a highly summary form. Not until they have been questioned under hypnosis do these memories emerge with the undiminished vividness of a recent event.",
+          "trilingual": [
+            {
+              "de": "hysterischer Phänomene",
+              "fa": "پدیده‌های هیستریک",
+              "en": "hysterical phenomena"
+            },
+            {
+              "de": "Affektbetonung",
+              "fa": "برجستگیِ عاطفیِ",
+              "en": "affective colouring"
+            },
+            {
+              "de": "Gedächtnisse",
+              "fa": "حافظه‌ی",
+              "en": "memory"
+            },
+            {
+              "de": "psychischen Zustande",
+              "fa": "حالتِ روانیِ",
+              "en": "psychical state"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "originalNumber": 22,
+          "de": "So reproduzierte eine unserer Kranken in der Hypnose ein halbes Jahr hindurch mit halluzinatorischer Lebhaftigkeit alles, was sie an denselben Tagen des vorhergegangenen Jahres (während einer akuten Hysterie) erregt hatte; ein ihr unbekanntes Tagebuch der Mutter bezeugte die tadellose Richtigkeit der Reproduktion. Eine andere Kranke durchlebte teils in der Hypnose, teils in spontanen Anfällen mit halluzinatorischer Deutlichkeit alle Ereignisse einer vor zehn Jahren durchgemachten hysterischen Psychose, für welche sie bis zum Momente des Wiederauftauchens größtenteils amnestisch gewesen war. Auch einzelne ätiologisch wichtige Erinnerungen von fünfzehn- bis fünfundzwanzigjährigem Bestand erwiesen sich bei ihr von erstaunlicher Intaktheit und sinnlicher Stärke und wirkten bei ihrer Wiederkehr mit der vollen Affektkraft neuer Erlebnisse.",
+          "fa": "بدین‌سان یکی از بیمارانِ زنِ ما به‌مدتِ نیم‌سال، در هیپنوز با زنده‌بودنی توهمی، هر آنچه را در همان روزهای سالِ پیش (در خلالِ هیستریِ حاد) او را برانگیخته بود، بازتولید می‌کرد؛ دفترِ خاطراتِ مادر، که بیمار از آن بی‌خبر بود، بر صحتِ بی‌کم‌وکاستِ بازتولید گواهی می‌داد. بیمارِ زنِ دیگری، بخشی در هیپنوز و بخشی در حملاتِ خودانگیخته، با وضوحی توهمی تمامیِ رخدادهای روان‌پریشیِ هیستریکی را از سر گذراند که ده سال پیش تجربه کرده بود و تا لحظه‌ی ظهورِ مجددِ آن، عمدتاً نسبت به آن دچارِ فراموشی بود. همچنین برخی خاطراتِ منفردِ مهم از حیثِ سبب‌شناختی، که پانزده تا بیست‌وپنج سال از آن‌ها گذشته بود، نزدِ او از دست‌نخوردگی و نیروی حسیِ شگفت‌آوری برخوردار بودند و هنگامِ بازگشت‌شان با تمامیِ نیروی عاطفیِ تجربه‌های تازه اثر می‌گذاشتند.",
+          "en": "Thus, for six whole months, one of our patients reproduced under hypnosis with hallucinatory vividness everything that had excited her on the same day of the previous year (during an attack of acute hysteria). A diary kept by her mother without her knowledge proved the completeness of the reproduction [p. 30 below]. Another patient, partly under hypnosis and partly during spontaneous attacks, relived with hallucinatory clarity all the events of a hysterical psychosis which she had passed through ten years earlier and which she had for the most part forgotten till the moment at which it re-emerged. Moreover, certain memories of aetiological importance which dated back from fifteen to twenty-five years were found to be astonishingly intact and to possess remarkable sensory force, and when they returned they acted with all the affective strength of new experiences [pp. 158–60 below].",
+          "trilingual": [
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "halluzinatorischer Lebhaftigkeit",
+              "fa": "زنده‌بودنی توهمی",
+              "en": "hallucinatory vividness"
+            },
+            {
+              "de": "akuten Hysterie",
+              "fa": "هیستریِ حاد",
+              "en": "acute hysteria"
+            },
+            {
+              "de": "Reproduktion",
+              "fa": "بازتولید",
+              "en": "reproduction",
+              "faOccurrence": 2
+            },
+            {
+              "de": "spontanen Anfällen",
+              "fa": "حملاتِ خودانگیخته",
+              "en": "spontaneous attacks"
+            },
+            {
+              "de": "hysterischen Psychose",
+              "fa": "روان‌پریشیِ هیستریکی",
+              "en": "hysterical psychosis"
+            },
+            {
+              "de": "amnestisch",
+              "fa": "فراموشی",
+              "en": "forgotten"
+            },
+            {
+              "de": "ätiologisch",
+              "fa": "سبب‌شناختی",
+              "en": "aetiological"
+            },
+            {
+              "de": "Affektkraft",
+              "fa": "نیروی عاطفیِ",
+              "en": "affective strength"
             }
           ]
         }
