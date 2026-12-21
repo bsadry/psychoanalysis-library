@@ -128,7 +128,7 @@ const paperBrightness=document.getElementById("paper-brightness"),paperBrightnes
 /* Library-wide search, using the same source data and paragraph alignment as the reader. */
 (()=>{
 const el=(tag,t)=>{const n=document.createElement(tag);if(t)n.textContent=t;return n;};
-const button=el("button","⌕ جست‌وجو");button.type="button";document.querySelector(".toolbar").append(button);
+const button=el("button","⌕ جست‌وجو");button.type="button";const searchLabel=el("label","جست‌وجو");button.style.cssText="font:inherit;color:var(--ink);background:rgba(255,255,255,.25);border:1px solid var(--rule);border-radius:3px;padding:7px 10px;min-width:75px;cursor:pointer;";searchLabel.append(button);document.querySelector(".toolbar").append(searchLabel);const matchSearchHeight=()=>{button.style.height=getComputedStyle(document.getElementById("paper-brightness")).height;};matchSearchHeight();window.addEventListener("resize",matchSearchHeight);
 const panel=el("section");panel.hidden=true;panel.style.cssText="padding:20px;max-width:1000px;margin:auto";reader.before(panel);
 const form=el("form");form.style.cssText="display:flex;gap:12px;flex-wrap:wrap;align-items:center";panel.append(el("h2","جست‌وجو در کتابخانه"),form);
 const q=el("input");q.type="search";q.required=true;q.placeholder="واژه یا عبارت";q.dir="auto";q.setAttribute("aria-label","عبارت جست‌وجو");
