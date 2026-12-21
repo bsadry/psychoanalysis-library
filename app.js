@@ -176,8 +176,8 @@ function turnPage(direction){if(canTurn(direction))pageControl(direction).click(
 const floating=[];
 for(const [direction,side,symbol,label] of [[1,"left","<","صفحه‌ی بعد"],[-1,"right",">","صفحه‌ی قبل"]]){
  const b=document.createElement("button");b.type="button";b.textContent=symbol;b.dir="ltr";b.title=label;b.setAttribute("aria-label",label);
- b.style.cssText="position:fixed;top:50%;"+side+":4px;transform:translateY(-50%);z-index:20;width:32px;height:48px;border:1px solid var(--rule);border-radius:5px;background:var(--paper);color:var(--ink);font:24px Arial,sans-serif;opacity:.78;cursor:pointer;box-shadow:0 1px 5px #0002;";
- b.onclick=()=>turnPage(direction);reader.append(b);floating.push({b,direction});
+ b.style.cssText="position:fixed;top:50%;"+side+":4px;transform:translateY(-50%);z-index:20;width:32px;height:48px;border:1px solid var(--rule);border-radius:5px;background:var(--paper);color:var(--ink);font:24px Arial,sans-serif;opacity:.25;cursor:pointer;box-shadow:0 1px 5px #0002;transition:opacity 160ms ease;";
+ const updateOpacity=()=>{b.style.opacity=b.matches(":hover,:focus-visible")?"1":".25";};for(const event of ["pointerenter","pointerleave","focus","blur"])b.addEventListener(event,updateOpacity);b.onclick=()=>turnPage(direction);reader.append(b);floating.push({b,direction});
 }
 function refreshFloating(){for(const {b,direction} of floating)b.hidden=!canTurn(direction);}
 new MutationObserver(refreshFloating).observe(nav,{childList:true});
