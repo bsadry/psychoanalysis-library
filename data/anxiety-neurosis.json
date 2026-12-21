@@ -4,9 +4,9 @@
   "title_en": "On the Grounds for Detaching a Particular Syndrome from Neurasthenia under the Description ‘Anxiety Neurosis’",
   "year": 1895,
   "source_lang": "de",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۱۸",
-  "english_reference": "RSE, vol. 3, pp. 81–83",
-  "status": "در دستِ تکمیل — بندهای ۱ تا ۶.",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۲۱",
+  "english_reference": "RSE, vol. 3, pp. 81–86",
+  "status": "در دستِ تکمیل — بندهای ۱ تا ۲۴.",
   "paragraphs": [
     {
       "id": "p1",
@@ -1439,6 +1439,1977 @@
           "de": "Möglichkeit",
           "fa": "امکانِ",
           "en": "possibility"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "de": "Die ängstliche Erwartung klingt natürlich stetig ins Normale ab, umfaßt alles, was man gemeinhin als „Ängstlichkeit, Neigung zu pessimistischer Auffassung der Dinge“ bezeichnet, geht aber so oft als möglich über solche plausible Ängstlichkeit hinaus und ist häufig selbst für den Kranken als eine Art von Zwang erkenntlich. Für eine Form der ängstlichen Erwartung, nämlich für die in bezug auf die eigene Gesundheit, kann man den alten Krankheitsnamen Hypochondrie reservieren. Die Hypochondrie geht nicht immer der Höhe der allgemeinen ängstlichen Erwartung parallel, sie verlangt als Vorbedingung die Existenz von Parästhesien und peinlichen Körperempfindungen, und so wird die Hypochondrie die Form, welche die echten Neurastheniker bevorzugen, sobald sie, was häufig geschieht, der Angstneurose verfallen.",
+      "fa": "انتظارِ دلهره‌آمیز البته به‌تدریج به حالتِ بهنجار می‌گراید و هر آنچه را که عموماً «دلهره‌مندی، گرایش به برداشتِ بدبینانه از امور» می‌نامند دربرمی‌گیرد؛ اما در هر فرصتِ ممکن از چنین دلهره‌مندیِ موجهی فراتر می‌رود و غالباً حتی برای خودِ بیمار نیز به‌منزله‌ی گونه‌ای اجبار قابلِ تشخیص است. برای صورتی از انتظارِ دلهره‌آمیز، یعنی آن صورتی که ناظر به سلامتیِ خودِ شخص است، می‌توان نامِ کهنِ بیماریِ خودبیمارانگاری را محفوظ داشت. خودبیمارانگاری همواره با شدتِ انتظارِ عمومیِ دلهره‌آمیز همگام نیست؛ وجودِ پارستزی‌ها و احساس‌های بدنیِ آزارنده را به‌عنوانِ پیش‌شرط ایجاب می‌کند، و از این رو خودبیمارانگاری صورتی است که نوراستنیک‌های واقعی، به‌محضِ آن‌که ــ چنان‌که غالباً روی می‌دهد ــ به روان‌نژندیِ دلهره دچار شوند، آن را ترجیح می‌دهند.¹",
+      "en": "Anxious expectation, of course, shades off imperceptibly into normal anxiety, comprising all that is ordinarily spoken of as anxiousness – or a tendency to take a pessimistic view of things; but at every opportunity it goes beyond a plausible anxiousness of this kind, and it is frequently recognized by the patient himself as a kind of compulsion. For one form of anxious expectation – that relating to the subject’s own health – we may reserve the old term hypochondria. The height reached by the hypochondria is not always parallel with the general anxious expectation; it requires as a precondition the existence of paraesthesias and distressing bodily sensations. Thus hypochondria is the form favoured by genuine neurasthenics when, as often happens, they fall victim to anxiety neurosis.¹",
+      "trilingual": [
+        {
+          "de": "alten Krankheitsnamen",
+          "fa": "نامِ کهنِ بیماریِ",
+          "en": "old term"
+        },
+        {
+          "de": "ängstliche",
+          "fa": "دلهره‌آمیز",
+          "en": "Anxious"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظارِ",
+          "en": "expectation"
+        },
+        {
+          "de": "natürlich",
+          "fa": "البته",
+          "en": "of course"
+        },
+        {
+          "de": "umfaßt",
+          "fa": "دربرمی‌گیرد",
+          "en": "comprising"
+        },
+        {
+          "de": "gemeinhin",
+          "fa": "عموماً",
+          "en": "ordinarily"
+        },
+        {
+          "de": "Ängstlichkeit",
+          "fa": "دلهره‌مندی",
+          "en": "anxiousness"
+        },
+        {
+          "de": "Neigung",
+          "fa": "گرایش",
+          "en": "tendency"
+        },
+        {
+          "de": "pessimistischer",
+          "fa": "بدبینانه",
+          "en": "pessimistic"
+        },
+        {
+          "de": "Auffassung",
+          "fa": "برداشتِ",
+          "en": "view"
+        },
+        {
+          "de": "Dinge",
+          "fa": "امور",
+          "en": "things"
+        },
+        {
+          "de": "plausible",
+          "fa": "موجهی",
+          "en": "plausible"
+        },
+        {
+          "de": "Ängstlichkeit",
+          "fa": "دلهره‌مندیِ",
+          "en": "anxiousness"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "frequently"
+        },
+        {
+          "de": "Kranken",
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        {
+          "de": "Art",
+          "fa": "گونه‌ای",
+          "en": "kind"
+        },
+        {
+          "de": "Zwang",
+          "fa": "اجبار",
+          "en": "compulsion"
+        },
+        {
+          "de": "erkenntlich",
+          "fa": "قابلِ تشخیص",
+          "en": "recognized"
+        },
+        {
+          "de": "Form",
+          "fa": "صورتی",
+          "en": "form"
+        },
+        {
+          "de": "ängstlichen",
+          "fa": "دلهره‌آمیز",
+          "en": "anxious"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظارِ",
+          "en": "expectation"
+        },
+        {
+          "de": "Gesundheit",
+          "fa": "سلامتیِ",
+          "en": "health"
+        },
+        {
+          "de": "eigene",
+          "fa": "خودِ شخص",
+          "en": "subject’s own"
+        },
+        {
+          "de": "Hypochondrie",
+          "fa": "خودبیمارانگاری",
+          "en": "hypochondria"
+        },
+        {
+          "de": "reservieren",
+          "fa": "محفوظ داشت",
+          "en": "reserve"
+        },
+        {
+          "de": "Hypochondrie",
+          "fa": "خودبیمارانگاری",
+          "en": "hypochondria"
+        },
+        {
+          "de": "Höhe",
+          "fa": "شدتِ",
+          "en": "height"
+        },
+        {
+          "de": "allgemeinen",
+          "fa": "عمومیِ",
+          "en": "general"
+        },
+        {
+          "de": "ängstlichen",
+          "fa": "دلهره‌آمیز",
+          "en": "anxious"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظارِ",
+          "en": "expectation"
+        },
+        {
+          "de": "parallel",
+          "fa": "همگام",
+          "en": "parallel"
+        },
+        {
+          "de": "Vorbedingung",
+          "fa": "پیش‌شرط",
+          "en": "precondition"
+        },
+        {
+          "de": "Existenz",
+          "fa": "وجودِ",
+          "en": "existence"
+        },
+        {
+          "de": "Parästhesien",
+          "fa": "پارستزی‌ها",
+          "en": "paraesthesias"
+        },
+        {
+          "de": "peinlichen",
+          "fa": "آزارنده",
+          "en": "distressing"
+        },
+        {
+          "de": "Körperempfindungen",
+          "fa": "احساس‌های بدنیِ",
+          "en": "bodily sensations"
+        },
+        {
+          "de": "Hypochondrie",
+          "fa": "خودبیمارانگاری",
+          "en": "hypochondria"
+        },
+        {
+          "de": "Form",
+          "fa": "صورتی",
+          "en": "form"
+        },
+        {
+          "de": "echten",
+          "fa": "واقعی",
+          "en": "genuine"
+        },
+        {
+          "de": "Neurastheniker",
+          "fa": "نوراستنیک‌های",
+          "en": "neurasthenics"
+        },
+        {
+          "de": "bevorzugen",
+          "fa": "ترجیح می‌دهند",
+          "en": "favoured"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "often"
+        },
+        {
+          "de": "geschieht",
+          "fa": "روی می‌دهد",
+          "en": "happens"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "verfallen",
+          "fa": "دچار شوند",
+          "en": "fall victim"
+        }
+      ],
+      "notes": [
+        "۱. فروید در سهمِ خود از «مطالعاتی درباره‌ی هیستری» (۱۸۹۵d)، RSE، جلد ۲، ص. ۲۳۰، درباره‌ی رابطه‌ی خودبیمارانگاری و دیگر روان‌نژندی‌ها مطالب دیگری بیان کرد؛ سپس به‌ویژه در بخشِ دومِ نوشتارِ نارسیسیسم (۱۹۱۴c)، همان، جلد ۱۴، صص. ۷۲–۷۳، به این موضوع بازگشت. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p8",
+      "de": "Eine weitere Äußerung der ängstlichen Erwartung dürfte die bei moralisch empfindlicheren Personen so häufige Neigung zur Gewissensangst, zur Skrupulosität und Pedanterie sein, die gleichfalls vom Normalen bis zur Steigerung als Zweifelsucht variiert.",
+      "fa": "تجلیِ دیگری از انتظارِ دلهره‌آمیز احتمالاً همان گرایش به دلهره‌ی وجدان¹، موشکافیِ وسواس‌گونه و مته‌به‌خشخاش‌گذاری است که در اشخاصِ دارای حساسیتِ اخلاقیِ بیشتر بسیار شایع است و به همین ترتیب از وضعیتِ بهنجار تا صورتِ تشدیدیافته‌ی شک‌زدگی تغییر می‌کند.",
+      "en": "A further expression of anxious expectation is no doubt to be found in the inclination to moral anxiety,¹ to scrupulousness and pedantry – an inclination which is so often present in people with more than the usual amount of moral sensitiveness and which likewise varies from the normal to an exaggerated form in doubting mania.",
+      "trilingual": [
+        {
+          "de": "Gewissensangst",
+          "fa": "دلهره‌ی وجدان",
+          "en": "moral anxiety"
+        },
+        {
+          "de": "weitere",
+          "fa": "دیگری",
+          "en": "further"
+        },
+        {
+          "de": "Äußerung",
+          "fa": "تجلیِ",
+          "en": "expression"
+        },
+        {
+          "de": "ängstlichen",
+          "fa": "دلهره‌آمیز",
+          "en": "anxious"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظارِ",
+          "en": "expectation"
+        },
+        {
+          "de": "moralisch",
+          "fa": "اخلاقیِ",
+          "en": "moral"
+        },
+        {
+          "de": "empfindlicheren",
+          "fa": "حساسیتِ",
+          "en": "sensitiveness"
+        },
+        {
+          "de": "Personen",
+          "fa": "اشخاصِ",
+          "en": "people"
+        },
+        {
+          "de": "häufige",
+          "fa": "شایع",
+          "en": "often"
+        },
+        {
+          "de": "Neigung",
+          "fa": "گرایش",
+          "en": "inclination"
+        },
+        {
+          "de": "Skrupulosität",
+          "fa": "موشکافیِ وسواس‌گونه",
+          "en": "scrupulousness"
+        },
+        {
+          "de": "Pedanterie",
+          "fa": "مته‌به‌خشخاش‌گذاری",
+          "en": "pedantry"
+        },
+        {
+          "de": "gleichfalls",
+          "fa": "به همین ترتیب",
+          "en": "likewise"
+        },
+        {
+          "de": "Normalen",
+          "fa": "بهنجار",
+          "en": "normal"
+        },
+        {
+          "de": "Steigerung",
+          "fa": "تشدیدیافته‌ی",
+          "en": "exaggerated form"
+        },
+        {
+          "de": "Zweifelsucht",
+          "fa": "شک‌زدگی",
+          "en": "doubting mania"
+        },
+        {
+          "de": "variiert",
+          "fa": "تغییر می‌کند",
+          "en": "varies"
+        }
+      ],
+      "notes": [
+        "۱. Gewissensangst، به‌معنای تحت‌اللفظیِ «دلهره‌ی وجدان»، موضوعی اساسی در برخی آثارِ متأخرِ فروید است؛ از جمله «بازداری‌ها، نشانه‌ها و دلهره» (۱۹۲۶d)، RSE، جلد ۲۰، ص. ۱۱۳ به بعد و بخش‌های هفتم و هشتمِ «تمدن و ناخرسندی‌های آن» (۱۹۳۰a)، جلد ۲۱، ص. ۱۱۵ به بعد و ۱۲۸. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p9",
+      "de": "Die ängstliche Erwartung ist das Kernsymptom der Neurose; in ihr liegt auch ein Stück von der Theorie derselben frei zutage. Man kann etwa sagen, daß hier ein Quantum Angst frei flottierend vorhanden ist, welches bei der Erwartung die Auswahl der Vorstellungen beherrscht und jederzeit bereit ist, sich mit irgend einem passenden Vorstellungsinhalt zu verbinden.",
+      "fa": "انتظارِ دلهره‌آمیز نشانه‌ی محوریِ روان‌نژندی است؛ پاره‌ای از نظریه‌ی آن نیز در همین نشانه آشکارا نمایان است. شاید بتوان گفت که در اینجا کمیتی از دلهره به صورتی آزادانه شناور وجود دارد که در هنگامِ انتظار بر گزینشِ تصورات تسلط دارد و هر لحظه آماده است تا با هر محتوای تصوریِ مناسب پیوند یابد.",
+      "en": "Anxious expectation is the nuclear symptom of the neurosis. It openly reveals, too, a portion of the theory of the neurosis. We may perhaps say that here a quantum of anxiety in a freely floating state is present, which, where there is expectation, controls the choice of ideas [Vorstellungen]ᵀ and is always ready to link itself with any suitable ideational content.",
+      "trilingual": [
+        {
+          "de": "ängstliche",
+          "fa": "دلهره‌آمیز",
+          "en": "Anxious"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظارِ",
+          "en": "expectation"
+        },
+        {
+          "de": "Kernsymptom",
+          "fa": "نشانه‌ی محوریِ",
+          "en": "nuclear symptom"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "Stück",
+          "fa": "پاره‌ای",
+          "en": "portion"
+        },
+        {
+          "de": "Theorie",
+          "fa": "نظریه‌ی",
+          "en": "theory"
+        },
+        {
+          "de": "frei zutage",
+          "fa": "آشکارا",
+          "en": "openly"
+        },
+        {
+          "de": "etwa",
+          "fa": "شاید",
+          "en": "perhaps"
+        },
+        {
+          "de": "hier",
+          "fa": "در اینجا",
+          "en": "here"
+        },
+        {
+          "de": "Quantum",
+          "fa": "کمیتی",
+          "en": "quantum"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "frei",
+          "fa": "آزادانه",
+          "en": "freely"
+        },
+        {
+          "de": "flottierend",
+          "fa": "شناور",
+          "en": "floating"
+        },
+        {
+          "de": "vorhanden",
+          "fa": "وجود دارد",
+          "en": "present"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظار",
+          "en": "expectation"
+        },
+        {
+          "de": "Auswahl",
+          "fa": "گزینشِ",
+          "en": "choice"
+        },
+        {
+          "de": "Vorstellungen",
+          "fa": "تصورات",
+          "en": "ideas"
+        },
+        {
+          "de": "beherrscht",
+          "fa": "تسلط دارد",
+          "en": "controls"
+        },
+        {
+          "de": "jederzeit",
+          "fa": "هر لحظه",
+          "en": "always"
+        },
+        {
+          "de": "bereit",
+          "fa": "آماده",
+          "en": "ready"
+        },
+        {
+          "de": "passenden",
+          "fa": "مناسب",
+          "en": "suitable"
+        },
+        {
+          "de": "Vorstellungsinhalt",
+          "fa": "محتوای تصوریِ",
+          "en": "ideational content"
+        },
+        {
+          "de": "verbinden",
+          "fa": "پیوند یابد",
+          "en": "link"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "de": "3) Es ist dies nicht die einzige Art, wie die fürs Bewußtsein meist latente, aber konstant lauernde Ängstlichkeit sich äußern kann. Diese kann vielmehr auch plötzlich ins Bewußtsein hereinbrechen, ohne vom Vorstellungsablauf geweckt zu werden, und so einen Angstanfall hervorrufen. Ein solcher Angstanfall besteht entweder einzig aus dem Angstgefühle ohne jede assoziierte Vorstellung oder mit der naheliegenden Deutung der Lebensvernichtung, des „Schlagtreffens“, des drohenden Wahnsinns, oder aber dem Angstgefühle ist irgendwelche Parästhesie beigemengt (ähnlich der hysterischen Aura), oder endlich mit der Angstempfindung ist eine Störung irgend einer oder mehrerer Körperfunktionen, der Atmung, Herztätigkeit, der vasomotorischen Innervation, der Drüsentätigkeit verbunden. Aus dieser Kombination hebt der Patient bald das eine, bald das andere Moment besonders hervor, er klagt über „Herzkrampf“, „Atemnot“, „Schweißausbrüche“, „Heißhunger“ u. dgl., und in seiner Darstellung tritt das Angstgefühl häufig ganz zurück oder wird recht unkenntlich als ein „Schlechtwerden“, „Unbehagen“ usw. bezeichnet.",
+      "fa": "۳) این تنها شیوه‌ای نیست که دلهره‌مندی، که نسبت به آگاهی اغلب نهفته است اما پیوسته در کمین است، می‌تواند بدان طریق تجلی یابد. چه‌بسا ناگهان به آگاهی هجوم آورد، بی‌آن‌که جریانِ تصورات آن را بیدار کرده باشد، و بدین‌سان حمله‌ی دلهره را برانگیزد. چنین حمله‌ای یا صرفاً از احساسِ دلهره، بدونِ هیچ تصورِ تداعی‌شده‌ای، یا با تفسیرِ دم‌دستیِ نابودیِ حیات، «سکته» یا دیوانگیِ قریب‌الوقوع تشکیل می‌شود؛ یا نوعی پارستزی با احساسِ دلهره درآمیخته است (همچون اورای هیستریک²)؛ یا سرانجام، اختلالی در یک یا چند کارکردِ بدنی ــ تنفس، فعالیتِ قلب، عصب‌دهیِ وازوموتور یا فعالیتِ غدد ــ با احساسِ دلهره پیوند دارد. از میانِ این ترکیب، بیمار گاه این عامل و گاه آن عامل را به‌ویژه برجسته می‌کند؛ از «گرفتگیِ قلب»، «تنگیِ نفس»، «حملاتِ تعریق»، «گرسنگیِ شدید» و نظایرِ آن شکایت می‌کند و در شرحش احساسِ دلهره غالباً یکسره به پس‌زمینه می‌رود یا به‌نحوی کاملاً ناشناختنی «بدحال‌شدن»، «ناخوشایندی» و مانندِ آن نامیده می‌شود.",
+      "en": "(3) But anxiousness – which, though mostly latent as regards consciousness, is constantly lurking in the background – has other means of finding expression besides this. It can suddenly break through into consciousness without being aroused by a train of ideas, and thus provoke an anxiety attack. An anxiety attack of this sort may consist of the feeling of anxiety, alone, without any associated idea, or accompanied by the interpretation [Deutung]ᵀ that is nearest to hand, such as ideas of the extinction of life, or of a stroke, or of a threat of madness; or else some kind of paraesthesia (similar to the hysterical aura²) may be combined with the feeling of anxiety, or, finally, the feeling of anxiety may have linked to it a disturbance of one or more of the bodily functions – such as respiration, heart action, vasomotor innervation or glandular activity. From this combination the patient picks out in particular now one, now another, factor. He complains of ‘heart spasms’, ‘difficulty in breathing’, ‘outbreaks of sweating’, ‘ravenous hunger’, and such like; and, in his description, the feeling of anxiety often recedes into the background or is referred to quite unrecognizably as ‘being unwell’, ‘feeling uncomfortable’ [Unbehagen], and so on.",
+      "trilingual": [
+        {
+          "de": "Bewußtsein",
+          "fa": "آگاهی",
+          "en": "consciousness"
+        },
+        {
+          "de": "meist",
+          "fa": "اغلب",
+          "en": "mostly"
+        },
+        {
+          "de": "latente",
+          "fa": "نهفته",
+          "en": "latent"
+        },
+        {
+          "de": "konstant",
+          "fa": "پیوسته",
+          "en": "constantly"
+        },
+        {
+          "de": "lauernde",
+          "fa": "در کمین",
+          "en": "lurking"
+        },
+        {
+          "de": "Ängstlichkeit",
+          "fa": "دلهره‌مندی",
+          "en": "anxiousness"
+        },
+        {
+          "de": "äußern",
+          "fa": "تجلی یابد",
+          "en": "expression"
+        },
+        {
+          "de": "plötzlich",
+          "fa": "ناگهان",
+          "en": "suddenly"
+        },
+        {
+          "de": "Bewußtsein",
+          "fa": "آگاهی",
+          "en": "consciousness"
+        },
+        {
+          "de": "hereinbrechen",
+          "fa": "هجوم آورد",
+          "en": "break through"
+        },
+        {
+          "de": "Vorstellungsablauf",
+          "fa": "جریانِ تصورات",
+          "en": "train of ideas"
+        },
+        {
+          "de": "geweckt",
+          "fa": "بیدار",
+          "en": "aroused"
+        },
+        {
+          "de": "Angstanfall",
+          "fa": "حمله‌ی دلهره",
+          "en": "anxiety attack"
+        },
+        {
+          "de": "hervorrufen",
+          "fa": "برانگیزد",
+          "en": "provoke"
+        },
+        {
+          "de": "Angstanfall",
+          "fa": "حمله‌ای",
+          "en": "anxiety attack"
+        },
+        {
+          "de": "einzig",
+          "fa": "صرفاً",
+          "en": "alone"
+        },
+        {
+          "de": "Angstgefühle",
+          "fa": "احساسِ دلهره",
+          "en": "feeling of anxiety"
+        },
+        {
+          "de": "assoziierte",
+          "fa": "تداعی‌شده‌ای",
+          "en": "associated"
+        },
+        {
+          "de": "Vorstellung",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "naheliegenden",
+          "fa": "دم‌دستیِ",
+          "en": "nearest to hand"
+        },
+        {
+          "de": "Deutung",
+          "fa": "تفسیرِ",
+          "en": "interpretation"
+        },
+        {
+          "de": "Lebensvernichtung",
+          "fa": "نابودیِ حیات",
+          "en": "extinction of life"
+        },
+        {
+          "de": "Schlagtreffens",
+          "fa": "سکته",
+          "en": "stroke"
+        },
+        {
+          "de": "drohenden",
+          "fa": "قریب‌الوقوع",
+          "en": "threat"
+        },
+        {
+          "de": "Wahnsinns",
+          "fa": "دیوانگیِ",
+          "en": "madness"
+        },
+        {
+          "de": "Angstgefühle",
+          "fa": "احساسِ دلهره",
+          "en": "feeling of anxiety"
+        },
+        {
+          "de": "Parästhesie",
+          "fa": "پارستزی",
+          "en": "paraesthesia"
+        },
+        {
+          "de": "beigemengt",
+          "fa": "درآمیخته",
+          "en": "combined"
+        },
+        {
+          "de": "hysterischen",
+          "fa": "هیستریک",
+          "en": "hysterical"
+        },
+        {
+          "de": "Aura",
+          "fa": "اورای",
+          "en": "aura"
+        },
+        {
+          "de": "endlich",
+          "fa": "سرانجام",
+          "en": "finally"
+        },
+        {
+          "de": "Angstempfindung",
+          "fa": "احساسِ دلهره",
+          "en": "feeling of anxiety"
+        },
+        {
+          "de": "Störung",
+          "fa": "اختلالی",
+          "en": "disturbance"
+        },
+        {
+          "de": "Körperfunktionen",
+          "fa": "کارکردِ بدنی",
+          "en": "bodily functions"
+        },
+        {
+          "de": "Atmung",
+          "fa": "تنفس",
+          "en": "respiration"
+        },
+        {
+          "de": "Herztätigkeit",
+          "fa": "فعالیتِ قلب",
+          "en": "heart action"
+        },
+        {
+          "de": "vasomotorischen",
+          "fa": "وازوموتور",
+          "en": "vasomotor"
+        },
+        {
+          "de": "Innervation",
+          "fa": "عصب‌دهیِ",
+          "en": "innervation"
+        },
+        {
+          "de": "Drüsentätigkeit",
+          "fa": "فعالیتِ غدد",
+          "en": "glandular activity"
+        },
+        {
+          "de": "verbunden",
+          "fa": "پیوند دارد",
+          "en": "linked"
+        },
+        {
+          "de": "Kombination",
+          "fa": "ترکیب",
+          "en": "combination"
+        },
+        {
+          "de": "Patient",
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        {
+          "de": "Moment",
+          "fa": "عامل",
+          "en": "factor"
+        },
+        {
+          "de": "besonders",
+          "fa": "به‌ویژه",
+          "en": "in particular"
+        },
+        {
+          "de": "klagt",
+          "fa": "شکایت می‌کند",
+          "en": "complains"
+        },
+        {
+          "de": "Herzkrampf",
+          "fa": "گرفتگیِ قلب",
+          "en": "heart spasms"
+        },
+        {
+          "de": "Atemnot",
+          "fa": "تنگیِ نفس",
+          "en": "difficulty in breathing"
+        },
+        {
+          "de": "Schweißausbrüche",
+          "fa": "حملاتِ تعریق",
+          "en": "outbreaks of sweating"
+        },
+        {
+          "de": "Heißhunger",
+          "fa": "گرسنگیِ شدید",
+          "en": "ravenous hunger"
+        },
+        {
+          "de": "Darstellung",
+          "fa": "شرحش",
+          "en": "description"
+        },
+        {
+          "de": "Angstgefühl",
+          "fa": "احساسِ دلهره",
+          "en": "feeling of anxiety"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "often"
+        },
+        {
+          "de": "zurück",
+          "fa": "به پس‌زمینه می‌رود",
+          "en": "recedes into the background"
+        },
+        {
+          "de": "unkenntlich",
+          "fa": "ناشناختنی",
+          "en": "unrecognizably"
+        },
+        {
+          "de": "Schlechtwerden",
+          "fa": "بدحال‌شدن",
+          "en": "being unwell"
+        },
+        {
+          "de": "Unbehagen",
+          "fa": "ناخوشایندی",
+          "en": "feeling uncomfortable"
+        }
+      ],
+      "notes": [
+        "۲. نک. پانویسِ ص. ۲۸ در همین جلدِ RSE، درباره‌ی اورا. (ارجاعِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p11",
+      "de": "4) Interessant und diagnostisch bedeutsam ist nun, daß das Maß der Mischung dieser Elemente im Angstanfalle ungemein variiert, und daß nahezu jedes begleitende Symptom den Anfall ebensowohl allein konstituieren kann wie die Angst selbst. Es gibt demnach rudimentäre Angstanfälle und Äquivalente des Angstanfalles, wahrscheinlich alle von der gleichen Bedeutung, die einen großen und bis jetzt wenig gewürdigten Reichtum an Formen zeigen. Das genauere Studium dieser larvierten Angstzustände (Hecker) und ihre diagnostische Trennung von anderen Anfällen dürfte bald zur notwendigen Arbeit für den Neuropathologen werden.",
+      "fa": "۴) اکنون جالب و از لحاظِ تشخیصی بااهمیت است که نسبتِ آمیزشِ این عناصر در حمله‌ی دلهره به‌طرزی چشمگیر تغییر می‌کند و تقریباً هر نشانه‌ی همراهی به‌تنهایی درست به همان اندازه می‌تواند حمله را تشکیل دهد که خودِ دلهره. بنابراین حملاتِ ابتداییِ دلهره و معادل‌های حمله‌ی دلهره وجود دارند که احتمالاً همه اهمیتی یکسان دارند و غنای عظیمی از صورت‌ها را نشان می‌دهند که تاکنون چندان موردِ توجه قرار نگرفته است. مطالعه‌ی دقیق‌ترِ این حالاتِ پوشیده‌ی دلهره (هکر) و تفکیکِ تشخیصیِ آن‌ها از دیگر حملات احتمالاً به‌زودی به کاری ضروری برای آسیب‌شناسانِ عصبی بدل خواهد شد.",
+      "en": "(4) Now it is an interesting fact, and an important one from a diagnostic point of view, that the proportion in which these elements are mixed in an anxiety attack varies to a remarkable degree, and that almost every accompanying symptom alone can constitute the attack just as well as can the anxiety itself. There are consequently rudimentary anxiety attacks and equivalents of anxiety attacks, all probably having the same significance, which exhibit a great wealth of forms that has as yet been little appreciated. A closer study of these larval anxiety states (as Hecker [1893] calls them) and their diagnostic differentiation from other attacks should soon become a necessary task for neuropathologists.",
+      "trilingual": [
+        {
+          "de": "rudimentäre Angstanfälle",
+          "fa": "حملاتِ ابتداییِ دلهره",
+          "en": "rudimentary anxiety attacks"
+        },
+        {
+          "de": "larvierten Angstzustände",
+          "fa": "حالاتِ پوشیده‌ی دلهره",
+          "en": "larval anxiety states"
+        },
+        {
+          "de": "Interessant",
+          "fa": "جالب",
+          "en": "interesting"
+        },
+        {
+          "de": "diagnostisch",
+          "fa": "تشخیصی",
+          "en": "diagnostic"
+        },
+        {
+          "de": "bedeutsam",
+          "fa": "بااهمیت",
+          "en": "important"
+        },
+        {
+          "de": "Maß",
+          "fa": "نسبتِ",
+          "en": "proportion"
+        },
+        {
+          "de": "Mischung",
+          "fa": "آمیزشِ",
+          "en": "mixed"
+        },
+        {
+          "de": "Elemente",
+          "fa": "عناصر",
+          "en": "elements"
+        },
+        {
+          "de": "Angstanfalle",
+          "fa": "حمله‌ی دلهره",
+          "en": "anxiety attack"
+        },
+        {
+          "de": "ungemein",
+          "fa": "چشمگیر",
+          "en": "remarkable degree"
+        },
+        {
+          "de": "variiert",
+          "fa": "تغییر می‌کند",
+          "en": "varies"
+        },
+        {
+          "de": "nahezu",
+          "fa": "تقریباً",
+          "en": "almost"
+        },
+        {
+          "de": "begleitende",
+          "fa": "همراهی",
+          "en": "accompanying"
+        },
+        {
+          "de": "Symptom",
+          "fa": "نشانه‌ی",
+          "en": "symptom"
+        },
+        {
+          "de": "Anfall",
+          "fa": "حمله",
+          "en": "attack"
+        },
+        {
+          "de": "allein",
+          "fa": "به‌تنهایی",
+          "en": "alone"
+        },
+        {
+          "de": "konstituieren",
+          "fa": "تشکیل دهد",
+          "en": "constitute"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "demnach",
+          "fa": "بنابراین",
+          "en": "consequently"
+        },
+        {
+          "de": "Äquivalente",
+          "fa": "معادل‌های",
+          "en": "equivalents"
+        },
+        {
+          "de": "Angstanfalles",
+          "fa": "حمله‌ی دلهره",
+          "en": "anxiety attacks"
+        },
+        {
+          "de": "wahrscheinlich",
+          "fa": "احتمالاً",
+          "en": "probably"
+        },
+        {
+          "de": "gleichen",
+          "fa": "یکسان",
+          "en": "same"
+        },
+        {
+          "de": "Bedeutung",
+          "fa": "اهمیتی",
+          "en": "significance"
+        },
+        {
+          "de": "großen",
+          "fa": "عظیمی",
+          "en": "great"
+        },
+        {
+          "de": "Reichtum",
+          "fa": "غنای",
+          "en": "wealth"
+        },
+        {
+          "de": "Formen",
+          "fa": "صورت‌ها",
+          "en": "forms"
+        },
+        {
+          "de": "zeigen",
+          "fa": "نشان می‌دهند",
+          "en": "exhibit"
+        },
+        {
+          "de": "bis jetzt",
+          "fa": "تاکنون",
+          "en": "as yet"
+        },
+        {
+          "de": "genauere",
+          "fa": "دقیق‌ترِ",
+          "en": "closer"
+        },
+        {
+          "de": "Studium",
+          "fa": "مطالعه‌ی",
+          "en": "study"
+        },
+        {
+          "de": "Hecker",
+          "fa": "هکر",
+          "en": "Hecker"
+        },
+        {
+          "de": "diagnostische",
+          "fa": "تشخیصیِ",
+          "en": "diagnostic"
+        },
+        {
+          "de": "Trennung",
+          "fa": "تفکیکِ",
+          "en": "differentiation"
+        },
+        {
+          "de": "anderen",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Anfällen",
+          "fa": "حملات",
+          "en": "attacks"
+        },
+        {
+          "de": "bald",
+          "fa": "به‌زودی",
+          "en": "soon"
+        },
+        {
+          "de": "notwendigen",
+          "fa": "ضروری",
+          "en": "necessary"
+        },
+        {
+          "de": "Arbeit",
+          "fa": "کاری",
+          "en": "task"
+        },
+        {
+          "de": "Neuropathologen",
+          "fa": "آسیب‌شناسانِ عصبی",
+          "en": "neuropathologists"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "de": "Ich füge hier nur die Liste der mir bekannten Formen des Angstanfalles an:",
+      "fa": "در اینجا صرفاً فهرستِ صورت‌های حمله‌ی دلهره را که برایم شناخته‌شده‌اند می‌آورم:",
+      "en": "I append here a list which includes only those forms of anxiety attack which are known to me:",
+      "trilingual": [
+        {
+          "de": "hier",
+          "fa": "در اینجا",
+          "en": "here"
+        },
+        {
+          "de": "nur",
+          "fa": "صرفاً",
+          "en": "only"
+        },
+        {
+          "de": "Liste",
+          "fa": "فهرستِ",
+          "en": "list"
+        },
+        {
+          "de": "bekannten",
+          "fa": "شناخته‌شده‌اند",
+          "en": "known"
+        },
+        {
+          "de": "Formen",
+          "fa": "صورت‌های",
+          "en": "forms"
+        },
+        {
+          "de": "Angstanfalles",
+          "fa": "حمله‌ی دلهره",
+          "en": "anxiety attack"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "de": "a) Mit Störungen der Herztätigkeit, Herzklopfen, mit kurzer Arrhythmie, mit länger anhaltender Tachykardie bis zu schweren Schwächezuständen des Herzens, deren Unterscheidung von organischer Herzaffektion nicht immer leicht ist; Pseudoangina pectoris, ein diagnostisch heikles Gebiet!",
+      "fa": "الف) همراه با اختلالاتِ فعالیتِ قلب، تپشِ قلب با آریتمیِ گذرا، یا تاکی‌کاردیِ طولانی‌تر تا حالاتِ شدیدِ ضعفِ قلب که تمایزِ آن‌ها از عارضه‌ی ارگانیکِ قلب همواره آسان نیست؛ شبه‌آنژینِ صدری، حیطه‌ای حساس از حیثِ تشخیص!",
+      "en": "(a) Anxiety attacks accompanied by disturbances of the heart action, such as palpitation, either with transitory arrhythmia or with tachycardia of longer duration which may end in serious weakness of the heart and which is not always easily differentiated from organic heart affection; and, again, pseudo-angina pectoris – diagnostically a delicate subject!",
+      "trilingual": [
+        {
+          "de": "organischer Herzaffektion",
+          "fa": "عارضه‌ی ارگانیکِ قلب",
+          "en": "organic heart affection"
+        },
+        {
+          "de": "Störungen",
+          "fa": "اختلالاتِ",
+          "en": "disturbances"
+        },
+        {
+          "de": "Herztätigkeit",
+          "fa": "فعالیتِ قلب",
+          "en": "heart action"
+        },
+        {
+          "de": "Herzklopfen",
+          "fa": "تپشِ قلب",
+          "en": "palpitation"
+        },
+        {
+          "de": "kurzer",
+          "fa": "گذرا",
+          "en": "transitory"
+        },
+        {
+          "de": "Arrhythmie",
+          "fa": "آریتمیِ",
+          "en": "arrhythmia"
+        },
+        {
+          "de": "länger anhaltender",
+          "fa": "طولانی‌تر",
+          "en": "longer duration"
+        },
+        {
+          "de": "Tachykardie",
+          "fa": "تاکی‌کاردیِ",
+          "en": "tachycardia"
+        },
+        {
+          "de": "schweren",
+          "fa": "شدیدِ",
+          "en": "serious"
+        },
+        {
+          "de": "Schwächezuständen",
+          "fa": "ضعفِ",
+          "en": "weakness"
+        },
+        {
+          "de": "Unterscheidung",
+          "fa": "تمایزِ",
+          "en": "differentiated"
+        },
+        {
+          "de": "leicht",
+          "fa": "آسان",
+          "en": "easily"
+        },
+        {
+          "de": "Pseudoangina pectoris",
+          "fa": "شبه‌آنژینِ صدری",
+          "en": "pseudo-angina pectoris"
+        },
+        {
+          "de": "diagnostisch",
+          "fa": "تشخیص",
+          "en": "diagnostically"
+        },
+        {
+          "de": "heikles",
+          "fa": "حساس",
+          "en": "delicate"
+        },
+        {
+          "de": "Gebiet",
+          "fa": "حیطه‌ای",
+          "en": "subject"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "de": "b) Mit Störungen der Atmung, mehrere Formen von nervöser Dyspnoe, asthmaartigem Anfalle u. dgl. Ich hebe hervor, daß selbst diese Anfälle nicht immer von kenntlicher Angst begleitet sind.",
+      "fa": "ب) همراه با اختلالاتِ تنفس، چندین صورت از تنگیِ نفسِ عصبی، حمله‌ی آسم‌مانند و نظایرِ آن. تأکید می‌کنم که حتی این حملات همواره با دلهره‌ی قابلِ تشخیص همراه نیستند.",
+      "en": "(b) Anxiety attacks accompanied by disturbances of respiration, several forms of nervous dyspnoea, attacks resembling asthma, and the like. I would emphasize that even these attacks are not always accompanied by recognizable anxiety.",
+      "trilingual": [
+        {
+          "de": "Störungen",
+          "fa": "اختلالاتِ",
+          "en": "disturbances"
+        },
+        {
+          "de": "Atmung",
+          "fa": "تنفس",
+          "en": "respiration"
+        },
+        {
+          "de": "mehrere",
+          "fa": "چندین",
+          "en": "several"
+        },
+        {
+          "de": "Formen",
+          "fa": "صورت",
+          "en": "forms"
+        },
+        {
+          "de": "nervöser",
+          "fa": "عصبی",
+          "en": "nervous"
+        },
+        {
+          "de": "Dyspnoe",
+          "fa": "تنگیِ نفسِ",
+          "en": "dyspnoea"
+        },
+        {
+          "de": "asthmaartigem",
+          "fa": "آسم‌مانند",
+          "en": "resembling asthma"
+        },
+        {
+          "de": "Anfalle",
+          "fa": "حمله‌ی",
+          "en": "attacks"
+        },
+        {
+          "de": "hebe hervor",
+          "fa": "تأکید می‌کنم",
+          "en": "emphasize"
+        },
+        {
+          "de": "selbst",
+          "fa": "حتی",
+          "en": "even"
+        },
+        {
+          "de": "Anfälle",
+          "fa": "حملات",
+          "en": "attacks"
+        },
+        {
+          "de": "immer",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "kenntlicher",
+          "fa": "قابلِ تشخیص",
+          "en": "recognizable"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "anxiety"
+        },
+        {
+          "de": "begleitet",
+          "fa": "همراه",
+          "en": "accompanied"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "de": "c) Anfälle von Schweißausbrüchen, oft nächtlich.",
+      "fa": "پ) حملاتِ تعریق، اغلب شبانه.",
+      "en": "(c) Attacks of sweating, often at night.",
+      "trilingual": [
+        {
+          "de": "Anfälle",
+          "fa": "حملاتِ",
+          "en": "Attacks"
+        },
+        {
+          "de": "Schweißausbrüchen",
+          "fa": "تعریق",
+          "en": "sweating"
+        },
+        {
+          "de": "oft",
+          "fa": "اغلب",
+          "en": "often"
+        },
+        {
+          "de": "nächtlich",
+          "fa": "شبانه",
+          "en": "at night"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "de": "d) Anfälle von Zittern und Schütteln, die nur zu leicht mit hysterischen verwechselt werden.",
+      "fa": "ت) حملاتِ لرزش و تکان‌های لرزشی، که به‌آسانی با حملاتِ هیستریک اشتباه گرفته می‌شوند.",
+      "en": "(d) Attacks of tremor and shivering which are only too easily confused with hysterical attacks.",
+      "trilingual": [
+        {
+          "de": "Anfälle",
+          "fa": "حملاتِ",
+          "en": "Attacks"
+        },
+        {
+          "de": "Zittern",
+          "fa": "لرزش",
+          "en": "tremor"
+        },
+        {
+          "de": "Schütteln",
+          "fa": "تکان‌های لرزشی",
+          "en": "shivering"
+        },
+        {
+          "de": "leicht",
+          "fa": "به‌آسانی",
+          "en": "easily"
+        },
+        {
+          "de": "hysterischen",
+          "fa": "هیستریک",
+          "en": "hysterical"
+        },
+        {
+          "de": "verwechselt",
+          "fa": "اشتباه گرفته",
+          "en": "confused"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "de": "e) Anfälle von Heißhunger, oft mit Schwindel verbunden.",
+      "fa": "ث) حملاتِ گرسنگیِ شدید، اغلب همراه با سرگیجه.",
+      "en": "(e) Attacks of ravenous hunger, often accompanied by vertigo.",
+      "trilingual": [
+        {
+          "de": "Anfälle",
+          "fa": "حملاتِ",
+          "en": "Attacks"
+        },
+        {
+          "de": "Heißhunger",
+          "fa": "گرسنگیِ شدید",
+          "en": "ravenous hunger"
+        },
+        {
+          "de": "oft",
+          "fa": "اغلب",
+          "en": "often"
+        },
+        {
+          "de": "Schwindel",
+          "fa": "سرگیجه",
+          "en": "vertigo"
+        },
+        {
+          "de": "verbunden",
+          "fa": "همراه",
+          "en": "accompanied"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "de": "f) Anfallsweise auftretende Diarrhöen.",
+      "fa": "ج) اسهال‌هایی که به‌صورتِ حمله پدید می‌آیند.",
+      "en": "(f) Diarrhoea coming on in attacks.",
+      "trilingual": [
+        {
+          "de": "Anfallsweise",
+          "fa": "به‌صورتِ حمله",
+          "en": "in attacks"
+        },
+        {
+          "de": "auftretende",
+          "fa": "پدید می‌آیند",
+          "en": "coming on"
+        },
+        {
+          "de": "Diarrhöen",
+          "fa": "اسهال‌هایی",
+          "en": "Diarrhoea"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "de": "g) Anfälle von lokomotorischem Schwindel.",
+      "fa": "چ) حملاتِ سرگیجه‌ی جنبشی.",
+      "en": "(g) Attacks of locomotor vertigo.",
+      "trilingual": [
+        {
+          "de": "Anfälle",
+          "fa": "حملاتِ",
+          "en": "Attacks"
+        },
+        {
+          "de": "lokomotorischem",
+          "fa": "جنبشی",
+          "en": "locomotor"
+        },
+        {
+          "de": "Schwindel",
+          "fa": "سرگیجه‌ی",
+          "en": "vertigo"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "de": "h) Anfälle von sogenannten Kongestionen, so ziemlich alles, was man vasomotorische Neurasthenie genannt hat.",
+      "fa": "ح) حملاتِ به‌اصطلاح احتقان‌ها، تقریباً هر آنچه را که نوراستنیِ وازوموتور نامیده‌اند.",
+      "en": "(h) Attacks of what are known as congestions, including practically everything that has been termed vasomotor neurasthenia.",
+      "trilingual": [
+        {
+          "de": "Anfälle",
+          "fa": "حملاتِ",
+          "en": "Attacks"
+        },
+        {
+          "de": "sogenannten",
+          "fa": "به‌اصطلاح",
+          "en": "known as"
+        },
+        {
+          "de": "Kongestionen",
+          "fa": "احتقان‌ها",
+          "en": "congestions"
+        },
+        {
+          "de": "ziemlich",
+          "fa": "تقریباً",
+          "en": "practically"
+        },
+        {
+          "de": "alles",
+          "fa": "هر آنچه",
+          "en": "everything"
+        },
+        {
+          "de": "vasomotorische",
+          "fa": "وازوموتور",
+          "en": "vasomotor"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنیِ",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "genannt",
+          "fa": "نامیده‌اند",
+          "en": "termed"
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "de": "i) Anfälle von Parästhesien (diese aber selten ohne Angst oder ein ähnliches Unbehagen).",
+      "fa": "خ) حملاتِ پارستزی‌ها (اما این‌ها به‌ندرت بدونِ دلهره یا ناخوشایندیِ مشابهی رخ می‌دهند).",
+      "en": "(i) Attacks of paraesthesias. (But these seldom occur without anxiety or a similar feeling of discomfort.)",
+      "trilingual": [
+        {
+          "de": "Anfälle",
+          "fa": "حملاتِ",
+          "en": "Attacks"
+        },
+        {
+          "de": "Parästhesien",
+          "fa": "پارستزی‌ها",
+          "en": "paraesthesias"
+        },
+        {
+          "de": "selten",
+          "fa": "به‌ندرت",
+          "en": "seldom"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "ähnliches",
+          "fa": "مشابهی",
+          "en": "similar"
+        },
+        {
+          "de": "Unbehagen",
+          "fa": "ناخوشایندیِ",
+          "en": "feeling of discomfort"
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "de": "5) Nichts als eine Abart des Angstanfalles ist sehr häufig das nächtliche Aufschrecken (Pavor nocturnus der Erwachsenen), gewöhnlich mit Angst, mit Dyspnoe, Schweiß u. dgl. verbunden. Diese Störung bedingt eine zweite Form von Schlaflosigkeit im Rahmen der Angstneurose. — Es ist mir übrigens unzweifelhaft geworden, daß auch der Pavor nocturnus der Kinder eine Form zeigt, die zur Angstneurose gehört. Der hysterische Anstrich, die Verknüpfung der Angst mit der Reproduktion eines hiezu geeigneten Erlebnisses oder Traumes, lassen den Pavor nocturnus der Kinder als etwas Besonderes erscheinen; er kommt aber auch rein vor, ohne Traum oder wiederkehrende Halluzination.",
+      "fa": "۵) از خواب پریدنِ شبانه (وحشتِ شبانه‌ی بزرگسالان)، که معمولاً با دلهره، تنگیِ نفس، تعریق و نظایرِ آن همراه است، بسیار غالباً چیزی جز گونه‌ای از حمله‌ی دلهره نیست. این اختلالْ صورتِ دومی از بی‌خوابی را در چارچوبِ روان‌نژندیِ دلهره موجب می‌شود. ــ وانگهی برایم مسلّم شده است که وحشتِ شبانه‌ی کودکان نیز صورتی دارد که به روان‌نژندیِ دلهره تعلق دارد. رنگ‌وبویِ هیستریک، پیوندِ دلهره با بازتولیدِ تجربه یا رؤیایی مناسب، وحشتِ شبانه‌ی کودکان را به‌سانِ چیزی خاص جلوه می‌دهند؛ اما این پدیده به‌صورتِ خالص نیز رخ می‌دهد، بدونِ رؤیا یا توهمِ تکرارشونده.",
+      "en": "(5) Waking up at night in a fright (the pavor nocturnus of adults), which is usually combined with anxiety, dyspnoea, sweating and so on, is very often nothing else than a variant of the anxiety attack. This disturbance is the determinant of a second form of sleeplessness within the field of anxiety neurosis. [Cf. p. 83 above.] I have become convinced, moreover, that the pavor nocturnus of children, too, exhibits a form which belongs to anxiety neurosis. The streak of hysteria about it, the linking of the anxiety with the reproduction of an appropriate experience or a dream, causes the pavor nocturnus of children to appear as something special. But the pavor can also emerge in a pure form, without any dream or recurring hallucination.",
+      "trilingual": [
+        {
+          "de": "nächtliche Aufschrecken",
+          "fa": "از خواب پریدنِ شبانه",
+          "en": "Waking up at night in a fright"
+        },
+        {
+          "de": "Abart",
+          "fa": "گونه‌ای",
+          "en": "variant"
+        },
+        {
+          "de": "Angstanfalles",
+          "fa": "حمله‌ی دلهره",
+          "en": "anxiety attack"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "often"
+        },
+        {
+          "de": "Pavor nocturnus",
+          "fa": "وحشتِ شبانه‌ی",
+          "en": "pavor nocturnus"
+        },
+        {
+          "de": "Erwachsenen",
+          "fa": "بزرگسالان",
+          "en": "adults"
+        },
+        {
+          "de": "gewöhnlich",
+          "fa": "معمولاً",
+          "en": "usually"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "Dyspnoe",
+          "fa": "تنگیِ نفس",
+          "en": "dyspnoea"
+        },
+        {
+          "de": "Schweiß",
+          "fa": "تعریق",
+          "en": "sweating"
+        },
+        {
+          "de": "verbunden",
+          "fa": "همراه",
+          "en": "combined"
+        },
+        {
+          "de": "Störung",
+          "fa": "اختلالْ",
+          "en": "disturbance"
+        },
+        {
+          "de": "bedingt",
+          "fa": "موجب می‌شود",
+          "en": "determinant"
+        },
+        {
+          "de": "zweite",
+          "fa": "دومی",
+          "en": "second"
+        },
+        {
+          "de": "Form",
+          "fa": "صورتِ",
+          "en": "form"
+        },
+        {
+          "de": "Schlaflosigkeit",
+          "fa": "بی‌خوابی",
+          "en": "sleeplessness"
+        },
+        {
+          "de": "Rahmen",
+          "fa": "چارچوبِ",
+          "en": "field"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "übrigens",
+          "fa": "وانگهی",
+          "en": "moreover"
+        },
+        {
+          "de": "unzweifelhaft",
+          "fa": "مسلّم",
+          "en": "convinced"
+        },
+        {
+          "de": "Pavor nocturnus",
+          "fa": "وحشتِ شبانه‌ی",
+          "en": "pavor nocturnus"
+        },
+        {
+          "de": "Kinder",
+          "fa": "کودکان",
+          "en": "children"
+        },
+        {
+          "de": "Form",
+          "fa": "صورتی",
+          "en": "form"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "gehört",
+          "fa": "تعلق دارد",
+          "en": "belongs"
+        },
+        {
+          "de": "hysterische",
+          "fa": "هیستریک",
+          "en": "hysteria"
+        },
+        {
+          "de": "Anstrich",
+          "fa": "رنگ‌وبویِ",
+          "en": "streak"
+        },
+        {
+          "de": "Verknüpfung",
+          "fa": "پیوندِ",
+          "en": "linking"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "Reproduktion",
+          "fa": "بازتولیدِ",
+          "en": "reproduction"
+        },
+        {
+          "de": "geeigneten",
+          "fa": "مناسب",
+          "en": "appropriate"
+        },
+        {
+          "de": "Erlebnisses",
+          "fa": "تجربه",
+          "en": "experience"
+        },
+        {
+          "de": "Traumes",
+          "fa": "رؤیایی",
+          "en": "dream"
+        },
+        {
+          "de": "Pavor nocturnus",
+          "fa": "وحشتِ شبانه‌ی",
+          "en": "pavor nocturnus"
+        },
+        {
+          "de": "Kinder",
+          "fa": "کودکان",
+          "en": "children"
+        },
+        {
+          "de": "Besonderes",
+          "fa": "خاص",
+          "en": "special"
+        },
+        {
+          "de": "erscheinen",
+          "fa": "جلوه می‌دهند",
+          "en": "appear"
+        },
+        {
+          "de": "rein",
+          "fa": "خالص",
+          "en": "pure"
+        },
+        {
+          "de": "Traum",
+          "fa": "رؤیا",
+          "en": "dream"
+        },
+        {
+          "de": "wiederkehrende",
+          "fa": "تکرارشونده",
+          "en": "recurring"
+        },
+        {
+          "de": "Halluzination",
+          "fa": "توهمِ",
+          "en": "hallucination"
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "de": "6) Eine hervorragende Stellung in der Symptomengruppe der Angstneurose nimmt der „Schwindel“ ein, der in seinen leichtesten Formen besser als „Taumel“ zu bezeichnen ist, in schwererer Ausbildung als „Schwindelanfall“ mit oder ohne Angst zu den folgenschwersten Symptomen der Neurose gehört. Der Schwindel der Angstneurose ist weder ein Drehschwindel, noch läßt er, wie der Menièresche Schwindel, einzelne Ebenen und Richtungen hervorheben. Er gehört dem lokomotorischen oder koordinatorischen Schwindel an wie der Schwindel bei Augenmuskellähmung; er besteht in einem spezifischen Mißbehagen, begleitet von den Empfindungen, daß der Boden wogt, die Beine versinken, daß es unmöglich ist, sich weiter aufrecht zu halten, und dabei sind die Beine bleischwer, zittern oder knicken ein. Zum Hinstürzen führt dieser Schwindel nie. Dagegen möchte ich behaupten, daß ein solcher Schwindelanfall auch durch einen Anfall von tiefer Ohnmacht vertreten werden kann. Andere ohnmachtartige Zustände bei der Angstneurose scheinen von einem Herzkollaps abzuhängen.",
+      "fa": "۶) «سرگیجه» جایگاهی برجسته در گروهِ نشانه‌های روان‌نژندیِ دلهره دارد که در خفیف‌ترین صورت‌هایش بهتر است «تلوتلوخوردن» نامیده شود و در صورتِ شدیدتر، یعنی «حمله‌ی سرگیجه» با یا بدونِ دلهره، در شمارِ وخیم‌ترین نشانه‌های روان‌نژندی است. سرگیجه‌ی روان‌نژندیِ دلهره نه سرگیجه‌ی چرخشی است و نه همچون سرگیجه‌ی منییر می‌توان در آن سطوح و جهت‌های خاصی را برجسته کرد. این سرگیجهْ همچون سرگیجه‌ی ناشی از فلجِ عضلاتِ چشم، به دسته‌ی سرگیجه‌های جنبشی یا هماهنگیِ حرکتی تعلق دارد؛ از ناخوشایندیِ خاصی تشکیل می‌شود که با احساسِ موج‌زدنِ زمین، فرورفتنِ پاها و ناممکن‌بودنِ ادامه‌ی ایستادنِ راست همراه است؛ در این حال پاها چون سرب سنگین‌اند، می‌لرزند یا خم می‌شوند. این سرگیجه هرگز به زمین‌خوردن نمی‌انجامد. در مقابل، مایلم اظهار کنم که چنین حمله‌ی سرگیجه‌ای را حمله‌ای از غشِ عمیق نیز می‌تواند جانشین شود. سایرِ حالاتِ غش‌مانند در روان‌نژندیِ دلهره ظاهراً به فروپاشیِ عملکردِ قلب وابسته‌اند.",
+      "en": "(6) ‘Vertigo’ occupies a prominent place in the group of symptoms of anxiety neurosis. In its mildest form it is best described as ‘giddiness’; in its severer manifestations, as ‘attacks of vertigo’ (with or without anxiety), it must be classed among the gravest symptoms of the neurosis. The vertigo of anxiety neurosis is not rotatory nor does it especially affect certain planes or directions, like Ménière’s vertigo. It belongs to the class of locomotor or coordinatory vertigo, as does the vertigo in oculomotor paralysis. It consists in a specific state of discomfort, accompanied by sensations of the ground rocking, of the legs giving way and of its being impossible to stand up any more; while the legs feel as heavy as lead and tremble or the knees bend. This vertigo never leads to a fall. On the other hand, I should like to state that an attack of vertigo of this kind may have its place taken by a profound fainting fit. Other conditions in the nature of fainting occurring in anxiety neurosis appear to depend upon cardiac collapse.",
+      "trilingual": [
+        {
+          "de": "Schwindel",
+          "fa": "سرگیجه",
+          "en": "Vertigo",
+          "deOccurrence": 1,
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "de": "hervorragende",
+          "fa": "برجسته",
+          "en": "prominent"
+        },
+        {
+          "de": "Stellung",
+          "fa": "جایگاهی",
+          "en": "place"
+        },
+        {
+          "de": "Symptomengruppe",
+          "fa": "گروهِ نشانه‌های",
+          "en": "group of symptoms"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "leichtesten",
+          "fa": "خفیف‌ترین",
+          "en": "mildest"
+        },
+        {
+          "de": "Formen",
+          "fa": "صورت‌هایش",
+          "en": "form"
+        },
+        {
+          "de": "Taumel",
+          "fa": "تلوتلوخوردن",
+          "en": "giddiness"
+        },
+        {
+          "de": "bezeichnen",
+          "fa": "نامیده",
+          "en": "described"
+        },
+        {
+          "de": "schwererer",
+          "fa": "شدیدتر",
+          "en": "severer"
+        },
+        {
+          "de": "Ausbildung",
+          "fa": "صورتِ",
+          "en": "manifestations"
+        },
+        {
+          "de": "Schwindelanfall",
+          "fa": "حمله‌ی سرگیجه",
+          "en": "attacks of vertigo"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "folgenschwersten",
+          "fa": "وخیم‌ترین",
+          "en": "gravest"
+        },
+        {
+          "de": "Symptomen",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Drehschwindel",
+          "fa": "سرگیجه‌ی چرخشی",
+          "en": "rotatory"
+        },
+        {
+          "de": "Menièresche",
+          "fa": "منییر",
+          "en": "Ménière’s"
+        },
+        {
+          "de": "Ebenen",
+          "fa": "سطوح",
+          "en": "planes"
+        },
+        {
+          "de": "Richtungen",
+          "fa": "جهت‌های",
+          "en": "directions"
+        },
+        {
+          "de": "einzelne",
+          "fa": "خاصی",
+          "en": "certain"
+        },
+        {
+          "de": "lokomotorischen",
+          "fa": "جنبشی",
+          "en": "locomotor"
+        },
+        {
+          "de": "koordinatorischen",
+          "fa": "هماهنگیِ حرکتی",
+          "en": "coordinatory"
+        },
+        {
+          "de": "Augenmuskellähmung",
+          "fa": "فلجِ عضلاتِ چشم",
+          "en": "oculomotor paralysis"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "خاصی",
+          "en": "specific"
+        },
+        {
+          "de": "Mißbehagen",
+          "fa": "ناخوشایندیِ",
+          "en": "discomfort"
+        },
+        {
+          "de": "begleitet",
+          "fa": "همراه",
+          "en": "accompanied"
+        },
+        {
+          "de": "Empfindungen",
+          "fa": "احساسِ",
+          "en": "sensations"
+        },
+        {
+          "de": "Boden",
+          "fa": "زمین",
+          "en": "ground"
+        },
+        {
+          "de": "wogt",
+          "fa": "موج‌زدنِ",
+          "en": "rocking"
+        },
+        {
+          "de": "Beine",
+          "fa": "پاها",
+          "en": "legs"
+        },
+        {
+          "de": "versinken",
+          "fa": "فرورفتنِ",
+          "en": "giving way"
+        },
+        {
+          "de": "unmöglich",
+          "fa": "ناممکن‌بودنِ",
+          "en": "impossible"
+        },
+        {
+          "de": "Beine",
+          "fa": "پاها",
+          "en": "legs"
+        },
+        {
+          "de": "bleischwer",
+          "fa": "چون سرب سنگین‌اند",
+          "en": "heavy as lead"
+        },
+        {
+          "de": "zittern",
+          "fa": "می‌لرزند",
+          "en": "tremble"
+        },
+        {
+          "de": "knicken ein",
+          "fa": "خم می‌شوند",
+          "en": "bend"
+        },
+        {
+          "de": "Hinstürzen",
+          "fa": "زمین‌خوردن",
+          "en": "fall"
+        },
+        {
+          "de": "nie",
+          "fa": "هرگز",
+          "en": "never"
+        },
+        {
+          "de": "Dagegen",
+          "fa": "در مقابل",
+          "en": "On the other hand"
+        },
+        {
+          "de": "behaupten",
+          "fa": "اظهار کنم",
+          "en": "state"
+        },
+        {
+          "de": "Schwindelanfall",
+          "fa": "حمله‌ی سرگیجه‌ای",
+          "en": "attack of vertigo"
+        },
+        {
+          "de": "tiefer",
+          "fa": "عمیق",
+          "en": "profound"
+        },
+        {
+          "de": "Ohnmacht",
+          "fa": "غشِ",
+          "en": "fainting"
+        },
+        {
+          "de": "Andere",
+          "fa": "سایرِ",
+          "en": "Other"
+        },
+        {
+          "de": "ohnmachtartige",
+          "fa": "غش‌مانند",
+          "en": "in the nature of fainting"
+        },
+        {
+          "de": "Zustände",
+          "fa": "حالاتِ",
+          "en": "conditions"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "scheinen",
+          "fa": "ظاهراً",
+          "en": "appear"
+        },
+        {
+          "de": "Herzkollaps",
+          "fa": "فروپاشیِ عملکردِ قلب",
+          "en": "cardiac collapse"
+        },
+        {
+          "de": "abzuhängen",
+          "fa": "وابسته‌اند",
+          "en": "depend"
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "de": "Der Schwindelanfall ist nicht selten von der schlimmsten Art von Angst begleitet, häufig mit Herz- und Atemstörungen kombiniert. Höhenschwindel, Berg- und Abgrundschwindel finden sich nach meinen Beobachtungen gleichfalls bei der Angstneurose häufig vor; auch weiß ich nicht, ob man noch berechtigt ist, nebenher einen vertigo a stomacho laeso anzuerkennen.",
+      "fa": "حمله‌ی سرگیجه نه به‌ندرت با وخیم‌ترین گونه‌ی دلهره همراه است و غالباً با اختلالاتِ قلبی و تنفسی ترکیب می‌شود. بنا بر مشاهداتم، سرگیجه‌ی ناشی از ارتفاع، سرگیجه‌ی کوهستان و پرتگاه نیز در روان‌نژندیِ دلهره غالباً یافت می‌شوند؛ همچنین نمی‌دانم آیا موجه است که در کنارِ این‌ها سرگیجه‌ای با منشأ معدی (vertigo a stomacho laeso) را نیز به رسمیت بشناسیم.",
+      "en": "Attacks of vertigo are not seldom accompanied by the worst sort of anxiety, often combined with cardiac and respiratory disturbances. According to my observations, vertigo produced by heights, mountains and precipices is also often present in anxiety neurosis. Furthermore, I am not sure whether it is not also right to recognize alongside of this a vertigo a stomacho laeso [of gastric origin].",
+      "trilingual": [
+        {
+          "de": "Herz- und Atemstörungen",
+          "fa": "اختلالاتِ قلبی و تنفسی",
+          "en": "cardiac and respiratory disturbances"
+        },
+        {
+          "de": "Schwindelanfall",
+          "fa": "حمله‌ی سرگیجه",
+          "en": "Attacks of vertigo"
+        },
+        {
+          "de": "selten",
+          "fa": "به‌ندرت",
+          "en": "seldom"
+        },
+        {
+          "de": "schlimmsten",
+          "fa": "وخیم‌ترین",
+          "en": "worst"
+        },
+        {
+          "de": "Art",
+          "fa": "گونه‌ی",
+          "en": "sort"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "begleitet",
+          "fa": "همراه",
+          "en": "accompanied"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "often"
+        },
+        {
+          "de": "kombiniert",
+          "fa": "ترکیب می‌شود",
+          "en": "combined"
+        },
+        {
+          "de": "Höhenschwindel",
+          "fa": "سرگیجه‌ی ناشی از ارتفاع",
+          "en": "vertigo produced by heights"
+        },
+        {
+          "de": "Beobachtungen",
+          "fa": "مشاهداتم",
+          "en": "observations"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "often"
+        },
+        {
+          "de": "berechtigt",
+          "fa": "موجه",
+          "en": "right"
+        },
+        {
+          "de": "nebenher",
+          "fa": "در کنارِ",
+          "en": "alongside"
+        },
+        {
+          "de": "vertigo a stomacho laeso",
+          "fa": "منشأ معدی",
+          "en": "of gastric origin"
+        },
+        {
+          "de": "anzuerkennen",
+          "fa": "به رسمیت بشناسیم",
+          "en": "recognize"
         }
       ]
     }
