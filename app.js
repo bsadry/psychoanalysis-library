@@ -162,9 +162,29 @@ let pageTurnAnimation;
 function animatePageTurn(direction){
  if(pageTurnAnimation)pageTurnAnimation.cancel();
  if(turnSelect.value==="off"||window.matchMedia("(prefers-reduced-motion: reduce)").matches||!content.animate)return;
- const angle=direction*16;
+ const origin=direction>0?"right top":"left top";
+ const angle=direction>0?-26:26;
  pageTurnAnimation=content.animate([
- {transform:"perspective(1800px) rotateY("+angle+"deg) scaleX(.97)",transformOrigin:direction>0?"right top":"left top",opacity:.65,boxShadow:(direction>0?"-":"")+"18px 3px 28px rgba(45,35,20,.18)"},
- {transform:"perspective(1800px) rotateY(0deg) scaleX(1)",transformOrigin:direction>0?"right top":"left top",opacity:1,boxShadow:"0 0 0 transparent"}
- ],{duration:350,easing:"cubic-bezier(.2,.65,.25,1)"});
+ {transform:"perspective(1800px) rotateY("+angle+"deg) rotateZ("+direction*2+"deg) skewY("+direction*2+"deg)",transformOrigin:origin,opacity:.58,clipPath:direction>0?"polygon(0 0,100% 0,100% 100%,18% 88%)":"polygon(0 0,100% 0,82% 88%,0 100%)",boxShadow:"0 12px 30px rgba(45,35,20,.22)"},
+ {transform:"perspective(1800px) rotateY(0deg) rotateZ(0deg) skewY(0deg)",transformOrigin:origin,opacity:1,clipPath:"polygon(0 0,100% 0,100% 100%,0 100%)",boxShadow:"0 0 0 transparent"}
+ ],{duration:700,easing:"cubic-bezier(.2,.65,.25,1)"});
 }
+/* RTL floating and keyboard navigation reuse the existing global pagination. */
+function pageControl(direction){return direction>0?nav.lastElementChild:nav.firstElementChild;}
+function canTurn(direction){const b=pageControl(direction);return !reader.hidden&&activeWork&&b instanceof HTMLButtonElement&&!b.disabled;}
+function turnPage(direction){if(canTurn(direction))pageControl(direction).click();}
+const floating=[];
+for(const [direction,side,symbol,label] of [[1,"left","<","صفحه‌ی بعد"],[-1,"right",">","صفحه‌ی قبل"]]){
+ const b=document.createElement("button");b.type="button";b.textContent=symbol;b.dir="ltr";b.title=label;b.setAttribute("aria-label",label);
+ b.style.cssText="position:fixed;top:50%;"+side+":4px;transform:translateY(-50%);z-index:20;width:32px;height:48px;border:1px solid var(--rule);border-radius:5px;background:var(--paper);color:var(--ink);font:24px Arial,sans-serif;opacity:.78;cursor:pointer;box-shadow:0 1px 5px #0002;";
+ b.onclick=()=>turnPage(direction);reader.append(b);floating.push({b,direction});
+}
+function refreshFloating(){for(const {b,direction} of floating)b.hidden=!canTurn(direction);}
+new MutationObserver(refreshFloating).observe(nav,{childList:true});
+new MutationObserver(refreshFloating).observe(reader,{attributes:true,attributeFilter:["hidden"]});
+refreshFloating();
+document.addEventListener("keydown",e=>{
+ if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.repeat||e.target.closest?.("input,textarea,select,button,[contenteditable=true]")||window.getSelection()?.toString())return;
+ const direction=e.key==="ArrowLeft"?1:e.key==="ArrowRight"?-1:0;
+ if(direction&&canTurn(direction)){e.preventDefault();turnPage(direction);}
+});
