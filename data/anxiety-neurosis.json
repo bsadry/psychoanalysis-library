@@ -4,9 +4,9 @@
   "title_en": "On the Grounds for Detaching a Particular Syndrome from Neurasthenia under the Description ‘Anxiety Neurosis’",
   "year": 1895,
   "source_lang": "de",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۲۶",
-  "english_reference": "RSE, vol. 3, pp. 81–90",
-  "status": "در دستِ تکمیل — بندهای ۱ تا ۳۸.",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۳۲",
+  "english_reference": "RSE, vol. 3, pp. 81–95",
+  "status": "در دستِ تکمیل — بندهای ۱ تا ۵۶.",
   "paragraphs": [
     {
       "id": "p1",
@@ -6187,6 +6187,3146 @@
       ],
       "notes": [
         "۱. فروید پیش‌تر در نامه‌ی ۴ فوریه‌ی ۱۸۸۸ به فلیس (۱۹۵۰a، نامه‌ی ۳) به باورِ خود درباره‌ی زیان‌باریِ آمیزشِ منقطع اشاره کرده بود. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p39",
+      "de": "e) als Angst der Witwen und absichtlich Abstinenten, nicht selten in typischer Kombination mit Zwangsvorstellungen;",
+      "fa": "ث) به‌صورتِ دلهره‌ی بیوه‌زنان و زنانی که عامدانه پرهیز می‌کنند، که نه به‌ندرت در ترکیبی نمونه‌وار با تصوراتِ وسواسی پدید می‌آید؛",
+      "en": "(e) Anxiety neurosis also occurs as anxiety in widows and intentionally abstinent women, not seldom in a typical combination with obsessional ideas; and",
+      "trilingual": [
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "anxiety"
+        },
+        {
+          "de": "Witwen",
+          "fa": "بیوه‌زنان",
+          "en": "widows"
+        },
+        {
+          "de": "absichtlich",
+          "fa": "عامدانه",
+          "en": "intentionally"
+        },
+        {
+          "de": "Abstinenten",
+          "fa": "پرهیز می‌کنند",
+          "en": "abstinent women"
+        },
+        {
+          "de": "selten",
+          "fa": "به‌ندرت",
+          "en": "seldom"
+        },
+        {
+          "de": "typischer",
+          "fa": "نمونه‌وار",
+          "en": "typical"
+        },
+        {
+          "de": "Kombination",
+          "fa": "ترکیبی",
+          "en": "combination"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی",
+          "en": "obsessional ideas"
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "de": "f) als Angst im Klimakterium während der letzten großen Steigerung der sexuellen Bedürftigkeit.",
+      "fa": "ج) به‌صورتِ دلهره در دوره‌ی کلیماکتریک، در خلالِ واپسین افزایشِ عمده‌ی نیازِ جنسی.",
+      "en": "(f) As anxiety in the climacteric during the last major increase of sexual need.",
+      "trilingual": [
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "Klimakterium",
+          "fa": "کلیماکتریک",
+          "en": "climacteric"
+        },
+        {
+          "de": "während",
+          "fa": "در خلالِ",
+          "en": "during"
+        },
+        {
+          "de": "letzten",
+          "fa": "واپسین",
+          "en": "last"
+        },
+        {
+          "de": "großen",
+          "fa": "عمده‌ی",
+          "en": "major"
+        },
+        {
+          "de": "Steigerung",
+          "fa": "افزایشِ",
+          "en": "increase"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Bedürftigkeit",
+          "fa": "نیازِ",
+          "en": "need"
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "de": "Die Fälle c, d und e enthalten die Bedingungen, unter denen die Angstneurose beim weiblichen Geschlecht am häufigsten und am ehesten unabhängig von hereditärer Disposition entsteht. An diesen — heilbaren, erworbenen — Fällen von Angstneurose werde ich den Nachweis zu führen versuchen, daß die aufgefundene sexuelle Schädlichkeit wirklich das ätiologische Moment der Neurose darstellt. Ich will nur vorher auf die sexuellen Bedingungen der Angstneurose bei Männern eingehen. Hier möchte ich folgende Gruppen aufstellen, die sämtlich ihre Analogien bei den Frauen finden.",
+      "fa": "مواردِ پ، ت و ث شاملِ شرایطی‌اند که تحتِ آن‌ها روان‌نژندیِ دلهره در جنسِ مؤنث بیش از همه و به‌آسان‌ترین وجه، مستقل از زمینه‌ی مستعدکننده‌ی ارثی، پدید می‌آید. در همین مواردِ درمان‌پذیر و اکتسابیِ روان‌نژندیِ دلهره خواهم کوشید اثبات کنم که عاملِ زیان‌بارِ جنسیِ کشف‌شده در آن‌ها به‌راستی عاملِ سبب‌شناختیِ روان‌نژندی را تشکیل می‌دهد. فقط می‌خواهم پیش از آن به شرایطِ جنسیِ روان‌نژندیِ دلهره در مردان بپردازم. در اینجا مایلم گروه‌های زیر را متمایز کنم که همگی مواردِ مشابهِ خود را در زنان دارند.",
+      "en": "Cases (c), (d) and (e) comprise the conditions under which anxiety neurosis in the female sex [Geschlecht] arises most frequently and most readily, independently of hereditary disposition. It is in reference to these cases of anxiety neurosis – these curable acquired cases – that I shall try to show that the sexual [sexuellen] noxae discovered in them are really the aetiological factor of the neurosis.\n\nBefore doing so, however, I will discuss the sexual [sexuellen] determinants of anxiety neurosis in men. I propose to distinguish the following groups, all of which have their analogies in women:",
+      "trilingual": [
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "Cases"
+        },
+        {
+          "de": "enthalten",
+          "fa": "شاملِ",
+          "en": "comprise"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطی‌اند",
+          "en": "conditions"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "weiblichen",
+          "fa": "مؤنث",
+          "en": "female"
+        },
+        {
+          "de": "Geschlecht",
+          "fa": "جنسِ",
+          "en": "sex"
+        },
+        {
+          "de": "häufigsten",
+          "fa": "بیش از همه",
+          "en": "most frequently"
+        },
+        {
+          "de": "ehesten",
+          "fa": "به‌آسان‌ترین وجه",
+          "en": "most readily"
+        },
+        {
+          "de": "unabhängig",
+          "fa": "مستقل",
+          "en": "independently"
+        },
+        {
+          "de": "hereditärer",
+          "fa": "ارثی",
+          "en": "hereditary"
+        },
+        {
+          "de": "Disposition",
+          "fa": "زمینه‌ی مستعدکننده‌ی",
+          "en": "disposition"
+        },
+        {
+          "de": "entsteht",
+          "fa": "پدید می‌آید",
+          "en": "arises"
+        },
+        {
+          "de": "heilbaren",
+          "fa": "درمان‌پذیر",
+          "en": "curable"
+        },
+        {
+          "de": "erworbenen",
+          "fa": "اکتسابیِ",
+          "en": "acquired"
+        },
+        {
+          "de": "Fällen",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Nachweis",
+          "fa": "اثبات کنم",
+          "en": "show"
+        },
+        {
+          "de": "versuchen",
+          "fa": "خواهم کوشید",
+          "en": "try"
+        },
+        {
+          "de": "aufgefundene",
+          "fa": "کشف‌شده",
+          "en": "discovered"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "عاملِ زیان‌بارِ",
+          "en": "noxae"
+        },
+        {
+          "de": "wirklich",
+          "fa": "به‌راستی",
+          "en": "really"
+        },
+        {
+          "de": "ätiologische",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "vorher",
+          "fa": "پیش از آن",
+          "en": "Before doing so"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطِ",
+          "en": "determinants"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Männern",
+          "fa": "مردان",
+          "en": "men"
+        },
+        {
+          "de": "folgende",
+          "fa": "زیر",
+          "en": "following"
+        },
+        {
+          "de": "Gruppen",
+          "fa": "گروه‌های",
+          "en": "groups"
+        },
+        {
+          "de": "sämtlich",
+          "fa": "همگی",
+          "en": "all"
+        },
+        {
+          "de": "Analogien",
+          "fa": "مواردِ مشابهِ",
+          "en": "analogies"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنان",
+          "en": "women"
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "de": "a) Angst der absichtlich Abstinenten, häufig mit Symptomen der Abwehr (Zwangsvorstellungen, Hysterie) kombiniert. Die Motive, die für absichtliche Abstinenz maßgebend sind, bringen es mit sich, daß eine Anzahl von hereditär Veranlagten, Sonderlingen u. dgl. zu dieser Kategorie zählt.",
+      "fa": "الف) دلهره‌ی مردانی که عامدانه پرهیز می‌کنند؛ اغلب در ترکیب با نشانه‌های دفاع (تصوراتِ وسواسی و هیستری). انگیزه‌هایی که برای پرهیزِ عامدانه تعیین‌کننده‌اند، سبب می‌شوند که شماری از افرادِ دارای استعدادِ ارثی، افرادِ نامتعارف و نظایرِ آن، در این دسته جای گیرند.",
+      "en": "(a) Anxiety of intentionally abstinent men, which is frequently combined with symptoms of defence [Abwehr]ᵀ (obsessional ideas, hysteria). The motives which are responsible for intentional abstinence imply that a number of people with a hereditary disposition, eccentrics, etc., enter into this category.",
+      "trilingual": [
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "Anxiety"
+        },
+        {
+          "de": "absichtlich",
+          "fa": "عامدانه",
+          "en": "intentionally"
+        },
+        {
+          "de": "Abstinenten",
+          "fa": "پرهیز می‌کنند",
+          "en": "abstinent"
+        },
+        {
+          "de": "häufig",
+          "fa": "اغلب",
+          "en": "frequently"
+        },
+        {
+          "de": "Symptomen",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "Abwehr",
+          "fa": "دفاع",
+          "en": "defence"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی",
+          "en": "obsessional ideas"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "kombiniert",
+          "fa": "ترکیب",
+          "en": "combined"
+        },
+        {
+          "de": "Motive",
+          "fa": "انگیزه‌هایی",
+          "en": "motives"
+        },
+        {
+          "de": "absichtliche",
+          "fa": "عامدانه",
+          "en": "intentional"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیزِ",
+          "en": "abstinence"
+        },
+        {
+          "de": "maßgebend",
+          "fa": "تعیین‌کننده‌اند",
+          "en": "responsible"
+        },
+        {
+          "de": "Anzahl",
+          "fa": "شماری",
+          "en": "number"
+        },
+        {
+          "de": "hereditär",
+          "fa": "ارثی",
+          "en": "hereditary"
+        },
+        {
+          "de": "Veranlagten",
+          "fa": "دارای استعدادِ",
+          "en": "disposition"
+        },
+        {
+          "de": "Sonderlingen",
+          "fa": "افرادِ نامتعارف",
+          "en": "eccentrics"
+        },
+        {
+          "de": "Kategorie",
+          "fa": "دسته",
+          "en": "category"
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "de": "b) Angst der Männer mit frustraner Erregung (während des Brautstandes), Personen, die (aus Furcht vor den Folgen des sexuellen Verkehrs) sich mit Betasten oder Beschauen des Weibes begnügen. Diese Gruppe von Bedingungen (die übrigens unverändert auf das andere Geschlecht zu übertragen ist — Brautschaft, Verhältnisse mit sexueller Schonung) liefert die reinsten Fälle der Neurose.",
+      "fa": "ب) دلهره‌ی مردانِ دارای برانگیختگیِ ناکام‌مانده¹ (در دورانِ نامزدی)، اشخاصی که از بیمِ پیامدهای آمیزشِ جنسی به لمس یا تماشای زن بسنده می‌کنند. این گروه از شرایط (که اتفاقاً بدونِ تغییر به جنسِ دیگر نیز قابلِ تعمیم است ــ نامزدی، روابطِ توأم با پرهیزِ جنسی) خالص‌ترین مواردِ روان‌نژندی را به دست می‌دهد.",
+      "en": "(b) Anxiety in men in a state of unconsummated excitation¹ (e.g. during the period of engagement before marriage), or in those who (from fear of the consequences of sexual intercourse) content themselves with touching or looking at women. This group of determinants – which, incidentally, can be applied unaltered to the other sex (during engagements or relations in which sexual intercourse is avoided) – provides the purest cases of the neurosis.",
+      "trilingual": [
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "Anxiety"
+        },
+        {
+          "de": "Männer",
+          "fa": "مردانِ",
+          "en": "men"
+        },
+        {
+          "de": "frustraner",
+          "fa": "ناکام‌مانده",
+          "en": "unconsummated"
+        },
+        {
+          "de": "Erregung",
+          "fa": "برانگیختگیِ",
+          "en": "excitation"
+        },
+        {
+          "de": "Brautstandes",
+          "fa": "نامزدی",
+          "en": "engagement"
+        },
+        {
+          "de": "Furcht",
+          "fa": "بیمِ",
+          "en": "fear"
+        },
+        {
+          "de": "Folgen",
+          "fa": "پیامدهای",
+          "en": "consequences"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Verkehrs",
+          "fa": "آمیزشِ",
+          "en": "intercourse"
+        },
+        {
+          "de": "Betasten",
+          "fa": "لمس",
+          "en": "touching"
+        },
+        {
+          "de": "Beschauen",
+          "fa": "تماشای",
+          "en": "looking"
+        },
+        {
+          "de": "Weibes",
+          "fa": "زن",
+          "en": "women"
+        },
+        {
+          "de": "begnügen",
+          "fa": "بسنده می‌کنند",
+          "en": "content themselves"
+        },
+        {
+          "de": "Gruppe",
+          "fa": "گروه",
+          "en": "group"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایط",
+          "en": "determinants"
+        },
+        {
+          "de": "übrigens",
+          "fa": "اتفاقاً",
+          "en": "incidentally"
+        },
+        {
+          "de": "unverändert",
+          "fa": "بدونِ تغییر",
+          "en": "unaltered"
+        },
+        {
+          "de": "andere",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Geschlecht",
+          "fa": "جنسِ",
+          "en": "sex"
+        },
+        {
+          "de": "Brautschaft",
+          "fa": "نامزدی",
+          "en": "engagements"
+        },
+        {
+          "de": "Verhältnisse",
+          "fa": "روابطِ",
+          "en": "relations"
+        },
+        {
+          "de": "sexueller Schonung",
+          "fa": "پرهیزِ جنسی",
+          "en": "sexual intercourse is avoided"
+        },
+        {
+          "de": "reinsten",
+          "fa": "خالص‌ترین",
+          "en": "purest"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        }
+      ],
+      "notes": [
+        "۱. در اصلِ آلمانی frustraner Erregung؛ نک. پانویسِ ۱، ص. ۷۴ همین جلد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p44",
+      "de": "c) Angst der Männer, die Coitus interruptus üben. Wie schon bemerkt, schädigt der Coitus interruptus die Frau, wenn er ohne Rücksicht auf die Befriedigung der Frau geübt wird; er wird aber zur Schädlichkeit für den Mann, wenn dieser, um die Befriedigung der Frau zu erzielen, den Coitus willkürlich dirigiert, die Ejakulation aufschiebt. Auf solche Weise läßt sich verstehen, daß von den Ehepaaren, die im Coitus interruptus leben, gewöhnlich nur ein Teil erkrankt. Bei Männern erzeugt der Coitus interruptus übrigens nur selten reine Angstneurose, meist eine Vermengung derselben mit Neurasthenie.",
+      "fa": "پ) دلهره‌ی مردانی که آمیزشِ منقطع دارند. همان‌طور که پیش‌تر اشاره شد، آمیزشِ منقطع به زن زیان می‌رساند، هنگامی‌که بدونِ ملاحظه‌ی ارضای زن انجام گیرد؛ اما برای مرد عاملی زیان‌بار می‌شود هنگامی که او برای تأمینِ ارضای زن، آمیزش را ارادی هدایت کند و انزال را به تعویق اندازد. بدین‌ترتیب می‌توان فهمید که از میانِ زوج‌های متأهل که به شیوه‌ی آمیزشِ منقطع زندگی می‌کنند، معمولاً فقط یکی از دو طرف بیمار می‌شود. وانگهی آمیزشِ منقطع در مردان به‌ندرت روان‌نژندیِ دلهره‌ی خالص پدید می‌آورد و بیشتر آمیزه‌ای از آن با نوراستنی ایجاد می‌کند.",
+      "en": "(c) Anxiety in men who practise coitus interruptus. As has been said, coitus interruptus is injurious to the woman if it is practised without regard to her satisfaction; but it is injurious to the man if, in order to obtain satisfaction for her, he directs coitus voluntarily and postpones emission. In this way it becomes intelligible that when a married couple practise coitus interruptus, it is, as a rule, only one partner who falls ill. Moreover, in men coitus interruptus only rarely produces a pure anxiety neurosis; it usually produces a mixture of anxiety neurosis and neurasthenia.",
+      "trilingual": [
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "Anxiety"
+        },
+        {
+          "de": "Männer",
+          "fa": "مردانی",
+          "en": "men"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "schädigt",
+          "fa": "زیان می‌رساند",
+          "en": "injurious"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "en": "woman"
+        },
+        {
+          "de": "Rücksicht",
+          "fa": "ملاحظه‌ی",
+          "en": "regard"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضای",
+          "en": "satisfaction"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "عاملی زیان‌بار",
+          "en": "injurious"
+        },
+        {
+          "de": "Mann",
+          "fa": "مرد",
+          "en": "man"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضای",
+          "en": "satisfaction"
+        },
+        {
+          "de": "erzielen",
+          "fa": "تأمینِ",
+          "en": "obtain"
+        },
+        {
+          "de": "Coitus",
+          "fa": "آمیزش",
+          "en": "coitus"
+        },
+        {
+          "de": "willkürlich",
+          "fa": "ارادی",
+          "en": "voluntarily"
+        },
+        {
+          "de": "dirigiert",
+          "fa": "هدایت کند",
+          "en": "directs"
+        },
+        {
+          "de": "Ejakulation",
+          "fa": "انزال",
+          "en": "emission"
+        },
+        {
+          "de": "aufschiebt",
+          "fa": "به تعویق اندازد",
+          "en": "postpones"
+        },
+        {
+          "de": "verstehen",
+          "fa": "فهمید",
+          "en": "intelligible"
+        },
+        {
+          "de": "Ehepaaren",
+          "fa": "زوج‌های متأهل",
+          "en": "married couple"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "gewöhnlich",
+          "fa": "معمولاً",
+          "en": "as a rule"
+        },
+        {
+          "de": "Teil",
+          "fa": "طرف",
+          "en": "partner"
+        },
+        {
+          "de": "erkrankt",
+          "fa": "بیمار می‌شود",
+          "en": "falls ill"
+        },
+        {
+          "de": "Männern",
+          "fa": "مردان",
+          "en": "men"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "selten",
+          "fa": "به‌ندرت",
+          "en": "rarely"
+        },
+        {
+          "de": "reine",
+          "fa": "خالص",
+          "en": "pure"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره‌ی",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Vermengung",
+          "fa": "آمیزه‌ای",
+          "en": "mixture"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        }
+      ]
+    },
+    {
+      "id": "p45",
+      "de": "d) Angst der Männer im Senium. Es gibt Männer, die wie die Frauen ein Klimakterium zeigen und zur Zeit ihrer abnehmenden Potenz und steigenden Libido Angstneurose produzieren.",
+      "fa": "ت) دلهره‌ی مردان در سالمندی. مردانی هستند که همانندِ زنان دوره‌ی کلیماکتریک دارند و به هنگامِ کاهشِ تواناییِ جنسی و افزایشِ لیبیدویشان² روان‌نژندیِ دلهره تولید می‌کنند.",
+      "en": "(d) Anxiety in senescent men. There are men who have a climacteric like women, and who produce an anxiety neurosis at the time of their decreasing potency and increasing libido.²",
+      "trilingual": [
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "Anxiety"
+        },
+        {
+          "de": "Männer",
+          "fa": "مردان",
+          "en": "men"
+        },
+        {
+          "de": "Senium",
+          "fa": "سالمندی",
+          "en": "senescent"
+        },
+        {
+          "de": "Männer",
+          "fa": "مردانی",
+          "en": "men"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنان",
+          "en": "women"
+        },
+        {
+          "de": "Klimakterium",
+          "fa": "کلیماکتریک",
+          "en": "climacteric"
+        },
+        {
+          "de": "abnehmenden",
+          "fa": "کاهشِ",
+          "en": "decreasing"
+        },
+        {
+          "de": "Potenz",
+          "fa": "تواناییِ جنسی",
+          "en": "potency"
+        },
+        {
+          "de": "steigenden",
+          "fa": "افزایشِ",
+          "en": "increasing"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدویشان",
+          "en": "libido"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "produzieren",
+          "fa": "تولید می‌کنند",
+          "en": "produce"
+        }
+      ],
+      "notes": [
+        "۲. به نظر می‌رسد این نخستین کاربردِ منتشرشده‌ی اصطلاحِ «لیبیدو» نزد فروید باشد. کاربردِ آن در اینجا با گفته‌ی ظاهریِ او که مول نخستین بار در ۱۸۹۸ آن را به کار برده، سازگار نیست (نک. مدخلِ «لیبیدو»، ۱۹۲۳a، RSE، جلد ۱۸، ص. ۲۴۷). فروید در آغازِ بخشِ ششمِ «تمدن و ناخرسندی‌های آن» (۱۹۳۰a)، جلد ۲۱، ص. ۱۰۵، می‌گوید خود اصطلاح را معرفی کرده است، احتمالاً با اشاره به همین فراز. او چند ماه پیش‌تر، در ۱۸ اوتِ ۱۸۹۴، نیز آن را به کار برده بود (فروید، ۱۹۵۰a، پیش‌نویس F)، یا شاید حتی پیش‌تر در پیش‌نویس E (RSE، جلد ۱، صص. ۲۲۴ و ۲۲۰). (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p46",
+      "de": "Endlich muß ich noch zwei Fälle anschließen, die für beide Geschlechter gelten:",
+      "fa": "سرانجام باید دو موردِ دیگر را بیفزایم که درباره‌ی هر دو جنس صدق می‌کنند:",
+      "en": "Finally, I must add two other cases which apply to both sexes:",
+      "trilingual": [
+        {
+          "de": "Endlich",
+          "fa": "سرانجام",
+          "en": "Finally"
+        },
+        {
+          "de": "zwei",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "Fälle",
+          "fa": "موردِ",
+          "en": "cases"
+        },
+        {
+          "de": "anschließen",
+          "fa": "بیفزایم",
+          "en": "add"
+        },
+        {
+          "de": "beide",
+          "fa": "هر دو",
+          "en": "both"
+        },
+        {
+          "de": "Geschlechter",
+          "fa": "جنس",
+          "en": "sexes"
+        },
+        {
+          "de": "gelten",
+          "fa": "صدق می‌کنند",
+          "en": "apply"
+        }
+      ]
+    },
+    {
+      "id": "p47",
+      "de": "α) Die Neurastheniker infolge von Masturbation verfallen in Angstneurose, sobald sie von ihrer Art der sexuellen Befriedigung ablassen. Diese Personen haben sich besonders unfähig gemacht, die Abstinenz zu ertragen.",
+      "fa": "α)³ نوراستنیک‌هایی که در نتیجه‌ی خودارضایی دچارِ نوراستنی شده‌اند،⁴ به‌محضِ آن‌که از شیوه‌ی ارضای جنسیِ خود دست بکشند، گرفتارِ روان‌نژندیِ دلهره می‌شوند. این اشخاص خود را به‌ویژه از تحملِ پرهیز ناتوان ساخته‌اند.",
+      "en": "(α)³ People who, as a result of practising masturbation, have become neurasthenics,⁴ fall victim to anxiety neurosis as soon as they give up their form of sexual satisfaction. Such people have made themselves particularly incapable of tolerating abstinence.",
+      "trilingual": [
+        {
+          "de": "Neurastheniker",
+          "fa": "نوراستنیک‌هایی",
+          "en": "neurasthenics"
+        },
+        {
+          "de": "infolge",
+          "fa": "در نتیجه‌ی",
+          "en": "as a result"
+        },
+        {
+          "de": "Masturbation",
+          "fa": "خودارضایی",
+          "en": "masturbation"
+        },
+        {
+          "de": "verfallen",
+          "fa": "گرفتارِ",
+          "en": "fall victim"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Art",
+          "fa": "شیوه‌ی",
+          "en": "form"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضای",
+          "en": "satisfaction"
+        },
+        {
+          "de": "ablassen",
+          "fa": "دست بکشند",
+          "en": "give up"
+        },
+        {
+          "de": "Personen",
+          "fa": "اشخاص",
+          "en": "people"
+        },
+        {
+          "de": "besonders",
+          "fa": "به‌ویژه",
+          "en": "particularly"
+        },
+        {
+          "de": "unfähig",
+          "fa": "ناتوان",
+          "en": "incapable"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "abstinence"
+        },
+        {
+          "de": "ertragen",
+          "fa": "تحملِ",
+          "en": "tolerating"
+        }
+      ],
+      "notes": [
+        "۳. در چاپ‌های پیش از ۱۹۲۵ این دسته و دسته‌ی بعد با e و f به‌جای α و β مشخص می‌شدند. (یادداشتِ ویراستارانِ RSE)",
+        "۴. نک. ص. ۹۸، پانویسِ ۱، همین جلد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p48",
+      "de": "Ich bemerke hier als wichtig für das Verständnis der Angstneurose, daß eine irgend bemerkenswerte Ausbildung derselben nur bei potent gebliebenen Männern und bei nicht anästhetischen Frauen zustande kommt. Bei Neurasthenikern, die durch Masturbation bereits schwere Schädigung ihrer Potenz erworben haben, fällt die Angstneurose im Falle der Abstinenz recht dürftig aus und beschränkt sich meist auf Hypochondrie und leichten chronischen Schwindel. Die Frauen sind ja in ihrer Mehrheit als „potent“ zu nehmen; eine wirklich impotente, d. h. wirklich anästhetische Frau ist gleichfalls der Angstneurose wenig zugänglich und erträgt die angeführten Schädlichkeiten auffällig gut.",
+      "fa": "در اینجا نکته‌ای را که برای فهمِ روان‌نژندیِ دلهره مهم است یادآور می‌شوم: شکل‌گیریِ چشمگیرِ این روان‌نژندی تنها در مردانی که تواناییِ جنسیِ خود را حفظ کرده‌اند و زنانی که بی‌حس نیستند تحقق می‌یابد. در نوراستنیک‌هایی که پیش‌تر از طریقِ خودارضایی آسیبِ شدیدی به تواناییِ جنسیِ خود دیده‌اند، روان‌نژندیِ دلهره در صورتِ پرهیز بسیار کم‌مایه است و غالباً به خودبیمارانگاری و سرگیجه‌ی مزمنِ خفیف محدود می‌شود. اکثریتِ زنان را باید «توانا از لحاظِ جنسی» دانست؛ زنِ به‌راستی ناتوان از لحاظِ جنسی، یعنی زنِ واقعاً بی‌حس، نیز کمتر مستعدِ روان‌نژندیِ دلهره است و عواملِ زیان‌بارِ یادشده را به‌نحوی چشمگیر به‌خوبی تحمل می‌کند.",
+      "en": "I may note here, as being important for an understanding of anxiety neurosis, that any pronounced development of that affection only occurs among men who have remained potent and women who are not anaesthetic. Among neurotics whose potency has already been severely damaged by masturbation, the anxiety neurosis resulting from abstinence is very slight and is mostly restricted to hypochondria and mild chronic vertigo. The majority of women, indeed, are to be regarded as ‘potent’; a really impotent – i.e. a really anaesthetic – woman is in a similar way little susceptible to anxiety neurosis, and she tolerates the noxae I have described remarkably well.",
+      "trilingual": [
+        {
+          "de": "bemerke",
+          "fa": "یادآور می‌شوم",
+          "en": "note"
+        },
+        {
+          "de": "wichtig",
+          "fa": "مهم",
+          "en": "important"
+        },
+        {
+          "de": "Verständnis",
+          "fa": "فهمِ",
+          "en": "understanding"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "bemerkenswerte",
+          "fa": "چشمگیرِ",
+          "en": "pronounced"
+        },
+        {
+          "de": "Ausbildung",
+          "fa": "شکل‌گیریِ",
+          "en": "development"
+        },
+        {
+          "de": "potent",
+          "fa": "تواناییِ جنسیِ",
+          "en": "potent"
+        },
+        {
+          "de": "Männern",
+          "fa": "مردانی",
+          "en": "men"
+        },
+        {
+          "de": "anästhetischen",
+          "fa": "بی‌حس",
+          "en": "anaesthetic"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنانی",
+          "en": "women"
+        },
+        {
+          "de": "Neurasthenikern",
+          "fa": "نوراستنیک‌هایی",
+          "en": "neurotics"
+        },
+        {
+          "de": "Masturbation",
+          "fa": "خودارضایی",
+          "en": "masturbation"
+        },
+        {
+          "de": "bereits",
+          "fa": "پیش‌تر",
+          "en": "already"
+        },
+        {
+          "de": "schwere",
+          "fa": "شدیدی",
+          "en": "severely"
+        },
+        {
+          "de": "Schädigung",
+          "fa": "آسیبِ",
+          "en": "damaged"
+        },
+        {
+          "de": "Potenz",
+          "fa": "تواناییِ جنسیِ",
+          "en": "potency"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "abstinence"
+        },
+        {
+          "de": "dürftig",
+          "fa": "کم‌مایه",
+          "en": "slight"
+        },
+        {
+          "de": "beschränkt",
+          "fa": "محدود می‌شود",
+          "en": "restricted"
+        },
+        {
+          "de": "meist",
+          "fa": "غالباً",
+          "en": "mostly"
+        },
+        {
+          "de": "Hypochondrie",
+          "fa": "خودبیمارانگاری",
+          "en": "hypochondria"
+        },
+        {
+          "de": "leichten",
+          "fa": "خفیف",
+          "en": "mild"
+        },
+        {
+          "de": "chronischen",
+          "fa": "مزمنِ",
+          "en": "chronic"
+        },
+        {
+          "de": "Schwindel",
+          "fa": "سرگیجه‌ی",
+          "en": "vertigo"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنان",
+          "en": "women"
+        },
+        {
+          "de": "Mehrheit",
+          "fa": "اکثریتِ",
+          "en": "majority"
+        },
+        {
+          "de": "potent",
+          "fa": "توانا از لحاظِ جنسی",
+          "en": "potent"
+        },
+        {
+          "de": "impotente",
+          "fa": "ناتوان از لحاظِ جنسی",
+          "en": "impotent"
+        },
+        {
+          "de": "anästhetische",
+          "fa": "بی‌حس",
+          "en": "anaesthetic"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنِ",
+          "en": "woman"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "zugänglich",
+          "fa": "مستعدِ",
+          "en": "susceptible"
+        },
+        {
+          "de": "erträgt",
+          "fa": "تحمل می‌کند",
+          "en": "tolerates"
+        },
+        {
+          "de": "angeführten",
+          "fa": "یادشده",
+          "en": "described"
+        },
+        {
+          "de": "Schädlichkeiten",
+          "fa": "عواملِ زیان‌بارِ",
+          "en": "noxae"
+        },
+        {
+          "de": "auffällig",
+          "fa": "چشمگیر",
+          "en": "remarkably"
+        },
+        {
+          "de": "gut",
+          "fa": "به‌خوبی",
+          "en": "well"
+        }
+      ]
+    },
+    {
+      "id": "p49",
+      "de": "Wieweit man etwa sonst berechtigt ist, konstante Beziehungen zwischen einzelnen ätiologischen Momenten und einzelnen Symptomen aus dem Komplex der Angstneurose anzunehmen, möchte ich hier noch nicht erörtern.",
+      "fa": "در اینجا هنوز نمی‌خواهم بررسی کنم که افزون بر این، تا چه اندازه مجازیم روابطِ ثابتی را میانِ عواملِ سبب‌شناختیِ خاص و نشانه‌های خاصی از مجموعه‌ی روان‌نژندیِ دلهره فرض کنیم.",
+      "en": "How far, in addition to this, we are justified in postulating any constant relation between particular aetiological factors and particular symptoms in the complex of anxiety neurosis, I should not like to discuss as yet in this paper.",
+      "trilingual": [
+        {
+          "de": "Wieweit",
+          "fa": "تا چه اندازه",
+          "en": "How far"
+        },
+        {
+          "de": "berechtigt",
+          "fa": "مجازیم",
+          "en": "justified"
+        },
+        {
+          "de": "konstante",
+          "fa": "ثابتی",
+          "en": "constant"
+        },
+        {
+          "de": "Beziehungen",
+          "fa": "روابطِ",
+          "en": "relation"
+        },
+        {
+          "de": "einzelnen",
+          "fa": "خاص",
+          "en": "particular"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Momenten",
+          "fa": "عواملِ",
+          "en": "factors"
+        },
+        {
+          "de": "einzelnen",
+          "fa": "خاصی",
+          "en": "particular"
+        },
+        {
+          "de": "Symptomen",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "Komplex",
+          "fa": "مجموعه‌ی",
+          "en": "complex"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "anzunehmen",
+          "fa": "فرض کنیم",
+          "en": "postulating"
+        },
+        {
+          "de": "erörtern",
+          "fa": "بررسی کنم",
+          "en": "discuss"
+        }
+      ]
+    },
+    {
+      "id": "p50",
+      "de": "β) Die letzte der anzuführenden ätiologischen Bedingungen scheint zunächst überhaupt nicht sexueller Natur zu sein. Die Angstneurose entsteht, und zwar bei beiden Geschlechtern, auch durch das Moment der Überarbeitung, erschöpfender Anstrengung, z. B. nach Nachtwachen, Krankenpflegen und selbst nach schweren Krankheiten.",
+      "fa": "β) واپسین شرط از شرایطِ سبب‌شناختیِ قابلِ ذکر، در نگاهِ نخست به نظر می‌رسد که اصلاً ماهیتی جنسی ندارد. روان‌نژندیِ دلهره همچنین، آن هم در هر دو جنس، از طریقِ عاملِ کارِ بیش‌ازاندازه و تقلایِ فرساینده پدید می‌آید؛ مثلاً پس از شب‌بیداری‌ها، پرستاری از بیماران و حتی پس از بیماری‌های شدید.",
+      "en": "(β) The last of the aetiological conditions I have to bring forward appears at first sight not to be of a sexual nature at all. Anxiety neurosis also arises – and in both sexes – as a result of the factor of overwork or exhausting exertion – as, for instance, after nightwatching, sick-nursing, or even after severe illness.",
+      "trilingual": [
+        {
+          "de": "letzte",
+          "fa": "واپسین",
+          "en": "last"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "zunächst",
+          "fa": "در نگاهِ نخست",
+          "en": "at first sight"
+        },
+        {
+          "de": "überhaupt",
+          "fa": "اصلاً",
+          "en": "at all"
+        },
+        {
+          "de": "sexueller",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Natur",
+          "fa": "ماهیتی",
+          "en": "nature"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "Anxiety neurosis"
+        },
+        {
+          "de": "entsteht",
+          "fa": "پدید می‌آید",
+          "en": "arises"
+        },
+        {
+          "de": "beiden",
+          "fa": "هر دو",
+          "en": "both"
+        },
+        {
+          "de": "Geschlechtern",
+          "fa": "جنس",
+          "en": "sexes"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "Überarbeitung",
+          "fa": "کارِ بیش‌ازاندازه",
+          "en": "overwork"
+        },
+        {
+          "de": "erschöpfender",
+          "fa": "فرساینده",
+          "en": "exhausting"
+        },
+        {
+          "de": "Anstrengung",
+          "fa": "تقلایِ",
+          "en": "exertion"
+        },
+        {
+          "de": "Nachtwachen",
+          "fa": "شب‌بیداری‌ها",
+          "en": "nightwatching"
+        },
+        {
+          "de": "Krankenpflegen",
+          "fa": "پرستاری از بیماران",
+          "en": "sick-nursing"
+        },
+        {
+          "de": "schweren",
+          "fa": "شدید",
+          "en": "severe"
+        },
+        {
+          "de": "Krankheiten",
+          "fa": "بیماری‌های",
+          "en": "illness"
+        }
+      ]
+    },
+    {
+      "id": "p51",
+      "de": "Der Haupteinwand gegen meine Aufstellung einer sexuellen Ätiologie der Angstneurose wird wohl dahin lauten: derartige abnorme Verhältnisse des Sexuallebens fanden sich so überaus häufig, daß sie überall zur Hand sein müssen, wo man nach ihnen sucht. Ihr Vorkommen in den angeführten Fällen von Angstneurose beweise also nicht, daß in ihnen die Ätiologie der Neurose aufgedeckt sei. Übrigens sei die Anzahl der Personen, die Coitus interruptus u. dgl. treiben, unvergleichlich größer als die Anzahl der mit Angstneurose Behafteten, und die überwiegende Menge der ersteren befände sich bei dieser Schädlichkeit recht wohl.",
+      "fa": "ایرادِ اصلی به طرحِ سبب‌شناسیِ جنسیِ روان‌نژندیِ دلهره از سویِ من احتمالاً چنین خواهد بود: این‌گونه وضعیت‌های نابهنجارِ حیاتِ جنسی چنان فراوان‌اند که باید هرجا در پیِ آن‌ها باشیم، یافت شوند. بنابراین بروزِ آن‌ها در مواردِ یادشده‌ی روان‌نژندیِ دلهره اثبات نمی‌کند که در این مواردْ سبب‌شناسیِ روان‌نژندی آشکار شده باشد. وانگهی شمارِ اشخاصی که آمیزشِ منقطع و نظایرِ آن دارند به‌طرزی قیاس‌ناپذیر بیشتر از شمارِ مبتلایانِ روان‌نژندیِ دلهره است، و اکثریتِ غالبِ گروهِ نخست با وجودِ این عاملِ زیان‌بار حالِ بسیار خوبی دارند.",
+      "en": "The main objection to my postulate of a sexual aetiology for anxiety neurosis will probably be to the following effect. Abnormal conditions in sexual life of the kind I have described are found so extremely frequently that they are bound to be forthcoming wherever one looks for them. Their presence in the cases of anxiety neurosis which I have enumerated does not, therefore, prove that we have unearthed in them the aetiology of the neurosis. Moreover, the number of people who practise coitus interruptus and the like is incomparably larger than the number who are afflicted with anxiety neurosis, and the great majority of the former tolerate this noxa very well.",
+      "trilingual": [
+        {
+          "de": "Haupteinwand",
+          "fa": "ایرادِ اصلی",
+          "en": "main objection"
+        },
+        {
+          "de": "Aufstellung",
+          "fa": "طرحِ",
+          "en": "postulate"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "abnorme",
+          "fa": "نابهنجارِ",
+          "en": "Abnormal"
+        },
+        {
+          "de": "Verhältnisse",
+          "fa": "وضعیت‌های",
+          "en": "conditions"
+        },
+        {
+          "de": "Sexuallebens",
+          "fa": "حیاتِ جنسی",
+          "en": "sexual life"
+        },
+        {
+          "de": "häufig",
+          "fa": "فراوان‌اند",
+          "en": "frequently"
+        },
+        {
+          "de": "überall",
+          "fa": "هرجا",
+          "en": "wherever"
+        },
+        {
+          "de": "sucht",
+          "fa": "در پیِ",
+          "en": "looks for"
+        },
+        {
+          "de": "Vorkommen",
+          "fa": "بروزِ",
+          "en": "presence"
+        },
+        {
+          "de": "angeführten",
+          "fa": "یادشده‌ی",
+          "en": "enumerated"
+        },
+        {
+          "de": "Fällen",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "beweise",
+          "fa": "اثبات نمی‌کند",
+          "en": "prove"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "aufgedeckt",
+          "fa": "آشکار شده",
+          "en": "unearthed"
+        },
+        {
+          "de": "Übrigens",
+          "fa": "وانگهی",
+          "en": "Moreover"
+        },
+        {
+          "de": "Anzahl",
+          "fa": "شمارِ",
+          "en": "number"
+        },
+        {
+          "de": "Personen",
+          "fa": "اشخاصی",
+          "en": "people"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "unvergleichlich",
+          "fa": "قیاس‌ناپذیر",
+          "en": "incomparably"
+        },
+        {
+          "de": "größer",
+          "fa": "بیشتر",
+          "en": "larger"
+        },
+        {
+          "de": "Anzahl",
+          "fa": "شمارِ",
+          "en": "number"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Behafteten",
+          "fa": "مبتلایانِ",
+          "en": "afflicted"
+        },
+        {
+          "de": "überwiegende",
+          "fa": "غالبِ",
+          "en": "great"
+        },
+        {
+          "de": "Menge",
+          "fa": "اکثریتِ",
+          "en": "majority"
+        },
+        {
+          "de": "ersteren",
+          "fa": "گروهِ نخست",
+          "en": "former"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "عاملِ زیان‌بار",
+          "en": "noxa"
+        },
+        {
+          "de": "wohl",
+          "fa": "حالِ بسیار خوبی",
+          "en": "very well"
+        },
+        {
+          "de": "überaus",
+          "fa": "چنان",
+          "en": "extremely"
+        },
+        {
+          "de": "zur Hand",
+          "fa": "یافت شوند",
+          "en": "forthcoming"
+        },
+        {
+          "de": "derartige",
+          "fa": "این‌گونه",
+          "en": "of the kind"
+        },
+        {
+          "de": "treiben",
+          "fa": "دارند",
+          "en": "practise"
+        }
+      ]
+    },
+    {
+      "id": "p52",
+      "de": "Ich habe darauf zu erwidern, daß man bei der anerkannt übergroßen Häufigkeit der Neurosen und der Angstneurose speziell ein selten vorkommendes ätiologisches Moment gewiß nicht erwarten dürfe; ferner daß damit geradezu ein Postulat der Pathologie erfüllt sei, wenn sich bei einer ätiologischen Untersuchung das ätiologische Moment noch häufiger nachweisen lasse als dessen Wirkung, da ja für letztere noch andere Bedingungen (Disposition, Summation der spezifischen Ätiologie, Unterstützung durch andere, banale Schädlichkeiten) erfordert werden können; ferner, daß die detaillierte Zergliederung geeigneter Fälle von Angstneurose die Bedeutung des sexuellen Moments ganz unzweideutig erweist. Ich will mich hier aber nur auf das ätiologische Moment des Coitus interruptus und auf die Hervorhebung einzelner beweisender Erfahrungen beschränken.",
+      "fa": "در پاسخ باید بگویم که با توجه به فراوانیِ بسیارِ مسلّمِ روان‌نژندی‌ها، و به‌ویژه روان‌نژندیِ دلهره، قطعاً نباید انتظار داشت که عاملِ سبب‌شناختیِ نادری پدیدار شود؛ افزون بر این، اگر در بررسیِ سبب‌شناختی بتوان عاملِ سبب‌شناختی را حتی بیش از تأثیرِ آن اثبات کرد، درست یکی از اصولِ موضوعِ آسیب‌شناسی برآورده شده است، زیرا برای تأثیرِ اخیر ممکن است شرایطِ دیگری (زمینه‌ی مستعدکننده، تجمیعِ سبب‌شناسیِ اختصاصی، تقویت به‌وسیله‌ی دیگر عواملِ زیان‌بارِ معمول) لازم باشند؛¹ و دیگر آن‌که واکاویِ تفصیلیِ مواردِ مناسبِ روان‌نژندیِ دلهره اهمیتِ عاملِ جنسی را کاملاً بی‌ابهام اثبات می‌کند. اما در اینجا می‌خواهم خود را صرفاً به عاملِ سبب‌شناختیِ آمیزشِ منقطع و برجسته‌کردنِ چند تجربه‌ی اثبات‌کننده محدود کنم.",
+      "en": "To this I must reply in the first place that, considering the admittedly enormous frequency of the neuroses and especially of anxiety neurosis, it would certainly not be right to expect to find an aetiological factor for them that is of rare occurrence; in the second place, that a postulate of pathology is in fact satisfied, if in an aetiological investigation it can be shown that the presence of an aetiological factor is more frequent than its effects, since, in order for these latter to occur, other conditions may have to exist in addition (such as disposition, summation of specific aetiological elements, or reinforcement by other, stock noxae);¹ and further, that a detailed dissection of suitable cases of anxiety neurosis proves beyond question the importance of the sexual factor. I will confine myself here, however, to the single aetiological factor of coitus interruptus and to bringing out certain observations which confirm it.",
+      "trilingual": [
+        {
+          "de": "erwidern",
+          "fa": "پاسخ",
+          "en": "reply"
+        },
+        {
+          "de": "anerkannt",
+          "fa": "مسلّمِ",
+          "en": "admittedly"
+        },
+        {
+          "de": "übergroßen",
+          "fa": "بسیارِ",
+          "en": "enormous"
+        },
+        {
+          "de": "Häufigkeit",
+          "fa": "فراوانیِ",
+          "en": "frequency"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "en": "neuroses"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "speziell",
+          "fa": "به‌ویژه",
+          "en": "especially"
+        },
+        {
+          "de": "selten",
+          "fa": "نادری",
+          "en": "rare"
+        },
+        {
+          "de": "ätiologisches",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "erwarten",
+          "fa": "انتظار داشت",
+          "en": "expect"
+        },
+        {
+          "de": "Postulat",
+          "fa": "اصولِ موضوعِ",
+          "en": "postulate"
+        },
+        {
+          "de": "Pathologie",
+          "fa": "آسیب‌شناسی",
+          "en": "pathology"
+        },
+        {
+          "de": "erfüllt",
+          "fa": "برآورده شده",
+          "en": "satisfied"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Untersuchung",
+          "fa": "بررسیِ",
+          "en": "investigation"
+        },
+        {
+          "de": "ätiologische",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "häufiger",
+          "fa": "بیش",
+          "en": "more frequent"
+        },
+        {
+          "de": "nachweisen",
+          "fa": "اثبات کرد",
+          "en": "shown"
+        },
+        {
+          "de": "Wirkung",
+          "fa": "تأثیرِ",
+          "en": "effects"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "Disposition",
+          "fa": "زمینه‌ی مستعدکننده",
+          "en": "disposition"
+        },
+        {
+          "de": "Summation",
+          "fa": "تجمیعِ",
+          "en": "summation"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "اختصاصی",
+          "en": "specific"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiological elements"
+        },
+        {
+          "de": "Unterstützung",
+          "fa": "تقویت",
+          "en": "reinforcement"
+        },
+        {
+          "de": "banale",
+          "fa": "معمول",
+          "en": "stock"
+        },
+        {
+          "de": "Schädlichkeiten",
+          "fa": "عواملِ زیان‌بارِ",
+          "en": "noxae"
+        },
+        {
+          "de": "erfordert",
+          "fa": "لازم",
+          "en": "have to exist"
+        },
+        {
+          "de": "detaillierte",
+          "fa": "تفصیلیِ",
+          "en": "detailed"
+        },
+        {
+          "de": "Zergliederung",
+          "fa": "واکاویِ",
+          "en": "dissection"
+        },
+        {
+          "de": "geeigneter",
+          "fa": "مناسبِ",
+          "en": "suitable"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Bedeutung",
+          "fa": "اهمیتِ",
+          "en": "importance"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Moments",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "erweist",
+          "fa": "اثبات می‌کند",
+          "en": "proves"
+        },
+        {
+          "de": "ätiologische",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Hervorhebung",
+          "fa": "برجسته‌کردنِ",
+          "en": "bringing out"
+        },
+        {
+          "de": "Erfahrungen",
+          "fa": "تجربه‌ی",
+          "en": "observations"
+        },
+        {
+          "de": "beweisender",
+          "fa": "اثبات‌کننده",
+          "en": "confirm"
+        },
+        {
+          "de": "beschränken",
+          "fa": "محدود کنم",
+          "en": "confine"
+        },
+        {
+          "de": "gewiß",
+          "fa": "قطعاً",
+          "en": "certainly"
+        },
+        {
+          "de": "ferner",
+          "fa": "افزون بر این",
+          "en": "in the second place"
+        },
+        {
+          "de": "unzweideutig",
+          "fa": "بی‌ابهام",
+          "en": "beyond question"
+        },
+        {
+          "de": "einzelner",
+          "fa": "چند",
+          "en": "certain"
+        }
+      ],
+      "notes": [
+        "۱. این استدلال در نوشتارِ بعدی (۱۸۹۶c)، ص. ۲۱۴ به بعدِ همین جلد، روشن‌تر بیان شده است. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p53",
+      "de": "1) Solange die Angstneurose bei jungen Frauen noch nicht konstituiert ist, sondern in Ansätzen hervortritt, die immer wieder spontan verschwinden, läßt sich nachweisen, daß jeder solche Schub der Neurose auf einen Koitus mit mangelnder Befriedigung zurückgeht. Zwei Tage nach dieser Einwirkung, bei wenig resistenten Personen am Tage nachher, tritt regelmäßig der Angst- oder Schwindelanfall auf, an den sich andere Symptome der Neurose schließen, um — bei seltenerem ehelichen Verkehr — wieder miteinander abzuklingen. Eine zufällige Reise des Mannes, ein Aufenthalt im Gebirge, der mit Trennung des Ehepaares verbunden ist, tun gut; die zumeist in erster Linie eingeleitete gynäkologische Behandlung nützt dadurch, daß während ihrer Dauer der eheliche Verkehr aufgehoben ist. Merkwürdigerweise ist der Erfolg der lokalen Behandlung ein vorübergehender, stellt sich die Neurose noch im Gebirge wieder ein, sobald der Mann seinerseits in die Ferien tritt u. dgl. Läßt man als ein dieser Ätiologie kundiger Arzt bei noch nicht konstituierter Neurose den Coitus interruptus durch normalen Verkehr ersetzen, so ergibt sich die therapeutische Probe auf die hier aufgestellte Behauptung. Die Angst ist behoben und kehrt ohne neuen, ähnlichen Anlaß nicht wieder.",
+      "fa": "۱) مادامی‌که روان‌نژندیِ دلهره در زنانِ جوان هنوز قوام نیافته است، بلکه به‌صورتِ جلوه‌های آغازینی پدیدار می‌شود که پی‌درپی خودبه‌خود ناپدید می‌شوند، می‌توان اثبات کرد که هر طغیانِ این روان‌نژندی به آمیزشی با ارضای ناکافی بازمی‌گردد. دو روز پس از این تأثیر، و در اشخاصِ کم‌مقاومت روزِ بعد، به‌طورِ منظم حمله‌ی دلهره یا سرگیجه روی می‌دهد که دیگر نشانه‌های روان‌نژندی به آن می‌پیوندند تا ــ با کمترشدنِ دفعاتِ آمیزشِ زناشویی ــ دوباره با یکدیگر فروکش کنند. سفرِ اتفاقیِ شوهر یا اقامت در کوهستان که با جداییِ زوج همراه است، مفید واقع می‌شوند؛ درمانِ زنان‌پزشکی که معمولاً نخست آغاز می‌شود، از آن رو سودمند است که در مدتِ آن آمیزشِ زناشویی متوقف است. شگفت آنکه موفقیتِ درمانِ موضعی گذراست؛ روان‌نژندی حتی در کوهستان، به‌محضِ آن‌که مرد نیز به تعطیلات می‌آید، دوباره بروز می‌کند و نظایرِ آن. اگر پزشکِ آگاه به این سبب‌شناسی، در موردی که روان‌نژندی هنوز قوام نیافته است، ترتیب دهد که آمیزشِ منقطع با آمیزشِ بهنجار جایگزین شود، آزمونِ درمانیِ ادعای طرح‌شده در اینجا به دست می‌آید. دلهره برطرف می‌شود و بدونِ موجبِ تازه‌ی مشابهی بازنمی‌گردد.",
+      "en": "(1) So long as an anxiety neurosis in young married women is not yet established, but only appears in bouts and disappears again spontaneously, it is possible to demonstrate that each such bout of the neurosis is traceable to a coitus which was deficient in satisfaction. Two days after this experience – or, in the case of people with little resistance, the day after – the attack of anxiety or vertigo regularly appears, bringing in its train other symptoms of the neurosis. All this vanishes once more, provided that marital intercourse is comparatively rare. A chance absence of the husband from home, or a holiday in the mountains which necessitates a separation of the couple, has a good effect. The gynaecological treatment which is usually resorted to in the first instance is beneficial because, while it lasts, marital intercourse is stopped. Curiously enough the success of local treatment is only transitory; the neurosis sets in again in the mountains, as soon as the husband begins his holiday too; and so on. If, as a physician who understands this aetiology, one arranges, in a case in which the neurosis has not yet been established, for coitus interruptus to be replaced by normal intercourse, one obtains a therapeutic proof of the assertion I have made. The anxiety is removed, and – unless there is fresh cause for it of the same sort – it does not return.",
+      "trilingual": [
+        {
+          "de": "Solange",
+          "fa": "مادامی‌که",
+          "en": "So long as"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "jungen",
+          "fa": "جوان",
+          "en": "young"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنانِ",
+          "en": "women"
+        },
+        {
+          "de": "konstituiert",
+          "fa": "قوام نیافته",
+          "en": "established"
+        },
+        {
+          "de": "Ansätzen",
+          "fa": "جلوه‌های آغازینی",
+          "en": "bouts"
+        },
+        {
+          "de": "hervortritt",
+          "fa": "پدیدار می‌شود",
+          "en": "appears"
+        },
+        {
+          "de": "spontan",
+          "fa": "خودبه‌خود",
+          "en": "spontaneously"
+        },
+        {
+          "de": "verschwinden",
+          "fa": "ناپدید می‌شوند",
+          "en": "disappears"
+        },
+        {
+          "de": "nachweisen",
+          "fa": "اثبات کرد",
+          "en": "demonstrate"
+        },
+        {
+          "de": "Schub",
+          "fa": "طغیانِ",
+          "en": "bout"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "Koitus",
+          "fa": "آمیزشی",
+          "en": "coitus"
+        },
+        {
+          "de": "mangelnder",
+          "fa": "ناکافی",
+          "en": "deficient"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضای",
+          "en": "satisfaction"
+        },
+        {
+          "de": "zurückgeht",
+          "fa": "بازمی‌گردد",
+          "en": "traceable"
+        },
+        {
+          "de": "Zwei",
+          "fa": "دو",
+          "en": "Two"
+        },
+        {
+          "de": "Tage",
+          "fa": "روز",
+          "en": "days"
+        },
+        {
+          "de": "Einwirkung",
+          "fa": "تأثیر",
+          "en": "experience"
+        },
+        {
+          "de": "resistenten",
+          "fa": "کم‌مقاومت",
+          "en": "resistance"
+        },
+        {
+          "de": "Personen",
+          "fa": "اشخاصِ",
+          "en": "people"
+        },
+        {
+          "de": "regelmäßig",
+          "fa": "به‌طورِ منظم",
+          "en": "regularly"
+        },
+        {
+          "de": "Angst- oder Schwindelanfall",
+          "fa": "حمله‌ی دلهره یا سرگیجه",
+          "en": "attack of anxiety or vertigo"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "ehelichen Verkehr",
+          "fa": "آمیزشِ زناشویی",
+          "en": "marital intercourse"
+        },
+        {
+          "de": "abzuklingen",
+          "fa": "فروکش کنند",
+          "en": "vanishes"
+        },
+        {
+          "de": "zufällige",
+          "fa": "اتفاقیِ",
+          "en": "chance"
+        },
+        {
+          "de": "Reise",
+          "fa": "سفرِ",
+          "en": "absence"
+        },
+        {
+          "de": "Mannes",
+          "fa": "شوهر",
+          "en": "husband"
+        },
+        {
+          "de": "Gebirge",
+          "fa": "کوهستان",
+          "en": "mountains"
+        },
+        {
+          "de": "Trennung",
+          "fa": "جداییِ",
+          "en": "separation"
+        },
+        {
+          "de": "Ehepaares",
+          "fa": "زوج",
+          "en": "couple"
+        },
+        {
+          "de": "gynäkologische",
+          "fa": "زنان‌پزشکی",
+          "en": "gynaecological"
+        },
+        {
+          "de": "Behandlung",
+          "fa": "درمانِ",
+          "en": "treatment"
+        },
+        {
+          "de": "nützt",
+          "fa": "سودمند",
+          "en": "beneficial"
+        },
+        {
+          "de": "Dauer",
+          "fa": "مدتِ",
+          "en": "lasts"
+        },
+        {
+          "de": "eheliche Verkehr",
+          "fa": "آمیزشِ زناشویی",
+          "en": "marital intercourse"
+        },
+        {
+          "de": "aufgehoben",
+          "fa": "متوقف",
+          "en": "stopped"
+        },
+        {
+          "de": "Merkwürdigerweise",
+          "fa": "شگفت آنکه",
+          "en": "Curiously enough"
+        },
+        {
+          "de": "Erfolg",
+          "fa": "موفقیتِ",
+          "en": "success"
+        },
+        {
+          "de": "lokalen",
+          "fa": "موضعی",
+          "en": "local"
+        },
+        {
+          "de": "Behandlung",
+          "fa": "درمانِ",
+          "en": "treatment"
+        },
+        {
+          "de": "vorübergehender",
+          "fa": "گذراست",
+          "en": "transitory"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "Gebirge",
+          "fa": "کوهستان",
+          "en": "mountains"
+        },
+        {
+          "de": "Mann",
+          "fa": "مرد",
+          "en": "husband"
+        },
+        {
+          "de": "Ferien",
+          "fa": "تعطیلات",
+          "en": "holiday"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسی",
+          "en": "aetiology"
+        },
+        {
+          "de": "Arzt",
+          "fa": "پزشکِ",
+          "en": "physician"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "normalen",
+          "fa": "بهنجار",
+          "en": "normal"
+        },
+        {
+          "de": "Verkehr",
+          "fa": "آمیزشِ",
+          "en": "intercourse"
+        },
+        {
+          "de": "ersetzen",
+          "fa": "جایگزین",
+          "en": "replaced"
+        },
+        {
+          "de": "therapeutische",
+          "fa": "درمانیِ",
+          "en": "therapeutic"
+        },
+        {
+          "de": "Probe",
+          "fa": "آزمونِ",
+          "en": "proof"
+        },
+        {
+          "de": "Behauptung",
+          "fa": "ادعای",
+          "en": "assertion"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "behoben",
+          "fa": "برطرف می‌شود",
+          "en": "removed"
+        },
+        {
+          "de": "neuen",
+          "fa": "تازه‌ی",
+          "en": "fresh"
+        },
+        {
+          "de": "Anlaß",
+          "fa": "موجبِ",
+          "en": "cause"
+        },
+        {
+          "de": "ähnlichen",
+          "fa": "مشابهی",
+          "en": "same sort"
+        },
+        {
+          "de": "immer wieder",
+          "fa": "پی‌درپی",
+          "en": "again"
+        },
+        {
+          "de": "gut",
+          "fa": "مفید",
+          "en": "good effect"
+        },
+        {
+          "de": "Aufenthalt",
+          "fa": "اقامت",
+          "en": "holiday"
+        },
+        {
+          "de": "kundiger",
+          "fa": "آگاه",
+          "en": "understands"
+        },
+        {
+          "de": "kehrt",
+          "fa": "بازنمی‌گردد",
+          "en": "return"
+        }
+      ]
+    },
+    {
+      "id": "p54",
+      "de": "2) In der Anamnese vieler Fälle von Angstneurose findet man bei Männern wie bei Frauen ein auffälliges Schwanken in der Intensität der Erscheinungen, ja im Kommen und Gehen des ganzen Zustandes. Dieses Jahr war fast ganz gut, das nächstfolgende gräßlich u. dgl., einmal fällt die Besserung zugunsten einer bestimmten Kur aus, die aber beim nächsten Anfalle ganz im Stich gelassen hat u. dgl. m. Erkundigt man sich nun nach Anzahl und Reihenfolge der Kinder und stellt diese Ehechronik dem eigentümlichen Verlauf der Neurose gegenüber, so ergibt sich als einfache Lösung, daß die Perioden von Besserung oder Wohlbefinden mit den Graviditäten der Frau zusammenfallen, während welcher natürlich der Anlaß für den Präventivverkehr entfallen war. Dem Manne aber hatte jene Kur, sei es beim Pfarrer Kneipp oder in der hydrotherapeutischen Anstalt, genützt, nach welcher er seine Frau gravid antraf.",
+      "fa": "۲) در شرحِ حالِ بسیاری از مواردِ روان‌نژندیِ دلهره، چه در مردان و چه در زنان، نوسانی چشمگیر در شدتِ تظاهرات، و حتی در آمدوشدِ کلِ وضعیت می‌یابیم. امسال تقریباً به‌تمامی خوب بوده است، سالِ بعد هولناک و نظایرِ آن؛ یک بار بهبودی به حسابِ درمانِ معینی گذاشته می‌شود که اما در حمله‌ی بعدی بیمار را کاملاً در مضیقه گذاشته است و نظایرِ آن. اگر اکنون درباره‌ی شمار و ترتیبِ فرزندان پرس‌وجو کنیم و این تاریخچه‌ی زناشویی را در برابرِ سیرِ خاصِ روان‌نژندی قرار دهیم، راه‌حلِ ساده‌ای حاصل می‌شود: دوره‌های بهبودی یا تندرستی با بارداری‌های زن هم‌زمان‌اند، که طبیعتاً در خلالِ آن‌ها موجبی برای آمیزشِ پیشگیرانه وجود نداشته است. اما مرد از آن درمانْ سود برده بود ــ خواه نزدِ کشیش کنایپ¹ و خواه در مؤسسه‌ی آب‌درمانی ــ که پس از آن زنِ خود را باردار یافته بود.",
+      "en": "(2) In the anamneses of many cases of anxiety neurosis we find, both in men and women, a striking oscillation in the intensity of its manifestations, and, indeed, in the coming and going of the whole condition. One year, they will tell you, was almost entirely good, but the next one was dreadful; on one occasion the improvement seemed to be due to a particular treatment, which, however, turned out to be quite useless at the next attack; and so on. If we enquire into the number and sequence of the children and compare this record of the marriage with the peculiar history of the neurosis, we arrive at the simple solution that the periods of improvement or good health coincided with the wife’s pregnancies, during which, of course, the need for preventive intercourse was no longer present. The husband benefited by the treatment after which he found his wife pregnant – whether he received it from Pastor Kneipp¹ or at a hydropathic establishment.",
+      "trilingual": [
+        {
+          "de": "Anamnese",
+          "fa": "شرحِ حالِ",
+          "en": "anamneses"
+        },
+        {
+          "de": "vieler",
+          "fa": "بسیاری",
+          "en": "many"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Männern",
+          "fa": "مردان",
+          "en": "men"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنان",
+          "en": "women"
+        },
+        {
+          "de": "auffälliges",
+          "fa": "چشمگیر",
+          "en": "striking"
+        },
+        {
+          "de": "Schwanken",
+          "fa": "نوسانی",
+          "en": "oscillation"
+        },
+        {
+          "de": "Intensität",
+          "fa": "شدتِ",
+          "en": "intensity"
+        },
+        {
+          "de": "Erscheinungen",
+          "fa": "تظاهرات",
+          "en": "manifestations"
+        },
+        {
+          "de": "Kommen und Gehen",
+          "fa": "آمدوشدِ",
+          "en": "coming and going"
+        },
+        {
+          "de": "ganzen",
+          "fa": "کلِ",
+          "en": "whole"
+        },
+        {
+          "de": "Zustandes",
+          "fa": "وضعیت",
+          "en": "condition"
+        },
+        {
+          "de": "Jahr",
+          "fa": "امسال",
+          "en": "year"
+        },
+        {
+          "de": "gut",
+          "fa": "خوب",
+          "en": "good"
+        },
+        {
+          "de": "gräßlich",
+          "fa": "هولناک",
+          "en": "dreadful"
+        },
+        {
+          "de": "Besserung",
+          "fa": "بهبودی",
+          "en": "improvement"
+        },
+        {
+          "de": "bestimmten",
+          "fa": "معینی",
+          "en": "particular"
+        },
+        {
+          "de": "Kur",
+          "fa": "درمانِ",
+          "en": "treatment"
+        },
+        {
+          "de": "nächsten",
+          "fa": "بعدی",
+          "en": "next"
+        },
+        {
+          "de": "Anfalle",
+          "fa": "حمله‌ی",
+          "en": "attack"
+        },
+        {
+          "de": "Anzahl",
+          "fa": "شمار",
+          "en": "number"
+        },
+        {
+          "de": "Reihenfolge",
+          "fa": "ترتیبِ",
+          "en": "sequence"
+        },
+        {
+          "de": "Kinder",
+          "fa": "فرزندان",
+          "en": "children"
+        },
+        {
+          "de": "Ehechronik",
+          "fa": "تاریخچه‌ی زناشویی",
+          "en": "record of the marriage"
+        },
+        {
+          "de": "eigentümlichen",
+          "fa": "خاصِ",
+          "en": "peculiar"
+        },
+        {
+          "de": "Verlauf",
+          "fa": "سیرِ",
+          "en": "history"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "einfache",
+          "fa": "ساده‌ای",
+          "en": "simple"
+        },
+        {
+          "de": "Lösung",
+          "fa": "راه‌حلِ",
+          "en": "solution"
+        },
+        {
+          "de": "Perioden",
+          "fa": "دوره‌های",
+          "en": "periods"
+        },
+        {
+          "de": "Besserung",
+          "fa": "بهبودی",
+          "en": "improvement"
+        },
+        {
+          "de": "Wohlbefinden",
+          "fa": "تندرستی",
+          "en": "good health"
+        },
+        {
+          "de": "Graviditäten",
+          "fa": "بارداری‌های",
+          "en": "pregnancies"
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "en": "wife’s"
+        },
+        {
+          "de": "zusammenfallen",
+          "fa": "هم‌زمان‌اند",
+          "en": "coincided"
+        },
+        {
+          "de": "Anlaß",
+          "fa": "موجبی",
+          "en": "need"
+        },
+        {
+          "de": "Präventivverkehr",
+          "fa": "آمیزشِ پیشگیرانه",
+          "en": "preventive intercourse"
+        },
+        {
+          "de": "Manne",
+          "fa": "مرد",
+          "en": "husband"
+        },
+        {
+          "de": "Kur",
+          "fa": "درمانْ",
+          "en": "treatment"
+        },
+        {
+          "de": "Pfarrer",
+          "fa": "کشیش",
+          "en": "Pastor"
+        },
+        {
+          "de": "Kneipp",
+          "fa": "کنایپ",
+          "en": "Kneipp"
+        },
+        {
+          "de": "hydrotherapeutischen",
+          "fa": "آب‌درمانی",
+          "en": "hydropathic"
+        },
+        {
+          "de": "Anstalt",
+          "fa": "مؤسسه‌ی",
+          "en": "establishment"
+        },
+        {
+          "de": "genützt",
+          "fa": "سود برده بود",
+          "en": "benefited"
+        },
+        {
+          "de": "gravid",
+          "fa": "باردار",
+          "en": "pregnant"
+        },
+        {
+          "de": "Erkundigt",
+          "fa": "پرس‌وجو کنیم",
+          "en": "enquire"
+        },
+        {
+          "de": "natürlich",
+          "fa": "طبیعتاً",
+          "en": "of course"
+        },
+        {
+          "de": "entfallen",
+          "fa": "وجود نداشته",
+          "en": "no longer present"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنِ",
+          "en": "wife"
+        },
+        {
+          "de": "fast",
+          "fa": "تقریباً",
+          "en": "almost"
+        },
+        {
+          "de": "ganz",
+          "fa": "به‌تمامی",
+          "en": "entirely"
+        },
+        {
+          "de": "einmal",
+          "fa": "یک بار",
+          "en": "on one occasion"
+        }
+      ],
+      "notes": [
+        "۱. رویدادی که در اینجا بدان اشاره شده است در نوشتارِ بعدی، «جنسیت در سبب‌شناسیِ روان‌نژندی‌ها» (۱۸۹۸a)، ص. ۲۶۷ به بعد، به‌تفصیل وصف شده است. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p55",
+      "de": "3) Aus der Anamnese der Kranken ergibt sich häufig, daß die Symptome der Angstneurose zu einer bestimmten Zeit die einer andern Neurose, etwa der Neurasthenie, abgelöst und sich an deren Stelle gesetzt haben. Es läßt sich dann ganz regelmäßig nachweisen, daß kurz vor diesem Wechsel des Bildes ein entsprechender Wechsel in der Art der sexuellen Schädigung stattgefunden hat.",
+      "fa": "۳) از شرحِ حالِ بیماران غالباً برمی‌آید که نشانه‌های روان‌نژندیِ دلهره در زمانی معین جانشینِ نشانه‌های روان‌نژندیِ دیگری، مثلاً نوراستنی، شده و جای آن‌ها را گرفته‌اند. در این صورت می‌توان کاملاً به‌طورِ منظم اثبات کرد که اندکی پیش از این دگرگونیِ تصویر، دگرگونیِ متناظری در نوعِ آسیبِ جنسی رخ داده است.",
+      "en": "(3) The anamnesis of patients often discloses that the symptoms of anxiety neurosis have at some definite time succeeded the symptoms of some other neurosis – neurasthenia, perhaps – and have taken their place. In these instances it can quite regularly be shown that, shortly before this change of the picture, a corresponding change has occurred in the form of the sexual noxa.",
+      "trilingual": [
+        {
+          "de": "Anamnese",
+          "fa": "شرحِ حالِ",
+          "en": "anamnesis"
+        },
+        {
+          "de": "Kranken",
+          "fa": "بیماران",
+          "en": "patients"
+        },
+        {
+          "de": "häufig",
+          "fa": "غالباً",
+          "en": "often"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "bestimmten",
+          "fa": "معین",
+          "en": "definite"
+        },
+        {
+          "de": "Zeit",
+          "fa": "زمانی",
+          "en": "time"
+        },
+        {
+          "de": "andern",
+          "fa": "دیگری",
+          "en": "other"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "abgelöst",
+          "fa": "جانشینِ",
+          "en": "succeeded"
+        },
+        {
+          "de": "Stelle",
+          "fa": "جای",
+          "en": "place"
+        },
+        {
+          "de": "regelmäßig",
+          "fa": "به‌طورِ منظم",
+          "en": "regularly"
+        },
+        {
+          "de": "nachweisen",
+          "fa": "اثبات کرد",
+          "en": "shown"
+        },
+        {
+          "de": "kurz",
+          "fa": "اندکی",
+          "en": "shortly"
+        },
+        {
+          "de": "Wechsel",
+          "fa": "دگرگونیِ",
+          "en": "change"
+        },
+        {
+          "de": "Bildes",
+          "fa": "تصویر",
+          "en": "picture"
+        },
+        {
+          "de": "entsprechender",
+          "fa": "متناظری",
+          "en": "corresponding"
+        },
+        {
+          "de": "Wechsel",
+          "fa": "دگرگونیِ",
+          "en": "change"
+        },
+        {
+          "de": "Art",
+          "fa": "نوعِ",
+          "en": "form"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Schädigung",
+          "fa": "آسیبِ",
+          "en": "noxa"
+        },
+        {
+          "de": "stattgefunden",
+          "fa": "رخ داده",
+          "en": "occurred"
+        }
+      ]
+    },
+    {
+      "id": "p56",
+      "de": "Während derartige, nach Belieben zu vermehrende Erfahrungen dem Arzte für eine gewisse Kategorie von Fällen die sexuelle Ätiologie geradezu aufdrängen, lassen sich andere Fälle, die sonst unverständlich blieben, mittels des Schlüssels der sexuellen Ätiologie wenigstens widerspruchslos verstehen und einreihen. Es sind dies jene sehr zahlreichen Fälle, in denen zwar alles vorhanden ist, was wir bei der vorigen Kategorie gefunden haben, die Erscheinungen der Angstneurose einerseits, das spezifische Moment des Coitus interruptus anderseits, wo aber noch etwas anderes sich einschiebt, nämlich ein langes Intervall zwischen der vermeintlichen Ätiologie und deren Wirkung, und etwa noch ätiologische Momente nicht sexueller Natur. Da ist z. B. ein Mann, der auf die Nachricht vom Tode seines Vaters einen Herzanfall bekommt und von da an der Angstneurose verfallen ist. Der Fall ist nicht zu verstehen, denn der Mann war bisher nicht nervös; der Tod des hochbejahrten Vaters erfolgte keineswegs unter besonderen Umständen, und man wird zugeben, daß das normale, erwartete Ableben eines alten Vaters nicht zu den Erlebnissen gehört, die einen gesunden Erwachsenen krank zu machen pflegen. Vielleicht wird die ätiologische Analyse durchsichtiger, wenn ich hinzunehme, daß dieser Mann seit elf Jahren den Coitus interruptus mit Rücksicht auf seine Frau ausübt. Die Erscheinungen sind wenigstens genau die nämlichen, wie sie bei anderen Personen nach kurzer derartiger sexueller Schädigung und ohne Dazwischenkunft eines anderen Traumas auftreten. Ähnlich zu beurteilen ist der Fall einer Frau, deren Angstneurose nach dem Verlust eines Kindes ausbricht, oder des Studenten, der in der Vorbereitung zu seiner letzten Staatsprüfung durch die Angstneurose gestört wird. Ich finde die Wirkung hier wie dort nicht durch die angegebene Ätiologie erklärt. Man muß sich nicht beim Studieren „überarbeiten“, und eine gesunde Mutter pflegt auf den Verlust eines Kindes nur mit normaler Trauer zu reagieren. Vor allem aber würde ich erwarten, daß der Student durch Überarbeitung eine Kephalasthenie, die Mutter in unserem Beispiele eine Hysterie akquirieren sollte. Daß sie beide Angstneurose bekommen, veranlaßt mich, Wert darauf zu legen, daß die Mutter seit acht Jahren im ehelichen Coitus interruptus lebt, der Student aber seit drei Jahren ein warmes Liebesverhältnis mit einem „anständigen“ Mädchen unterhält, das er nicht schwängern darf.",
+      "fa": "درحالی‌که این‌گونه تجربه‌ها که به‌دلخواه می‌توان شمارشان را افزود، سبب‌شناسیِ جنسی را برای دسته‌ی معینی از موارد به پزشک تحمیل می‌کنند، مواردِ دیگر را، که وگرنه فهم‌ناپذیر می‌ماندند، می‌توان به مددِ کلیدِ سبب‌شناسیِ جنسی دست‌کم بی‌تناقض فهمید و دسته‌بندی کرد. منظور همان مواردِ بسیار پرشماری است که در آن‌ها البته هرچه در دسته‌ی پیشین یافته بودیم حاضر است: از یک سو تظاهراتِ روان‌نژندیِ دلهره و از سویِ دیگر عاملِ اختصاصیِ آمیزشِ منقطع؛ اما در آن‌ها چیزِ دیگری نیز در میان قرار می‌گیرد، یعنی فاصله‌ای طولانی میانِ سبب‌شناسیِ مفروض و تأثیرِ آن، و چه‌بسا عواملِ سبب‌شناختیِ دیگری با ماهیتِ غیرجنسی. مثلاً مردی هست که با شنیدنِ خبرِ مرگِ پدرش دچارِ حمله‌ی قلبی می‌شود و از آن پس به روان‌نژندیِ دلهره گرفتار است. فهمِ این مورد دشوار است، زیرا مرد تا آن زمان عصبی نبوده؛ مرگِ پدرِ بسیار سالخورده‌اش به‌هیچ‌وجه در شرایطِ ویژه‌ای رخ نداده است و باید پذیرفت که درگذشتِ بهنجار و موردِ انتظارِ پدری سالخورده از جمله‌ی تجربه‌هایی نیست که معمولاً فردِ بزرگسالِ سالمی را بیمار سازند. شاید تحلیلِ سبب‌شناختی روشن‌تر شود اگر بیفزایم که این مرد یازده سال است با ملاحظه‌ی همسرش آمیزشِ منقطع دارد. تظاهرات، دست‌کم، دقیقاً همان‌هایی‌اند که در دیگر اشخاص پس از مدتِ کوتاهی از چنین آسیبِ جنسی و بدونِ مداخله‌ی ترومای دیگری پدیدار می‌شوند.¹ به همین نحو باید درباره‌ی موردِ زنی داوری کرد که روان‌نژندیِ دلهره‌اش پس از فقدانِ فرزندی بروز می‌کند، یا دانشجویی که هنگامِ آمادگی برای آخرین آزمونِ دولتی‌اش دچارِ اختلالِ ناشی از روان‌نژندیِ دلهره می‌شود. به گمانِ من در هیچ‌یک از این دو مورد تأثیرْ با سبب‌شناسیِ اظهارشده توضیح داده نمی‌شود. لازم نیست شخص هنگامِ مطالعه «بیش‌ازاندازه کار کند»،² و مادری سالم معمولاً به فقدانِ فرزندی صرفاً با سوگِ بهنجار واکنش نشان می‌دهد. اما بیش از همه انتظار داشتم دانشجو بر اثرِ کارِ بیش‌ازاندازه دچارِ سفالاستنی³ شود و مادر در مثالِ ما هیستری کسب کند. اینکه هر دو دچارِ روان‌نژندیِ دلهره می‌شوند مرا بر آن می‌دارد که بر این امر اهمیت بگذارم که مادر هشت سال است در زناشویی به شیوه‌ی آمیزشِ منقطع زندگی می‌کند و دانشجو نیز سه سال است رابطه‌ی عاشقانه‌ی پرشوری با دختری «محترم» دارد که نباید او را باردار کند.",
+      "en": "Observations of this sort, which can be multiplied at will, positively thrust a sexual aetiology on the doctor for a certain category of cases. And other cases, which would otherwise remain unintelligible, can at least be understood and classified without inconsistency by employing that aetiology as a key. I have in mind those very numerous cases in which, it is true, everything is present that has been found in the previous category – on the one hand the manifestations of anxiety neurosis, and on the other the specific factor of coitus interruptus – but in which something else as well intrudes itself: namely, a long interval between the presumed aetiology and its effects, and also perhaps aetiological factors that are not of a sexual nature. Take, for instance, a man who, on receiving news of his father’s death, had a heart attack and from that moment fell victim to an anxiety neurosis. The case is not comprehensible, for, till then, the man was not neurotic. The death of his father, who was well advanced in years, did not take place under in any way special circumstances, and it will be admitted that the normal and expected decease of an aged father is not one of those experiences which usually cause a healthy adult to fall ill. Perhaps the aetiological analysis will become clearer if I add that this man had been practising coitus interruptus for eleven years, with due consideration for his wife’s satisfaction. The clinical symptoms are, at least, exactly the same as those which appear in other people after only a short sexual noxa of the same kind, and without the interpolation of any other trauma.¹ A similar assessment must be made of the case of a woman whose anxiety neurosis broke out after the loss of her child, or of the student whose preparatory studies for his final examination were interfered with by an anxiety neurosis. I think that in these instances, too, the effect is not explained by the ostensible aetiology. One is not necessarily ‘overworked’ by study,² and a healthy mother as a rule reacts only with normal grief to the loss of a child. Above all, however, I should have expected the student, as a result of his overwork, to acquire cephalasthenia,³ and the mother, as a result of her bereavement, hysteria. That both should have been overtaken by anxiety neurosis leads me to attach importance to the fact that the mother had been living for eight years in conditions of marital coitus interruptus, and that the student had for three years had an ardent love affair with a ‘respectable’ girl whom he had to avoid making pregnant.",
+      "trilingual": [
+        {
+          "de": "Erfahrungen",
+          "fa": "تجربه‌ها",
+          "en": "Observations"
+        },
+        {
+          "de": "vermehrende",
+          "fa": "شمارشان را افزود",
+          "en": "multiplied"
+        },
+        {
+          "de": "Arzte",
+          "fa": "پزشک",
+          "en": "doctor"
+        },
+        {
+          "de": "gewisse",
+          "fa": "معینی",
+          "en": "certain"
+        },
+        {
+          "de": "Kategorie",
+          "fa": "دسته‌ی",
+          "en": "category"
+        },
+        {
+          "de": "Fällen",
+          "fa": "موارد",
+          "en": "cases"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "aufdrängen",
+          "fa": "تحمیل می‌کنند",
+          "en": "thrust"
+        },
+        {
+          "de": "andere",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "unverständlich",
+          "fa": "فهم‌ناپذیر",
+          "en": "unintelligible"
+        },
+        {
+          "de": "Schlüssels",
+          "fa": "کلیدِ",
+          "en": "key"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "wenigstens",
+          "fa": "دست‌کم",
+          "en": "at least"
+        },
+        {
+          "de": "widerspruchslos",
+          "fa": "بی‌تناقض",
+          "en": "without inconsistency"
+        },
+        {
+          "de": "verstehen",
+          "fa": "فهمید",
+          "en": "understood"
+        },
+        {
+          "de": "einreihen",
+          "fa": "دسته‌بندی کرد",
+          "en": "classified"
+        },
+        {
+          "de": "zahlreichen",
+          "fa": "پرشماری",
+          "en": "numerous"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "vorigen",
+          "fa": "پیشین",
+          "en": "previous"
+        },
+        {
+          "de": "Kategorie",
+          "fa": "دسته‌ی",
+          "en": "category"
+        },
+        {
+          "de": "gefunden",
+          "fa": "یافته بودیم",
+          "en": "found"
+        },
+        {
+          "de": "Erscheinungen",
+          "fa": "تظاهراتِ",
+          "en": "manifestations"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "spezifische",
+          "fa": "اختصاصیِ",
+          "en": "specific"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "einschiebt",
+          "fa": "در میان قرار می‌گیرد",
+          "en": "intrudes"
+        },
+        {
+          "de": "langes",
+          "fa": "طولانی",
+          "en": "long"
+        },
+        {
+          "de": "Intervall",
+          "fa": "فاصله‌ای",
+          "en": "interval"
+        },
+        {
+          "de": "vermeintlichen",
+          "fa": "مفروض",
+          "en": "presumed"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "Wirkung",
+          "fa": "تأثیرِ",
+          "en": "effects"
+        },
+        {
+          "de": "ätiologische",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Momente",
+          "fa": "عواملِ",
+          "en": "factors"
+        },
+        {
+          "de": "Natur",
+          "fa": "ماهیتِ",
+          "en": "nature"
+        },
+        {
+          "de": "Mann",
+          "fa": "مردی",
+          "en": "man"
+        },
+        {
+          "de": "Nachricht",
+          "fa": "خبرِ",
+          "en": "news"
+        },
+        {
+          "de": "Tode",
+          "fa": "مرگِ",
+          "en": "death"
+        },
+        {
+          "de": "Vaters",
+          "fa": "پدرش",
+          "en": "father’s"
+        },
+        {
+          "de": "Herzanfall",
+          "fa": "حمله‌ی قلبی",
+          "en": "heart attack"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "verfallen",
+          "fa": "گرفتار",
+          "en": "fell victim"
+        },
+        {
+          "de": "Fall",
+          "fa": "مورد",
+          "en": "case"
+        },
+        {
+          "de": "Mann",
+          "fa": "مرد",
+          "en": "man"
+        },
+        {
+          "de": "nervös",
+          "fa": "عصبی",
+          "en": "neurotic"
+        },
+        {
+          "de": "Tod",
+          "fa": "مرگِ",
+          "en": "death"
+        },
+        {
+          "de": "hochbejahrten",
+          "fa": "بسیار سالخورده‌اش",
+          "en": "well advanced in years"
+        },
+        {
+          "de": "besonderen",
+          "fa": "ویژه‌ای",
+          "en": "special"
+        },
+        {
+          "de": "Umständen",
+          "fa": "شرایطِ",
+          "en": "circumstances"
+        },
+        {
+          "de": "normale",
+          "fa": "بهنجار",
+          "en": "normal"
+        },
+        {
+          "de": "erwartete",
+          "fa": "موردِ انتظارِ",
+          "en": "expected"
+        },
+        {
+          "de": "Ableben",
+          "fa": "درگذشتِ",
+          "en": "decease"
+        },
+        {
+          "de": "alten",
+          "fa": "سالخورده",
+          "en": "aged"
+        },
+        {
+          "de": "Vaters",
+          "fa": "پدری",
+          "en": "father"
+        },
+        {
+          "de": "Erlebnissen",
+          "fa": "تجربه‌هایی",
+          "en": "experiences"
+        },
+        {
+          "de": "gesunden",
+          "fa": "سالمی",
+          "en": "healthy"
+        },
+        {
+          "de": "Erwachsenen",
+          "fa": "بزرگسالِ",
+          "en": "adult"
+        },
+        {
+          "de": "krank",
+          "fa": "بیمار",
+          "en": "ill"
+        },
+        {
+          "de": "Vielleicht",
+          "fa": "شاید",
+          "en": "Perhaps"
+        },
+        {
+          "de": "ätiologische",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Analyse",
+          "fa": "تحلیلِ",
+          "en": "analysis"
+        },
+        {
+          "de": "durchsichtiger",
+          "fa": "روشن‌تر",
+          "en": "clearer"
+        },
+        {
+          "de": "Mann",
+          "fa": "مرد",
+          "en": "man"
+        },
+        {
+          "de": "elf",
+          "fa": "یازده",
+          "en": "eleven"
+        },
+        {
+          "de": "Jahren",
+          "fa": "سال",
+          "en": "years"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Rücksicht",
+          "fa": "ملاحظه‌ی",
+          "en": "consideration"
+        },
+        {
+          "de": "Frau",
+          "fa": "همسرش",
+          "en": "wife’s"
+        },
+        {
+          "de": "Erscheinungen",
+          "fa": "تظاهرات",
+          "en": "clinical symptoms"
+        },
+        {
+          "de": "nämlichen",
+          "fa": "همان‌هایی‌اند",
+          "en": "same"
+        },
+        {
+          "de": "anderen",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Personen",
+          "fa": "اشخاص",
+          "en": "people"
+        },
+        {
+          "de": "kurzer",
+          "fa": "کوتاهی",
+          "en": "short"
+        },
+        {
+          "de": "sexueller",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Schädigung",
+          "fa": "آسیبِ",
+          "en": "noxa"
+        },
+        {
+          "de": "Dazwischenkunft",
+          "fa": "مداخله‌ی",
+          "en": "interpolation"
+        },
+        {
+          "de": "Traumas",
+          "fa": "ترومای",
+          "en": "trauma"
+        },
+        {
+          "de": "Ähnlich",
+          "fa": "به همین نحو",
+          "en": "similar"
+        },
+        {
+          "de": "beurteilen",
+          "fa": "داوری کرد",
+          "en": "assessment"
+        },
+        {
+          "de": "Fall",
+          "fa": "موردِ",
+          "en": "case"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنی",
+          "en": "woman"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره‌اش",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Verlust",
+          "fa": "فقدانِ",
+          "en": "loss"
+        },
+        {
+          "de": "Kindes",
+          "fa": "فرزندی",
+          "en": "child"
+        },
+        {
+          "de": "ausbricht",
+          "fa": "بروز می‌کند",
+          "en": "broke out"
+        },
+        {
+          "de": "Studenten",
+          "fa": "دانشجویی",
+          "en": "student"
+        },
+        {
+          "de": "Vorbereitung",
+          "fa": "آمادگی",
+          "en": "preparatory studies"
+        },
+        {
+          "de": "letzten",
+          "fa": "آخرین",
+          "en": "final"
+        },
+        {
+          "de": "Staatsprüfung",
+          "fa": "آزمونِ دولتی‌اش",
+          "en": "examination"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "gestört",
+          "fa": "اختلالِ",
+          "en": "interfered"
+        },
+        {
+          "de": "Wirkung",
+          "fa": "تأثیرْ",
+          "en": "effect"
+        },
+        {
+          "de": "angegebene",
+          "fa": "اظهارشده",
+          "en": "ostensible"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "Studieren",
+          "fa": "مطالعه",
+          "en": "study"
+        },
+        {
+          "de": "überarbeiten",
+          "fa": "بیش‌ازاندازه کار کند",
+          "en": "overworked"
+        },
+        {
+          "de": "gesunde",
+          "fa": "سالم",
+          "en": "healthy"
+        },
+        {
+          "de": "Mutter",
+          "fa": "مادری",
+          "en": "mother"
+        },
+        {
+          "de": "Verlust",
+          "fa": "فقدانِ",
+          "en": "loss"
+        },
+        {
+          "de": "Kindes",
+          "fa": "فرزندی",
+          "en": "child"
+        },
+        {
+          "de": "normaler",
+          "fa": "بهنجار",
+          "en": "normal"
+        },
+        {
+          "de": "Trauer",
+          "fa": "سوگِ",
+          "en": "grief"
+        },
+        {
+          "de": "reagieren",
+          "fa": "واکنش نشان می‌دهد",
+          "en": "reacts"
+        },
+        {
+          "de": "erwarten",
+          "fa": "انتظار داشتم",
+          "en": "expected"
+        },
+        {
+          "de": "Student",
+          "fa": "دانشجو",
+          "en": "student"
+        },
+        {
+          "de": "Überarbeitung",
+          "fa": "کارِ بیش‌ازاندازه",
+          "en": "overwork"
+        },
+        {
+          "de": "Kephalasthenie",
+          "fa": "سفالاستنی",
+          "en": "cephalasthenia"
+        },
+        {
+          "de": "Mutter",
+          "fa": "مادر",
+          "en": "mother"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "akquirieren",
+          "fa": "کسب کند",
+          "en": "acquire"
+        },
+        {
+          "de": "beide",
+          "fa": "هر دو",
+          "en": "both"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Wert",
+          "fa": "اهمیت",
+          "en": "importance"
+        },
+        {
+          "de": "Mutter",
+          "fa": "مادر",
+          "en": "mother"
+        },
+        {
+          "de": "acht",
+          "fa": "هشت",
+          "en": "eight"
+        },
+        {
+          "de": "Jahren",
+          "fa": "سال",
+          "en": "years"
+        },
+        {
+          "de": "ehelichen",
+          "fa": "زناشویی",
+          "en": "marital"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Student",
+          "fa": "دانشجو",
+          "en": "student"
+        },
+        {
+          "de": "drei",
+          "fa": "سه",
+          "en": "three"
+        },
+        {
+          "de": "Jahren",
+          "fa": "سال",
+          "en": "years"
+        },
+        {
+          "de": "warmes",
+          "fa": "پرشوری",
+          "en": "ardent"
+        },
+        {
+          "de": "Liebesverhältnis",
+          "fa": "رابطه‌ی عاشقانه‌ی",
+          "en": "love affair"
+        },
+        {
+          "de": "anständigen",
+          "fa": "محترم",
+          "en": "respectable"
+        },
+        {
+          "de": "Mädchen",
+          "fa": "دختری",
+          "en": "girl"
+        },
+        {
+          "de": "schwängern",
+          "fa": "باردار کند",
+          "en": "making pregnant"
+        },
+        {
+          "de": "Belieben",
+          "fa": "به‌دلخواه",
+          "en": "at will"
+        },
+        {
+          "de": "sonst",
+          "fa": "وگرنه",
+          "en": "otherwise"
+        },
+        {
+          "de": "zugeben",
+          "fa": "پذیرفت",
+          "en": "admitted"
+        },
+        {
+          "de": "Vaters",
+          "fa": "پدرِ",
+          "en": "father"
+        },
+        {
+          "de": "hinzunehme",
+          "fa": "بیفزایم",
+          "en": "add"
+        },
+        {
+          "de": "ausübt",
+          "fa": "دارد",
+          "en": "practising"
+        },
+        {
+          "de": "wenigstens",
+          "fa": "دست‌کم",
+          "en": "at least"
+        },
+        {
+          "de": "unterhält",
+          "fa": "دارد",
+          "en": "had"
+        }
+      ],
+      "notes": [
+        "۱. در نوشتارِ دوم درباره‌ی روان‌نژندیِ دلهره (۱۸۹۵f)، ص. ۱۱۳ همین جلد، به این مورد و موردِ دانشجو در ادامه دوباره اشاره شده است. فروید موردِ نخست را در نامه‌ای به فلیس به تاریخِ ۶ اکتبرِ ۱۸۹۳ (۱۹۵۰a، نامه‌ی ۱۴) به‌اختصار وصف کرده بود. (یادداشتِ ویراستارانِ RSE)",
+        "۲. نک. بحثِ «کارِ بیش‌ازاندازه» در نوشتارِ بعدیِ «جنسیت در سبب‌شناسیِ روان‌نژندی‌ها» (۱۸۹۸a)، ص. ۲۶۷ همین جلد. (یادداشتِ ویراستارانِ RSE)",
+        "۳. فروید در اشاره‌ی دیگری به همین مورد، ص. ۱۱۳، اصطلاحِ «نوراستنیِ مغزی» را به کار می‌برد. (یادداشتِ ویراستارانِ RSE)"
       ]
     }
   ]
