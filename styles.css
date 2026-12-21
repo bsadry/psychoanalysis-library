@@ -10,3 +10,8 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
 /* Equal Latin reading line spacing */
 .text-row .language.english{line-height:1.35;}
 .article-title span[lang=fr],.library-home span[lang=fr]{text-align:left!important;font-family:var(--latin-font)}
+
+/* Match the search trigger to the adjacent toolbar selects. */
+.toolbar > button{font:inherit;font-size:13px;line-height:normal;color:var(--ink);min-width:75px;padding:7px 10px;border:1px solid var(--rule);border-radius:3px;background:rgba(255,255,255,.25);cursor:pointer;align-self:end;white-space:nowrap}
+.toolbar > button:hover{background:rgba(255,255,255,.38)}
+.toolbar > button:focus-visible{outline:2px solid var(--muted);outline-offset:2px}
