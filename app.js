@@ -151,23 +151,26 @@ form.onsubmit=async e=>{e.preventDefault();const id=++run,needle=normalized(q.va
 status.textContent=fmt.format(hits.length)+" نتیجه"+(loaded.some(x=>x.status==="rejected")?"؛ برخی آثار بارگذاری نشدند.":"");let shown=0;const more=el("button","نتایج بیشتر");more.type="button";function batch(){for(const h of hits.slice(shown,shown+30)){const {a,c,p,i,offset,texts,ranges,noteHits}=h;const item=el("article");item.style.cssText="border-bottom:1px solid var(--rule);padding:14px 0";const link=el("a",(a.title_fa||a.title)+" ("+a.year+") — بند "+fmt.format(p.originalNumber??i+1)+"، صفحه "+fmt.format(offset+Math.floor(i/pageSize)+1));const params=new URLSearchParams({article:a.key,page:String(Math.floor(i/pageSize)+1)});if(c.id)params.set("section",c.id);if(p.id)params.set("hit",p.id);link.href="?"+params;item.append(link);texts.forEach((s,k)=>{if(s)item.append(snippet(s,ranges[k]));});for(const n of noteHits)item.append(snippet(n,matches(n,needle,whole)));results.insertBefore(item,more);}shown+=30;more.hidden=shown>=hits.length;}results.append(more);more.onclick=batch;batch();};
 })();
 
-/* Optional lightweight page-turn effect; no external dependencies. */
-const turnLabel=document.createElement("label");turnLabel.textContent="ورق خوردن";
-const turnSelect=document.createElement("select");turnSelect.style.minWidth="75px";
-turnSelect.add(new Option("فعال","on"));turnSelect.add(new Option("غیرفعال","off"));
-turnLabel.append(turnSelect);document.querySelector(".toolbar").append(turnLabel);
-try{turnSelect.value=localStorage.getItem("page-turn")==="off"?"off":"on";}catch{}
-turnSelect.addEventListener("change",()=>{try{localStorage.setItem("page-turn",turnSelect.value);}catch{}});
-let pageTurnAnimation;
+/* Subtle RTL shadow sweep; text remains stationary. */
+let pageTurnAnimation, pageTurnShadow;
 function animatePageTurn(direction){
  if(pageTurnAnimation)pageTurnAnimation.cancel();
- if(turnSelect.value==="off"||window.matchMedia("(prefers-reduced-motion: reduce)").matches||!content.animate)return;
- const origin=direction>0?"right top":"left top";
- const angle=direction>0?-26:26;
- pageTurnAnimation=content.animate([
- {transform:"perspective(1800px) rotateY("+angle+"deg) rotateZ("+direction*2+"deg) skewY("+direction*2+"deg)",transformOrigin:origin,opacity:.58,clipPath:direction>0?"polygon(0 0,100% 0,100% 100%,18% 88%)":"polygon(0 0,100% 0,82% 88%,0 100%)",boxShadow:"0 12px 30px rgba(45,35,20,.22)"},
- {transform:"perspective(1800px) rotateY(0deg) rotateZ(0deg) skewY(0deg)",transformOrigin:origin,opacity:1,clipPath:"polygon(0 0,100% 0,100% 100%,0 100%)",boxShadow:"0 0 0 transparent"}
- ],{duration:700,easing:"cubic-bezier(.2,.65,.25,1)"});
+ if(pageTurnShadow)pageTurnShadow.remove();
+ if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const rect=content.getBoundingClientRect();
+ const shadow=document.createElement("div");
+ shadow.setAttribute("aria-hidden","true");
+ shadow.style.cssText="position:fixed;pointer-events:none;overflow:hidden;z-index:10;left:"+Math.max(0,rect.left)+"px;top:"+Math.max(0,rect.top)+"px;width:"+Math.max(0,Math.min(rect.right,innerWidth)-Math.max(0,rect.left))+"px;height:"+Math.max(0,Math.min(rect.bottom,innerHeight)-Math.max(0,rect.top))+"px;";
+ const sweep=document.createElement("div");
+ sweep.style.cssText="position:absolute;top:-20%;height:140%;width:24%;left:0;background:radial-gradient(ellipse at center,rgba(45,35,20,.15),rgba(45,35,20,.06) 40%,transparent 72%);";
+ shadow.append(sweep);document.body.append(shadow);pageTurnShadow=shadow;
+ if(!sweep.animate){shadow.remove();return;}
+ const width=shadow.clientWidth;
+ const start="translateX("+(-width*.26)+"px) skewX(-9deg)";
+ const end="translateX("+(width*1.02)+"px) skewX(-9deg)";
+ pageTurnAnimation=sweep.animate([{transform:direction>0?start:end,opacity:0},{opacity:1,offset:.2},{opacity:1,offset:.8},{transform:direction>0?end:start,opacity:0}],{duration:700,easing:"ease-in-out"});
+ pageTurnAnimation.onfinish=()=>shadow.remove();
+ pageTurnAnimation.oncancel=()=>shadow.remove();
 }
 /* RTL floating and keyboard navigation reuse the existing global pagination. */
 function pageControl(direction){return direction>0?nav.lastElementChild:nav.firstElementChild;}
