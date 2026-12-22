@@ -5,8 +5,8 @@
   "year": 1895,
   "source_lang": "fr",
   "source": "Gesammelte Werke, Bd. 1, S. 345–353 (texte original français)",
-  "english_reference": "Revised Standard Edition, vol. 3, pp. 67–72 (بندهای ۱–۳۶)",
-  "status": "در دستِ تکمیل — بندهای ۱ تا ۳۶ از ۴۸ بندِ متنِ فرانسوی",
+  "english_reference": "Revised Standard Edition, vol. 3, pp. 67–74",
+  "status": "تکمیل‌شده — ۴۸ بندِ متنِ فرانسوی در دو بخش",
   "total_paragraphs": 48,
   "paragraphs": [
     {
@@ -4213,6 +4213,1709 @@
           "fa": "جانشینی",
           "en": "substitution"
         }
+      ]
+    },
+    {
+      "id": "p37",
+      "de": "Je crois qu'on peut l'envisager comme un acte de défense (Abwehr) du moi contre l'idée inconciliable. Parmi mes malades il y en a qui se rappellent l'effort de la volonté pour chasser l'idée ou le souvenir pénible du rayon de la conscience (V. les obs. III, IV, XI). En d'autres cas cette expulsion de l'idée inconciliable s'est produite d'une manière inconsciente qui n'a pas laissé trace dans la mémoire des malades.",
+      "fa": "گمان می‌کنم بتوان آن را همچون کنشِ دفاعی (Abwehr)³ «من» در برابرِ تصورِ آشتی‌ناپذیر در نظر گرفت. در میانِ بیمارانم کسانی هستند که کوششِ ارادیِ خود را برای راندنِ تصور یا خاطره‌ی دردناک از میدانِ آگاهی به یاد می‌آورند (بنگرید به مشاهداتِ III، IV و XI). در مواردِ دیگر، این طردِ تصورِ آشتی‌ناپذیر به شیوه‌ای ناآگاهانه روی داده که هیچ ردّی در حافظه‌ی بیماران بر جای نگذاشته است.",
+      "en": "I think it may be regarded as an act of defence [défense] (Abwehr)³ of the ego [moi] against the incompatible idea. Among my patients there are some who remember a deliberate effort to banish the distressing idea or recollection from the field of consciousness. (See Cases 3, 4, 11.) In other cases the expulsion of the incompatible idea is brought about in an unconscious manner which has left no trace in the patient’s memory.",
+      "trilingual": [
+        {
+          "de": "crois",
+          "fa": "گمان",
+          "en": "think"
+        },
+        {
+          "de": "envisager",
+          "fa": "در نظر گرفت",
+          "en": "regarded"
+        },
+        {
+          "de": "acte",
+          "fa": "کنشِ",
+          "en": "act"
+        },
+        {
+          "de": "défense",
+          "fa": "دفاعی",
+          "en": "defence"
+        },
+        {
+          "de": "Abwehr",
+          "fa": "Abwehr",
+          "en": "Abwehr"
+        },
+        {
+          "de": "moi",
+          "fa": "«من»",
+          "en": "ego"
+        },
+        {
+          "de": "contre",
+          "fa": "در برابرِ",
+          "en": "against"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "inconciliable",
+          "fa": "آشتی‌ناپذیر",
+          "en": "incompatible"
+        },
+        {
+          "de": "Parmi",
+          "fa": "در میانِ",
+          "en": "Among"
+        },
+        {
+          "de": "malades",
+          "fa": "بیمارانم",
+          "en": "patients"
+        },
+        {
+          "de": "rappellent",
+          "fa": "به یاد می‌آورند",
+          "en": "remember"
+        },
+        {
+          "de": "effort",
+          "fa": "کوششِ",
+          "en": "effort"
+        },
+        {
+          "de": "volonté",
+          "fa": "ارادیِ",
+          "en": "deliberate"
+        },
+        {
+          "de": "chasser",
+          "fa": "راندنِ",
+          "en": "banish"
+        },
+        {
+          "de": "idée",
+          "fa": "تصور",
+          "en": "idea"
+        },
+        {
+          "de": "souvenir",
+          "fa": "خاطره‌ی",
+          "en": "recollection"
+        },
+        {
+          "de": "pénible",
+          "fa": "دردناک",
+          "en": "distressing"
+        },
+        {
+          "de": "rayon",
+          "fa": "میدانِ",
+          "en": "field"
+        },
+        {
+          "de": "conscience",
+          "fa": "آگاهی",
+          "en": "consciousness"
+        },
+        {
+          "de": "obs.",
+          "fa": "مشاهداتِ",
+          "en": "Cases"
+        },
+        {
+          "de": "autres",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "cas",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "expulsion",
+          "fa": "طردِ",
+          "en": "expulsion"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "inconciliable",
+          "fa": "آشتی‌ناپذیر",
+          "en": "incompatible"
+        },
+        {
+          "de": "produite",
+          "fa": "روی داده",
+          "en": "brought about"
+        },
+        {
+          "de": "manière",
+          "fa": "شیوه‌ای",
+          "en": "manner"
+        },
+        {
+          "de": "inconsciente",
+          "fa": "ناآگاهانه",
+          "en": "unconscious"
+        },
+        {
+          "de": "trace",
+          "fa": "ردّی",
+          "en": "trace"
+        },
+        {
+          "de": "mémoire",
+          "fa": "حافظه‌ی",
+          "en": "memory"
+        },
+        {
+          "de": "malades",
+          "fa": "بیماران",
+          "en": "patient’s"
+        }
+      ],
+      "notes": [
+        "RSE ۳: واژه‌ی Abwehr در متنِ اصلیِ فرانسوی نیز به آلمانی آمده است."
+      ]
+    },
+    {
+      "id": "p38",
+      "de": "3° Pourquoi l'état émotif associé à l'idée obsédante s'est-il perpétué, au lieu de s'évanouir comme les autres états de notre moi?",
+      "fa": "۳) چرا حالتِ عاطفیِ پیوسته به تصورِ وسواسی استمرار یافته است، به‌جایِ آنکه همچون حالاتِ دیگرِ «من»ِ ما محو شود؟",
+      "en": "(3) Why does the emotional state that is associated with the obsessional idea persist indefinitely instead of vanishing like other states of our ego?",
+      "trilingual": [
+        {
+          "de": "Pourquoi",
+          "fa": "چرا",
+          "en": "Why"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفیِ",
+          "en": "emotional state"
+        },
+        {
+          "de": "associé",
+          "fa": "پیوسته",
+          "en": "associated"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "obsédante",
+          "fa": "وسواسی",
+          "en": "obsessional"
+        },
+        {
+          "de": "perpétué",
+          "fa": "استمرار یافته است",
+          "en": "persist indefinitely"
+        },
+        {
+          "de": "au lieu de",
+          "fa": "به‌جایِ",
+          "en": "instead of"
+        },
+        {
+          "de": "s'évanouir",
+          "fa": "محو شود",
+          "en": "vanishing"
+        },
+        {
+          "de": "autres",
+          "fa": "دیگرِ",
+          "en": "other"
+        },
+        {
+          "de": "états",
+          "fa": "حالاتِ",
+          "en": "states"
+        },
+        {
+          "de": "moi",
+          "fa": "«من»",
+          "en": "ego"
+        }
+      ]
+    },
+    {
+      "id": "p39",
+      "de": "On peut donner cette réponse en s'adressant à la théorie développée pour la genèse des symptômes hystériques par M. Breuer et moi.¹ Ici je veux seulement remarquer que, par le fait même de la substitution, la disparition de l'état émotif devient impossible.",
+      "fa": "می‌توان با رجوع به نظریه‌ای که آقای بروئر و من درباره‌ی پیدایشِ نشانه‌های هیستریک بسط داده‌ایم، به این پرسش پاسخ داد.¹ در اینجا تنها می‌خواهم خاطرنشان کنم که به‌واسطه‌ی خودِ عملِ جانشینی، ازمیان‌رفتنِ حالتِ عاطفی ناممکن می‌شود.",
+      "en": "This question may be answered by reference to the theory of the genesis of hysterical symptoms developed by Breuer and myself.⁴ Here I will only remark that, by the very fact of the substitution, the disappearance of the emotional state is rendered impossible.",
+      "trilingual": [
+        {
+          "de": "réponse",
+          "fa": "پاسخ",
+          "en": "answered"
+        },
+        {
+          "de": "s'adressant",
+          "fa": "رجوع",
+          "en": "reference"
+        },
+        {
+          "de": "théorie",
+          "fa": "نظریه‌ای",
+          "en": "theory"
+        },
+        {
+          "de": "développée",
+          "fa": "بسط",
+          "en": "developed"
+        },
+        {
+          "de": "genèse",
+          "fa": "پیدایشِ",
+          "en": "genesis"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "hystériques",
+          "fa": "هیستریک",
+          "en": "hysterical"
+        },
+        {
+          "de": "Breuer",
+          "fa": "بروئر",
+          "en": "Breuer"
+        },
+        {
+          "de": "moi",
+          "fa": "من",
+          "en": "myself"
+        },
+        {
+          "de": "Ici",
+          "fa": "اینجا",
+          "en": "Here"
+        },
+        {
+          "de": "seulement",
+          "fa": "تنها",
+          "en": "only"
+        },
+        {
+          "de": "remarquer",
+          "fa": "خاطرنشان",
+          "en": "remark"
+        },
+        {
+          "de": "fait même",
+          "fa": "خودِ عملِ",
+          "en": "very fact"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "substitution"
+        },
+        {
+          "de": "disparition",
+          "fa": "ازمیان‌رفتنِ",
+          "en": "disappearance"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "impossible",
+          "fa": "ناممکن",
+          "en": "impossible"
+        }
+      ],
+      "notes": [
+        "GW ۱: Neurologisches Zentralblatt، ۱۸۹۵، شماره‌های ۱ و ۲.",
+        "RSE ۴: «درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک» (۱۸۹۳)، گزارشِ مقدماتیِ «مطالعاتی درباره‌ی هیستری» (۱۸۹۵)، جلدِ ۲، ص. ۳."
+      ]
+    },
+    {
+      "id": "p40",
+      "de": "II\n\nÀ ces deux groupes d'obsessions vraies s'ajoute la classe des «phobies», qu'il faut considérer maintenant. J'ai déjà mentionné la grande différence des obsessions et des phobies; que dans les dernières l'état émotif est toujours l'anxiété, la peur. Je pourrais ajouter que les obsessions sont multiples et plus spécialisées, les phobies plutôt monotones et typiques.",
+      "fa": "II\n\nبه این دو گروه از وسواس‌های حقیقی، دسته‌ی «فوبی‌ها» افزوده می‌شود که اکنون باید آن‌ها را بررسی کنیم. پیش‌تر تفاوتِ بزرگِ وسواس‌ها و فوبی‌ها را ذکر کرده‌ام؛ اینکه در دومی‌ها حالتِ عاطفی همواره اضطراب، یعنی ترس است. می‌توانم بیفزایم که وسواس‌ها متعدد و اختصاصی‌ترند، حال‌آنکه فوبی‌ها نسبتاً یکنواخت و نمونه‌وارند.",
+      "en": "II\n\nIn addition to these two groups of true obsessions there is the class of ‘phobias’, which must now be considered. I have already mentioned the great difference between obsessions and phobias: that in the latter the emotion is always one of anxiety, fear [l’anxieté, la peur]. I might add that obsessions are varied and more specialized, phobias are more monotonous and typical.",
+      "trilingual": [
+        {
+          "de": "deux",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "groupes",
+          "fa": "گروه",
+          "en": "groups"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "vraies",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "classe",
+          "fa": "دسته‌ی",
+          "en": "class"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "considérer",
+          "fa": "بررسی",
+          "en": "considered"
+        },
+        {
+          "de": "maintenant",
+          "fa": "اکنون",
+          "en": "now"
+        },
+        {
+          "de": "déjà",
+          "fa": "پیش‌تر",
+          "en": "already"
+        },
+        {
+          "de": "mentionné",
+          "fa": "ذکر",
+          "en": "mentioned"
+        },
+        {
+          "de": "grande",
+          "fa": "بزرگِ",
+          "en": "great"
+        },
+        {
+          "de": "différence",
+          "fa": "تفاوتِ",
+          "en": "difference"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessions"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "dernières",
+          "fa": "دومی‌ها",
+          "en": "latter"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotion"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "anxiété",
+          "fa": "اضطراب",
+          "en": "anxiety"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "ajouter",
+          "fa": "بیفزایم",
+          "en": "add"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessions"
+        },
+        {
+          "de": "multiples",
+          "fa": "متعدد",
+          "en": "varied"
+        },
+        {
+          "de": "spécialisées",
+          "fa": "اختصاصی‌ترند",
+          "en": "specialized"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "monotones",
+          "fa": "یکنواخت",
+          "en": "monotonous"
+        },
+        {
+          "de": "typiques",
+          "fa": "نمونه‌وارند",
+          "en": "typical"
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "de": "Mais ce n'est pas une différence capitale.",
+      "fa": "اما این تفاوتی اساسی نیست.",
+      "en": "But this distinction is not of capital importance.",
+      "trilingual": [
+        {
+          "de": "Mais",
+          "fa": "اما",
+          "en": "But"
+        },
+        {
+          "de": "différence",
+          "fa": "تفاوتی",
+          "en": "distinction"
+        },
+        {
+          "de": "capitale",
+          "fa": "اساسی",
+          "en": "capital importance"
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "de": "On peut discerner aussi parmi les phobies deux groupes, caractérisés par l'objet de la peur: 1° phobies communes: peur exagérée des choses que tout le monde abhorre ou craint un peu: la nuit, la solitude, la mort, les maladies, les dangers en général, les serpents, etc.: 2° phobies d'occasion, peur de conditions spéciales, qui n'inspirent pas de crainte à l'homme sain, par exemple l'agoraphobie et les autres phobies de la locomotion. Il est intéressant de noter que ces dernières phobies ne sont pas obsédantes comme les obsessions vraies et les phobies communes. L'état émotif ici ne paraît que dans ces conditions spéciales que le malade évite soigneusement.",
+      "fa": "در میانِ فوبی‌ها نیز می‌توان دو گروه را تشخیص داد که بر اساسِ موضوعِ ترس متمایز می‌شوند: ۱) فوبی‌های مشترک: ترسِ اغراق‌آمیز از چیزهایی که همه از آن‌ها بیزارند یا اندکی از آن‌ها می‌ترسند: شب، تنهایی، مرگ، بیماری‌ها، خطرها به‌طورِ کلی، مارها و جز آن؛ ۲) فوبی‌های موقعیتی: ترس از شرایطِ خاصی که در فردِ سالم هیچ ترسی برنمی‌انگیزند، برای مثال آگورافوبیا و دیگر فوبی‌های مربوط به جابه‌جایی. شایانِ توجه است که این فوبی‌های اخیر، برخلافِ وسواس‌های حقیقی و فوبی‌های مشترک، خصلتِ وسواسی ندارند. اینجا حالتِ عاطفی تنها در همان شرایطِ خاصی ظاهر می‌شود که بیمار با دقت از آن‌ها اجتناب می‌کند.",
+      "en": "Among the phobias, also, two groups may be differentiated, according to the nature of the object feared: (1) common phobias, an exaggerated fear of things that everyone detests or fears to some extent: such as night, solitude, death, illnesses, dangers in general, snakes, etc.; (2) contingent phobias, the fear of special conditions that inspire no fear in the normal man; for example, agoraphobia and the other phobias of locomotion. It is interesting to note that these phobias have not the obsessive [obsédantes] feature that characterizes true obsessions and the common phobias. The emotional state appears in their instance only under special conditions which the patient carefully avoids.",
+      "trilingual": [
+        {
+          "de": "parmi",
+          "fa": "در میانِ",
+          "en": "Among"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "aussi",
+          "fa": "نیز",
+          "en": "also"
+        },
+        {
+          "de": "deux",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "groupes",
+          "fa": "گروه",
+          "en": "groups"
+        },
+        {
+          "de": "discerner",
+          "fa": "تشخیص",
+          "en": "differentiated"
+        },
+        {
+          "de": "objet",
+          "fa": "موضوعِ",
+          "en": "object"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "feared"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌های",
+          "en": "phobias"
+        },
+        {
+          "de": "communes",
+          "fa": "مشترک",
+          "en": "common"
+        },
+        {
+          "de": "peur",
+          "fa": "ترسِ",
+          "en": "fear"
+        },
+        {
+          "de": "exagérée",
+          "fa": "اغراق‌آمیز",
+          "en": "exaggerated"
+        },
+        {
+          "de": "choses",
+          "fa": "چیزهایی",
+          "en": "things"
+        },
+        {
+          "de": "tout le monde",
+          "fa": "همه",
+          "en": "everyone"
+        },
+        {
+          "de": "abhorre",
+          "fa": "بیزارند",
+          "en": "detests"
+        },
+        {
+          "de": "craint",
+          "fa": "می‌ترسند",
+          "en": "fears"
+        },
+        {
+          "de": "un peu",
+          "fa": "اندکی",
+          "en": "some extent"
+        },
+        {
+          "de": "nuit",
+          "fa": "شب",
+          "en": "night"
+        },
+        {
+          "de": "solitude",
+          "fa": "تنهایی",
+          "en": "solitude"
+        },
+        {
+          "de": "mort",
+          "fa": "مرگ",
+          "en": "death"
+        },
+        {
+          "de": "maladies",
+          "fa": "بیماری‌ها",
+          "en": "illnesses"
+        },
+        {
+          "de": "dangers",
+          "fa": "خطرها",
+          "en": "dangers"
+        },
+        {
+          "de": "général",
+          "fa": "کلی",
+          "en": "general"
+        },
+        {
+          "de": "serpents",
+          "fa": "مارها",
+          "en": "snakes"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌های",
+          "en": "phobias"
+        },
+        {
+          "de": "d'occasion",
+          "fa": "موقعیتی",
+          "en": "contingent"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "conditions",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "spéciales",
+          "fa": "خاصی",
+          "en": "special"
+        },
+        {
+          "de": "crainte",
+          "fa": "ترسی",
+          "en": "fear"
+        },
+        {
+          "de": "inspirent",
+          "fa": "برنمی‌انگیزند",
+          "en": "inspire"
+        },
+        {
+          "de": "sain",
+          "fa": "سالم",
+          "en": "normal"
+        },
+        {
+          "de": "homme",
+          "fa": "فردِ",
+          "en": "man"
+        },
+        {
+          "de": "exemple",
+          "fa": "مثال",
+          "en": "example"
+        },
+        {
+          "de": "agoraphobie",
+          "fa": "آگورافوبیا",
+          "en": "agoraphobia"
+        },
+        {
+          "de": "autres",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌های",
+          "en": "phobias"
+        },
+        {
+          "de": "locomotion",
+          "fa": "جابه‌جایی",
+          "en": "locomotion"
+        },
+        {
+          "de": "intéressant",
+          "fa": "شایانِ توجه",
+          "en": "interesting"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌های",
+          "en": "phobias"
+        },
+        {
+          "de": "obsédantes",
+          "fa": "وسواسی",
+          "en": "obsessive"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "vraies",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌های",
+          "en": "phobias"
+        },
+        {
+          "de": "communes",
+          "fa": "مشترک",
+          "en": "common"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "paraît",
+          "fa": "ظاهر",
+          "en": "appears"
+        },
+        {
+          "de": "conditions",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "spéciales",
+          "fa": "خاصی",
+          "en": "special"
+        },
+        {
+          "de": "malade",
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        {
+          "de": "évite",
+          "fa": "اجتناب",
+          "en": "avoids"
+        },
+        {
+          "de": "soigneusement",
+          "fa": "با دقت",
+          "en": "carefully"
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "de": "Le mécanisme des phobies est tout à fait différent de celui des obsessions. Ce n'est plus le règne de la substitution. Ici on ne dévoile plus par l'analyse psychique une idée inconciliable, substituée. On ne trouve jamais autre chose que l'état émotif, anxieux, qui par une sorte d'élection a fait ressortir toutes les idées propres à devenir l'objet d'une phobie. Dans le cas de l'agoraphobie, etc., on rencontre souvent le souvenir d'une attaque d'angoisse, et en vérité ce que redoute le malade c'est l'événement d'une telle attaque dans les conditions spéciales où il croit ne pouvoir y échapper.",
+      "fa": "سازوکارِ فوبی‌ها به‌کلی با سازوکارِ وسواس‌ها متفاوت است. دیگر جانشینی فرمانروا نیست. در اینجا با تحلیلِ روانی، دیگر تصورِ آشتی‌ناپذیرِ جانشین‌شده‌ای آشکار نمی‌شود. هرگز چیزی جز حالتِ عاطفیِ اضطراب‌آلود یافت نمی‌شود که به‌واسطه‌ی نوعی گزینش، همه‌ی تصوراتی را برجسته ساخته است که قابلیتِ تبدیل‌شدن به موضوعِ یک فوبیا را دارند. در موردِ آگورافوبیا و جز آن، اغلب به خاطره‌ی یک حمله‌ی دلهره برمی‌خوریم، و در حقیقت آنچه بیمار از آن بیم دارد، وقوعِ چنین حمله‌ای در شرایطِ خاصی است که می‌پندارد نمی‌تواند از آن بگریزد.",
+      "en": "The mechanism of phobias is entirely different from that of obsessions. Substitution is no longer the predominant feature in the former; psychological analysis reveals no incompatible, replaced idea in them. Nothing is ever found but the emotional state of anxiety which, by a kind of selective process, brings up all the ideas adapted to become the subject of a phobia. In the case of agoraphobia, etc., we often find the recollection of an anxiety attack; and what the patient actually fears is the occurrence of such an attack under the special conditions in which he believes he cannot escape it.",
+      "trilingual": [
+        {
+          "de": "mécanisme",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "tout à fait",
+          "fa": "به‌کلی",
+          "en": "entirely"
+        },
+        {
+          "de": "différent",
+          "fa": "متفاوت",
+          "en": "different"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessions"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "Substitution"
+        },
+        {
+          "de": "règne",
+          "fa": "فرمانروا",
+          "en": "predominant"
+        },
+        {
+          "de": "plus",
+          "fa": "دیگر",
+          "en": "no longer"
+        },
+        {
+          "de": "analyse",
+          "fa": "تحلیلِ",
+          "en": "analysis"
+        },
+        {
+          "de": "psychique",
+          "fa": "روانی",
+          "en": "psychological"
+        },
+        {
+          "de": "dévoile",
+          "fa": "آشکار",
+          "en": "reveals"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "inconciliable",
+          "fa": "آشتی‌ناپذیرِ",
+          "en": "incompatible"
+        },
+        {
+          "de": "substituée",
+          "fa": "جانشین‌شده‌ای",
+          "en": "replaced"
+        },
+        {
+          "de": "trouve",
+          "fa": "یافت",
+          "en": "found"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفیِ",
+          "en": "emotional state"
+        },
+        {
+          "de": "anxieux",
+          "fa": "اضطراب‌آلود",
+          "en": "anxiety"
+        },
+        {
+          "de": "sorte",
+          "fa": "نوعی",
+          "en": "kind"
+        },
+        {
+          "de": "élection",
+          "fa": "گزینش",
+          "en": "selective process"
+        },
+        {
+          "de": "ressortir",
+          "fa": "برجسته",
+          "en": "brings up"
+        },
+        {
+          "de": "toutes",
+          "fa": "همه‌ی",
+          "en": "all"
+        },
+        {
+          "de": "idées",
+          "fa": "تصوراتی",
+          "en": "ideas"
+        },
+        {
+          "de": "propres",
+          "fa": "قابلیتِ",
+          "en": "adapted"
+        },
+        {
+          "de": "devenir",
+          "fa": "تبدیل‌شدن",
+          "en": "become"
+        },
+        {
+          "de": "objet",
+          "fa": "موضوعِ",
+          "en": "subject"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیا",
+          "en": "phobia"
+        },
+        {
+          "de": "cas",
+          "fa": "موردِ",
+          "en": "case"
+        },
+        {
+          "de": "agoraphobie",
+          "fa": "آگورافوبیا",
+          "en": "agoraphobia"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        },
+        {
+          "de": "souvent",
+          "fa": "اغلب",
+          "en": "often"
+        },
+        {
+          "de": "rencontre",
+          "fa": "برمی‌خوریم",
+          "en": "find"
+        },
+        {
+          "de": "souvenir",
+          "fa": "خاطره‌ی",
+          "en": "recollection"
+        },
+        {
+          "de": "attaque",
+          "fa": "حمله‌ی",
+          "en": "attack"
+        },
+        {
+          "de": "angoisse",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "en vérité",
+          "fa": "در حقیقت",
+          "en": "actually"
+        },
+        {
+          "de": "redoute",
+          "fa": "بیم",
+          "en": "fears"
+        },
+        {
+          "de": "malade",
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        {
+          "de": "événement",
+          "fa": "وقوعِ",
+          "en": "occurrence"
+        },
+        {
+          "de": "telle",
+          "fa": "چنین",
+          "en": "such"
+        },
+        {
+          "de": "attaque",
+          "fa": "حمله‌ای",
+          "en": "attack"
+        },
+        {
+          "de": "conditions",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "spéciales",
+          "fa": "خاصی",
+          "en": "special"
+        },
+        {
+          "de": "croit",
+          "fa": "می‌پندارد",
+          "en": "believes"
+        },
+        {
+          "de": "échapper",
+          "fa": "بگریزد",
+          "en": "escape"
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "de": "L'angoisse de cet état émotif, qui est au fond des phobies, n'est pas dérivé d'un souvenir quelconque; on doit bien se demander quelle peut être la source de cette condition puissante du système nerveux.",
+      "fa": "دلهره‌ی متعلق به این حالتِ عاطفی، که در بنِ فوبی‌ها جای دارد، از هیچ خاطره‌ای مشتق نشده است؛ به‌حق باید پرسید که سرچشمه‌ی این وضعیتِ نیرومندِ دستگاهِ عصبی چه می‌تواند باشد.",
+      "en": "The anxiety belonging to this emotional state, which underlies all phobias, is not derived from any memory; we may well wonder what the source of this powerful condition of the nervous system can be.",
+      "trilingual": [
+        {
+          "de": "angoisse",
+          "fa": "دلهره‌ی",
+          "en": "anxiety"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "fond",
+          "fa": "بنِ",
+          "en": "underlies"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "dérivé",
+          "fa": "مشتق",
+          "en": "derived"
+        },
+        {
+          "de": "souvenir",
+          "fa": "خاطره‌ای",
+          "en": "memory"
+        },
+        {
+          "de": "quelconque",
+          "fa": "هیچ",
+          "en": "any"
+        },
+        {
+          "de": "demander",
+          "fa": "پرسید",
+          "en": "wonder"
+        },
+        {
+          "de": "source",
+          "fa": "سرچشمه‌ی",
+          "en": "source"
+        },
+        {
+          "de": "condition",
+          "fa": "وضعیتِ",
+          "en": "condition"
+        },
+        {
+          "de": "puissante",
+          "fa": "نیرومندِ",
+          "en": "powerful"
+        },
+        {
+          "de": "système",
+          "fa": "دستگاهِ",
+          "en": "system"
+        },
+        {
+          "de": "nerveux",
+          "fa": "عصبی",
+          "en": "nervous"
+        }
+      ]
+    },
+    {
+      "id": "p45",
+      "de": "Eh bien j'espère pouvoir démontrer une autre fois qu'il y a lieu de constituer une névrose spéciale, la névrose anxieuse, de laquelle cet état émotif est le symptôme principal; je donnerai l'énumération de ses symptômes variés, et j'insisterai en ce qu'il faut différencier cette névrose de la neurasthénie, avec laquelle elle est maintenant confondue. Ainsi les phobies font partie de la névrose anxieuse, et elles sont presque toujours accompagnées d'autres symptômes de la même série.",
+      "fa": "باری، امیدوارم بتوانم در فرصتی دیگر نشان دهم که موجه است روان‌نژندیِ خاصی، یعنی روان‌نژندیِ دلهره،¹ را متمایز سازیم که این حالتِ عاطفی نشانه‌ی اصلیِ آن است؛ نشانه‌های گوناگونش را برخواهم شمرد و بر ضرورتِ تمایزِ این روان‌نژندی از نوراستنی، که اکنون با آن خلط می‌شود، تأکید خواهم کرد. بدین‌ترتیب فوبی‌ها بخشی از روان‌نژندیِ دلهره‌اند و تقریباً همواره با نشانه‌های دیگری از همان مجموعه همراه‌اند.",
+      "en": "I hope to be able to demonstrate, on another occasion, that there is reason to distinguish a special neurosis, the ‘anxiety neurosis’,¹ of which the chief symptom is this emotional state. I shall then enumerate its various symptoms and insist on the necessity for differentiating this neurosis from neurasthenia, with which it is now confused. Phobias, then, are a part of the anxiety neurosis, and are almost always accompanied by other symptoms of the same group.",
+      "trilingual": [
+        {
+          "de": "espère",
+          "fa": "امیدوارم",
+          "en": "hope"
+        },
+        {
+          "de": "pouvoir",
+          "fa": "بتوانم",
+          "en": "be able"
+        },
+        {
+          "de": "démontrer",
+          "fa": "نشان دهم",
+          "en": "demonstrate"
+        },
+        {
+          "de": "une autre fois",
+          "fa": "فرصتی دیگر",
+          "en": "another occasion"
+        },
+        {
+          "de": "constituer",
+          "fa": "متمایز سازیم",
+          "en": "distinguish"
+        },
+        {
+          "de": "névrose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "spéciale",
+          "fa": "خاصی",
+          "en": "special"
+        },
+        {
+          "de": "névrose anxieuse",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "symptôme",
+          "fa": "نشانه‌ی",
+          "en": "symptom"
+        },
+        {
+          "de": "principal",
+          "fa": "اصلیِ",
+          "en": "chief"
+        },
+        {
+          "de": "énumération",
+          "fa": "برخواهم شمرد",
+          "en": "enumerate"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "variés",
+          "fa": "گوناگونش",
+          "en": "various"
+        },
+        {
+          "de": "insisterai",
+          "fa": "تأکید",
+          "en": "insist"
+        },
+        {
+          "de": "différencier",
+          "fa": "تمایزِ",
+          "en": "differentiating"
+        },
+        {
+          "de": "névrose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "neurasthénie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "maintenant",
+          "fa": "اکنون",
+          "en": "now"
+        },
+        {
+          "de": "confondue",
+          "fa": "خلط",
+          "en": "confused"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "Phobias"
+        },
+        {
+          "de": "partie",
+          "fa": "بخشی",
+          "en": "part"
+        },
+        {
+          "de": "névrose anxieuse",
+          "fa": "روان‌نژندیِ دلهره‌اند",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "presque",
+          "fa": "تقریباً",
+          "en": "almost"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "accompagnées",
+          "fa": "همراه‌اند",
+          "en": "accompanied"
+        },
+        {
+          "de": "autres",
+          "fa": "دیگری",
+          "en": "other"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "même",
+          "fa": "همان",
+          "en": "same"
+        },
+        {
+          "de": "série",
+          "fa": "مجموعه",
+          "en": "group"
+        }
+      ],
+      "notes": [
+        "RSE ۱: مقاله‌ی نخست درباره‌ی روان‌نژندیِ دلهره (۱۸۹۵) در واقع دو هفته پیش از نوشتارِ حاضر منتشر شده بود. بنگرید به ص. ۷۹."
+      ]
+    },
+    {
+      "id": "p46",
+      "de": "La névrose anxieuse est d'origine sexuelle, elle aussi, autant que je puis voir, mais elle ne se rattache pas à des idées tirées de la vie sexuelle: elle n'a pas de mécanisme psychique, à vrai dire. Son étiologie spécifique est l'accumulation de la tension génésique, provoquée par l'abstinence ou l'irritation génésique fruste (pour donner une formule générale pour l'effet du coït interrompu, de l'impuissance relative du mari, des excitations sans satisfaction des fiancés, de l'abstinence forcée, etc.).",
+      "fa": "تا آنجا که می‌توانم دریابم، روان‌نژندیِ دلهره نیز منشأ جنسی دارد، اما به تصوراتی برگرفته از زندگیِ جنسی پیوند نمی‌خورد؛ به‌تعبیرِ دقیق، سازوکارِ روانی ندارد. سبب‌شناسیِ اختصاصیِ آن انباشتِ تنشِ جنسی است که بر اثرِ پرهیزِ جنسی یا تحریکِ جنسیِ ناکام‌مانده¹ پدید می‌آید (تا صورت‌بندیِ عامی برای تأثیرِ آمیزشِ منقطع،² ناتوانیِ جنسیِ نسبیِ شوهر، تحریک‌های بدونِ ارضایِ نامزدها، پرهیزِ اجباری و جز آن ارائه کنیم).",
+      "en": "The anxiety neurosis, too, has a sexual origin as far as I can see, but it does not attach itself to ideas taken from sexual life; properly speaking, it has no psychical mechanism. Its specific cause is the accumulation of sexual tension, produced by abstinence or by unconsummated¹ sexual excitation (using the term as a general formula for the effects of coitus reservatus,² of relative impotence in the husband, of excitation without satisfaction in engaged couples, of enforced abstinence, etc.).",
+      "trilingual": [
+        {
+          "de": "névrose anxieuse",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "origine",
+          "fa": "منشأ",
+          "en": "origin"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "aussi",
+          "fa": "نیز",
+          "en": "too"
+        },
+        {
+          "de": "rattache",
+          "fa": "پیوند",
+          "en": "attach"
+        },
+        {
+          "de": "idées",
+          "fa": "تصوراتی",
+          "en": "ideas"
+        },
+        {
+          "de": "tirées",
+          "fa": "برگرفته",
+          "en": "taken"
+        },
+        {
+          "de": "vie",
+          "fa": "زندگیِ",
+          "en": "life"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "mécanisme",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "psychique",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "à vrai dire",
+          "fa": "به‌تعبیرِ دقیق",
+          "en": "properly speaking"
+        },
+        {
+          "de": "étiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "cause"
+        },
+        {
+          "de": "spécifique",
+          "fa": "اختصاصیِ",
+          "en": "specific"
+        },
+        {
+          "de": "accumulation",
+          "fa": "انباشتِ",
+          "en": "accumulation"
+        },
+        {
+          "de": "tension",
+          "fa": "تنشِ",
+          "en": "tension"
+        },
+        {
+          "de": "génésique",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "provoquée",
+          "fa": "پدید می‌آید",
+          "en": "produced"
+        },
+        {
+          "de": "abstinence",
+          "fa": "پرهیزِ جنسی",
+          "en": "abstinence"
+        },
+        {
+          "de": "irritation",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "génésique",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "fruste",
+          "fa": "ناکام‌مانده",
+          "en": "unconsummated"
+        },
+        {
+          "de": "formule",
+          "fa": "صورت‌بندیِ",
+          "en": "formula"
+        },
+        {
+          "de": "générale",
+          "fa": "عامی",
+          "en": "general"
+        },
+        {
+          "de": "effet",
+          "fa": "تأثیرِ",
+          "en": "effects"
+        },
+        {
+          "de": "coït interrompu",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus reservatus"
+        },
+        {
+          "de": "impuissance",
+          "fa": "ناتوانیِ جنسیِ",
+          "en": "impotence"
+        },
+        {
+          "de": "relative",
+          "fa": "نسبیِ",
+          "en": "relative"
+        },
+        {
+          "de": "mari",
+          "fa": "شوهر",
+          "en": "husband"
+        },
+        {
+          "de": "excitations",
+          "fa": "تحریک‌های",
+          "en": "excitation"
+        },
+        {
+          "de": "sans",
+          "fa": "بدونِ",
+          "en": "without"
+        },
+        {
+          "de": "satisfaction",
+          "fa": "ارضایِ",
+          "en": "satisfaction"
+        },
+        {
+          "de": "fiancés",
+          "fa": "نامزدها",
+          "en": "engaged couples"
+        },
+        {
+          "de": "abstinence",
+          "fa": "پرهیزِ",
+          "en": "abstinence"
+        },
+        {
+          "de": "forcée",
+          "fa": "اجباری",
+          "en": "enforced"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        }
+      ],
+      "notes": [
+        "RSE ۱: واژه‌ی فرانسویِ fruste در اصل به معنایِ فرسوده است (به‌ویژه درباره‌ی سکه) و فروید آن را در ترکیبِ forme fruste هم به‌کار می‌برد. در اینجا ظاهراً با frustrée به‌معنایِ ناکام اشتباه شده است؛ صورتِ آلمانیِ frustrane نیز در آثارِ فروید دیده می‌شود (مثلاً مقاله‌ی نخست درباره‌ی روان‌نژندیِ دلهره، ص. ۹۱).",
+        "RSE ۲: در همه‌ی چاپ‌های پیشینِ فرانسوی réservé آمده است، اما چاپِ ۱۹۵۲ آن را به interrompu تغییر داده است؛ بنگرید به یادداشتِ ویراستاران، ص. ۶۶. متنِ فارسی از چاپِ GW پیروی می‌کند."
+      ]
+    },
+    {
+      "id": "p47",
+      "de": "C'est dans de telles conditions extrêmement fréquentes, principalement pour la femme dans la société actuelle, que se développe la névrose anxieuse, de laquelle les phobies sont une manifestation psychique.",
+      "fa": "در چنین شرایطِ به‌غایت شایعی، به‌ویژه برای زنان در جامعه‌ی کنونی، است که روان‌نژندیِ دلهره رشد می‌یابد؛ فوبی‌ها یکی از نمودهای روانیِ آن هستند.",
+      "en": "It is under such conditions, extremely frequent in modern society, especially among women, that anxiety neurosis (of which phobias are a psychical manifestation) develops.",
+      "trilingual": [
+        {
+          "de": "telles",
+          "fa": "چنین",
+          "en": "such"
+        },
+        {
+          "de": "conditions",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "extrêmement",
+          "fa": "به‌غایت",
+          "en": "extremely"
+        },
+        {
+          "de": "fréquentes",
+          "fa": "شایعی",
+          "en": "frequent"
+        },
+        {
+          "de": "principalement",
+          "fa": "به‌ویژه",
+          "en": "especially"
+        },
+        {
+          "de": "femme",
+          "fa": "زنان",
+          "en": "women"
+        },
+        {
+          "de": "société",
+          "fa": "جامعه‌ی",
+          "en": "society"
+        },
+        {
+          "de": "actuelle",
+          "fa": "کنونی",
+          "en": "modern"
+        },
+        {
+          "de": "développe",
+          "fa": "رشد می‌یابد",
+          "en": "develops"
+        },
+        {
+          "de": "névrose anxieuse",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "manifestation",
+          "fa": "نمودهای",
+          "en": "manifestation"
+        },
+        {
+          "de": "psychique",
+          "fa": "روانیِ",
+          "en": "psychical"
+        }
+      ]
+    },
+    {
+      "id": "p48",
+      "de": "Je ferai remarquer, comme conclusion, qu'il peut y avoir combinaison de phobie et d'obsession propre, et même que c'est un événement très fréquent. On peut trouver qu'il y avait au commencement de la maladie une phobie développée comme symptôme de la névrose anxieuse. L'idée qui constitue la phobie qui s'y trouve associée à la peur peut être remplacée par une autre idée ou plutôt par le procédé protecteur qui semblait soulager la peur. L'obs. VI (folie de la spéculation) présente un bel exemple de cette catégorie, phobie doublée d'une obsession vraie par substitution.",
+      "fa": "در مقامِ نتیجه‌گیری خاطرنشان می‌کنم که ترکیبِ فوبیا و وسواسِ به‌معنایِ خاص ممکن است و حتی رخدادی بسیار شایع است. ممکن است دریابیم که در آغازِ بیماری، فوبیایی همچون نشانه‌ی روان‌نژندیِ دلهره پدید آمده بود. تصوری که فوبیا را تشکیل می‌دهد و در آن با ترس پیوند یافته است، می‌تواند با تصوری دیگر یا به‌عبارتِ دقیق‌تر با شیوه‌ی محافظتی‌ای جایگزین شود که به نظر می‌رسید ترس را تسکین می‌دهد. مشاهده‌ی VI (جنونِ غور و تأمل)³ نمونه‌ی خوبی از این دسته عرضه می‌کند: فوبیایی همراه با وسواسی حقیقی که از طریقِ جانشینی پدید آمده است.",
+      "en": "In conclusion I may point out that combinations of a phobia and an obsession proper may coexist, and that indeed this is a very frequent occurrence. We may find that a phobia had developed at the beginning of the disease as a symptom of anxiety neurosis. The idea which constitutes the phobia and which is associated with the state of fear may be replaced by another idea or rather by the protective procedure that seemed to relieve the fear. Case 7³ (obsessive speculating) presents a neat example of this group: a phobia along with a true substitutive obsession.",
+      "trilingual": [
+        {
+          "de": "conclusion",
+          "fa": "نتیجه‌گیری",
+          "en": "conclusion"
+        },
+        {
+          "de": "remarquer",
+          "fa": "خاطرنشان",
+          "en": "point out"
+        },
+        {
+          "de": "combinaison",
+          "fa": "ترکیبِ",
+          "en": "combinations"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیا",
+          "en": "phobia"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسِ",
+          "en": "obsession"
+        },
+        {
+          "de": "propre",
+          "fa": "خاص",
+          "en": "proper"
+        },
+        {
+          "de": "même",
+          "fa": "حتی",
+          "en": "indeed"
+        },
+        {
+          "de": "événement",
+          "fa": "رخدادی",
+          "en": "occurrence"
+        },
+        {
+          "de": "très",
+          "fa": "بسیار",
+          "en": "very"
+        },
+        {
+          "de": "fréquent",
+          "fa": "شایع",
+          "en": "frequent"
+        },
+        {
+          "de": "trouver",
+          "fa": "دریابیم",
+          "en": "find"
+        },
+        {
+          "de": "commencement",
+          "fa": "آغازِ",
+          "en": "beginning"
+        },
+        {
+          "de": "maladie",
+          "fa": "بیماری",
+          "en": "disease"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیایی",
+          "en": "phobia"
+        },
+        {
+          "de": "développée",
+          "fa": "پدید آمده",
+          "en": "developed"
+        },
+        {
+          "de": "symptôme",
+          "fa": "نشانه‌ی",
+          "en": "symptom"
+        },
+        {
+          "de": "névrose anxieuse",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "idée",
+          "fa": "تصوری",
+          "en": "idea"
+        },
+        {
+          "de": "constitue",
+          "fa": "تشکیل",
+          "en": "constitutes"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیا",
+          "en": "phobia"
+        },
+        {
+          "de": "associée",
+          "fa": "پیوند",
+          "en": "associated"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "remplacée",
+          "fa": "جایگزین",
+          "en": "replaced"
+        },
+        {
+          "de": "autre",
+          "fa": "دیگر",
+          "en": "another"
+        },
+        {
+          "de": "idée",
+          "fa": "تصوری",
+          "en": "idea"
+        },
+        {
+          "de": "plutôt",
+          "fa": "به‌عبارتِ دقیق‌تر",
+          "en": "rather"
+        },
+        {
+          "de": "procédé",
+          "fa": "شیوه‌ی",
+          "en": "procedure"
+        },
+        {
+          "de": "protecteur",
+          "fa": "محافظتی‌ای",
+          "en": "protective"
+        },
+        {
+          "de": "semblait",
+          "fa": "به نظر می‌رسید",
+          "en": "seemed"
+        },
+        {
+          "de": "soulager",
+          "fa": "تسکین",
+          "en": "relieve"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "folie de la spéculation",
+          "fa": "جنونِ غور و تأمل",
+          "en": "obsessive speculating"
+        },
+        {
+          "de": "présente",
+          "fa": "عرضه",
+          "en": "presents"
+        },
+        {
+          "de": "exemple",
+          "fa": "نمونه‌ی",
+          "en": "example"
+        },
+        {
+          "de": "catégorie",
+          "fa": "دسته",
+          "en": "group"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیایی",
+          "en": "phobia"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسی",
+          "en": "obsession"
+        },
+        {
+          "de": "vraie",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "substitutive"
+        }
+      ],
+      "notes": [
+        "RSE ۳: در همه‌ی چاپ‌های فرانسوی شماره‌ی مورد به‌اشتباه ۶ درج شده است. منظور مشاهده‌ی VII (موردِ غور و تأملِ وسواسی) است."
       ]
     }
   ]
