@@ -5,8 +5,8 @@
   "year": 1895,
   "source_lang": "de",
   "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۴۲",
-  "english_reference": "RSE, vol. 3, pp. 81–103",
-  "status": "تکمیل‌شده — بندهای ۱ تا ۸۰.",
+  "english_reference": "RSE, vol. 3, pp. 81–104 (including the editorial appendix)",
+  "status": "تکمیل‌شده — ۸۰ بندِ فروید و ضمیمه‌ی دو‌بندیِ ویراستارانِ انگلیسی.",
   "paragraphs": [
     {
       "id": "p1",
@@ -15025,6 +15025,1085 @@
           "fa": "دسامبرِ",
           "en": "December"
         }
+      ]
+    },
+    {
+      "id": "p81",
+      "de": "",
+      "fa": "ضمیمه‌ی ویراستارانِ نسخه‌ی انگلیسی\nاصطلاحِ «Angst» و ترجمه‌ی انگلیسیِ آن\n\nدست‌کم سه موضع وجود دارد که فروید در آن‌ها درباره‌ی طیفِ معانیِ بیان‌شده با واژه‌ی آلمانیِ «Angst» (دلهره) و واژگانِ خویشاوندِ آن، «Furcht» (ترس) و «Schreck» (وحشت)، بحث می‌کند.¹ اگرچه او بر عنصرِ انتظار و فقدانِ ابژه در «Angst» تأکید می‌ورزد، تمایزهایی که برقرار می‌کند کاملاً قانع‌کننده نیستند و کاربردِ عملیِ واژه از جانبِ او نیز به‌هیچ‌وجه همواره از آن تمایزها پیروی نمی‌کند. این امر چندان شگفت‌آور نیست، زیرا «Angst» واژه‌ای رایج در زبانِ محاوره‌ایِ آلمانی است و به‌هیچ‌وجه صرفاً یک اصطلاحِ تخصصیِ روان‌پزشکی نیست. بسته به مورد، می‌توان آن را با هریک از چندین واژه‌ی به‌همان‌اندازه رایجِ انگلیسی، از جمله «fear» (ترس)، «fright» (وحشت)، «alarm» (هراس) و جز آن‌ها، ترجمه کرد؛ ازاین‌رو تعیینِ یک اصطلاحِ انگلیسیِ واحد به‌عنوانِ یگانه ترجمه‌ی آن از لحاظِ عملی ناممکن است. بااین‌حال «Angst» اغلب در مقامِ اصطلاحی روان‌پزشکی ظاهر می‌شود (به‌ویژه در ترکیباتی چون «Angstneurose»، روان‌نژندیِ دلهره، یا «Angstanfall»، حمله‌ی دلهره) و در چنین مواردی به نظر می‌رسد که معادلی تخصصی در انگلیسی ضرورت دارد. واژه‌ای که به‌طورِ عام، و شاید از بختِ بد، برایِ این منظور پذیرفته شده «anxiety» است؛ از بختِ بد، زیرا «anxiety» نیز معنایی رایج در زبانِ روزمره دارد که تنها پیوندی نسبتاً دور با هریک از کاربردهایِ «Angst» آلمانی دارد. بااین‌همه، کاربردِ روان‌پزشکی، یا دست‌کم پزشکیِ «anxiety» انگلیسی، دیرپاست و (چنان‌که فرهنگِ آکسفورد به ما می‌گوید) به میانه‌ی سده‌ی هفدهم بازمی‌گردد. درواقع، کاربردِ روان‌پزشکیِ این دو واژه خاستگاه‌هایِ موازیِ آن‌ها را روشن می‌کند. «Angst» با «eng»، واژه‌ی آلمانی به معنایِ «تنگ» و «محدود»، خویشاوند است؛ «anxiety» از واژه‌ی لاتینیِ «angere» به معنایِ «خفه‌کردن» یا «فشردن» مشتق شده است. در هر دو مورد، اشاره به احساساتِ خفگی است که مشخصه‌ی صورت‌هایِ شدیدِ حالتِ روان‌شناختیِ موردِ بحث‌اند. حالتِ باز هم حادتری در انگلیسی با واژه‌ی «anguish» وصف می‌شود که اشتقاقِ یکسانی دارد؛ و شایانِ ذکر است که فروید در مقالاتِ فرانسویِ خود واژه‌ی هم‌ریشه‌ی «angoisse» (و نیز مترادفِ آن، «anxiété») را برایِ برگردانِ «Angst» آلمانی به کار می‌برد. (نک. ص. ۶۸ همین جلد.)",
+      "en": "APPENDIX\nThe term ‘Angst’ and its English translation\n\nThere are at least three passages in which Freud discusses the various shades of meaning expressed by the German word ‘Angst’ and the cognates ‘Furcht’ and ‘Schreck’.¹ Though he stresses the anticipatory element and absence of an object in ‘Angst’, the distinctions he draws are not entirely convincing, and his actual usage is far from invariably obeying them. And this is scarcely surprising, since ‘Angst’ is a word in common use in ordinary German speech and by no means exclusively a technical psychiatric term. It may on occasion be translated by any one of half a dozen similarly common English words – ‘fear’, ‘fright’, ‘alarm’ and so on – and it is therefore quite unpractical to fix on some single English term as its sole translation. Nevertheless, ‘Angst’ does often appear as a psychiatric term (particularly in such combinations as ‘Angstneurose’ or ‘Angstanfall’) and for such occasions an English technical equivalent seems to be called for. The word universally, and perhaps unfortunately, adopted for the purpose has been ‘anxiety’ – unfortunately, since ‘anxiety’ too has a current everyday meaning, and one which has only a rather remote connection with any of the uses of the German ‘Angst’. There is, however, a well-established psychiatric, or at least medical, use of the English ‘anxiety’, going back (so the Oxford Dictionary tells us) to the middle of the seventeenth century. Indeed, the psychiatric use of the two words brings to light their parallel origins. ‘Angst’ is akin to ‘eng’, the German word for ‘narrow’, ‘restricted’; ‘anxiety’ is derived from the Latin ‘angere’, ‘to throttle’ or ‘squeeze’; in both cases the reference is to the choking feelings which characterize severe forms of the psychological state in question. A still more acute condition is described in English by the word ‘anguish’, which has the same derivation; and it is to be remarked that Freud in his French papers uses the kindred word ‘angoisse’ (as well as the synonymous ‘anxiété’) to render the German ‘Angst’. (See above, p. 68.)",
+      "terms": [
+        {
+          "fa": "ضمیمه‌ی",
+          "en": "APPENDIX",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اصطلاحِ",
+          "en": "term",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ترجمه‌ی",
+          "en": "translation",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "انگلیسیِ",
+          "en": "English",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "دست‌کم",
+          "en": "at least",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "سه",
+          "en": "three",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "موضع",
+          "en": "passages",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فروید",
+          "en": "Freud",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "بحث می‌کند",
+          "en": "discusses",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "طیفِ معانیِ",
+          "en": "shades of meaning",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "آلمانیِ",
+          "en": "German",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "واژه‌ی",
+          "en": "word",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "خویشاوندِ",
+          "en": "cognates",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Furcht",
+          "en": "Furcht",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Schreck",
+          "en": "Schreck",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "عنصرِ",
+          "en": "element",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "انتظار",
+          "en": "anticipatory",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فقدانِ",
+          "en": "absence",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ابژه",
+          "en": "object",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 3,
+          "enOccurrence": 3
+        },
+        {
+          "fa": "تأکید می‌ورزد",
+          "en": "stresses",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "تمایزهایی",
+          "en": "distinctions",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "قانع‌کننده",
+          "en": "convincing",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "کاملاً",
+          "en": "entirely",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "کاربردِ",
+          "en": "usage",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "عملیِ",
+          "en": "actual",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "همواره",
+          "en": "invariably",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "پیروی نمی‌کند",
+          "en": "obeying",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "شگفت‌آور",
+          "en": "surprising",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 4,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "واژه‌ای",
+          "en": "word",
+          "faOccurrence": 1,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "رایج",
+          "en": "common",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "آلمانی",
+          "en": "German",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "محاوره‌ایِ",
+          "en": "speech",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "صرفاً",
+          "en": "exclusively",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اصطلاحِ",
+          "en": "term",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "تخصصیِ",
+          "en": "technical",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "روان‌پزشکی",
+          "en": "psychiatric",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ترجمه کرد",
+          "en": "translated",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "چندین",
+          "en": "half a dozen",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "رایجِ",
+          "en": "common",
+          "faOccurrence": 1,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "انگلیسی",
+          "en": "English",
+          "faOccurrence": 1,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "fear",
+          "en": "fear",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "fright",
+          "en": "fright",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "alarm",
+          "en": "alarm",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ازاین‌رو",
+          "en": "therefore",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "عملی",
+          "en": "unpractical",
+          "faOccurrence": 2,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "واحد",
+          "en": "single",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اصطلاحِ",
+          "en": "term",
+          "faOccurrence": 3,
+          "enOccurrence": 3
+        },
+        {
+          "fa": "یگانه",
+          "en": "sole",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ترجمه‌ی",
+          "en": "translation",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "بااین‌حال",
+          "en": "Nevertheless",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 5,
+          "enOccurrence": 5
+        },
+        {
+          "fa": "اغلب",
+          "en": "often",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اصطلاحی",
+          "en": "term",
+          "faOccurrence": 1,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "روان‌پزشکی",
+          "en": "psychiatric",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "به‌ویژه",
+          "en": "particularly",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ترکیباتی",
+          "en": "combinations",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angstneurose",
+          "en": "Angstneurose",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angstanfall",
+          "en": "Angstanfall",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "معادلی",
+          "en": "equivalent",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "تخصصی",
+          "en": "technical",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "انگلیسی",
+          "en": "English",
+          "faOccurrence": 3,
+          "enOccurrence": 3
+        },
+        {
+          "fa": "به‌طورِ عام",
+          "en": "universally",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "شاید",
+          "en": "perhaps",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "از بختِ بد",
+          "en": "unfortunately",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "anxiety",
+          "en": "anxiety",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "از بختِ بد",
+          "en": "unfortunately",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "anxiety",
+          "en": "anxiety",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "معنایی",
+          "en": "meaning",
+          "faOccurrence": 1,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "روزمره",
+          "en": "everyday",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "رایج",
+          "en": "current",
+          "faOccurrence": 3,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "پیوندی",
+          "en": "connection",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "نسبتاً",
+          "en": "rather",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "دور",
+          "en": "remote",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "کاربردهایِ",
+          "en": "uses",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 8,
+          "enOccurrence": 8
+        },
+        {
+          "fa": "آلمانی",
+          "en": "German",
+          "faOccurrence": 3,
+          "enOccurrence": 3
+        },
+        {
+          "fa": "روان‌پزشکی",
+          "en": "psychiatric",
+          "faOccurrence": 3,
+          "enOccurrence": 3
+        },
+        {
+          "fa": "دست‌کم",
+          "en": "at least",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "پزشکیِ",
+          "en": "medical",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "anxiety",
+          "en": "anxiety",
+          "faOccurrence": 3,
+          "enOccurrence": 3
+        },
+        {
+          "fa": "انگلیسی",
+          "en": "English",
+          "faOccurrence": 5,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "دیرپاست",
+          "en": "well-established",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فرهنگِ آکسفورد",
+          "en": "Oxford Dictionary",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "میانه‌ی",
+          "en": "middle",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "سده‌ی هفدهم",
+          "en": "seventeenth century",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "درواقع",
+          "en": "Indeed",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "کاربردِ",
+          "en": "use",
+          "faOccurrence": 2,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "روان‌پزشکیِ",
+          "en": "psychiatric",
+          "faOccurrence": 1,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "دو",
+          "en": "two",
+          "faOccurrence": 2,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "واژه",
+          "en": "words",
+          "faOccurrence": 2,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "خاستگاه‌هایِ",
+          "en": "origins",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "موازیِ",
+          "en": "parallel",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 9,
+          "enOccurrence": 9
+        },
+        {
+          "fa": "eng",
+          "en": "eng",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "واژه‌ی",
+          "en": "word",
+          "faOccurrence": 2,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "آلمانی",
+          "en": "German",
+          "faOccurrence": 4,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "تنگ",
+          "en": "narrow",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "محدود",
+          "en": "restricted",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "anxiety",
+          "en": "anxiety",
+          "faOccurrence": 4,
+          "enOccurrence": 4
+        },
+        {
+          "fa": "لاتینیِ",
+          "en": "Latin",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "angere",
+          "en": "angere",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "خفه‌کردن",
+          "en": "throttle",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فشردن",
+          "en": "squeeze",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مشتق شده",
+          "en": "derived",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اشاره",
+          "en": "reference",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "احساساتِ",
+          "en": "feelings",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "خفگی",
+          "en": "choking",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مشخصه‌ی",
+          "en": "characterize",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "صورت‌هایِ",
+          "en": "forms",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "شدیدِ",
+          "en": "severe",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "حالتِ",
+          "en": "state",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "روان‌شناختیِ",
+          "en": "psychological",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "حادتری",
+          "en": "more acute",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "انگلیسی",
+          "en": "English",
+          "faOccurrence": 6,
+          "enOccurrence": 5
+        },
+        {
+          "fa": "واژه‌ی",
+          "en": "word",
+          "faOccurrence": 3,
+          "enOccurrence": 6
+        },
+        {
+          "fa": "anguish",
+          "en": "anguish",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اشتقاقِ",
+          "en": "derivation",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "یکسانی",
+          "en": "same",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فروید",
+          "en": "Freud",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "مقالاتِ",
+          "en": "papers",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فرانسویِ",
+          "en": "French",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "هم‌ریشه‌ی",
+          "en": "kindred",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "angoisse",
+          "en": "angoisse",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مترادفِ",
+          "en": "synonymous",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "anxiété",
+          "en": "anxiété",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "برگردانِ",
+          "en": "render",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 10,
+          "enOccurrence": 10
+        },
+        {
+          "fa": "آلمانی",
+          "en": "German",
+          "faOccurrence": 5,
+          "enOccurrence": 5
+        }
+      ],
+      "notes": [
+        "۱. نک. فراسویِ اصلِ لذت (۱۹۲۰g)، RSE، جلدِ ۱۸، ص. ۱۲؛ بازداری‌ها، نشانه‌ها و دلهره (۱۹۲۶d)، همان، جلدِ ۲۰، ص. ۱۴۶؛ و بندی از درس‌گفتارِ بیست‌وپنجمِ درس‌گفتارهایِ مقدماتیِ روان‌کاوی (۱۹۱۶–۱۷a)، همان، جلدِ ۱۶، ص. ۳۴۶."
+      ],
+      "section": "ضمیمه‌ی ویراستاران"
+    },
+    {
+      "id": "p82",
+      "de": "",
+      "fa": "ازاین‌رو مترجمِ انگلیسی ناگزیر به مصالحه تن می‌دهد: باید در بافتارهایِ تخصصی یا نیمه‌تخصصی «anxiety» را به کار برد و در مواردِ دیگر هر واژه‌ی روزمره‌ی انگلیسی را که مناسب‌تر به نظر می‌رسد برگزیند. در ضمن، راه‌حلی که در بسیاری از ترجمه‌هایِ پیشینِ آثارِ فروید اتخاذ شده، یعنی برگردانِ «Angst» به «morbid anxiety» (دلهره‌ی بیمارگون)، به‌ویژه نسنجیده به نظر می‌رسد. یکی از مسائلِ نظریِ عمده‌ای که فروید درباره‌ی آن بحث می‌کند دقیقاً این است که آیا «Angst» گاه آسیب‌شناختی و گاه بهنجار است و اگر چنین است، چرا. (برایِ مثال، نک. افزوده‌ی B به بازداری‌ها، نشانه‌ها و دلهره (۱۹۲۶d)، RSE، جلدِ ۲۰، ص. ۱۴۶ به بعد.)²",
+      "en": "The English translator is thus driven to compromise: he must use ‘anxiety’ in technical or semi-technical connections, and must elsewhere choose whatever everyday English word seems most appropriate. Incidentally, the solution adopted in many of the earlier Freud translations of rendering ‘Angst’ by ‘morbid anxiety’ seems especially ill-judged. One of the main theoretical problems discussed by Freud is precisely whether, and if so why, ‘Angst’ is sometimes pathological and sometimes normal. (See, for instance, Addendum B to Inhibitions, Symptoms and Anxiety (1926d), RSE, 20, 146 ff.)²",
+      "terms": [
+        {
+          "fa": "انگلیسی",
+          "en": "English",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مترجمِ",
+          "en": "translator",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ازاین‌رو",
+          "en": "thus",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ناگزیر",
+          "en": "driven",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مصالحه",
+          "en": "compromise",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "anxiety",
+          "en": "anxiety",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "تخصصی",
+          "en": "technical",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "نیمه‌تخصصی",
+          "en": "semi-technical",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "بافتارهایِ",
+          "en": "connections",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "دیگر",
+          "en": "elsewhere",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "برگزیند",
+          "en": "choose",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "روزمره‌ی",
+          "en": "everyday",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "انگلیسی",
+          "en": "English",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "واژه‌ی",
+          "en": "word",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مناسب‌تر",
+          "en": "most appropriate",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "در ضمن",
+          "en": "Incidentally",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "راه‌حلی",
+          "en": "solution",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "اتخاذ شده",
+          "en": "adopted",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "بسیاری",
+          "en": "many",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "پیشینِ",
+          "en": "earlier",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فروید",
+          "en": "Freud",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "ترجمه‌هایِ",
+          "en": "translations",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "برگردانِ",
+          "en": "rendering",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "morbid anxiety",
+          "en": "morbid anxiety",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "به‌ویژه",
+          "en": "especially",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "نسنجیده",
+          "en": "ill-judged",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "عمده‌ای",
+          "en": "main",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "نظریِ",
+          "en": "theoretical",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "مسائلِ",
+          "en": "problems",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "بحث می‌کند",
+          "en": "discussed",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "فروید",
+          "en": "Freud",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "دقیقاً",
+          "en": "precisely",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "آیا",
+          "en": "whether",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "چرا",
+          "en": "why",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "Angst",
+          "en": "Angst",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "گاه",
+          "en": "sometimes",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "آسیب‌شناختی",
+          "en": "pathological",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "گاه",
+          "en": "sometimes",
+          "faOccurrence": 2,
+          "enOccurrence": 2
+        },
+        {
+          "fa": "بهنجار",
+          "en": "normal",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "افزوده‌ی",
+          "en": "Addendum",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "بازداری‌ها",
+          "en": "Inhibitions",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "نشانه‌ها",
+          "en": "Symptoms",
+          "faOccurrence": 1,
+          "enOccurrence": 1
+        },
+        {
+          "fa": "دلهره",
+          "en": "Anxiety",
+          "faOccurrence": 2,
+          "enOccurrence": 1
+        }
+      ],
+      "notes": [
+        "۲. مناقشاتِ مربوط به ترجمه‌ی «Angst» در یادداشت‌هایِ مترجم، همان، جلدِ ۲۴، صص. ۵۶–۵۷، بیشتر بررسی شده‌اند."
       ]
     }
   ]
