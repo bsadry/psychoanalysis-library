@@ -1,0 +1,2183 @@
+{
+  "title_fa": "وسواس‌ها و فوبی‌ها: سازوکارِ روانی و سبب‌شناسیِ آن‌ها",
+  "title": "Obsessions et phobies. Leur mécanisme psychique et leur étiologie",
+  "title_en": "Obsessions and Phobias: Their Psychical Mechanism and Their Aetiology",
+  "year": 1895,
+  "source_lang": "fr",
+  "source": "Gesammelte Werke, Bd. 1, S. 345–353 (texte original français)",
+  "english_reference": "Revised Standard Edition, vol. 3, pp. 67–70 (بندهای ۱–۱۸)",
+  "status": "در دستِ تکمیل — بندهای ۱ تا ۱۸ از ۴۸ بندِ متنِ فرانسوی",
+  "total_paragraphs": 48,
+  "paragraphs": [
+    {
+      "id": "p1",
+      "de": "Je commencerai par contester deux assertions, qui se trouvent souvent répétées sur le compte des syndromes: «obsessions et phobies». Il faut dire: 1° qu'ils ne se rattachent pas à la neurasthénie propre, puisque les malades atteints de ces symptômes sont aussi souvent des neurasthéniques que non; 2° qu'il n'est pas justifié de les faire dépendre de la dégénération mentale, parce qu'ils se trouvent chez des personnes pas plus dégénérées que la plupart des névrosiques en général, parce qu'ils s'amendent quelquefois et qu'on parvient même quelquefois à les guérir.¹",
+      "fa": "با ردِ دو ادعا آغاز خواهم کرد که درباره‌ی نشانگانِ «وسواس‌ها و فوبی‌ها» اغلب تکرار می‌شوند. باید گفت: ۱) این‌ها به نوراستنیِ به‌معنایِ خاص تعلق ندارند، زیرا بیمارانی که دچارِ این نشانه‌ها هستند به همان اندازه نوراستنیک‌اند که نیستند؛ ۲) موجه نیست آن‌ها را وابسته به تباهیِ ذهنی بدانیم، زیرا در کسانی یافت می‌شوند که بیش از اغلبِ روان‌نژندان به‌طورِ کلی دچارِ تباهی نیستند، زیرا گاه بهبود می‌یابند و حتی گاه موفق به درمانِ آن‌ها می‌شویم.¹",
+      "en": "I shall begin by challenging two assertions which are often found repeated in regard to the syndromes ‘obsessions’¹ and ‘phobias’. It must be said, first, that they cannot be included under neurasthenia proper, since the patients afflicted with these symptoms are no more often neurasthenics than not; and secondly, that we are not justified in regarding them as the effect of mental degeneracy, because they are found in persons no more degenerate than the majority of neurotics in general, because they sometimes improve, and sometimes, indeed, we even succeed in curing them.²",
+      "trilingual": [
+        {
+          "de": "commencerai",
+          "fa": "آغاز",
+          "en": "begin"
+        },
+        {
+          "de": "contester",
+          "fa": "ردِ",
+          "en": "challenging"
+        },
+        {
+          "de": "deux",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "assertions",
+          "fa": "ادعا",
+          "en": "assertions"
+        },
+        {
+          "de": "répétées",
+          "fa": "تکرار",
+          "en": "repeated"
+        },
+        {
+          "de": "souvent",
+          "fa": "اغلب",
+          "en": "often"
+        },
+        {
+          "de": "syndromes",
+          "fa": "نشانگانِ",
+          "en": "syndromes"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessions"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "neurasthénie",
+          "fa": "نوراستنیِ",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "propre",
+          "fa": "خاص",
+          "en": "proper"
+        },
+        {
+          "de": "malades",
+          "fa": "بیمارانی",
+          "en": "patients"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌ها",
+          "en": "symptoms"
+        },
+        {
+          "de": "neurasthéniques",
+          "fa": "نوراستنیک‌اند",
+          "en": "neurasthenics"
+        },
+        {
+          "de": "justifié",
+          "fa": "موجه",
+          "en": "justified"
+        },
+        {
+          "de": "dégénération",
+          "fa": "تباهیِ",
+          "en": "degeneracy"
+        },
+        {
+          "de": "mentale",
+          "fa": "ذهنی",
+          "en": "mental"
+        },
+        {
+          "de": "personnes",
+          "fa": "کسانی",
+          "en": "persons"
+        },
+        {
+          "de": "névrosiques",
+          "fa": "روان‌نژندان",
+          "en": "neurotics"
+        },
+        {
+          "de": "général",
+          "fa": "کلی",
+          "en": "general"
+        },
+        {
+          "de": "s'amendent",
+          "fa": "بهبود",
+          "en": "improve"
+        },
+        {
+          "de": "quelquefois",
+          "fa": "گاه",
+          "en": "sometimes"
+        },
+        {
+          "de": "guérir",
+          "fa": "درمانِ",
+          "en": "curing"
+        },
+        {
+          "de": "se trouvent",
+          "fa": "یافت می‌شوند",
+          "en": "are found",
+          "deOccurrence": 2
+        },
+        {
+          "de": "sur le compte",
+          "fa": "درباره‌ی",
+          "en": "in regard to"
+        },
+        {
+          "de": "Il faut dire",
+          "fa": "باید گفت",
+          "en": "It must be said"
+        },
+        {
+          "de": "ne se rattachent pas",
+          "fa": "تعلق ندارند",
+          "en": "cannot be included"
+        },
+        {
+          "de": "atteints",
+          "fa": "دچارِ",
+          "en": "afflicted"
+        },
+        {
+          "de": "la plupart",
+          "fa": "اغلبِ",
+          "en": "majority"
+        },
+        {
+          "de": "dégénérées",
+          "fa": "تباهی",
+          "en": "degenerate"
+        },
+        {
+          "de": "parvient",
+          "fa": "موفق",
+          "en": "succeed"
+        },
+        {
+          "de": "même",
+          "fa": "حتی",
+          "en": "even"
+        },
+        {
+          "de": "quelquefois",
+          "fa": "گاه",
+          "en": "sometimes"
+        }
+      ],
+      "notes": [
+        "GW ۱: بسیار خرسندم که نویسندگانِ جدیدترین آثار درباره‌ی موضوعِ ما دیدگاه‌هایی نزدیک به دیدگاهِ من بیان می‌کنند. بنگرید به Gélineau، Des peurs maladives ou phobies (1894) و Hack Tuke، On imperative ideas، Brain (1894).",
+        "RSE ۱: بنگرید به یادداشتِ ویراستاران، ص. ۶۶. RSE ۲: همان پانویسِ مؤلف (Gélineau و Hack Tuke، ۱۸۹۴)."
+      ]
+    },
+    {
+      "id": "p2",
+      "de": "Les obsessions et les phobies sont des névroses à part, d'un mécanisme spécial et d'une étiologie que j'ai réussi à mettre en lumière dans un certain nombre de cas, et qui, je l'espère, se montreront de même dans bon nombre de cas nouveaux.",
+      "fa": "وسواس‌ها و فوبی‌ها روان‌نژندی‌های جداگانه‌ای هستند، با سازوکار و سبب‌شناسیِ خاصی که در شماری از موارد موفق به روشن‌کردنِ آن‌ها شده‌ام و امیدوارم در شمارِ قابل‌توجهی از مواردِ جدید نیز به همان صورت آشکار شوند.",
+      "en": "Obsessions and phobias are separate neuroses, with a special mechanism and aetiology which I have succeeded in demonstrating in a certain number of cases, and which, I hope, will prove similar in a good number of fresh cases.",
+      "trilingual": [
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "Obsessions"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "névroses",
+          "fa": "روان‌نژندی‌های",
+          "en": "neuroses"
+        },
+        {
+          "de": "à part",
+          "fa": "جداگانه‌ای",
+          "en": "separate"
+        },
+        {
+          "de": "mécanisme",
+          "fa": "سازوکار",
+          "en": "mechanism"
+        },
+        {
+          "de": "spécial",
+          "fa": "خاصی",
+          "en": "special"
+        },
+        {
+          "de": "étiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "réussi",
+          "fa": "موفق",
+          "en": "succeeded"
+        },
+        {
+          "de": "mettre en lumière",
+          "fa": "روشن‌کردنِ",
+          "en": "demonstrating"
+        },
+        {
+          "de": "nombre",
+          "fa": "شماری",
+          "en": "number"
+        },
+        {
+          "de": "cas",
+          "fa": "موارد",
+          "en": "cases"
+        },
+        {
+          "de": "espère",
+          "fa": "امیدوارم",
+          "en": "hope"
+        },
+        {
+          "de": "nouveaux",
+          "fa": "جدید",
+          "en": "fresh"
+        },
+        {
+          "de": "de même",
+          "fa": "همان صورت",
+          "en": "similar"
+        },
+        {
+          "de": "bon nombre",
+          "fa": "شمارِ قابل‌توجهی",
+          "en": "good number"
+        },
+        {
+          "de": "se montreront",
+          "fa": "آشکار شوند",
+          "en": "will prove"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "de": "Quant à la division du sujet je propose d'abord d'écarter une classe d'obsessions intenses, qui ne sont autre chose que des souvenirs, des images non altérées d'événements importants. Je citerai, par exemple, l'obsession de Pascal qui croyait toujours voir un abîme à son côté gauche, «depuis qu'il avait manqué d'être précipité dans la Seine avec son carrosse». Ces obsessions et phobies, qu'on pourrait nommer traumatiques, se rattachent aux symptômes de l'hystérie.",
+      "fa": "در خصوصِ تقسیم‌بندیِ موضوع، پیشنهاد می‌کنم نخست دسته‌ای از وسواس‌های شدید را کنار بگذاریم که چیزی جز خاطرات، یعنی تصاویرِ دگرگون‌نشده‌ی رویدادهای مهم، نیستند. برای مثال، وسواسِ پاسکال را ذکر می‌کنم که می‌پنداشت همواره مغاکی در سمتِ چپِ خود می‌بیند، «از زمانی که چیزی نمانده بود با کالسکه‌اش به رودِ سن پرتاب شود»³. این وسواس‌ها و فوبی‌ها، که می‌توان آن‌ها را تروماتیک نامید، به نشانه‌های هیستری تعلق دارند.",
+      "en": "As regards classification of the subject, I propose in the first place to exclude a group of intense obsessions which are nothing but memories, unaltered images of important events. As an example, I may cite Pascal’s obsession: he always thought he saw an abyss on his left side ‘after he had nearly been thrown into the Seine in his coach’.³ Such obsessions and phobias, which might be called traumatic, are allied to the symptoms of hysteria.",
+      "trilingual": [
+        {
+          "de": "division",
+          "fa": "تقسیم‌بندیِ",
+          "en": "classification"
+        },
+        {
+          "de": "sujet",
+          "fa": "موضوع",
+          "en": "subject"
+        },
+        {
+          "de": "propose",
+          "fa": "پیشنهاد",
+          "en": "propose"
+        },
+        {
+          "de": "classe",
+          "fa": "دسته‌ای",
+          "en": "group"
+        },
+        {
+          "de": "intenses",
+          "fa": "شدید",
+          "en": "intense"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "souvenirs",
+          "fa": "خاطرات",
+          "en": "memories"
+        },
+        {
+          "de": "images",
+          "fa": "تصاویرِ",
+          "en": "images"
+        },
+        {
+          "de": "non altérées",
+          "fa": "دگرگون‌نشده‌ی",
+          "en": "unaltered"
+        },
+        {
+          "de": "événements",
+          "fa": "رویدادهای",
+          "en": "events"
+        },
+        {
+          "de": "importants",
+          "fa": "مهم",
+          "en": "important"
+        },
+        {
+          "de": "exemple",
+          "fa": "مثال",
+          "en": "example"
+        },
+        {
+          "de": "Pascal",
+          "fa": "پاسکال",
+          "en": "Pascal"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسِ",
+          "en": "obsession"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "abîme",
+          "fa": "مغاکی",
+          "en": "abyss"
+        },
+        {
+          "de": "gauche",
+          "fa": "چپِ",
+          "en": "left"
+        },
+        {
+          "de": "Seine",
+          "fa": "سن",
+          "en": "Seine"
+        },
+        {
+          "de": "carrosse",
+          "fa": "کالسکه‌اش",
+          "en": "coach"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "traumatiques",
+          "fa": "تروماتیک",
+          "en": "traumatic"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "d'abord",
+          "fa": "نخست",
+          "en": "in the first place"
+        },
+        {
+          "de": "écarter",
+          "fa": "کنار بگذاریم",
+          "en": "exclude"
+        },
+        {
+          "de": "ne sont autre chose",
+          "fa": "چیزی جز",
+          "en": "nothing but"
+        },
+        {
+          "de": "croyait",
+          "fa": "می‌پنداشت",
+          "en": "thought"
+        },
+        {
+          "de": "voir",
+          "fa": "می‌بیند",
+          "en": "saw"
+        },
+        {
+          "de": "côté",
+          "fa": "سمتِ",
+          "en": "side"
+        },
+        {
+          "de": "précipité",
+          "fa": "پرتاب",
+          "en": "thrown"
+        },
+        {
+          "de": "nommer",
+          "fa": "نامید",
+          "en": "called"
+        },
+        {
+          "de": "se rattachent",
+          "fa": "تعلق دارند",
+          "en": "are allied"
+        }
+      ],
+      "notes": [
+        "RSE ۳: بنگرید به پانویسِ ۴، ص. ۱۲۹."
+      ]
+    },
+    {
+      "id": "p4",
+      "de": "Ce groupe mis à part il faut distinguer: A) les obsessions vraies; B) les phobies. La différence essentielle est la suivante.",
+      "fa": "با کنارگذاشتنِ این گروه باید تمایز بگذاریم میانِ: الف) وسواس‌های حقیقی؛ ب) فوبی‌ها. تفاوتِ اساسی به شرحِ زیر است.",
+      "en": "Apart from this group we must distinguish: (a) true obsessions; (b) phobias. The essential difference between them is the following:",
+      "trilingual": [
+        {
+          "de": "groupe",
+          "fa": "گروه",
+          "en": "group"
+        },
+        {
+          "de": "distinguer",
+          "fa": "تمایز",
+          "en": "distinguish"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "vraies",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "différence",
+          "fa": "تفاوتِ",
+          "en": "difference"
+        },
+        {
+          "de": "essentielle",
+          "fa": "اساسی",
+          "en": "essential"
+        },
+        {
+          "de": "suivante",
+          "fa": "زیر",
+          "en": "following"
+        },
+        {
+          "de": "mis à part",
+          "fa": "کنارگذاشتنِ",
+          "en": "Apart from"
+        },
+        {
+          "de": "il faut",
+          "fa": "باید",
+          "en": "must"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "de": "Il y a dans toute obsession deux choses: 1° une idée qui s'impose au malade; 2° un état émotif associé. Or, dans la classe des phobies, cet état émotif est toujours l'angoisse, pendant que dans les obsessions vraies ce peut être au même titre que l'anxiété un autre état émotif, comme le doute, le remords, la colère.",
+      "fa": "در هر وسواس دو چیز وجود دارد: ۱) تصوری که خود را بر بیمار تحمیل می‌کند؛ ۲) حالتی عاطفی که با آن پیوند دارد. اما در دسته‌ی فوبی‌ها این حالتِ عاطفی همواره دلهره است، درحالی‌که در وسواس‌های حقیقی، همانندِ اضطراب، حالتی عاطفیِ دیگر همچون تردید، پشیمانی یا خشم نیز ممکن است وجود داشته باشد.¹",
+      "en": "Two constituents are found in every obsession: (1) an idea [idée] that forces itself upon the patient; (2) an associated emotional state [état émotif]. Now in the group of phobias this emotional state is always one of ‘anxiety’, while in true obsessions other emotional states, such as doubt, remorse or anger, may occur just as well as anxiety.¹",
+      "trilingual": [
+        {
+          "de": "obsession",
+          "fa": "وسواس",
+          "en": "obsession"
+        },
+        {
+          "de": "deux",
+          "fa": "دو",
+          "en": "Two"
+        },
+        {
+          "de": "idée",
+          "fa": "تصوری",
+          "en": "idea"
+        },
+        {
+          "de": "s'impose",
+          "fa": "تحمیل",
+          "en": "forces"
+        },
+        {
+          "de": "malade",
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتی عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "associé",
+          "fa": "پیوند",
+          "en": "associated"
+        },
+        {
+          "de": "classe",
+          "fa": "دسته‌ی",
+          "en": "group"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "angoisse",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "vraies",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "anxiété",
+          "fa": "اضطراب",
+          "en": "anxiety"
+        },
+        {
+          "de": "doute",
+          "fa": "تردید",
+          "en": "doubt"
+        },
+        {
+          "de": "remords",
+          "fa": "پشیمانی",
+          "en": "remorse"
+        },
+        {
+          "de": "colère",
+          "fa": "خشم",
+          "en": "anger"
+        },
+        {
+          "de": "toute",
+          "fa": "هر",
+          "en": "every"
+        },
+        {
+          "de": "choses",
+          "fa": "چیز",
+          "en": "constituents"
+        },
+        {
+          "de": "autre",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "au même titre",
+          "fa": "همانندِ",
+          "en": "just as well"
+        },
+        {
+          "de": "peut être",
+          "fa": "ممکن است",
+          "en": "may occur"
+        }
+      ],
+      "notes": [
+        "RSE ۱: واژه‌ی نخستِ anxiety در این جمله معادلِ angoisse و دومی معادلِ anxiété در متنِ اصلی است."
+      ]
+    },
+    {
+      "id": "p6",
+      "de": "Je tâcherai d'abord d'expliquer le mécanisme psychologique vraiment remarquable des obsessions vraies, qui est bien différent de celui des phobies.",
+      "fa": "نخست خواهم کوشید سازوکارِ روان‌شناختیِ به‌راستی چشمگیرِ وسواس‌های حقیقی را توضیح دهم که با سازوکارِ فوبی‌ها بسیار متفاوت است.",
+      "en": "I will first attempt to explain the really remarkable psychological mechanism of true obsessions, a mechanism quite different from that of the phobias.",
+      "trilingual": [
+        {
+          "de": "d'abord",
+          "fa": "نخست",
+          "en": "first"
+        },
+        {
+          "de": "tâcherai",
+          "fa": "کوشید",
+          "en": "attempt"
+        },
+        {
+          "de": "expliquer",
+          "fa": "توضیح",
+          "en": "explain"
+        },
+        {
+          "de": "mécanisme",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "psychologique",
+          "fa": "روان‌شناختیِ",
+          "en": "psychological"
+        },
+        {
+          "de": "vraiment",
+          "fa": "به‌راستی",
+          "en": "really"
+        },
+        {
+          "de": "remarquable",
+          "fa": "چشمگیرِ",
+          "en": "remarkable"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "vraies",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "différent",
+          "fa": "متفاوت",
+          "en": "different"
+        },
+        {
+          "de": "phobies",
+          "fa": "فوبی‌ها",
+          "en": "phobias"
+        },
+        {
+          "de": "bien",
+          "fa": "بسیار",
+          "en": "quite"
+        },
+        {
+          "de": "celui",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "de": "I\n\nDans beaucoup d'obsessions vraies, il est bien évident que l'état émotif est la chose principale, puisque cet état persiste inaltéré pendant que l'idée associée est variée. Par exemple, la fille de l'observation II avait des remords, un peu en raison de tout, d'avoir volé, maltraité ses sœurs, fait de la fausse monnaie, etc. Les personnes qui doutent, doutent de beaucoup de choses à la fois ou successivement. C'est l'état émotif qui, dans ces cas, reste le même: l'idée change. En d'autres cas l'idée aussi semble fixée, comme chez la fille de l'observation IV, qui poursuivait d'une haine incompréhensible les servantes de la maison en changeant pourtant de personne.",
+      "fa": "I\n\nدر بسیاری از وسواس‌های حقیقی آشکار است که حالتِ عاطفی امرِ اصلی است، زیرا این حالت بدونِ دگرگونی تداوم می‌یابد، حال‌آنکه تصورِ پیوسته به آن تغییر می‌کند. برای مثال، دخترِ مشاهده‌ی بالینیِ II اندکی بابتِ هر چیزی پشیمان بود: بابتِ دزدی، بدرفتاری با خواهرانش، ساختنِ پولِ تقلبی و جز آن. کسانی که تردید دارند، هم‌زمان یا پی‌درپی به چیزهای بسیاری تردید دارند. در این موارد حالتِ عاطفی است که ثابت می‌ماند؛ تصور تغییر می‌کند. در مواردِ دیگر، تصور نیز تثبیت‌شده به نظر می‌رسد، همچون دخترِ مشاهده‌ی بالینیِ IV که خدمتکارانِ خانه را با نفرتی فهم‌ناپذیر دنبال می‌کرد، هرچند شخصِ موردِ نفرت تغییر می‌کرد.",
+      "en": "I\n\nIn many true obsessions it is quite plain that the emotional state is the principal thing, since that state persists unchanged while the idea associated with it varies. The girl in Case 1 quoted below, for example, felt remorse in some degree for all sorts of reasons – for having stolen, for having ill-treated her sisters, for having made counterfeit money, etc. People who doubt have many doubts at the same time or in succession. It is the emotional state which remains constant in them; the idea changes. In other cases the idea, too, seems fixated [fixée], as in Case 4, of the girl who pursued the servants in the house with an incomprehensible hatred, though constantly changing the individual object.",
+      "trilingual": [
+        {
+          "de": "beaucoup",
+          "fa": "بسیاری",
+          "en": "many"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "vraies",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "évident",
+          "fa": "آشکار",
+          "en": "plain"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "principale",
+          "fa": "اصلی",
+          "en": "principal"
+        },
+        {
+          "de": "persiste",
+          "fa": "تداوم",
+          "en": "persists"
+        },
+        {
+          "de": "inaltéré",
+          "fa": "بدونِ دگرگونی",
+          "en": "unchanged"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "associée",
+          "fa": "پیوسته",
+          "en": "associated"
+        },
+        {
+          "de": "exemple",
+          "fa": "مثال",
+          "en": "example"
+        },
+        {
+          "de": "fille",
+          "fa": "دخترِ",
+          "en": "girl"
+        },
+        {
+          "de": "remords",
+          "fa": "پشیمان",
+          "en": "remorse"
+        },
+        {
+          "de": "volé",
+          "fa": "دزدی",
+          "en": "stolen"
+        },
+        {
+          "de": "maltraité",
+          "fa": "بدرفتاری",
+          "en": "ill-treated"
+        },
+        {
+          "de": "sœurs",
+          "fa": "خواهرانش",
+          "en": "sisters"
+        },
+        {
+          "de": "fausse monnaie",
+          "fa": "پولِ تقلبی",
+          "en": "counterfeit money"
+        },
+        {
+          "de": "personnes",
+          "fa": "کسانی",
+          "en": "People"
+        },
+        {
+          "de": "doutent",
+          "fa": "تردید",
+          "en": "doubt"
+        },
+        {
+          "de": "successivement",
+          "fa": "پی‌درپی",
+          "en": "succession"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "idée",
+          "fa": "تصور",
+          "en": "idea"
+        },
+        {
+          "de": "change",
+          "fa": "تغییر",
+          "en": "changes"
+        },
+        {
+          "de": "fixée",
+          "fa": "تثبیت‌شده",
+          "en": "fixated"
+        },
+        {
+          "de": "fille",
+          "fa": "دخترِ",
+          "en": "girl"
+        },
+        {
+          "de": "haine",
+          "fa": "نفرتی",
+          "en": "hatred"
+        },
+        {
+          "de": "incompréhensible",
+          "fa": "فهم‌ناپذیر",
+          "en": "incomprehensible"
+        },
+        {
+          "de": "servantes",
+          "fa": "خدمتکارانِ",
+          "en": "servants"
+        },
+        {
+          "de": "maison",
+          "fa": "خانه",
+          "en": "house"
+        },
+        {
+          "de": "état",
+          "fa": "حالت",
+          "en": "state"
+        },
+        {
+          "de": "variée",
+          "fa": "تغییر می‌کند",
+          "en": "varies"
+        },
+        {
+          "de": "raison",
+          "fa": "بابتِ",
+          "en": "reasons"
+        },
+        {
+          "de": "tout",
+          "fa": "هر چیزی",
+          "en": "all sorts"
+        },
+        {
+          "de": "un peu",
+          "fa": "اندکی",
+          "en": "some degree"
+        },
+        {
+          "de": "cas",
+          "fa": "موارد",
+          "en": "cases"
+        },
+        {
+          "de": "reste le même",
+          "fa": "ثابت می‌ماند",
+          "en": "remains constant"
+        },
+        {
+          "de": "à la fois",
+          "fa": "هم‌زمان",
+          "en": "at the same time"
+        },
+        {
+          "de": "autres",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "semble",
+          "fa": "به نظر می‌رسد",
+          "en": "seems"
+        },
+        {
+          "de": "poursuivait",
+          "fa": "دنبال می‌کرد",
+          "en": "pursued"
+        },
+        {
+          "de": "pourtant",
+          "fa": "هرچند",
+          "en": "though"
+        },
+        {
+          "de": "changeant",
+          "fa": "تغییر می‌کرد",
+          "en": "changing"
+        },
+        {
+          "de": "personne",
+          "fa": "شخصِ",
+          "en": "individual"
+        }
+      ],
+      "notes": [
+        "در متنِ فرانسوی مشاهده‌ی II آمده، اما RSE آن را Case 1 آورده است."
+      ]
+    },
+    {
+      "id": "p8",
+      "de": "Eh bien, une analyse psychologique scrupuleuse de ces cas montre que l'état émotif, comme tel, est toujours justifié. La fille I, qui a des remords, a de bonnes raisons; les femmes de l'observation III, qui doutaient de leur résistance contre des tentations, savaient bien pourquoi; la fille de l'observation IV, qui détestait les servantes, avait bien le droit de se plaindre, etc. Seulement, et c'est dans ces deux caractères que consiste l'empreinte pathologique: 1) l'état émotif s'est éternisé, 2) l'idée associée n'est plus l'idée juste, l'idée originale, en rapport avec l'étiologie de l'obsession, elle en est un remplaçant, une substitution.",
+      "fa": "باری، تحلیلی روان‌شناختیِ موشکافانه² از این موارد نشان می‌دهد که حالتِ عاطفی به‌خودیِ‌خود همواره موجه است. دخترِ مشاهده‌ی I که پشیمان است دلایلِ خوبی دارد؛ زنانِ مشاهده‌ی III که به مقاومتِ خود در برابرِ وسوسه‌ها تردید داشتند، به‌خوبی می‌دانستند چرا؛ دخترِ مشاهده‌ی IV که از خدمتکاران بیزار بود، به‌حق می‌توانست شکایت کند و جز آن. فقط، و نشانِ آسیب‌شناختی در همین دو ویژگی نهفته است: ۱) حالتِ عاطفی ماندگار شده است؛ ۲) تصورِ پیوسته دیگر تصورِ درست، یعنی تصورِ نخستینِ مرتبط با سبب‌شناسیِ وسواس، نیست، بلکه جایگزینِ آن، یک جانشین است.",
+      "en": "Now a careful psychological analysis [analyse psychologique]² of these cases shows that the emotional state, as such, is always justified. The girl in Case 1, who suffered from remorse, had good reasons for it; the women in Case 3 who doubted their powers of resistance to temptation knew very well why. The girl in Case 4, who detested servants, had good reasons for complaining, etc. Only, and it is in these two characteristics that the pathological mark lies, (1) the emotional state persists indefinitely, and (2) the associated idea is no longer the appropriate original one, related to the aetiology of the obsession, but is one which replaces it, a substitute for it.",
+      "trilingual": [
+        {
+          "de": "analyse",
+          "fa": "تحلیلی",
+          "en": "analysis"
+        },
+        {
+          "de": "psychologique",
+          "fa": "روان‌شناختیِ",
+          "en": "psychological"
+        },
+        {
+          "de": "scrupuleuse",
+          "fa": "موشکافانه",
+          "en": "careful"
+        },
+        {
+          "de": "cas",
+          "fa": "موارد",
+          "en": "cases"
+        },
+        {
+          "de": "montre",
+          "fa": "نشان",
+          "en": "shows"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "justifié",
+          "fa": "موجه",
+          "en": "justified"
+        },
+        {
+          "de": "fille",
+          "fa": "دخترِ",
+          "en": "girl"
+        },
+        {
+          "de": "remords",
+          "fa": "پشیمان",
+          "en": "remorse"
+        },
+        {
+          "de": "raisons",
+          "fa": "دلایلِ",
+          "en": "reasons"
+        },
+        {
+          "de": "femmes",
+          "fa": "زنانِ",
+          "en": "women"
+        },
+        {
+          "de": "résistance",
+          "fa": "مقاومتِ",
+          "en": "resistance"
+        },
+        {
+          "de": "tentations",
+          "fa": "وسوسه‌ها",
+          "en": "temptation"
+        },
+        {
+          "de": "pourquoi",
+          "fa": "چرا",
+          "en": "why"
+        },
+        {
+          "de": "détestait",
+          "fa": "بیزار",
+          "en": "detested"
+        },
+        {
+          "de": "servantes",
+          "fa": "خدمتکاران",
+          "en": "servants"
+        },
+        {
+          "de": "plaindre",
+          "fa": "شکایت",
+          "en": "complaining"
+        },
+        {
+          "de": "deux",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "caractères",
+          "fa": "ویژگی",
+          "en": "characteristics"
+        },
+        {
+          "de": "pathologique",
+          "fa": "آسیب‌شناختی",
+          "en": "pathological"
+        },
+        {
+          "de": "empreinte",
+          "fa": "نشانِ",
+          "en": "mark"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "s'est éternisé",
+          "fa": "ماندگار",
+          "en": "persists indefinitely"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "associée",
+          "fa": "پیوسته",
+          "en": "associated"
+        },
+        {
+          "de": "originale",
+          "fa": "نخستینِ",
+          "en": "original"
+        },
+        {
+          "de": "étiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواس",
+          "en": "obsession"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشین",
+          "en": "substitute"
+        },
+        {
+          "de": "comme tel",
+          "fa": "به‌خودیِ‌خود",
+          "en": "as such"
+        },
+        {
+          "de": "bonnes",
+          "fa": "خوبی",
+          "en": "good"
+        },
+        {
+          "de": "savaient",
+          "fa": "می‌دانستند",
+          "en": "knew"
+        },
+        {
+          "de": "bien",
+          "fa": "به‌خوبی",
+          "en": "very well"
+        },
+        {
+          "de": "avait bien le droit",
+          "fa": "به‌حق می‌توانست",
+          "en": "had good reasons"
+        },
+        {
+          "de": "Seulement",
+          "fa": "فقط",
+          "en": "Only"
+        },
+        {
+          "de": "plus",
+          "fa": "دیگر",
+          "en": "no longer"
+        },
+        {
+          "de": "juste",
+          "fa": "درست",
+          "en": "appropriate"
+        },
+        {
+          "de": "en rapport avec",
+          "fa": "مرتبط با",
+          "en": "related to"
+        },
+        {
+          "de": "remplaçant",
+          "fa": "جایگزینِ",
+          "en": "replaces"
+        }
+      ],
+      "notes": [
+        "RSE ۲: مقایسه کنید با ص. ۴۴، پانویسِ ۲."
+      ]
+    },
+    {
+      "id": "p9",
+      "de": "La preuve en est qu'on peut toujours trouver dans les antécédents du malade, à l'origine de l'obsession, l'idée originale, substituée. Les idées substituées ont des caractères communs, elles correspondent à des impressions vraiment pénibles de la vie sexuelle de l'individu que celui-ci s'est efforcé d'oublier. Il a réussi seulement à remplacer l'idée inconciliable par une autre idée mal appropriée à s'associer à l'état émotif, qui de son côté est resté le même. C'est cette mésalliance de l'état émotif et de l'idée associée qui rend compte du caractère d'absurdité propre aux obsessions. Je veux rapporter mes observations, et donner une tentative d'explication théorique comme conclusion.",
+      "fa": "دلیلِ آن این است که همواره می‌توان در پیشینه‌ی بیمار، در خاستگاهِ وسواس، تصورِ نخستینِ جانشین‌شده را یافت. تصوراتِ جانشین‌شده ویژگی‌های مشترکی دارند: آن‌ها متناظر با تأثراتی به‌راستی دردناک در زندگیِ جنسیِ فرد هستند که او کوشیده است فراموششان کند. او تنها موفق شده است تصورِ آشتی‌ناپذیر³ را با تصوری دیگر که برای پیوند با حالتِ عاطفی نامناسب است جایگزین کند؛ حالتِ عاطفی نیز به‌نوبه‌ی خود ثابت مانده است. همین پیوندِ نامتناسبِ⁴ حالتِ عاطفی و تصورِ پیوسته به آن است که ویژگیِ پوچیِ خاصِ وسواس‌ها را توضیح می‌دهد. می‌خواهم مشاهداتم را گزارش کنم و در مقامِ نتیجه‌گیری کوششی برای تبیینِ نظری عرضه کنم.",
+      "en": "The proof of this is the fact that we can always find in the previous history of the patient, at the beginning of the obsession, the original idea that has been replaced. The replaced ideas all have common attributes; they correspond to really distressing experiences in the subject’s sexual life which he is striving to forget. He succeeds merely in replacing the incompatible [inconciliable]³ idea by another ill-adapted for being associated with the emotional state, which for its part remains unchanged. It is this mésalliance⁴ between the emotional state and the associated idea that accounts for the absurdity so characteristic of obsessions. I will now bring forward my observations and conclude with an attempt at a theoretical explanation.",
+      "trilingual": [
+        {
+          "de": "preuve",
+          "fa": "دلیلِ",
+          "en": "proof"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "trouver",
+          "fa": "یافت",
+          "en": "find"
+        },
+        {
+          "de": "antécédents",
+          "fa": "پیشینه‌ی",
+          "en": "previous history"
+        },
+        {
+          "de": "malade",
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        {
+          "de": "origine",
+          "fa": "خاستگاهِ",
+          "en": "beginning"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواس",
+          "en": "obsession"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "originale",
+          "fa": "نخستینِ",
+          "en": "original"
+        },
+        {
+          "de": "substituée",
+          "fa": "جانشین‌شده",
+          "en": "replaced"
+        },
+        {
+          "de": "idées",
+          "fa": "تصوراتِ",
+          "en": "ideas"
+        },
+        {
+          "de": "caractères",
+          "fa": "ویژگی‌های",
+          "en": "attributes"
+        },
+        {
+          "de": "communs",
+          "fa": "مشترکی",
+          "en": "common"
+        },
+        {
+          "de": "impressions",
+          "fa": "تأثراتی",
+          "en": "experiences"
+        },
+        {
+          "de": "vraiment",
+          "fa": "به‌راستی",
+          "en": "really"
+        },
+        {
+          "de": "pénibles",
+          "fa": "دردناک",
+          "en": "distressing"
+        },
+        {
+          "de": "vie",
+          "fa": "زندگیِ",
+          "en": "life"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "individu",
+          "fa": "فرد",
+          "en": "subject"
+        },
+        {
+          "de": "s'est efforcé",
+          "fa": "کوشیده",
+          "en": "striving"
+        },
+        {
+          "de": "oublier",
+          "fa": "فراموششان",
+          "en": "forget"
+        },
+        {
+          "de": "réussi",
+          "fa": "موفق",
+          "en": "succeeds"
+        },
+        {
+          "de": "seulement",
+          "fa": "تنها",
+          "en": "merely"
+        },
+        {
+          "de": "inconciliable",
+          "fa": "آشتی‌ناپذیر",
+          "en": "incompatible"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "mésalliance",
+          "fa": "پیوندِ نامتناسبِ",
+          "en": "mésalliance"
+        },
+        {
+          "de": "absurdité",
+          "fa": "پوچیِ",
+          "en": "absurdity"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessions"
+        },
+        {
+          "de": "observations",
+          "fa": "مشاهداتم",
+          "en": "observations"
+        },
+        {
+          "de": "tentative",
+          "fa": "کوششی",
+          "en": "attempt"
+        },
+        {
+          "de": "explication",
+          "fa": "تبیینِ",
+          "en": "explanation"
+        },
+        {
+          "de": "théorique",
+          "fa": "نظری",
+          "en": "theoretical"
+        },
+        {
+          "de": "conclusion",
+          "fa": "نتیجه‌گیری",
+          "en": "conclude"
+        },
+        {
+          "de": "correspondent",
+          "fa": "متناظر",
+          "en": "correspond"
+        },
+        {
+          "de": "remplacer",
+          "fa": "جایگزین کند",
+          "en": "replacing"
+        },
+        {
+          "de": "autre",
+          "fa": "دیگر",
+          "en": "another"
+        },
+        {
+          "de": "mal appropriée",
+          "fa": "نامناسب",
+          "en": "ill-adapted"
+        },
+        {
+          "de": "s'associer",
+          "fa": "پیوند",
+          "en": "associated"
+        },
+        {
+          "de": "resté le même",
+          "fa": "ثابت مانده است",
+          "en": "remains unchanged"
+        },
+        {
+          "de": "rend compte",
+          "fa": "توضیح می‌دهد",
+          "en": "accounts for"
+        },
+        {
+          "de": "propre",
+          "fa": "خاصِ",
+          "en": "characteristic"
+        },
+        {
+          "de": "rapporter",
+          "fa": "گزارش کنم",
+          "en": "bring forward"
+        }
+      ],
+      "notes": [
+        "RSE ۳: بنگرید به یادداشتِ ویراستاران، ص. ۶۶. RSE ۴: فروید در جایی دیگر از اصطلاحِ «پیوندِ نادرست» استفاده می‌کند؛ مقایسه کنید با ص. ۴۹."
+      ]
+    },
+    {
+      "id": "p10",
+      "de": "Obs. I. — Une fille qui se faisait des reproches, qu'elle savait absurdes, d'avoir volé, fait de la fausse monnaie, de s'être conjurée, etc., selon sa lecture journalière.",
+      "fa": "مشاهده‌ی I¹ ـ دختری که بنا بر خوانده‌های روزانه‌اش خود را بابتِ دزدی، ساختنِ پولِ تقلبی، مشارکت در توطئه و جز آن سرزنش می‌کرد، سرزنش‌هایی که می‌دانست پوچ‌اند.",
+      "en": "Case 1.¹ A girl reproached herself for things which she knew were absurd: for having stolen, for having made counterfeit money, for being involved in a conspiracy, etc., according to what she happened to have been reading during the day.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "fille",
+          "fa": "دختری",
+          "en": "girl"
+        },
+        {
+          "de": "reproches",
+          "fa": "سرزنش‌هایی",
+          "en": "reproached"
+        },
+        {
+          "de": "savait",
+          "fa": "می‌دانست",
+          "en": "knew"
+        },
+        {
+          "de": "absurdes",
+          "fa": "پوچ‌اند",
+          "en": "absurd"
+        },
+        {
+          "de": "volé",
+          "fa": "دزدی",
+          "en": "stolen"
+        },
+        {
+          "de": "fausse monnaie",
+          "fa": "پولِ تقلبی",
+          "en": "counterfeit money"
+        },
+        {
+          "de": "conjurée",
+          "fa": "توطئه",
+          "en": "conspiracy"
+        },
+        {
+          "de": "lecture",
+          "fa": "خوانده‌های",
+          "en": "reading"
+        },
+        {
+          "de": "journalière",
+          "fa": "روزانه‌اش",
+          "en": "day"
+        },
+        {
+          "de": "selon",
+          "fa": "بنا بر",
+          "en": "according to"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        }
+      ],
+      "notes": [
+        "RSE ۱: در متنِ اصلیِ فرانسوی «Obs. I.» آمده است؛ همه‌ی مواردِ زیر مربوط به بیمارانِ منفرد نیستند."
+      ]
+    },
+    {
+      "id": "p11",
+      "de": "Redressement de la substitution. — Elle se reprochait l'onanisme qu'elle pratiquait en secret sans pouvoir y renoncer.",
+      "fa": "اصلاحِ جانشینی ـ او خود را به‌سببِ خودارضایی‌ای سرزنش می‌کرد که پنهانی انجام می‌داد، بی‌آنکه بتواند از آن دست بکشد.",
+      "en": "Reinstatement of the replaced idea: She reproached herself with the masturbation she had been practising in secret without being able to renounce it.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاحِ",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "replaced idea"
+        },
+        {
+          "de": "reprochait",
+          "fa": "سرزنش",
+          "en": "reproached"
+        },
+        {
+          "de": "onanisme",
+          "fa": "خودارضایی‌ای",
+          "en": "masturbation"
+        },
+        {
+          "de": "pratiquait",
+          "fa": "انجام",
+          "en": "practising"
+        },
+        {
+          "de": "secret",
+          "fa": "پنهانی",
+          "en": "secret"
+        },
+        {
+          "de": "renoncer",
+          "fa": "دست بکشد",
+          "en": "renounce"
+        },
+        {
+          "de": "sans",
+          "fa": "بی‌آنکه",
+          "en": "without"
+        },
+        {
+          "de": "pouvoir",
+          "fa": "بتواند",
+          "en": "being able"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "de": "Elle fut guérie par une observation scrupuleuse qui l'empêcha de se masturber.",
+      "fa": "او با نظارتی دقیق که مانعِ خودارضاییِ او شد، درمان یافت.²",
+      "en": "She was cured by careful surveillance which prevented her from masturbating.²",
+      "trilingual": [
+        {
+          "de": "guérie",
+          "fa": "درمان",
+          "en": "cured"
+        },
+        {
+          "de": "observation",
+          "fa": "نظارتی",
+          "en": "surveillance"
+        },
+        {
+          "de": "scrupuleuse",
+          "fa": "دقیق",
+          "en": "careful"
+        },
+        {
+          "de": "empêcha",
+          "fa": "مانعِ",
+          "en": "prevented"
+        },
+        {
+          "de": "masturber",
+          "fa": "خودارضاییِ",
+          "en": "masturbating"
+        },
+        {
+          "de": "par",
+          "fa": "با",
+          "en": "by"
+        }
+      ],
+      "notes": [
+        "RSE ۲: فروید این مورد را در نخستین مقاله‌ی خود درباره‌ی روان‌نژندی‌های دفاعی (۱۸۹۴)، صص. ۵۱–۵۲، با تفصیلِ بیشتری گزارش کرده بود."
+      ]
+    },
+    {
+      "id": "p13",
+      "de": "Obs. II. — Jeune homme, étudiant en médecine, qui souffrait d'une obsession analogue. Il se reprochait toutes les actions immorales: d'avoir tué sa cousine, défloré sa sœur, incendié une maison, etc. Il en vint à la nécessité de se retourner dans la rue pour voir s'il n'avait pas encore tué le dernier passant.",
+      "fa": "مشاهده‌ی II ـ مردِ جوانی، دانشجویِ پزشکی، که از وسواسی مشابه رنج می‌برد. خود را بابتِ همه‌گونه اعمالِ غیراخلاقی سرزنش می‌کرد: بابتِ کشتنِ یکی از دخترانِ خویشاوندش، ازاله‌ی بکارتِ خواهرش، آتش‌زدنِ خانه‌ای و جز آن. کارش به جایی رسید که ناچار بود در خیابان به عقب برگردد تا ببیند آیا آخرین رهگذر را نیز نکشته است.",
+      "en": "Case 2. A young man, a medical student, suffered from an analogous obsession. He reproached himself for all sorts of immoral acts: for having killed his cousin, for having violated his sister, for having set fire to a house, etc. He got to the point of having to turn round in the street to see whether he had not killed the last passer-by.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Jeune",
+          "fa": "جوانی",
+          "en": "young"
+        },
+        {
+          "de": "homme",
+          "fa": "مردِ",
+          "en": "man"
+        },
+        {
+          "de": "étudiant",
+          "fa": "دانشجویِ",
+          "en": "student"
+        },
+        {
+          "de": "médecine",
+          "fa": "پزشکی",
+          "en": "medical"
+        },
+        {
+          "de": "souffrait",
+          "fa": "رنج",
+          "en": "suffered"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسی",
+          "en": "obsession"
+        },
+        {
+          "de": "analogue",
+          "fa": "مشابه",
+          "en": "analogous"
+        },
+        {
+          "de": "reprochait",
+          "fa": "سرزنش",
+          "en": "reproached"
+        },
+        {
+          "de": "actions",
+          "fa": "اعمالِ",
+          "en": "acts"
+        },
+        {
+          "de": "immorales",
+          "fa": "غیراخلاقی",
+          "en": "immoral"
+        },
+        {
+          "de": "tué",
+          "fa": "کشتنِ",
+          "en": "killed"
+        },
+        {
+          "de": "sœur",
+          "fa": "خواهرش",
+          "en": "sister"
+        },
+        {
+          "de": "incendié",
+          "fa": "آتش‌زدنِ",
+          "en": "set fire"
+        },
+        {
+          "de": "maison",
+          "fa": "خانه‌ای",
+          "en": "house"
+        },
+        {
+          "de": "rue",
+          "fa": "خیابان",
+          "en": "street"
+        },
+        {
+          "de": "dernier",
+          "fa": "آخرین",
+          "en": "last"
+        },
+        {
+          "de": "passant",
+          "fa": "رهگذر",
+          "en": "passer-by"
+        },
+        {
+          "de": "toutes",
+          "fa": "همه‌گونه",
+          "en": "all sorts"
+        },
+        {
+          "de": "nécessité",
+          "fa": "ناچار",
+          "en": "having to"
+        },
+        {
+          "de": "se retourner",
+          "fa": "به عقب برگردد",
+          "en": "turn round"
+        },
+        {
+          "de": "voir",
+          "fa": "ببیند",
+          "en": "see"
+        },
+        {
+          "de": "tué",
+          "fa": "نکشته",
+          "en": "killed"
+        },
+        {
+          "de": "cousine",
+          "fa": "دخترانِ خویشاوندش",
+          "en": "cousin"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "de": "Redressement de la substitution. — Il avait lu, dans un livre quasi-médical, que l'onanisme, auquel il était sujet, abîmait la morale, et il s'en était ému.",
+      "fa": "اصلاحِ جانشینی ـ او در کتابی شبه‌پزشکی خوانده بود که خودارضایی، که بدان مبتلا بود، اخلاق را تباه می‌کند و از این بابت متأثر شده بود.",
+      "en": "Reinstatement: He had been much affected by reading in a quasi-medical book that masturbation, to which he was addicted, destroyed one’s morale.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاحِ",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "lu",
+          "fa": "خوانده",
+          "en": "reading"
+        },
+        {
+          "de": "livre",
+          "fa": "کتابی",
+          "en": "book"
+        },
+        {
+          "de": "quasi-médical",
+          "fa": "شبه‌پزشکی",
+          "en": "quasi-medical"
+        },
+        {
+          "de": "onanisme",
+          "fa": "خودارضایی",
+          "en": "masturbation"
+        },
+        {
+          "de": "sujet",
+          "fa": "مبتلا",
+          "en": "addicted"
+        },
+        {
+          "de": "abîmait",
+          "fa": "تباه",
+          "en": "destroyed"
+        },
+        {
+          "de": "morale",
+          "fa": "اخلاق",
+          "en": "morale"
+        },
+        {
+          "de": "ému",
+          "fa": "متأثر",
+          "en": "affected"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "de": "Obs. III. — Plusieurs femmes qui se plaignaient de l'obsession de se jeter par la fenêtre, de blesser leurs enfants avec des couteaux, ciseaux, etc.",
+      "fa": "مشاهده‌ی III ـ چند زن که از وسواسِ خود را از پنجره به بیرون افکندن و آسیب‌رساندن به فرزندانشان با چاقو، قیچی و جز آن شکایت داشتند.",
+      "en": "Case 3. Several women complained of an obsessional impulse to throw themselves out of the window, to stab their children with knives, scissors, etc.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Plusieurs",
+          "fa": "چند",
+          "en": "Several"
+        },
+        {
+          "de": "femmes",
+          "fa": "زن",
+          "en": "women"
+        },
+        {
+          "de": "plaignaient",
+          "fa": "شکایت",
+          "en": "complained"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسِ",
+          "en": "obsessional"
+        },
+        {
+          "de": "se jeter",
+          "fa": "افکندن",
+          "en": "throw"
+        },
+        {
+          "de": "fenêtre",
+          "fa": "پنجره",
+          "en": "window"
+        },
+        {
+          "de": "blesser",
+          "fa": "آسیب‌رساندن",
+          "en": "stab"
+        },
+        {
+          "de": "enfants",
+          "fa": "فرزندانشان",
+          "en": "children"
+        },
+        {
+          "de": "couteaux",
+          "fa": "چاقو",
+          "en": "knives"
+        },
+        {
+          "de": "ciseaux",
+          "fa": "قیچی",
+          "en": "scissors"
+        },
+        {
+          "de": "avec",
+          "fa": "با",
+          "en": "with"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "de": "Redressement. — Obsessions de tentations typiques. C'étaient des femmes qui, pas du tout satisfaites dans le mariage, se débattaient contre les désirs et les idées voluptueuses qui les hantaient à la vue d'autres hommes.",
+      "fa": "اصلاح ـ وسواس‌های وسوسه‌های نمونه‌وار. این‌ها زنانی بودند که در ازدواج به‌هیچ‌روی ارضا نمی‌شدند و با امیال و تصوراتِ شهوانی‌ای دست‌وپنجه نرم می‌کردند که با دیدنِ مردانِ دیگر دست از سرشان برنمی‌داشتند.",
+      "en": "Reinstatement: Obsessions based on typical temptations. These were women who, not being at all satisfied in marriage, had to struggle against the desires and voluptuous ideas that constantly troubled them at the sight of other men.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاح",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "Obsessions",
+          "fa": "وسواس‌های",
+          "en": "Obsessions"
+        },
+        {
+          "de": "tentations",
+          "fa": "وسوسه‌های",
+          "en": "temptations"
+        },
+        {
+          "de": "typiques",
+          "fa": "نمونه‌وار",
+          "en": "typical"
+        },
+        {
+          "de": "femmes",
+          "fa": "زنانی",
+          "en": "women"
+        },
+        {
+          "de": "satisfaites",
+          "fa": "ارضا",
+          "en": "satisfied"
+        },
+        {
+          "de": "mariage",
+          "fa": "ازدواج",
+          "en": "marriage"
+        },
+        {
+          "de": "désirs",
+          "fa": "امیال",
+          "en": "desires"
+        },
+        {
+          "de": "idées",
+          "fa": "تصوراتِ",
+          "en": "ideas"
+        },
+        {
+          "de": "voluptueuses",
+          "fa": "شهوانی‌ای",
+          "en": "voluptuous"
+        },
+        {
+          "de": "vue",
+          "fa": "دیدنِ",
+          "en": "sight"
+        },
+        {
+          "de": "hommes",
+          "fa": "مردانِ",
+          "en": "men"
+        },
+        {
+          "de": "autres",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "pas du tout",
+          "fa": "به‌هیچ‌روی",
+          "en": "not being at all"
+        },
+        {
+          "de": "se débattaient",
+          "fa": "دست‌وپنجه نرم می‌کردند",
+          "en": "struggle"
+        },
+        {
+          "de": "hantaient",
+          "fa": "دست از سرشان برنمی‌داشتند",
+          "en": "troubled"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "de": "Obs. IV. — Une fille qui, parfaitement saine d'esprit et très intelligente montrait une haine incontrôlable contre les servantes de la maison, qui s'était éveillée à l'occasion d'une servante effrontée, et s'était transmise depuis de fille en fille, jusqu'à rendre le ménage impossible. C'était un sentiment mêlé de haine et de dégoût. Elle donnait comme motif que les saletés de ces filles lui gâtaient son idée de l'amour.",
+      "fa": "مشاهده‌ی IV ـ دختری که از سلامتِ کاملِ ذهنی برخوردار و بسیار باهوش بود، نفرتی مهارناپذیر نسبت به خدمتکارانِ خانه نشان می‌داد که به‌مناسبتِ حضورِ خدمتکاری گستاخ بیدار شده و سپس از دختری به دخترِ دیگر منتقل شده بود، تا بدان‌جا که اداره‌ی خانه ناممکن شده بود. این احساسی آمیخته از نفرت و انزجار بود. او دلیل می‌آورد که پلشتی‌های این دختران تصورش از عشق را تباه می‌کند.",
+      "en": "Case 4. A girl who was perfectly sane and very intelligent displayed an uncontrollable hatred against the servants in the house. It had been started in connection with an impertinent servant, and had been transferred [transmise] from servant to servant, to an extent that made housekeeping impossible. The feeling was a mixture of hate and disgust. She gave as a reason for it that the coarseness of these girls spoilt her idea of love.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "fille",
+          "fa": "دختری",
+          "en": "girl"
+        },
+        {
+          "de": "saine d'esprit",
+          "fa": "سلامتِ کاملِ ذهنی",
+          "en": "perfectly sane"
+        },
+        {
+          "de": "intelligente",
+          "fa": "باهوش",
+          "en": "intelligent"
+        },
+        {
+          "de": "haine",
+          "fa": "نفرتی",
+          "en": "hatred"
+        },
+        {
+          "de": "incontrôlable",
+          "fa": "مهارناپذیر",
+          "en": "uncontrollable"
+        },
+        {
+          "de": "servantes",
+          "fa": "خدمتکارانِ",
+          "en": "servants"
+        },
+        {
+          "de": "maison",
+          "fa": "خانه",
+          "en": "house"
+        },
+        {
+          "de": "servante",
+          "fa": "خدمتکاری",
+          "en": "servant"
+        },
+        {
+          "de": "effrontée",
+          "fa": "گستاخ",
+          "en": "impertinent"
+        },
+        {
+          "de": "transmise",
+          "fa": "منتقل",
+          "en": "transferred"
+        },
+        {
+          "de": "ménage",
+          "fa": "اداره‌ی خانه",
+          "en": "housekeeping"
+        },
+        {
+          "de": "impossible",
+          "fa": "ناممکن",
+          "en": "impossible"
+        },
+        {
+          "de": "sentiment",
+          "fa": "احساسی",
+          "en": "feeling"
+        },
+        {
+          "de": "haine",
+          "fa": "نفرت",
+          "en": "hate"
+        },
+        {
+          "de": "dégoût",
+          "fa": "انزجار",
+          "en": "disgust"
+        },
+        {
+          "de": "motif",
+          "fa": "دلیل",
+          "en": "reason"
+        },
+        {
+          "de": "saletés",
+          "fa": "پلشتی‌های",
+          "en": "coarseness"
+        },
+        {
+          "de": "filles",
+          "fa": "دختران",
+          "en": "girls"
+        },
+        {
+          "de": "gâtaient",
+          "fa": "تباه",
+          "en": "spoilt"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورش",
+          "en": "idea"
+        },
+        {
+          "de": "amour",
+          "fa": "عشق",
+          "en": "love"
+        },
+        {
+          "de": "très",
+          "fa": "بسیار",
+          "en": "very"
+        },
+        {
+          "de": "montrait",
+          "fa": "نشان می‌داد",
+          "en": "displayed"
+        },
+        {
+          "de": "s'était éveillée",
+          "fa": "بیدار شده",
+          "en": "started"
+        },
+        {
+          "de": "donnait",
+          "fa": "می‌آورد",
+          "en": "gave"
+        },
+        {
+          "de": "mêlé",
+          "fa": "آمیخته",
+          "en": "mixture"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "de": "Redressement. — Cette fille avait été témoin involontaire d'un rendez-vous amoureux de sa mère. Elle s'était caché le visage, bouché les oreilles et s'était donné la plus grande peine pour oublier la scène, qui la dégoûtait et l'aurait mise dans l'impossibilité de rester avec sa mère qu'elle aimait tendrement. Elle y réussit, mais la colère, de ce qu'on lui avait souillé l'image de l'amour, persista en elle, et à cet état émotif ne tarda pas à s'associer l'idée d'une personne pouvant remplacer la mère.",
+      "fa": "اصلاح ـ این دختر ناخواسته شاهدِ دیداری عاشقانه از مادرش شده بود. چهره‌اش را پوشانده، گوش‌هایش را گرفته و نهایتِ کوشش را برای فراموش‌کردنِ آن صحنه به خرج داده بود؛ صحنه‌ای که او را منزجر می‌کرد و ماندن در کنارِ مادرش، که به‌مهر دوستش می‌داشت، برایش ناممکن می‌ساخت. در این کار موفق شد، اما خشمِ ناشی از آلوده‌شدنِ تصویرِ عشق در او تداوم یافت و دیری نپایید که تصورِ شخصی که می‌توانست جانشینِ مادر شود با این حالتِ عاطفی پیوند خورد.",
+      "en": "Reinstatement: This girl had been an involuntary witness to a love scene in which her mother had taken part. She had hidden her face, had stopped up her ears, and had done her utmost to forget it, as it disgusted her and would have made it impossible for her to remain with her mother, whom she loved tenderly. She succeeded in her efforts; but her anger at her idea of love having been defiled persisted within her, and this emotional state soon linked itself to the idea of a person who could take her mother’s place.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاح",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "fille",
+          "fa": "دختر",
+          "en": "girl"
+        },
+        {
+          "de": "témoin",
+          "fa": "شاهدِ",
+          "en": "witness"
+        },
+        {
+          "de": "involontaire",
+          "fa": "ناخواسته",
+          "en": "involuntary"
+        },
+        {
+          "de": "amoureux",
+          "fa": "عاشقانه",
+          "en": "love"
+        },
+        {
+          "de": "mère",
+          "fa": "مادرش",
+          "en": "mother"
+        },
+        {
+          "de": "visage",
+          "fa": "چهره‌اش",
+          "en": "face"
+        },
+        {
+          "de": "oreilles",
+          "fa": "گوش‌هایش",
+          "en": "ears"
+        },
+        {
+          "de": "oublier",
+          "fa": "فراموش‌کردنِ",
+          "en": "forget"
+        },
+        {
+          "de": "dégoûtait",
+          "fa": "منزجر",
+          "en": "disgusted"
+        },
+        {
+          "de": "impossibilité",
+          "fa": "ناممکن",
+          "en": "impossible"
+        },
+        {
+          "de": "mère",
+          "fa": "مادرش",
+          "en": "mother"
+        },
+        {
+          "de": "aimait",
+          "fa": "دوستش",
+          "en": "loved"
+        },
+        {
+          "de": "tendrement",
+          "fa": "به‌مهر",
+          "en": "tenderly"
+        },
+        {
+          "de": "réussit",
+          "fa": "موفق",
+          "en": "succeeded"
+        },
+        {
+          "de": "colère",
+          "fa": "خشمِ",
+          "en": "anger"
+        },
+        {
+          "de": "souillé",
+          "fa": "آلوده‌شدنِ",
+          "en": "defiled"
+        },
+        {
+          "de": "image",
+          "fa": "تصویرِ",
+          "en": "idea"
+        },
+        {
+          "de": "amour",
+          "fa": "عشق",
+          "en": "love"
+        },
+        {
+          "de": "persista",
+          "fa": "تداوم",
+          "en": "persisted"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی",
+          "en": "emotional state"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "personne",
+          "fa": "شخصی",
+          "en": "person"
+        },
+        {
+          "de": "remplacer",
+          "fa": "جانشینِ",
+          "en": "take her mother’s place"
+        },
+        {
+          "de": "s'était caché",
+          "fa": "پوشانده",
+          "en": "hidden"
+        },
+        {
+          "de": "bouché",
+          "fa": "گرفته",
+          "en": "stopped up"
+        },
+        {
+          "de": "la plus grande peine",
+          "fa": "نهایتِ کوشش",
+          "en": "utmost"
+        },
+        {
+          "de": "scène",
+          "fa": "صحنه",
+          "en": "scene"
+        },
+        {
+          "de": "rester",
+          "fa": "ماندن",
+          "en": "remain"
+        },
+        {
+          "de": "mais",
+          "fa": "اما",
+          "en": "but"
+        },
+        {
+          "de": "ne tarda pas",
+          "fa": "دیری نپایید",
+          "en": "soon"
+        },
+        {
+          "de": "s'associer",
+          "fa": "پیوند خورد",
+          "en": "linked itself"
+        }
+      ]
+    }
+  ]
+}
