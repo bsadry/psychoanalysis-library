@@ -5,8 +5,8 @@
   "year": 1895,
   "source_lang": "fr",
   "source": "Gesammelte Werke, Bd. 1, S. 345–353 (texte original français)",
-  "english_reference": "Revised Standard Edition, vol. 3, pp. 67–70 (بندهای ۱–۱۸)",
-  "status": "در دستِ تکمیل — بندهای ۱ تا ۱۸ از ۴۸ بندِ متنِ فرانسوی",
+  "english_reference": "Revised Standard Edition, vol. 3, pp. 67–72 (بندهای ۱–۳۶)",
+  "status": "در دستِ تکمیل — بندهای ۱ تا ۳۶ از ۴۸ بندِ متنِ فرانسوی",
   "total_paragraphs": 48,
   "paragraphs": [
     {
@@ -2176,6 +2176,2042 @@
           "de": "s'associer",
           "fa": "پیوند خورد",
           "en": "linked itself"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "de": "Obs. V. — Une jeune fille s'était presque complètement isolée en conséquence de la peur obsédante de l'incontinence des urines. Elle ne pouvait plus quitter sa chambre ou recevoir une visite sans avoir uriné nombre de fois.",
+      "fa": "مشاهده‌ی V ـ دختری جوان در نتیجه‌ی ترسِ وسواسی از بی‌اختیاریِ ادرار، تقریباً به‌کلی خود را منزوی کرده بود. او دیگر نمی‌توانست اتاقش را ترک کند یا پذیرایِ دیدارکننده‌ای باشد، بی‌آنکه بارها ادرار کرده باشد.",
+      "en": "Case 5. A girl had become almost completely isolated on account of an obsessional fear of incontinence of urine. She could no longer leave her room or receive visitors without having urinated a number of times.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "fille",
+          "fa": "دختری",
+          "en": "girl"
+        },
+        {
+          "de": "presque",
+          "fa": "تقریباً",
+          "en": "almost"
+        },
+        {
+          "de": "complètement",
+          "fa": "به‌کلی",
+          "en": "completely"
+        },
+        {
+          "de": "isolée",
+          "fa": "منزوی",
+          "en": "isolated"
+        },
+        {
+          "de": "en conséquence de",
+          "fa": "در نتیجه‌ی",
+          "en": "on account of"
+        },
+        {
+          "de": "peur",
+          "fa": "ترسِ",
+          "en": "fear"
+        },
+        {
+          "de": "obsédante",
+          "fa": "وسواسی",
+          "en": "obsessional"
+        },
+        {
+          "de": "incontinence",
+          "fa": "بی‌اختیاریِ",
+          "en": "incontinence"
+        },
+        {
+          "de": "urines",
+          "fa": "ادرار",
+          "en": "urine"
+        },
+        {
+          "de": "plus",
+          "fa": "دیگر",
+          "en": "no longer"
+        },
+        {
+          "de": "pouvait",
+          "fa": "نمی‌توانست",
+          "en": "could"
+        },
+        {
+          "de": "quitter",
+          "fa": "ترک",
+          "en": "leave"
+        },
+        {
+          "de": "chambre",
+          "fa": "اتاقش",
+          "en": "room"
+        },
+        {
+          "de": "recevoir",
+          "fa": "پذیرایِ",
+          "en": "receive"
+        },
+        {
+          "de": "visite",
+          "fa": "دیدارکننده‌ای",
+          "en": "visitors"
+        },
+        {
+          "de": "sans",
+          "fa": "بی‌آنکه",
+          "en": "without"
+        },
+        {
+          "de": "uriné",
+          "fa": "ادرار",
+          "en": "urinated"
+        },
+        {
+          "de": "nombre de fois",
+          "fa": "بارها",
+          "en": "a number of times"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "de": "Chez elle et en repos complet la peur n'existait pas.",
+      "fa": "در خانه‌ی خود و در حالتِ استراحتِ کامل، ترس وجود نداشت.",
+      "en": "When she was at home or entirely alone the fear did not trouble her.",
+      "trilingual": [
+        {
+          "de": "Chez elle",
+          "fa": "در خانه‌ی خود",
+          "en": "at home"
+        },
+        {
+          "de": "complet",
+          "fa": "کامل",
+          "en": "entirely"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "n'existait pas",
+          "fa": "وجود نداشت",
+          "en": "did not trouble her"
+        }
+      ],
+      "notes": [
+        "در این بند RSE عبارتِ فرانسویِ «در استراحتِ کامل» (en repos complet) را به‌صورتِ «کاملاً تنها» (entirely alone) برگردانده است."
+      ]
+    },
+    {
+      "id": "p21",
+      "de": "Redressement. — C'était une obsession de tentation ou de méfiance. Elle ne se méfiait pas de sa vessie mais de sa résistance contre une impulsion amoureuse. L'origine de l'obsession le montrait bien. Une fois, au théâtre, elle avait senti à la vue d'un homme qui lui plaisait une envie amoureuse accompagnée (comme toujours dans la pollution spontanée des femmes) de l'envie d'uriner. Elle fut obligée à quitter le théâtre, et de ce moment elle était en proie à la peur d'avoir la même sensation, mais l'envie d'uriner s'était substituée à l'envie amoureuse. Elle guérit complètement.",
+      "fa": "اصلاح ـ این وسواسی از جنسِ وسوسه یا بی‌اعتمادی بود. او نه به مثانه‌اش، بلکه به مقاومتِ خود در برابرِ تکانه‌ای عاشقانه بی‌اعتماد بود. منشأ وسواس، این امر را به‌خوبی نشان می‌داد. یک‌بار در تئاتر، با دیدنِ مردی که موردِ پسندش بود، میلی عاشقانه احساس کرده بود که با میل به ادرارکردن همراه بود (چنان‌که همواره در انزالِ خودبه‌خودیِ زنان روی می‌دهد). او ناچار شد تئاتر را ترک کند و از آن لحظه گرفتارِ ترس از داشتنِ همان احساس بود؛ اما میل به ادرارکردن جانشینِ میلِ عاشقانه شده بود. او به‌طورِ کامل درمان شد.¹",
+      "en": "Reinstatement: It was an obsession based on temptation or mistrust. She did not mistrust her bladder, but her resistance to erotic impulses. The origin of the obsession shows this clearly. Once, at the theatre, on seeing a man who attracted her, she had felt an erotic desire, accompanied (as spontaneous pollutions in women always are) by a desire to urinate. She was obliged to leave the theatre, and from that moment on she was prey to the fear of having the same sensation, but the desire to urinate had replaced the erotic one. She was completely cured.¹",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاح",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسی",
+          "en": "obsession"
+        },
+        {
+          "de": "tentation",
+          "fa": "وسوسه",
+          "en": "temptation"
+        },
+        {
+          "de": "méfiance",
+          "fa": "بی‌اعتمادی",
+          "en": "mistrust"
+        },
+        {
+          "de": "vessie",
+          "fa": "مثانه‌اش",
+          "en": "bladder"
+        },
+        {
+          "de": "résistance",
+          "fa": "مقاومتِ",
+          "en": "resistance"
+        },
+        {
+          "de": "impulsion",
+          "fa": "تکانه‌ای",
+          "en": "impulses"
+        },
+        {
+          "de": "amoureuse",
+          "fa": "عاشقانه",
+          "en": "erotic"
+        },
+        {
+          "de": "origine",
+          "fa": "منشأ",
+          "en": "origin"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواس",
+          "en": "obsession"
+        },
+        {
+          "de": "montrait",
+          "fa": "نشان",
+          "en": "shows"
+        },
+        {
+          "de": "bien",
+          "fa": "به‌خوبی",
+          "en": "clearly"
+        },
+        {
+          "de": "Une fois",
+          "fa": "یک‌بار",
+          "en": "Once"
+        },
+        {
+          "de": "théâtre",
+          "fa": "تئاتر",
+          "en": "theatre"
+        },
+        {
+          "de": "vue",
+          "fa": "دیدنِ",
+          "en": "seeing"
+        },
+        {
+          "de": "homme",
+          "fa": "مردی",
+          "en": "man"
+        },
+        {
+          "de": "plaisait",
+          "fa": "پسندش",
+          "en": "attracted"
+        },
+        {
+          "de": "envie",
+          "fa": "میلی",
+          "en": "desire"
+        },
+        {
+          "de": "amoureuse",
+          "fa": "عاشقانه",
+          "en": "erotic"
+        },
+        {
+          "de": "senti",
+          "fa": "احساس",
+          "en": "felt"
+        },
+        {
+          "de": "accompagnée",
+          "fa": "همراه",
+          "en": "accompanied"
+        },
+        {
+          "de": "toujours",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "pollution",
+          "fa": "انزالِ",
+          "en": "pollutions"
+        },
+        {
+          "de": "spontanée",
+          "fa": "خودبه‌خودیِ",
+          "en": "spontaneous"
+        },
+        {
+          "de": "femmes",
+          "fa": "زنان",
+          "en": "women"
+        },
+        {
+          "de": "uriner",
+          "fa": "ادرارکردن",
+          "en": "urinate"
+        },
+        {
+          "de": "obligée",
+          "fa": "ناچار",
+          "en": "obliged"
+        },
+        {
+          "de": "quitter",
+          "fa": "ترک",
+          "en": "leave"
+        },
+        {
+          "de": "théâtre",
+          "fa": "تئاتر",
+          "en": "theatre"
+        },
+        {
+          "de": "moment",
+          "fa": "لحظه",
+          "en": "moment"
+        },
+        {
+          "de": "en proie",
+          "fa": "گرفتارِ",
+          "en": "prey"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "même",
+          "fa": "همان",
+          "en": "same"
+        },
+        {
+          "de": "sensation",
+          "fa": "احساس",
+          "en": "sensation"
+        },
+        {
+          "de": "envie",
+          "fa": "میل",
+          "en": "desire"
+        },
+        {
+          "de": "uriner",
+          "fa": "ادرارکردن",
+          "en": "urinate"
+        },
+        {
+          "de": "substituée",
+          "fa": "جانشینِ",
+          "en": "replaced"
+        },
+        {
+          "de": "guérit",
+          "fa": "درمان",
+          "en": "cured"
+        },
+        {
+          "de": "complètement",
+          "fa": "کامل",
+          "en": "completely"
+        }
+      ],
+      "notes": [
+        "RSE ۱: این مورد نیز در مقاله‌ی پیشین (صص. ۵۲–۵۳) گزارش شده، اما با تعابیری اندکی متفاوت و با قطعیتِ کمتر درباره‌ی فیزیولوژیِ برانگیختگیِ جنسیِ زنان."
+      ]
+    },
+    {
+      "id": "p22",
+      "de": "Les observations énumérées, bien qu'elles montrent un degré variable de complexité, ont ceci de commun, qu'à l'idée originale (inconciliable) s'est substitué une autre idée, idée remplaçante. Dans les observations qui vont suivre maintenant, l'idée originale est aussi remplacée mais non par une autre idée; elle se trouve remplacée par des actes ou impulsions qui ont servi à l'origine comme soulagements ou procédés protecteurs, et qui maintenant se trouvent en association grotesque avec un état émotif qui ne leur convient pas, mais qui est resté le même, et aussi justifié qu'à l'origine.",
+      "fa": "مشاهداتِ برشمرده‌شده، هرچند درجاتِ متفاوتی از پیچیدگی را نشان می‌دهند، در این امر مشترک‌اند که تصورِ دیگری، یعنی تصوری جایگزین، جانشینِ تصورِ نخستین (آشتی‌ناپذیر) شده است. در مشاهداتی که اکنون در پی می‌آیند، تصورِ نخستین نیز جایگزین شده است، اما نه با تصوری دیگر؛ بلکه اعمال یا تکانه‌هایی جایگزینِ آن شده‌اند که در آغاز همچون تسکین‌دهنده‌ها یا شیوه‌های محافظتی عمل می‌کرده‌اند و اکنون به‌طرزی مضحک با حالتِ عاطفی‌ای پیوند یافته‌اند که با آن‌ها تناسب ندارد، اما به همان صورتِ پیشین مانده است و همچون آغاز موجه است.",
+      "en": "Although the cases I have enumerated show varying degrees of complexity, they have this in common: the original (incompatible) idea has been replaced by another idea, the substituted idea. In the cases which I now append, the original idea has been replaced, but not by another idea; it has been replaced by acts or impulses which originally served as measures of relief or as protective procedures, and are now grotesquely associated with an emotional state which does not fit them, but which has persisted unchanged, and which has remained as justifiable as it was at its origin.",
+      "trilingual": [
+        {
+          "de": "observations",
+          "fa": "مشاهداتِ",
+          "en": "cases"
+        },
+        {
+          "de": "énumérées",
+          "fa": "برشمرده‌شده",
+          "en": "enumerated"
+        },
+        {
+          "de": "montrent",
+          "fa": "نشان",
+          "en": "show"
+        },
+        {
+          "de": "degré",
+          "fa": "درجاتِ",
+          "en": "degrees"
+        },
+        {
+          "de": "variable",
+          "fa": "متفاوتی",
+          "en": "varying"
+        },
+        {
+          "de": "complexité",
+          "fa": "پیچیدگی",
+          "en": "complexity"
+        },
+        {
+          "de": "commun",
+          "fa": "مشترک‌اند",
+          "en": "common"
+        },
+        {
+          "de": "originale",
+          "fa": "نخستین",
+          "en": "original"
+        },
+        {
+          "de": "inconciliable",
+          "fa": "آشتی‌ناپذیر",
+          "en": "incompatible"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea",
+          "faOccurrence": 2
+        },
+        {
+          "de": "remplaçante",
+          "fa": "جایگزین",
+          "en": "substituted"
+        },
+        {
+          "de": "autre",
+          "fa": "دیگری",
+          "en": "another"
+        },
+        {
+          "de": "s'est substitué",
+          "fa": "جانشینِ",
+          "en": "replaced"
+        },
+        {
+          "de": "observations",
+          "fa": "مشاهداتی",
+          "en": "cases"
+        },
+        {
+          "de": "maintenant",
+          "fa": "اکنون",
+          "en": "now"
+        },
+        {
+          "de": "originale",
+          "fa": "نخستین",
+          "en": "original"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea",
+          "deOccurrence": 4,
+          "faOccurrence": 3,
+          "enOccurrence": 4
+        },
+        {
+          "de": "remplacée",
+          "fa": "جایگزین",
+          "en": "replaced"
+        },
+        {
+          "de": "autre",
+          "fa": "دیگر",
+          "en": "another"
+        },
+        {
+          "de": "actes",
+          "fa": "اعمال",
+          "en": "acts"
+        },
+        {
+          "de": "impulsions",
+          "fa": "تکانه‌هایی",
+          "en": "impulses"
+        },
+        {
+          "de": "servi",
+          "fa": "عمل",
+          "en": "served"
+        },
+        {
+          "de": "origine",
+          "fa": "آغاز",
+          "en": "originally"
+        },
+        {
+          "de": "soulagements",
+          "fa": "تسکین‌دهنده‌ها",
+          "en": "measures of relief"
+        },
+        {
+          "de": "procédés",
+          "fa": "شیوه‌های",
+          "en": "procedures"
+        },
+        {
+          "de": "protecteurs",
+          "fa": "محافظتی",
+          "en": "protective"
+        },
+        {
+          "de": "maintenant",
+          "fa": "اکنون",
+          "en": "now"
+        },
+        {
+          "de": "grotesque",
+          "fa": "مضحک",
+          "en": "grotesquely"
+        },
+        {
+          "de": "association",
+          "fa": "پیوند",
+          "en": "associated"
+        },
+        {
+          "de": "état émotif",
+          "fa": "حالتِ عاطفی‌ای",
+          "en": "emotional state"
+        },
+        {
+          "de": "convient pas",
+          "fa": "تناسب ندارد",
+          "en": "does not fit"
+        },
+        {
+          "de": "resté le même",
+          "fa": "به همان صورتِ پیشین مانده است",
+          "en": "persisted unchanged"
+        },
+        {
+          "de": "justifié",
+          "fa": "موجه",
+          "en": "justifiable"
+        },
+        {
+          "de": "origine",
+          "fa": "آغاز",
+          "en": "origin"
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "de": "Obs. VI. — Obsession d'arithmomanie. — Une femme avait contracté le besoin de compter toujours les planches du parquet, les marches de l'escalier, etc., ce qu'elle faisait dans un état d'angoisse ridicule.",
+      "fa": "مشاهده‌ی VI ـ وسواسِ شمارش (آریتمومانیا). ـ زنی دچارِ نیاز به شمارشِ همیشگیِ تخته‌های کف‌پوش، پله‌های پلکان و جز آن شده بود؛ کاری که در حالتی مضحک از دلهره انجام می‌داد.",
+      "en": "Case 6. Obsessional arithmomania. A woman found herself obliged to count the boards in the floor, the steps in the staircase, etc. – acts which she performed in a ridiculous state of anxiety [d’angoisse].",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Obsession",
+          "fa": "وسواسِ",
+          "en": "Obsessional"
+        },
+        {
+          "de": "arithmomanie",
+          "fa": "آریتمومانیا",
+          "en": "arithmomania"
+        },
+        {
+          "de": "femme",
+          "fa": "زنی",
+          "en": "woman"
+        },
+        {
+          "de": "compter",
+          "fa": "شمارشِ",
+          "en": "count"
+        },
+        {
+          "de": "planches",
+          "fa": "تخته‌های",
+          "en": "boards"
+        },
+        {
+          "de": "parquet",
+          "fa": "کف‌پوش",
+          "en": "floor"
+        },
+        {
+          "de": "marches",
+          "fa": "پله‌های",
+          "en": "steps"
+        },
+        {
+          "de": "escalier",
+          "fa": "پلکان",
+          "en": "staircase"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        },
+        {
+          "de": "faisait",
+          "fa": "انجام",
+          "en": "performed"
+        },
+        {
+          "de": "état",
+          "fa": "حالتی",
+          "en": "state"
+        },
+        {
+          "de": "angoisse",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "ridicule",
+          "fa": "مضحک",
+          "en": "ridiculous"
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "de": "Redressement. — Elle avait commencé à compter pour se distraire de ses idées obsédantes (de tentation). Elle y avait réussi, mais l'impulsion de compter s'était substituée à l'obsession primitive.",
+      "fa": "اصلاح ـ او شمارش را آغاز کرده بود تا حواسش را از تصوراتِ وسواسی‌اش² (تصوراتِ وسوسه) منحرف کند. در این کار موفق شده بود، اما تکانه‌ی شمارش جانشینِ وسواسِ نخستین شده بود.",
+      "en": "Reinstatement: She had begun the counting in order to distract her mind from obsessional ideas [ideés obsedantes]² (of temptation). She had succeeded in doing so, but the impulse to count had replaced the original obsession.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاح",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "commencé",
+          "fa": "آغاز",
+          "en": "begun"
+        },
+        {
+          "de": "compter",
+          "fa": "شمارش",
+          "en": "counting"
+        },
+        {
+          "de": "distraire",
+          "fa": "منحرف",
+          "en": "distract"
+        },
+        {
+          "de": "idées",
+          "fa": "تصوراتِ",
+          "en": "ideas"
+        },
+        {
+          "de": "obsédantes",
+          "fa": "وسواسی‌اش",
+          "en": "obsessional"
+        },
+        {
+          "de": "tentation",
+          "fa": "وسوسه",
+          "en": "temptation"
+        },
+        {
+          "de": "réussi",
+          "fa": "موفق",
+          "en": "succeeded"
+        },
+        {
+          "de": "mais",
+          "fa": "اما",
+          "en": "but"
+        },
+        {
+          "de": "impulsion",
+          "fa": "تکانه‌ی",
+          "en": "impulse"
+        },
+        {
+          "de": "compter",
+          "fa": "شمارش",
+          "en": "count"
+        },
+        {
+          "de": "substituée",
+          "fa": "جانشینِ",
+          "en": "replaced"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواسِ",
+          "en": "obsession"
+        },
+        {
+          "de": "primitive",
+          "fa": "نخستین",
+          "en": "original"
+        }
+      ],
+      "notes": [
+        "RSE ۲: بنگرید به یادداشتِ ویراستاران، ص. ۶۶."
+      ]
+    },
+    {
+      "id": "p25",
+      "de": "Obs. VII. — Obsession de «Grübelsucht» (folie de spéculation). Une femme souffrait d'attaques de cette obsession, qui ne cessaient qu'aux temps de maladie, pour faire place à des peurs hypochondriaques. Le sujet de l'attaque était ou une partie du corps ou une fonction, par exemple, la respiration: Pourquoi faut-il respirer? Si je ne voulais pas respirer? etc.",
+      "fa": "مشاهده‌ی VII ـ وسواسِ «Grübelsucht» (جنونِ غور و تأمل).³ زنی از حملاتِ این وسواس رنج می‌برد که تنها در هنگامِ بیماری متوقف می‌شدند و جایِ خود را به ترس‌های خودبیمارانگارانه می‌دادند. موضوعِ حمله، یا بخشی از بدن بود یا کارکردی از آن؛ برای مثال تنفس: چرا باید نفس کشید؟ اگر نخواهم نفس بکشم چه؟ و جز آن.",
+      "en": "Case 7. Obsessional brooding and speculating (Grübelsucht)³. A woman suffered from attacks of this obsession which ceased only when she was ill, and then gave place to hypochondriacal fears. The theme of her worry was always a part or function of her body; for example, respiration: ‘Why must I breathe? Suppose I didn’t want to breathe?’ etc.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Obsession",
+          "fa": "وسواسِ",
+          "en": "Obsessional"
+        },
+        {
+          "de": "Grübelsucht",
+          "fa": "Grübelsucht",
+          "en": "Grübelsucht"
+        },
+        {
+          "de": "femme",
+          "fa": "زنی",
+          "en": "woman"
+        },
+        {
+          "de": "souffrait",
+          "fa": "رنج",
+          "en": "suffered"
+        },
+        {
+          "de": "attaques",
+          "fa": "حملاتِ",
+          "en": "attacks"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواس",
+          "en": "obsession"
+        },
+        {
+          "de": "cessaient",
+          "fa": "متوقف",
+          "en": "ceased"
+        },
+        {
+          "de": "maladie",
+          "fa": "بیماری",
+          "en": "ill"
+        },
+        {
+          "de": "faire place",
+          "fa": "جایِ خود را",
+          "en": "gave place"
+        },
+        {
+          "de": "peurs",
+          "fa": "ترس‌های",
+          "en": "fears"
+        },
+        {
+          "de": "hypochondriaques",
+          "fa": "خودبیمارانگارانه",
+          "en": "hypochondriacal"
+        },
+        {
+          "de": "sujet",
+          "fa": "موضوعِ",
+          "en": "theme"
+        },
+        {
+          "de": "partie",
+          "fa": "بخشی",
+          "en": "part"
+        },
+        {
+          "de": "corps",
+          "fa": "بدن",
+          "en": "body"
+        },
+        {
+          "de": "fonction",
+          "fa": "کارکردی",
+          "en": "function"
+        },
+        {
+          "de": "exemple",
+          "fa": "مثال",
+          "en": "example"
+        },
+        {
+          "de": "respiration",
+          "fa": "تنفس",
+          "en": "respiration"
+        },
+        {
+          "de": "Pourquoi",
+          "fa": "چرا",
+          "en": "Why"
+        },
+        {
+          "de": "respirer",
+          "fa": "نفس کشید",
+          "en": "breathe"
+        },
+        {
+          "de": "voulais",
+          "fa": "نخواهم",
+          "en": "want"
+        },
+        {
+          "de": "respirer",
+          "fa": "نفس بکشم",
+          "en": "breathe"
+        },
+        {
+          "de": "etc.",
+          "fa": "جز آن",
+          "en": "etc."
+        }
+      ],
+      "notes": [
+        "RSE ۳: Grübelsucht در اصلِ فرانسوی نیز به آلمانی آمده است."
+      ]
+    },
+    {
+      "id": "p26",
+      "de": "Redressement. — Tout d'abord elle avait souffert de la peur de devenir folle, phobie hypochondriaque assez commune chez les femmes non satisfaites par leur mari, comme elle l'était. Pour s'assurer qu'elle n'allait pas devenir folle, qu'elle jouissait encore de son intelligence, elle avait commencé à se poser des questions, à s'occuper de problèmes sérieux. Cela la tranquillisait d'abord, mais avec le temps cette habitude de la spéculation se substituait à la phobie. Depuis plus de quinze ans des périodes de peur (pathophobie) et de folie de spéculation alternaient chez elle.",
+      "fa": "اصلاح ـ او در آغاز از ترسِ دیوانه‌شدن رنج می‌برد؛ فوبیایی خودبیمارانگارانه که در میانِ زنانی که از سویِ شوهرانشان ارضا نمی‌شوند نسبتاً شایع است، چنان‌که در موردِ او نیز چنین بود. برای اطمینان‌یافتن از اینکه دیوانه نمی‌شود و هنوز از قوّه‌ی عقلانیِ خود برخوردار است، آغاز کرده بود به طرحِ پرسش‌هایی برای خود و پرداختن به مسائلِ جدّی. این کار در آغاز آرامش می‌بخشید، اما با گذشتِ زمان این عادتِ غور و تأمل جانشینِ فوبیا می‌شد. بیش از پانزده سال بود که دوره‌های ترس (بیماری‌هراسی) و جنونِ غور و تأمل به‌تناوب در او پدیدار می‌شدند.",
+      "en": "Reinstatement: At the very beginning she had suffered from the fear of becoming insane, a hypochondriacal phobia common enough among women who are not satisfied by their husbands, as she was not. To assure herself that she was not going mad, that she was still in possession of her mental faculties, she had begun to ask herself questions and concern herself with serious problems. This calmed her at first, but with time the habit of speculation replaced the phobia. For more than fifteen years, periods of fear (pathophobia) and of obsessive speculating had alternated in her.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاح",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "d'abord",
+          "fa": "آغاز",
+          "en": "beginning"
+        },
+        {
+          "de": "souffert",
+          "fa": "رنج",
+          "en": "suffered"
+        },
+        {
+          "de": "peur",
+          "fa": "ترسِ",
+          "en": "fear"
+        },
+        {
+          "de": "devenir folle",
+          "fa": "دیوانه‌شدن",
+          "en": "becoming insane"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیایی",
+          "en": "phobia"
+        },
+        {
+          "de": "hypochondriaque",
+          "fa": "خودبیمارانگارانه",
+          "en": "hypochondriacal"
+        },
+        {
+          "de": "commune",
+          "fa": "شایع",
+          "en": "common"
+        },
+        {
+          "de": "assez",
+          "fa": "نسبتاً",
+          "en": "enough"
+        },
+        {
+          "de": "femmes",
+          "fa": "زنانی",
+          "en": "women"
+        },
+        {
+          "de": "satisfaites",
+          "fa": "ارضا",
+          "en": "satisfied"
+        },
+        {
+          "de": "mari",
+          "fa": "شوهرانشان",
+          "en": "husbands"
+        },
+        {
+          "de": "s'assurer",
+          "fa": "اطمینان‌یافتن",
+          "en": "assure"
+        },
+        {
+          "de": "devenir folle",
+          "fa": "دیوانه نمی‌شود",
+          "en": "going mad"
+        },
+        {
+          "de": "encore",
+          "fa": "هنوز",
+          "en": "still"
+        },
+        {
+          "de": "intelligence",
+          "fa": "قوّه‌ی عقلانیِ",
+          "en": "mental faculties"
+        },
+        {
+          "de": "commencé",
+          "fa": "آغاز",
+          "en": "begun"
+        },
+        {
+          "de": "questions",
+          "fa": "پرسش‌هایی",
+          "en": "questions"
+        },
+        {
+          "de": "s'occuper",
+          "fa": "پرداختن",
+          "en": "concern"
+        },
+        {
+          "de": "problèmes",
+          "fa": "مسائلِ",
+          "en": "problems"
+        },
+        {
+          "de": "sérieux",
+          "fa": "جدّی",
+          "en": "serious"
+        },
+        {
+          "de": "tranquillisait",
+          "fa": "آرامش می‌بخشید",
+          "en": "calmed"
+        },
+        {
+          "de": "temps",
+          "fa": "زمان",
+          "en": "time"
+        },
+        {
+          "de": "habitude",
+          "fa": "عادتِ",
+          "en": "habit"
+        },
+        {
+          "de": "spéculation",
+          "fa": "غور و تأمل",
+          "en": "speculation"
+        },
+        {
+          "de": "substituait",
+          "fa": "جانشینِ",
+          "en": "replaced"
+        },
+        {
+          "de": "phobie",
+          "fa": "فوبیا",
+          "en": "phobia"
+        },
+        {
+          "de": "plus",
+          "fa": "بیش",
+          "en": "more"
+        },
+        {
+          "de": "quinze",
+          "fa": "پانزده",
+          "en": "fifteen"
+        },
+        {
+          "de": "ans",
+          "fa": "سال",
+          "en": "years"
+        },
+        {
+          "de": "périodes",
+          "fa": "دوره‌های",
+          "en": "periods"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "pathophobie",
+          "fa": "بیماری‌هراسی",
+          "en": "pathophobia"
+        },
+        {
+          "de": "folie de spéculation",
+          "fa": "جنونِ غور و تأمل",
+          "en": "obsessive speculating"
+        },
+        {
+          "de": "alternaient",
+          "fa": "به‌تناوب",
+          "en": "alternated"
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "de": "Obs. VIII. — Folie du doute. — Plusieurs cas, qui montraient les symptômes typiques de cette obsession, mais qui s'expliquaient bien simplement. Ces personnes avaient souffert ou souffraient encore d'obsessions diverses, et la conscience de ce que l'obsession les avait dérangées dans toutes leurs actions et interrompu maintes fois le cours de leurs pensées provoquait un doute légitime de la fidélité de leur mémoire. Chacun de nous verra chanceler son assurance et sera obligé de relire une lettre ou de refaire un compte si son attention a été distraite plusieurs fois pendant l'exécution de l'acte. Le doute est une conséquence bien logique de la présence des obsessions.",
+      "fa": "مشاهده‌ی VIII ـ جنونِ تردید. ـ چندین مورد که نشانه‌های نمونه‌وارِ این وسواس را نشان می‌دادند، اما به‌سادگی تبیین می‌شدند. این اشخاص از وسواس‌های گوناگون رنج برده بودند یا همچنان رنج می‌بردند، و آگاهی از اینکه وسواس در همه‌ی اعمالشان اخلال کرده و بارها جریانِ افکارشان را گسسته بود، تردیدی موجه در موردِ قابلِ اعتماد بودنِ حافظه‌شان برمی‌انگیخت. اطمینانِ هر یک از ما متزلزل خواهد شد و ناچار خواهیم بود نامه‌ای را دوباره بخوانیم یا محاسبه‌ای را از نو انجام دهیم، اگر در حینِ انجامِ آن عمل چند بار توجه‌مان منحرف شده باشد. تردید پیامدی کاملاً منطقی از حضورِ وسواس‌هاست.",
+      "en": "Case 8. Folie du doute. Several cases showed the typical symptoms of this obsession but were explained very simply. These persons had suffered or were still suffering from various obsessions, and the knowledge that the obsessions had disturbed all their acts and had frequently interrupted their train of thought provoked a legitimate doubt about the reliability of their memory. The confidence of each one of us is shaken, and we all of us have to re-read a letter or repeat a calculation if our attention has been distracted several times during the performance of the act. Doubt is a quite logical result when obsessions are present.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Folie du doute",
+          "fa": "جنونِ تردید",
+          "en": "Folie du doute"
+        },
+        {
+          "de": "Plusieurs",
+          "fa": "چندین",
+          "en": "Several"
+        },
+        {
+          "de": "cas",
+          "fa": "مورد",
+          "en": "cases"
+        },
+        {
+          "de": "montraient",
+          "fa": "نشان",
+          "en": "showed"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌های",
+          "en": "symptoms"
+        },
+        {
+          "de": "typiques",
+          "fa": "نمونه‌وارِ",
+          "en": "typical"
+        },
+        {
+          "de": "obsession",
+          "fa": "وسواس",
+          "en": "obsession"
+        },
+        {
+          "de": "s'expliquaient",
+          "fa": "تبیین",
+          "en": "explained"
+        },
+        {
+          "de": "simplement",
+          "fa": "به‌سادگی",
+          "en": "simply"
+        },
+        {
+          "de": "personnes",
+          "fa": "اشخاص",
+          "en": "persons"
+        },
+        {
+          "de": "souffert",
+          "fa": "رنج",
+          "en": "suffered"
+        },
+        {
+          "de": "souffraient",
+          "fa": "رنج",
+          "en": "suffering"
+        },
+        {
+          "de": "encore",
+          "fa": "همچنان",
+          "en": "still"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌های",
+          "en": "obsessions"
+        },
+        {
+          "de": "diverses",
+          "fa": "گوناگون",
+          "en": "various"
+        },
+        {
+          "de": "conscience",
+          "fa": "آگاهی",
+          "en": "knowledge"
+        },
+        {
+          "de": "dérangées",
+          "fa": "اخلال",
+          "en": "disturbed"
+        },
+        {
+          "de": "toutes",
+          "fa": "همه‌ی",
+          "en": "all"
+        },
+        {
+          "de": "actions",
+          "fa": "اعمالشان",
+          "en": "acts"
+        },
+        {
+          "de": "interrompu",
+          "fa": "گسسته",
+          "en": "interrupted"
+        },
+        {
+          "de": "maintes fois",
+          "fa": "بارها",
+          "en": "frequently"
+        },
+        {
+          "de": "cours",
+          "fa": "جریانِ",
+          "en": "train"
+        },
+        {
+          "de": "pensées",
+          "fa": "افکارشان",
+          "en": "thought"
+        },
+        {
+          "de": "provoquait",
+          "fa": "برمی‌انگیخت",
+          "en": "provoked"
+        },
+        {
+          "de": "doute",
+          "fa": "تردیدی",
+          "en": "doubt"
+        },
+        {
+          "de": "légitime",
+          "fa": "موجه",
+          "en": "legitimate"
+        },
+        {
+          "de": "fidélité",
+          "fa": "قابلِ اعتماد بودنِ",
+          "en": "reliability"
+        },
+        {
+          "de": "mémoire",
+          "fa": "حافظه‌شان",
+          "en": "memory"
+        },
+        {
+          "de": "Chacun",
+          "fa": "هر یک",
+          "en": "each one"
+        },
+        {
+          "de": "assurance",
+          "fa": "اطمینانِ",
+          "en": "confidence"
+        },
+        {
+          "de": "chanceler",
+          "fa": "متزلزل",
+          "en": "shaken"
+        },
+        {
+          "de": "relire",
+          "fa": "دوباره بخوانیم",
+          "en": "re-read"
+        },
+        {
+          "de": "lettre",
+          "fa": "نامه‌ای",
+          "en": "letter"
+        },
+        {
+          "de": "refaire",
+          "fa": "از نو انجام دهیم",
+          "en": "repeat"
+        },
+        {
+          "de": "compte",
+          "fa": "محاسبه‌ای",
+          "en": "calculation"
+        },
+        {
+          "de": "attention",
+          "fa": "توجه‌مان",
+          "en": "attention"
+        },
+        {
+          "de": "distraite",
+          "fa": "منحرف",
+          "en": "distracted"
+        },
+        {
+          "de": "plusieurs fois",
+          "fa": "چند بار",
+          "en": "several times"
+        },
+        {
+          "de": "exécution",
+          "fa": "انجامِ",
+          "en": "performance"
+        },
+        {
+          "de": "acte",
+          "fa": "عمل",
+          "en": "act"
+        },
+        {
+          "de": "doute",
+          "fa": "تردید",
+          "en": "Doubt"
+        },
+        {
+          "de": "conséquence",
+          "fa": "پیامدی",
+          "en": "result"
+        },
+        {
+          "de": "logique",
+          "fa": "منطقی",
+          "en": "logical"
+        },
+        {
+          "de": "présence",
+          "fa": "حضورِ",
+          "en": "present"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌هاست",
+          "en": "obsessions"
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "de": "Obs. IX. — Folie du doute (hésitation). — La fille de l'obs. IV était devenue extrêmement lente dans toutes les actions de la vie ordinaire, particulièrement dans sa toilette. Il lui fallait des heures pour nouer les cordons de ses souliers ou pour se nettoyer les ongles des mains. Elle donnait comme explication qu'elle ne pouvait faire sa toilette ni pendant que les pensées obsédantes la préoccupaient, ni immédiatement après de sorte qu'elle s'était accoutumée à attendre un temps déterminé après chaque retour de l'idée obsédante.",
+      "fa": "مشاهده‌ی IX ـ جنونِ تردید (دودلی). ـ دخترِ مشاهده‌ی IV در همه‌ی اعمالِ زندگیِ روزمره، به‌ویژه در نظافت و آراستگیِ خود، به‌شدّت کند شده بود. ساعت‌ها زمان لازم داشت تا بندهای کفش‌هایش را گره بزند یا ناخن‌های دست‌هایش را تمیز کند. در توضیح می‌گفت که نه در هنگامی که افکارِ وسواسی ذهنش را مشغول می‌کردند می‌توانست به آراستگیِ خود بپردازد و نه بلافاصله پس از آن؛ به‌گونه‌ای که عادت کرده بود پس از هر بار بازگشتِ تصورِ وسواسی، مدتِ معیّنی صبر کند.",
+      "en": "Case 9. Folie du doute. (Hesitation.) The girl in Case 4 had become extremely slow in the performance of all her everyday actions, particularly in her toilet. She took hours to tie her shoelaces or to clean her fingernails. By way of explanation she said she could not make her toilet while the obsessional ideas were occupying her, nor immediately afterwards. As a result, she had become accustomed to wait a definite length of time after each return of the obsessional idea.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Folie du doute",
+          "fa": "جنونِ تردید",
+          "en": "Folie du doute"
+        },
+        {
+          "de": "hésitation",
+          "fa": "دودلی",
+          "en": "Hesitation"
+        },
+        {
+          "de": "fille",
+          "fa": "دخترِ",
+          "en": "girl"
+        },
+        {
+          "de": "extrêmement",
+          "fa": "به‌شدّت",
+          "en": "extremely"
+        },
+        {
+          "de": "lente",
+          "fa": "کند",
+          "en": "slow"
+        },
+        {
+          "de": "toutes",
+          "fa": "همه‌ی",
+          "en": "all"
+        },
+        {
+          "de": "actions",
+          "fa": "اعمالِ",
+          "en": "actions"
+        },
+        {
+          "de": "vie ordinaire",
+          "fa": "زندگیِ روزمره",
+          "en": "everyday"
+        },
+        {
+          "de": "particulièrement",
+          "fa": "به‌ویژه",
+          "en": "particularly"
+        },
+        {
+          "de": "toilette",
+          "fa": "آراستگیِ",
+          "en": "toilet"
+        },
+        {
+          "de": "heures",
+          "fa": "ساعت‌ها",
+          "en": "hours"
+        },
+        {
+          "de": "nouer",
+          "fa": "گره بزند",
+          "en": "tie"
+        },
+        {
+          "de": "cordons de ses souliers",
+          "fa": "بندهای کفش‌هایش",
+          "en": "shoelaces"
+        },
+        {
+          "de": "nettoyer",
+          "fa": "تمیز",
+          "en": "clean"
+        },
+        {
+          "de": "ongles des mains",
+          "fa": "ناخن‌های دست‌هایش",
+          "en": "fingernails"
+        },
+        {
+          "de": "explication",
+          "fa": "توضیح",
+          "en": "explanation"
+        },
+        {
+          "de": "pouvait",
+          "fa": "می‌توانست",
+          "en": "could"
+        },
+        {
+          "de": "pensées",
+          "fa": "افکارِ",
+          "en": "ideas"
+        },
+        {
+          "de": "obsédantes",
+          "fa": "وسواسی",
+          "en": "obsessional"
+        },
+        {
+          "de": "préoccupaient",
+          "fa": "مشغول",
+          "en": "occupying"
+        },
+        {
+          "de": "toilette",
+          "fa": "آراستگیِ",
+          "en": "toilet"
+        },
+        {
+          "de": "immédiatement",
+          "fa": "بلافاصله",
+          "en": "immediately"
+        },
+        {
+          "de": "après",
+          "fa": "پس از آن",
+          "en": "afterwards"
+        },
+        {
+          "de": "accoutumée",
+          "fa": "عادت",
+          "en": "accustomed"
+        },
+        {
+          "de": "attendre",
+          "fa": "صبر",
+          "en": "wait"
+        },
+        {
+          "de": "temps",
+          "fa": "مدتِ",
+          "en": "length of time"
+        },
+        {
+          "de": "déterminé",
+          "fa": "معیّنی",
+          "en": "definite"
+        },
+        {
+          "de": "chaque",
+          "fa": "هر بار",
+          "en": "each"
+        },
+        {
+          "de": "retour",
+          "fa": "بازگشتِ",
+          "en": "return"
+        },
+        {
+          "de": "idée",
+          "fa": "تصورِ",
+          "en": "idea"
+        },
+        {
+          "de": "obsédante",
+          "fa": "وسواسی",
+          "en": "obsessional"
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "de": "Obs. X. — Folie du doute, crainte des papiers. — Une jeune femme, qui avait souffert des scrupules après avoir écrit une lettre, et qui dans ce même temps ramassait tous les papiers qu'elle voyait, donnait comme explication l'aveu d'un amour que jadis elle ne voulait pas confesser.",
+      "fa": "مشاهده‌ی X ـ جنونِ تردید، ترس از کاغذها. ـ زنِ جوانی که پس از نوشتنِ نامه‌ای از دل‌نگرانی‌های وسواسی رنج برده بود و در همان حال همه‌ی کاغذهایی را که می‌دید جمع می‌کرد، در مقامِ توضیح به عشقی اعتراف کرد که پیش‌تر نمی‌خواست به آن اقرار کند.",
+      "en": "Case 10. Folie du doute. (Fear of scraps of paper.) A young woman had suffered from scruples after having written a letter; at the same time she collected all the pieces of paper she saw. She explained this by confessing to a love which she had formerly refused to admit.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Folie du doute",
+          "fa": "جنونِ تردید",
+          "en": "Folie du doute"
+        },
+        {
+          "de": "crainte",
+          "fa": "ترس",
+          "en": "Fear"
+        },
+        {
+          "de": "papiers",
+          "fa": "کاغذها",
+          "en": "scraps of paper"
+        },
+        {
+          "de": "jeune",
+          "fa": "جوانی",
+          "en": "young"
+        },
+        {
+          "de": "femme",
+          "fa": "زنِ",
+          "en": "woman"
+        },
+        {
+          "de": "souffert",
+          "fa": "رنج",
+          "en": "suffered"
+        },
+        {
+          "de": "scrupules",
+          "fa": "دل‌نگرانی‌های وسواسی",
+          "en": "scruples"
+        },
+        {
+          "de": "après",
+          "fa": "پس از",
+          "en": "after"
+        },
+        {
+          "de": "écrit",
+          "fa": "نوشتنِ",
+          "en": "written"
+        },
+        {
+          "de": "lettre",
+          "fa": "نامه‌ای",
+          "en": "letter"
+        },
+        {
+          "de": "même temps",
+          "fa": "همان حال",
+          "en": "same time"
+        },
+        {
+          "de": "ramassait",
+          "fa": "جمع",
+          "en": "collected"
+        },
+        {
+          "de": "tous",
+          "fa": "همه‌ی",
+          "en": "all"
+        },
+        {
+          "de": "papiers",
+          "fa": "کاغذهایی",
+          "en": "pieces of paper"
+        },
+        {
+          "de": "voyait",
+          "fa": "می‌دید",
+          "en": "saw"
+        },
+        {
+          "de": "explication",
+          "fa": "توضیح",
+          "en": "explained"
+        },
+        {
+          "de": "aveu",
+          "fa": "اعتراف",
+          "en": "confessing"
+        },
+        {
+          "de": "amour",
+          "fa": "عشقی",
+          "en": "love"
+        },
+        {
+          "de": "jadis",
+          "fa": "پیش‌تر",
+          "en": "formerly"
+        },
+        {
+          "de": "confesser",
+          "fa": "اقرار",
+          "en": "admit"
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "de": "À force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par la peur que ce nom se serait glissé sous sa plume, qu'elle l'aurait tracé sur quelque bout de papier dans une minute pensive.¹",
+      "fa": "از بس که نامِ محبوبش را بی‌وقفه برای خود تکرار می‌کرد، ترس بر او مستولی شد که مبادا این نام از زیرِ قلمش لغزیده باشد و در لحظه‌ای غرقِ فکر، آن را بر تکه‌ای کاغذ نوشته باشد.¹",
+      "en": "As a result of constantly repeating her lover’s name, she was seized with a fear that the name might have slipped off the end of her pen, that she might have written it upon some scrap of paper in a pensive moment.¹",
+      "trilingual": [
+        {
+          "de": "répéter",
+          "fa": "تکرار",
+          "en": "repeating"
+        },
+        {
+          "de": "sans cesse",
+          "fa": "بی‌وقفه",
+          "en": "constantly"
+        },
+        {
+          "de": "nom",
+          "fa": "نامِ",
+          "en": "name"
+        },
+        {
+          "de": "bien-aimé",
+          "fa": "محبوبش",
+          "en": "lover’s"
+        },
+        {
+          "de": "saisie",
+          "fa": "مستولی",
+          "en": "seized"
+        },
+        {
+          "de": "peur",
+          "fa": "ترس",
+          "en": "fear"
+        },
+        {
+          "de": "nom",
+          "fa": "نام",
+          "en": "name"
+        },
+        {
+          "de": "glissé",
+          "fa": "لغزیده",
+          "en": "slipped"
+        },
+        {
+          "de": "plume",
+          "fa": "قلمش",
+          "en": "pen"
+        },
+        {
+          "de": "tracé",
+          "fa": "نوشته",
+          "en": "written"
+        },
+        {
+          "de": "bout",
+          "fa": "تکه‌ای",
+          "en": "scrap"
+        },
+        {
+          "de": "papier",
+          "fa": "کاغذ",
+          "en": "paper"
+        },
+        {
+          "de": "minute",
+          "fa": "لحظه‌ای",
+          "en": "moment"
+        },
+        {
+          "de": "pensive",
+          "fa": "غرقِ فکر",
+          "en": "pensive"
+        }
+      ],
+      "notes": [
+        "GW ۱: همچنین بنگرید به ترانه‌ی عامیانه‌ی آلمانی: Auf jedes weiße Blatt Papier möcht ich es schreiben: / Dein ist mein Herz und soll es ewig, ewig bleiben. (بر هر برگِ سفیدِ کاغذ می‌خواهم بنویسم: دلِ من از آنِ توست و تا ابد، تا ابد از آنِ تو خواهد ماند.)",
+        "RSE ۱: همین دو مصراع، با اندکی تفاوت، در «بی‌تابی» (Ungeduld)، از چرخه‌ی اشعارِ Die schöne Müllerin اثرِ ویلهلم مولر آمده است که شوبرت بر آن موسیقی ساخته است."
+      ]
+    },
+    {
+      "id": "p31",
+      "de": "Obs. XI. — Mysophobie. — Une femme qui se lavait les mains cent fois par jour et ne touchait les loquets des portes que du coude.",
+      "fa": "مشاهده‌ی XI ـ میزوفوبیا (آلودگی‌هراسی). ـ زنی که دست‌هایش را روزی صد بار می‌شست و دستگیره‌های درها را تنها با آرنجش لمس می‌کرد.",
+      "en": "Case 11. Mysophobia. [Fear of dirt.] A woman kept washing her hands constantly and touched door handles only with her elbow.",
+      "trilingual": [
+        {
+          "de": "Obs.",
+          "fa": "مشاهده‌ی",
+          "en": "Case"
+        },
+        {
+          "de": "Mysophobie",
+          "fa": "میزوفوبیا",
+          "en": "Mysophobia"
+        },
+        {
+          "de": "femme",
+          "fa": "زنی",
+          "en": "woman"
+        },
+        {
+          "de": "lavait",
+          "fa": "می‌شست",
+          "en": "washing"
+        },
+        {
+          "de": "mains",
+          "fa": "دست‌هایش",
+          "en": "hands"
+        },
+        {
+          "de": "touchait",
+          "fa": "لمس",
+          "en": "touched"
+        },
+        {
+          "de": "loquets",
+          "fa": "دستگیره‌های",
+          "en": "handles"
+        },
+        {
+          "de": "portes",
+          "fa": "درها",
+          "en": "door"
+        },
+        {
+          "de": "coude",
+          "fa": "آرنجش",
+          "en": "elbow"
+        },
+        {
+          "de": "que",
+          "fa": "تنها",
+          "en": "only"
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "de": "Redressement. — C'était le cas de Lady Macbeth. Les lavages étaient symboliques et destinés à substituer la pureté physique à la pureté morale qu'elle regrettait avoir perdue. Elle se tourmentait de remords pour une infidélité conjugale dont elle avait décidé de chasser le souvenir. Elle se lavait aussi les parties génitales.",
+      "fa": "اصلاح ـ این همان موردِ لیدی مکبث بود. شست‌وشوها نمادین بودند و به این مقصود انجام می‌گرفتند که پاکیِ جسمانی را جانشینِ پاکیِ اخلاقی‌ای کنند که زن از ازدست‌دادنش افسوس می‌خورد. او از پشیمانی بابتِ بی‌وفاییِ زناشویی‌ای که تصمیم گرفته بود خاطره‌اش را براند، خود را عذاب می‌داد.¹ او اندام‌های تناسلی‌اش را نیز می‌شست.",
+      "en": "Reinstatement: It was the case of Lady Macbeth. The washing was symbolic, designed to replace by physical purity the moral purity which she regretted having lost. She tormented herself with remorse for conjugal infidelity, the memory of which she had resolved to banish from her mind.¹ In addition, she used to wash her genitals.",
+      "trilingual": [
+        {
+          "de": "Redressement",
+          "fa": "اصلاح",
+          "en": "Reinstatement"
+        },
+        {
+          "de": "cas",
+          "fa": "موردِ",
+          "en": "case"
+        },
+        {
+          "de": "Lady Macbeth",
+          "fa": "لیدی مکبث",
+          "en": "Lady Macbeth"
+        },
+        {
+          "de": "lavages",
+          "fa": "شست‌وشوها",
+          "en": "washing"
+        },
+        {
+          "de": "symboliques",
+          "fa": "نمادین",
+          "en": "symbolic"
+        },
+        {
+          "de": "destinés",
+          "fa": "مقصود",
+          "en": "designed"
+        },
+        {
+          "de": "substituer",
+          "fa": "جانشینِ",
+          "en": "replace"
+        },
+        {
+          "de": "pureté",
+          "fa": "پاکیِ",
+          "en": "purity"
+        },
+        {
+          "de": "physique",
+          "fa": "جسمانی",
+          "en": "physical"
+        },
+        {
+          "de": "pureté",
+          "fa": "پاکیِ",
+          "en": "purity"
+        },
+        {
+          "de": "morale",
+          "fa": "اخلاقی‌ای",
+          "en": "moral"
+        },
+        {
+          "de": "regrettait",
+          "fa": "افسوس",
+          "en": "regretted"
+        },
+        {
+          "de": "perdue",
+          "fa": "ازدست‌دادنش",
+          "en": "lost"
+        },
+        {
+          "de": "tourmentait",
+          "fa": "عذاب",
+          "en": "tormented"
+        },
+        {
+          "de": "remords",
+          "fa": "پشیمانی",
+          "en": "remorse"
+        },
+        {
+          "de": "infidélité",
+          "fa": "بی‌وفاییِ",
+          "en": "infidelity"
+        },
+        {
+          "de": "conjugale",
+          "fa": "زناشویی‌ای",
+          "en": "conjugal"
+        },
+        {
+          "de": "décidé",
+          "fa": "تصمیم",
+          "en": "resolved"
+        },
+        {
+          "de": "chasser",
+          "fa": "براند",
+          "en": "banish"
+        },
+        {
+          "de": "souvenir",
+          "fa": "خاطره‌اش",
+          "en": "memory"
+        },
+        {
+          "de": "lavait",
+          "fa": "می‌شست",
+          "en": "wash"
+        },
+        {
+          "de": "parties génitales",
+          "fa": "اندام‌های تناسلی‌اش",
+          "en": "genitals"
+        }
+      ],
+      "notes": [
+        "RSE ۱: بروئر بعدها این نکته، از جمله ارجاع به لیدی مکبث، را در بخشِ خود از «مطالعاتی درباره‌ی هیستری» (۱۸۹۵)، جلد ۲، ص. ۲۱۹، پانویسِ ۱، ذکر کرد."
+      ]
+    },
+    {
+      "id": "p33",
+      "de": "Quant à la théorie de cette substitution, je me contenterai de répondre à trois questions qui se posent ici:",
+      "fa": "در خصوصِ نظریه‌ی این جانشینی، خود را به پاسخ‌دادن به سه پرسشی که در اینجا مطرح می‌شوند محدود خواهم کرد:",
+      "en": "As regards the theory of this process of substitution, I will content myself with answering three questions that arise here.",
+      "trilingual": [
+        {
+          "de": "théorie",
+          "fa": "نظریه‌ی",
+          "en": "theory"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "substitution"
+        },
+        {
+          "de": "contenterai",
+          "fa": "محدود",
+          "en": "content"
+        },
+        {
+          "de": "répondre",
+          "fa": "پاسخ‌دادن",
+          "en": "answering"
+        },
+        {
+          "de": "trois",
+          "fa": "سه",
+          "en": "three"
+        },
+        {
+          "de": "questions",
+          "fa": "پرسشی",
+          "en": "questions"
+        },
+        {
+          "de": "se posent",
+          "fa": "مطرح می‌شوند",
+          "en": "arise"
+        },
+        {
+          "de": "ici",
+          "fa": "اینجا",
+          "en": "here"
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "de": "1° Comment cette substitution peut-elle se faire?",
+      "fa": "۱) این جانشینی چگونه می‌تواند روی دهد؟",
+      "en": "(1) How can the substitution come about?",
+      "trilingual": [
+        {
+          "de": "Comment",
+          "fa": "چگونه",
+          "en": "How"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "substitution"
+        },
+        {
+          "de": "peut-elle",
+          "fa": "می‌تواند",
+          "en": "can"
+        },
+        {
+          "de": "se faire",
+          "fa": "روی دهد",
+          "en": "come about"
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "de": "Il semble qu'elle est l'expression d'une disposition psychique spéciale. Au moins rencontre-t-on dans les obsessions assez souvent l'hérédité similaire, comme dans l'hystérie. Ainsi le malade de l'obs. II me racontait que son père avait souffert de symptômes semblables. Il me fit connaître un jour un cousin germain avec obsessions et tic convulsif, et la fille de sa sœur âgée de 11 ans, qui montrait déjà des obsessions (probablement de remords).",
+      "fa": "به نظر می‌رسد که این جانشینی بیانگرِ آمادگیِ روانیِ خاصی باشد. دست‌کم در وسواس‌ها، همچون هیستری، وراثتِ همسان را به دفعاتِ نسبتاً زیادی می‌توان یافت.² برای نمونه، بیمارِ مشاهده‌ی II برایم روایت می‌کرد که پدرش از نشانه‌هایی مشابه رنج برده بود. روزی یکی از پسرانِ عمو، عمّه، دایی یا خاله‌اش را که دچارِ وسواس‌ها و تیکِ تشنجی بود، و نیز دخترِ یازده‌ساله‌ی خواهرش را که از همان سن وسواس‌هایی (احتمالاً از نوعِ پشیمانی) نشان می‌داد، به من معرفی کرد.",
+      "en": "It seems to be the expression of a special inherited mental disposition. At any rate, ‘similar heredity’² is often enough found in obsessional cases, as in hysteria. Thus the patient in Case 2 told me that his father had suffered from similar symptoms. He once introduced me to a first cousin who had obsessions and a tic convulsif, and to his sister’s daughter, aged eleven, who already gave evidence of obsessions (probably of remorse).",
+      "trilingual": [
+        {
+          "de": "semble",
+          "fa": "به نظر می‌رسد",
+          "en": "seems"
+        },
+        {
+          "de": "expression",
+          "fa": "بیانگرِ",
+          "en": "expression"
+        },
+        {
+          "de": "disposition",
+          "fa": "آمادگیِ",
+          "en": "disposition"
+        },
+        {
+          "de": "psychique",
+          "fa": "روانیِ",
+          "en": "mental"
+        },
+        {
+          "de": "spéciale",
+          "fa": "خاصی",
+          "en": "special"
+        },
+        {
+          "de": "Au moins",
+          "fa": "دست‌کم",
+          "en": "At any rate"
+        },
+        {
+          "de": "rencontre",
+          "fa": "یافت",
+          "en": "found"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessional cases"
+        },
+        {
+          "de": "assez",
+          "fa": "نسبتاً",
+          "en": "enough"
+        },
+        {
+          "de": "souvent",
+          "fa": "به دفعاتِ",
+          "en": "often"
+        },
+        {
+          "de": "hérédité",
+          "fa": "وراثتِ",
+          "en": "heredity"
+        },
+        {
+          "de": "similaire",
+          "fa": "همسان",
+          "en": "similar"
+        },
+        {
+          "de": "hystérie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "malade",
+          "fa": "بیمارِ",
+          "en": "patient"
+        },
+        {
+          "de": "racontait",
+          "fa": "روایت",
+          "en": "told"
+        },
+        {
+          "de": "père",
+          "fa": "پدرش",
+          "en": "father"
+        },
+        {
+          "de": "souffert",
+          "fa": "رنج",
+          "en": "suffered"
+        },
+        {
+          "de": "symptômes",
+          "fa": "نشانه‌هایی",
+          "en": "symptoms"
+        },
+        {
+          "de": "semblables",
+          "fa": "مشابه",
+          "en": "similar"
+        },
+        {
+          "de": "un jour",
+          "fa": "روزی",
+          "en": "once"
+        },
+        {
+          "de": "cousin germain",
+          "fa": "پسرانِ عمو، عمّه، دایی یا خاله‌اش",
+          "en": "first cousin"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌ها",
+          "en": "obsessions"
+        },
+        {
+          "de": "tic",
+          "fa": "تیکِ",
+          "en": "tic"
+        },
+        {
+          "de": "convulsif",
+          "fa": "تشنجی",
+          "en": "convulsif"
+        },
+        {
+          "de": "fille",
+          "fa": "دخترِ",
+          "en": "daughter"
+        },
+        {
+          "de": "sœur",
+          "fa": "خواهرش",
+          "en": "sister’s"
+        },
+        {
+          "de": "montrait",
+          "fa": "نشان",
+          "en": "gave evidence"
+        },
+        {
+          "de": "déjà",
+          "fa": "از همان سن",
+          "en": "already"
+        },
+        {
+          "de": "obsessions",
+          "fa": "وسواس‌هایی",
+          "en": "obsessions"
+        },
+        {
+          "de": "probablement",
+          "fa": "احتمالاً",
+          "en": "probably"
+        },
+        {
+          "de": "remords",
+          "fa": "پشیمانی",
+          "en": "remorse"
+        }
+      ],
+      "notes": [
+        "RSE ۲: درباره‌ی وراثتِ همسان، بنگرید به بحثِ صص. ۱۵۴–۱۵۵.",
+        "در RSE صفتِ inherited (ارثی) در جمله‌ی نخست آمده است؛ متنِ فرانسوی فقط از «آمادگیِ روانیِ خاص» سخن می‌گوید و در جمله‌ی بعد به وراثت اشاره می‌کند."
+      ]
+    },
+    {
+      "id": "p36",
+      "de": "2° Quel est le motif de cette substitution?",
+      "fa": "۲) انگیزه‌ی این جانشینی چیست؟",
+      "en": "(2) What is the motive for the substitution?",
+      "trilingual": [
+        {
+          "de": "Quel",
+          "fa": "چیست",
+          "en": "What"
+        },
+        {
+          "de": "motif",
+          "fa": "انگیزه‌ی",
+          "en": "motive"
+        },
+        {
+          "de": "substitution",
+          "fa": "جانشینی",
+          "en": "substitution"
         }
       ]
     }
