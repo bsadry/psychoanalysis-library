@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۱۸۵ (صفحاتِ PDF: ۸۳–۱۹۱؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–93; Case 3 pp. 94–109; Case 4 p. 110",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۱۱؛ گزارشِ مقدماتی و شرح‌حال‌های خانم اِمی فون ن. و دوشیزه لوسی ر. کامل شدند؛ شرح‌حالِ کاتارینا در دستِ تکمیل",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۱۸۷ (صفحاتِ PDF: ۸۳–۱۹۳؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–93; Case 3 pp. 94–109; Case 4 pp. 110–112",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۲۹؛ گزارشِ مقدماتی و شرح‌حال‌های خانم اِمی فون ن. و دوشیزه لوسی ر. کامل شدند؛ شرح‌حالِ کاتارینا در دستِ تکمیل",
   "chapters": [
     {
       "id": "prefaces",
@@ -57355,8 +57355,8 @@
     {
       "id": "case-katharina",
       "title_fa": "شرح‌حال‌ها — کاتارینا",
-      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۱۸۴–۱۸۵ (صفحاتِ PDF: ۱۹۰–۱۹۱)",
-      "english_reference": "Revised Standard Edition, Vol. 2, Case 4, p. 110",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۱۸۴–۱۸۷ (صفحاتِ PDF: ۱۹۰–۱۹۳)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Case 4, pp. 110–112",
       "paragraphs": [
         {
           "id": "p206",
@@ -57981,6 +57981,1073 @@
               "de": "leiden",
               "fa": "رنج می‌برید",
               "en": "suffer from"
+            }
+          ]
+        },
+        {
+          "id": "p212",
+          "originalNumber": 212,
+          "de": "„Ich hab’ so Atemnot, nicht immer, aber manchmal packt’s mich so, daß ich glaube, ich erstick’.“",
+          "fa": "«طوری دچارِ تنگیِ نفس می‌شوم؛ نه همیشه، اما گاهی چنان مرا می‌گیرد که گمان می‌کنم خفه می‌شوم.»",
+          "en": "‘I get so out of breath. Not always. But sometimes it catches me so that I think I shall suffocate.’",
+          "trilingual": [
+            {
+              "de": "Atemnot",
+              "fa": "تنگیِ نفس",
+              "en": "out of breath"
+            },
+            {
+              "de": "immer",
+              "fa": "همیشه",
+              "en": "always"
+            },
+            {
+              "de": "manchmal",
+              "fa": "گاهی",
+              "en": "sometimes"
+            },
+            {
+              "de": "packt’s",
+              "fa": "می‌گیرد",
+              "en": "catches"
+            },
+            {
+              "de": "glaube",
+              "fa": "گمان",
+              "en": "think"
+            },
+            {
+              "de": "erstick’",
+              "fa": "خفه می‌شوم",
+              "en": "suffocate"
+            },
+            {
+              "de": "nicht",
+              "fa": "نه",
+              "en": "Not"
+            }
+          ]
+        },
+        {
+          "id": "p213",
+          "originalNumber": 213,
+          "de": "Das klang nun zunächst nicht nervös, aber es wurde mir gleich wahrscheinlich, daß es nur eine ersetzende Bezeichnung für einen Angstanfall sein sollte. Aus dem Empfindungskomplex der Angst hob sie das eine Moment der Atembeengung ungebührlich hervor.",
+          "fa": "این سخن در آغازْ عصبی به نظر نمی‌رسید، اما بی‌درنگ به نظرم محتمل آمد که فقط نام‌گذاریِ جایگزینی برای حمله‌ی دلهره باشد. از مجموعه‌ی احساس‌هایِ دلهره، او تنها مؤلفه‌ی تنگیِ نفس را به‌طرزی نامتناسب برجسته می‌کرد.",
+          "en": "This did not, at first sight, sound like a nervous symptom. But soon it occurred to me that probably it was only a description that stood for an anxiety attack: she was choosing shortness of breath out of the complex of sensations arising from anxiety and laying undue stress on that single factor.",
+          "trilingual": [
+            {
+              "de": "zunächst",
+              "fa": "آغازْ",
+              "en": "at first sight"
+            },
+            {
+              "de": "nervös",
+              "fa": "عصبی",
+              "en": "nervous"
+            },
+            {
+              "de": "gleich",
+              "fa": "بی‌درنگ",
+              "en": "soon"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "محتمل",
+              "en": "probably"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "Bezeichnung",
+              "fa": "نام‌گذاریِ",
+              "en": "description"
+            },
+            {
+              "de": "Angstanfall",
+              "fa": "حمله‌ی دلهره",
+              "en": "anxiety attack"
+            },
+            {
+              "de": "Empfindungskomplex",
+              "fa": "مجموعه‌ی احساس‌هایِ",
+              "en": "complex of sensations"
+            },
+            {
+              "de": "Angst",
+              "fa": "دلهره",
+              "en": "anxiety"
+            },
+            {
+              "de": "Moment",
+              "fa": "مؤلفه‌ی",
+              "en": "factor"
+            },
+            {
+              "de": "Atembeengung",
+              "fa": "تنگیِ نفس",
+              "en": "shortness of breath"
+            },
+            {
+              "de": "ungebührlich",
+              "fa": "نامتناسب",
+              "en": "undue"
+            },
+            {
+              "de": "ersetzende",
+              "fa": "جایگزینی",
+              "en": "stood for"
+            }
+          ]
+        },
+        {
+          "id": "p214",
+          "originalNumber": 214,
+          "de": "„Setzen Sie sich her. Beschreiben Sie mir’s, wie ist denn so ein Zustand von ,Atemnot‘?“",
+          "fa": "«اینجا بنشینید. برایم وصف کنید، این حالتِ ‹تنگیِ نفس› چگونه است؟»",
+          "en": "‘Sit down here. What is it like when you get “out of breath”?’",
+          "trilingual": [
+            {
+              "de": "Setzen",
+              "fa": "بنشینید",
+              "en": "Sit down"
+            },
+            {
+              "de": "her",
+              "fa": "اینجا",
+              "en": "here"
+            },
+            {
+              "de": "Atemnot",
+              "fa": "تنگیِ نفس",
+              "en": "out of breath"
+            },
+            {
+              "de": "wie",
+              "fa": "چگونه",
+              "en": "like"
+            }
+          ]
+        },
+        {
+          "id": "p215",
+          "originalNumber": 215,
+          "de": "„Es kommt plötzlich über mich. Dann legt’s sich zuerst wie ein Druck auf meine Augen, der Kopf wird so schwer und sausen tut’s, nicht auszuhalten, und schwindlich bin ich, daß ich glaub’, ich fall’ um, und dann preßt’s mir die Brust zusammen, daß ich keinen Atem krieg’.“",
+          "fa": "«ناگهان به سراغم می‌آید. بعد، نخست چیزی چون فشار بر چشم‌هایم می‌نشیند، سرم چنان سنگین می‌شود و وزوزی تحمل‌ناپذیر دارد، و چنان سرگیجه می‌گیرم که گمان می‌کنم می‌افتم؛ بعد سینه‌ام را می‌فشارد، طوری که نمی‌توانم نفس بکشم.»",
+          "en": "‘It comes over me all at once. First of all it’s like something pressing on my eyes. My head gets so heavy, there’s a dreadful buzzing, and I feel so giddy that I almost fall over. Then there’s something crushing my chest so that I can’t get my breath.’",
+          "trilingual": [
+            {
+              "de": "kommt",
+              "fa": "می‌آید",
+              "en": "comes"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "all at once"
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخست",
+              "en": "First of all"
+            },
+            {
+              "de": "Druck",
+              "fa": "فشار",
+              "en": "pressing"
+            },
+            {
+              "de": "Augen",
+              "fa": "چشم‌هایم",
+              "en": "eyes"
+            },
+            {
+              "de": "Kopf",
+              "fa": "سرم",
+              "en": "head"
+            },
+            {
+              "de": "schwer",
+              "fa": "سنگین",
+              "en": "heavy"
+            },
+            {
+              "de": "sausen",
+              "fa": "وزوزی",
+              "en": "buzzing"
+            },
+            {
+              "de": "nicht auszuhalten",
+              "fa": "تحمل‌ناپذیر",
+              "en": "dreadful"
+            },
+            {
+              "de": "schwindlich",
+              "fa": "سرگیجه",
+              "en": "giddy"
+            },
+            {
+              "de": "fall’ um",
+              "fa": "می‌افتم",
+              "en": "fall over"
+            },
+            {
+              "de": "preßt’s",
+              "fa": "می‌فشارد",
+              "en": "crushing"
+            },
+            {
+              "de": "Brust",
+              "fa": "سینه‌ام",
+              "en": "chest"
+            },
+            {
+              "de": "Atem",
+              "fa": "نفس",
+              "en": "breath"
+            },
+            {
+              "de": "wie",
+              "fa": "چون",
+              "en": "like"
+            },
+            {
+              "de": "so",
+              "fa": "چنان",
+              "en": "so",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "dann",
+              "fa": "بعد",
+              "en": "Then",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            }
+          ]
+        },
+        {
+          "id": "p216",
+          "originalNumber": 216,
+          "de": "„Und im Halse spüren Sie nichts?“",
+          "fa": "«و در گلو هیچ‌چیز احساس نمی‌کنید؟»",
+          "en": "‘And you don’t notice anything in your throat?’",
+          "trilingual": [
+            {
+              "de": "Und",
+              "fa": "و",
+              "en": "And"
+            },
+            {
+              "de": "Halse",
+              "fa": "گلو",
+              "en": "throat"
+            },
+            {
+              "de": "spüren",
+              "fa": "احساس",
+              "en": "notice"
+            }
+          ]
+        },
+        {
+          "id": "p217",
+          "originalNumber": 217,
+          "de": "„Den Hals schnürt’s mir zusammen, als ob ich ersticken sollt!“",
+          "fa": "«گلویم را می‌فشارد، انگار قرار است خفه شوم!»",
+          "en": "‘My throat’s squeezed together as though I were going to choke.’",
+          "trilingual": [
+            {
+              "de": "Hals",
+              "fa": "گلویم",
+              "en": "throat"
+            },
+            {
+              "de": "schnürt’s",
+              "fa": "می‌فشارد",
+              "en": "squeezed"
+            },
+            {
+              "de": "als ob",
+              "fa": "انگار",
+              "en": "as though"
+            },
+            {
+              "de": "ersticken",
+              "fa": "خفه شوم",
+              "en": "choke"
+            }
+          ]
+        },
+        {
+          "id": "p218",
+          "originalNumber": 218,
+          "de": "„Und tut es sonst noch was im Kopfe?“",
+          "fa": "«و چیزِ دیگری هم در سر رخ می‌دهد؟»",
+          "en": "‘Does anything else happen in your head?’",
+          "trilingual": [
+            {
+              "de": "sonst",
+              "fa": "دیگری",
+              "en": "else"
+            },
+            {
+              "de": "was",
+              "fa": "چیزِ",
+              "en": "anything"
+            },
+            {
+              "de": "Kopfe",
+              "fa": "سر",
+              "en": "head"
+            }
+          ]
+        },
+        {
+          "id": "p219",
+          "originalNumber": 219,
+          "de": "„Ja, hämmern tut es zum Zerspringen.“",
+          "fa": "«بله، چنان می‌کوبد که گویی می‌ترکد.»",
+          "en": "‘Yes, there’s a hammering, enough to burst it.’",
+          "trilingual": [
+            {
+              "de": "Ja",
+              "fa": "بله",
+              "en": "Yes"
+            },
+            {
+              "de": "hämmern",
+              "fa": "می‌کوبد",
+              "en": "hammering"
+            },
+            {
+              "de": "Zerspringen",
+              "fa": "می‌ترکد",
+              "en": "burst"
+            }
+          ]
+        },
+        {
+          "id": "p220",
+          "originalNumber": 220,
+          "de": "„Ja, und fürchten Sie sich gar nicht dabei?“",
+          "fa": "«بله، و در آن حال اصلاً نمی‌ترسید؟»",
+          "en": "‘And don’t you feel at all frightened while this is going on?’",
+          "trilingual": [
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "And"
+            },
+            {
+              "de": "fürchten",
+              "fa": "نمی‌ترسید",
+              "en": "frightened"
+            },
+            {
+              "de": "gar",
+              "fa": "اصلاً",
+              "en": "at all"
+            }
+          ]
+        },
+        {
+          "id": "p221",
+          "originalNumber": 221,
+          "de": "„Ich glaub’ immer, jetzt muß ich sterben, und ich bin sonst couragiert, ich geh’ überall allein hin, in den Keller und hinunter über den ganzen Berg, aber wenn so ein Tag ist, an dem ich das hab’, dann trau’ ich mich nirgends hin, ich glaub’ immer, es steht jemand hinter mir und packt mich plötzlich an.“",
+          "fa": "«همیشه گمان می‌کنم حالا دیگر می‌میرم؛ وگرنه دلیرم، به‌تنهایی همه‌جا می‌روم، به زیرزمین و سرتاسرِ کوه به پایین؛ اما روزی که چنین حالی دارم، جرئت نمی‌کنم هیچ‌جا بروم؛ همیشه گمان می‌کنم کسی پشتِ سرم ایستاده و ناگهان مرا می‌گیرد.»",
+          "en": "‘I always think I’m going to die. I’m brave as a rule and go about everywhere by myself – into the cellar and all over the mountain. But on a day when that happens I don’t dare go anywhere; I think all the time someone’s standing behind me and going to catch hold of me all at once.’",
+          "trilingual": [
+            {
+              "de": "immer",
+              "fa": "همیشه",
+              "en": "always"
+            },
+            {
+              "de": "glaub’",
+              "fa": "گمان",
+              "en": "think"
+            },
+            {
+              "de": "sterben",
+              "fa": "می‌میرم",
+              "en": "die"
+            },
+            {
+              "de": "couragiert",
+              "fa": "دلیرم",
+              "en": "brave"
+            },
+            {
+              "de": "geh’",
+              "fa": "می‌روم",
+              "en": "go"
+            },
+            {
+              "de": "überall",
+              "fa": "همه‌جا",
+              "en": "everywhere"
+            },
+            {
+              "de": "allein",
+              "fa": "به‌تنهایی",
+              "en": "by myself"
+            },
+            {
+              "de": "Keller",
+              "fa": "زیرزمین",
+              "en": "cellar"
+            },
+            {
+              "de": "Berg",
+              "fa": "کوه",
+              "en": "mountain"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "But"
+            },
+            {
+              "de": "Tag",
+              "fa": "روزی",
+              "en": "day"
+            },
+            {
+              "de": "trau’",
+              "fa": "جرئت",
+              "en": "dare"
+            },
+            {
+              "de": "nirgends",
+              "fa": "هیچ‌جا",
+              "en": "anywhere"
+            },
+            {
+              "de": "immer",
+              "fa": "همیشه",
+              "en": "all the time"
+            },
+            {
+              "de": "glaub’",
+              "fa": "گمان",
+              "en": "think"
+            },
+            {
+              "de": "steht",
+              "fa": "ایستاده",
+              "en": "standing"
+            },
+            {
+              "de": "jemand",
+              "fa": "کسی",
+              "en": "someone"
+            },
+            {
+              "de": "hinter",
+              "fa": "پشتِ",
+              "en": "behind"
+            },
+            {
+              "de": "packt",
+              "fa": "می‌گیرد",
+              "en": "catch hold"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "all at once"
+            }
+          ]
+        },
+        {
+          "id": "p222",
+          "originalNumber": 222,
+          "de": "Es war wirklich ein Angstanfall, und zwar eingeleitet von den Zeichen der hysterischen Aura oder, besser gesagt, ein hysterischer Anfall, dessen Inhalt Angst war. Sollte kein anderer Inhalt dabei sein?",
+          "fa": "به‌راستی حمله‌ی دلهره بود و آن هم با نشانه‌های هاله‌ی هیستریک¹ آغاز می‌شد؛ یا بهتر بگوییم، حمله‌ای هیستریک بود که محتوایش دلهره بود. آیا محتوای دیگری در کار نبود؟",
+          "en": "So it was in fact an anxiety attack, and introduced by the signs of a hysterical ‘aura’¹ – or, more correctly, it was a hysterical attack the content of which was anxiety. Might there not probably be some other content as well?",
+          "trilingual": [
+            {
+              "de": "wirklich",
+              "fa": "به‌راستی",
+              "en": "in fact"
+            },
+            {
+              "de": "Angstanfall",
+              "fa": "حمله‌ی دلهره",
+              "en": "anxiety attack"
+            },
+            {
+              "de": "eingeleitet",
+              "fa": "آغاز",
+              "en": "introduced"
+            },
+            {
+              "de": "Zeichen",
+              "fa": "نشانه‌های",
+              "en": "signs"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Aura",
+              "fa": "هاله‌ی",
+              "en": "aura"
+            },
+            {
+              "de": "besser",
+              "fa": "بهتر",
+              "en": "correctly"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله‌ای",
+              "en": "attack"
+            },
+            {
+              "de": "hysterischer",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Inhalt",
+              "fa": "محتوایش",
+              "en": "content"
+            },
+            {
+              "de": "Angst",
+              "fa": "دلهره",
+              "en": "anxiety"
+            },
+            {
+              "de": "anderer",
+              "fa": "دیگری",
+              "en": "other"
+            },
+            {
+              "de": "Inhalt",
+              "fa": "محتوای",
+              "en": "content"
+            }
+          ],
+          "notes": [
+            "۱ (RSE، ص. ۱۱۱). احساس‌های پیش‌آیندی که مقدم بر حمله‌ی صرعی یا هیستریک‌اند."
+          ]
+        },
+        {
+          "id": "p223",
+          "originalNumber": 223,
+          "de": "„Denken Sie was, immer dasselbe, oder sehen Sie was vor sich, wenn Sie den Anfall haben?“",
+          "fa": "«هنگامی که حمله دارید، به چیزی فکر می‌کنید، همواره همان چیز؟ یا چیزی پیشِ روی خود می‌بینید؟»",
+          "en": "‘When you have an attack do you think of something? and always the same thing? or do you see something in front of you?’",
+          "trilingual": [
+            {
+              "de": "Denken",
+              "fa": "فکر",
+              "en": "think"
+            },
+            {
+              "de": "was",
+              "fa": "چیزی",
+              "en": "something"
+            },
+            {
+              "de": "immer",
+              "fa": "همواره",
+              "en": "always"
+            },
+            {
+              "de": "dasselbe",
+              "fa": "همان چیز",
+              "en": "same thing"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "sehen",
+              "fa": "می‌بینید",
+              "en": "see"
+            },
+            {
+              "de": "was",
+              "fa": "چیزی",
+              "en": "something"
+            },
+            {
+              "de": "vor",
+              "fa": "پیشِ",
+              "en": "in front"
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack"
+            }
+          ]
+        },
+        {
+          "id": "p224",
+          "originalNumber": 224,
+          "de": "„Ja, so ein grausliches Gesicht seh ich immer dabei, das mich so schrecklich anschaut, vor dem furcht’ ich mich dann.“",
+          "fa": "«بله، همیشه در آن حال چهره‌ای وحشتناک می‌بینم که به‌طرزی هولناک نگاهم می‌کند و آن‌وقت از آن می‌ترسم.»",
+          "en": "‘Yes. I always see an awful face that looks at me in a dreadful way, so that I’m frightened.’",
+          "trilingual": [
+            {
+              "de": "Ja",
+              "fa": "بله",
+              "en": "Yes"
+            },
+            {
+              "de": "grausliches",
+              "fa": "وحشتناک",
+              "en": "awful"
+            },
+            {
+              "de": "Gesicht",
+              "fa": "چهره‌ای",
+              "en": "face"
+            },
+            {
+              "de": "seh",
+              "fa": "می‌بینم",
+              "en": "see"
+            },
+            {
+              "de": "immer",
+              "fa": "همیشه",
+              "en": "always"
+            },
+            {
+              "de": "schrecklich",
+              "fa": "هولناک",
+              "en": "dreadful"
+            },
+            {
+              "de": "anschaut",
+              "fa": "نگاهم می‌کند",
+              "en": "looks"
+            },
+            {
+              "de": "furcht’",
+              "fa": "می‌ترسم",
+              "en": "frightened"
+            }
+          ]
+        },
+        {
+          "id": "p225",
+          "originalNumber": 225,
+          "de": "Da bot sich vielleicht ein Weg, rasch zum Kerne der Sache vorzudringen.",
+          "fa": "شاید در اینجا راهی گشوده می‌شد تا به‌سرعت به هسته‌ی امر نفوذ کنم.",
+          "en": "Perhaps this might offer a quick means of getting to the heart of the matter.",
+          "trilingual": [
+            {
+              "de": "vielleicht",
+              "fa": "شاید",
+              "en": "Perhaps"
+            },
+            {
+              "de": "Weg",
+              "fa": "راهی",
+              "en": "means"
+            },
+            {
+              "de": "rasch",
+              "fa": "به‌سرعت",
+              "en": "quick"
+            },
+            {
+              "de": "Kerne",
+              "fa": "هسته‌ی",
+              "en": "heart"
+            },
+            {
+              "de": "Sache",
+              "fa": "امر",
+              "en": "matter"
+            }
+          ]
+        },
+        {
+          "id": "p226",
+          "originalNumber": 226,
+          "de": "„Erkennen Sie das Gesicht, ich mein’, ist das ein Gesicht, was Sie einmal wirklich gesehen haben?“ — „Nein.“",
+          "fa": "«آن چهره را بازمی‌شناسید؟ مقصودم این است: آیا چهره‌ای است که یک بار به‌واقع دیده‌اید؟» ـ «نه.»",
+          "en": "‘Do you recognize the face? I mean, is it a face that you’ve really seen some time?’ ‘No.’",
+          "trilingual": [
+            {
+              "de": "Erkennen",
+              "fa": "بازمی‌شناسید",
+              "en": "recognize"
+            },
+            {
+              "de": "Gesicht",
+              "fa": "چهره",
+              "en": "face"
+            },
+            {
+              "de": "mein’",
+              "fa": "مقصودم",
+              "en": "mean"
+            },
+            {
+              "de": "Gesicht",
+              "fa": "چهره‌ای",
+              "en": "face"
+            },
+            {
+              "de": "einmal",
+              "fa": "یک بار",
+              "en": "some time"
+            },
+            {
+              "de": "wirklich",
+              "fa": "به‌واقع",
+              "en": "really"
+            },
+            {
+              "de": "gesehen",
+              "fa": "دیده‌اید",
+              "en": "seen"
+            },
+            {
+              "de": "Nein",
+              "fa": "نه",
+              "en": "No"
+            }
+          ]
+        },
+        {
+          "id": "p227",
+          "originalNumber": 227,
+          "de": "„Wissen Sie, woher Sie die Anfälle haben?“ — „Nein.“ — „Wann haben Sie die denn zuerst bekommen?“ — „Zuerst vor zwei Jahren, wie ich noch mit der Tant’ auf dem andern Berg war, sie hat dort früher das Schutzhaus gehabt, jetzt sind wir seit eineinhalb Jahren hier, aber es kommt immer wieder.“",
+          "fa": "«می‌دانید حمله‌ها از کجا می‌آیند؟» ـ «نه.» ـ «پس نخستین بار کی به آن‌ها دچار شدید؟» ـ «نخست دو سال پیش، وقتی هنوز با خاله‌ام بر کوهِ دیگر بودم؛ او قبلاً پناهگاهِ کوهستانیِ آنجا را داشت؛ اکنون یک سال و نیم است که اینجاییم،² اما باز هم همیشه پیش می‌آید.»",
+          "en": "‘Do you know what your attacks come from?’ ‘No.’ ‘When did you first have them?’ ‘Two years ago, while I was still living on the other mountain with my aunt. (She used to run a refuge hut there, and we moved here eighteen months ago.)² But they keep on happening.’",
+          "trilingual": [
+            {
+              "de": "Wissen",
+              "fa": "می‌دانید",
+              "en": "know"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حمله‌ها",
+              "en": "attacks"
+            },
+            {
+              "de": "woher",
+              "fa": "از کجا",
+              "en": "come from"
+            },
+            {
+              "de": "Nein",
+              "fa": "نه",
+              "en": "No"
+            },
+            {
+              "de": "Wann",
+              "fa": "کی",
+              "en": "When"
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخستین بار",
+              "en": "first"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "Two"
+            },
+            {
+              "de": "Jahren",
+              "fa": "سال",
+              "en": "years"
+            },
+            {
+              "de": "noch",
+              "fa": "هنوز",
+              "en": "still"
+            },
+            {
+              "de": "Tant’",
+              "fa": "خاله‌ام",
+              "en": "aunt"
+            },
+            {
+              "de": "andern",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "Berg",
+              "fa": "کوهِ",
+              "en": "mountain"
+            },
+            {
+              "de": "Schutzhaus",
+              "fa": "پناهگاهِ کوهستانیِ",
+              "en": "refuge hut"
+            },
+            {
+              "de": "dort",
+              "fa": "آنجا",
+              "en": "there"
+            },
+            {
+              "de": "eineinhalb Jahren",
+              "fa": "یک سال و نیم",
+              "en": "eighteen months"
+            },
+            {
+              "de": "hier",
+              "fa": "اینجاییم",
+              "en": "here"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "But"
+            },
+            {
+              "de": "immer wieder",
+              "fa": "همیشه",
+              "en": "keep on"
+            }
+          ],
+          "notes": [
+            "۲ (RSE، ص. ۱۱۱). چنان‌که فروید در ادامه آشکار می‌کند، کاتارینا در واقع دخترِ صاحبخانه بود، نه خواهرزاده‌اش. پناهگاهِ کوهِ دیگر، هتلِ تسوم باومگارتنر در کوهِ شنه‌برگ بود. مادرِ کاتارینا در پیِ وقایعی که در ادامه وصف می‌شوند، با همه‌ی فرزندانش به آن سویِ دره نقلِ مکان کرده بود."
+          ]
+        },
+        {
+          "id": "p228",
+          "originalNumber": 228,
+          "de": "Sollte ich hier einen Versuch der Analyse machen? Die Hypnose zwar wagte ich nicht in diese Höhen zu verpflanzen, aber vielleicht gelingt es im einfachen Gespräche. Ich mußte glücklich raten. Angst bei jungen Mädchen hatte ich so oft als Folge des Grauens erkannt, das ein virginales Gemüt befällt, wenn sich zuerst die Welt der Sexualität vor ihm auftut.¹",
+          "fa": "آیا باید در اینجا دست به آزمودنِ تحلیل بزنم؟ البته جرئت نمی‌کردم هیپنوز را به این ارتفاعات منتقل کنم، اما شاید با گفت‌وگویی ساده موفق شوم. ناگزیر بودم حدسی صائب بزنم. چه بسیار دریافته بودم که دلهره نزدِ دخترانِ جوان پیامدِ دهشتی است که روانی دوشیزه‌وار را فرو می‌گیرد، آن‌گاه که جهانِ سکسوالیته برای نخستین بار پیشِ رویش گشوده می‌شود.¹",
+          "en": "Was I to make an attempt at an analysis? I could not venture to transplant hypnosis to these altitudes, but perhaps I might succeed with a simple talk. I should have to try a lucky guess. I had found often enough that in girls anxiety was a consequence of the horror by which a virginal mind is overcome when it is faced for the first time with the world of sexuality.¹",
+          "trilingual": [
+            {
+              "de": "Versuch",
+              "fa": "آزمودنِ",
+              "en": "attempt"
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیل",
+              "en": "analysis"
+            },
+            {
+              "de": "Hypnose",
+              "fa": "هیپنوز",
+              "en": "hypnosis"
+            },
+            {
+              "de": "wagte",
+              "fa": "جرئت",
+              "en": "venture"
+            },
+            {
+              "de": "Höhen",
+              "fa": "ارتفاعات",
+              "en": "altitudes"
+            },
+            {
+              "de": "verpflanzen",
+              "fa": "منتقل",
+              "en": "transplant"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but"
+            },
+            {
+              "de": "vielleicht",
+              "fa": "شاید",
+              "en": "perhaps"
+            },
+            {
+              "de": "gelingt",
+              "fa": "موفق",
+              "en": "succeed"
+            },
+            {
+              "de": "einfachen",
+              "fa": "ساده",
+              "en": "simple"
+            },
+            {
+              "de": "Gespräche",
+              "fa": "گفت‌وگویی",
+              "en": "talk"
+            },
+            {
+              "de": "glücklich",
+              "fa": "صائب",
+              "en": "lucky"
+            },
+            {
+              "de": "raten",
+              "fa": "حدسی",
+              "en": "guess"
+            },
+            {
+              "de": "Angst",
+              "fa": "دلهره",
+              "en": "anxiety"
+            },
+            {
+              "de": "Mädchen",
+              "fa": "دخترانِ",
+              "en": "girls"
+            },
+            {
+              "de": "oft",
+              "fa": "چه بسیار",
+              "en": "often enough"
+            },
+            {
+              "de": "Folge",
+              "fa": "پیامدِ",
+              "en": "consequence"
+            },
+            {
+              "de": "Grauens",
+              "fa": "دهشتی",
+              "en": "horror"
+            },
+            {
+              "de": "erkannt",
+              "fa": "دریافته",
+              "en": "found"
+            },
+            {
+              "de": "virginales",
+              "fa": "دوشیزه‌وار",
+              "en": "virginal"
+            },
+            {
+              "de": "Gemüt",
+              "fa": "روانی",
+              "en": "mind"
+            },
+            {
+              "de": "befällt",
+              "fa": "فرو می‌گیرد",
+              "en": "overcome"
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخستین بار",
+              "en": "first time"
+            },
+            {
+              "de": "Welt",
+              "fa": "جهانِ",
+              "en": "world"
+            },
+            {
+              "de": "Sexualität",
+              "fa": "سکسوالیته",
+              "en": "sexuality"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۸۶؛ RSE، ص. ۱۱۲). می‌خواهم در اینجا موردی را ذکر کنم که نخستین بار این رابطه‌ی علّی را در آن بازشناختم. زنِ جوانی را برای روان‌نژندی‌ای پیچیده درمان می‌کردم که باز هم [نک. ص. ۹۹، پانویسِ ۲] نمی‌خواست بپذیرد رنجش را در زندگیِ زناشویی‌اش کسب کرده است. اعتراض می‌کرد که از دورانِ دختری دچارِ حمله‌های دلهره بوده که به بیهوشی می‌انجامیدند. بر نظرِ خود پای فشردم. وقتی بهتر با یکدیگر آشنا شدیم، روزی ناگهان به من گفت: «اکنون برایتان بازمی‌گویم که حالت‌های دلهره‌ام در دورانِ دختری از کجا آمده بودند. آن زمان در اتاقی کنارِ اتاقِ والدینم می‌خوابیدم؛ در باز بود و چراغِ شب بر میز می‌سوخت. چند بار دیدم پدرم به بسترِ مادرم رفت و چیزی شنیدم که مرا بسیار برانگیخت. پس از آن حمله‌هایم آغاز شدند.» [فروید در نامه‌ای به فلیس، ۳۰ مه ۱۸۹۳ (۱۹۵۰a، نامه‌ی ۱۲)، به دو مورد از این نوع اشاره کرده است. نیز نک. بخشِ دومِ نخستین مقاله درباره‌ی روان‌نژندیِ دلهره (۱۸۹۵b)، RSE، جلد ۳.]"
+          ]
+        },
+        {
+          "id": "p229",
+          "originalNumber": 229,
+          "de": "Ich sagte also: „Wenn Sie’s nicht wissen, will ich Ihnen sagen, wovon ich denke, daß Sie Ihre Anfälle bekommen haben. Sie haben einmal, damals vor zwei Jahren, etwas gesehen oder gehört, was Sie sehr geniert hat, was Sie lieber nicht möchten gesehen haben.“",
+          "fa": "پس گفتم: «اگر نمی‌دانید، به شما خواهم گفت به گمانِ من حمله‌هایتان از چه پدید آمده‌اند. یک بار، آن زمان، دو سال پیش، چیزی دیده یا شنیده‌اید که بسیار معذبتان کرده است، چیزی که ترجیح می‌دادید ندیده باشید.»",
+          "en": "So I said: ‘If you don’t know, I’ll tell you how I think you got your attacks. At that time, two years ago, you must have seen or heard something that very much embarrassed you, and that you’d much rather not have seen.’",
+          "trilingual": [
+            {
+              "de": "sagte",
+              "fa": "گفتم",
+              "en": "said"
+            },
+            {
+              "de": "wissen",
+              "fa": "نمی‌دانید",
+              "en": "know"
+            },
+            {
+              "de": "sagen",
+              "fa": "گفت",
+              "en": "tell"
+            },
+            {
+              "de": "denke",
+              "fa": "گمانِ",
+              "en": "think"
+            },
+            {
+              "de": "Anfälle",
+              "fa": "حمله‌هایتان",
+              "en": "attacks"
+            },
+            {
+              "de": "damals",
+              "fa": "آن زمان",
+              "en": "At that time"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "Jahren",
+              "fa": "سال",
+              "en": "years"
+            },
+            {
+              "de": "gesehen",
+              "fa": "دیده",
+              "en": "seen"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "gehört",
+              "fa": "شنیده‌اید",
+              "en": "heard"
+            },
+            {
+              "de": "etwas",
+              "fa": "چیزی",
+              "en": "something"
+            },
+            {
+              "de": "sehr",
+              "fa": "بسیار",
+              "en": "very much"
+            },
+            {
+              "de": "geniert",
+              "fa": "معذبتان",
+              "en": "embarrassed"
+            },
+            {
+              "de": "lieber",
+              "fa": "ترجیح",
+              "en": "rather"
             }
           ]
         }
