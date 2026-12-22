@@ -4,9 +4,9 @@
   "title_en": "On the Grounds for Detaching a Particular Syndrome from Neurasthenia under the Description ‘Anxiety Neurosis’",
   "year": 1895,
   "source_lang": "de",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۳۲",
-  "english_reference": "RSE, vol. 3, pp. 81–95",
-  "status": "در دستِ تکمیل — بندهای ۱ تا ۵۶.",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۳۹",
+  "english_reference": "RSE, vol. 3, pp. 81–100",
+  "status": "در دستِ تکمیل — بندهای ۱ تا ۷۰.",
   "paragraphs": [
     {
       "id": "p1",
@@ -9327,6 +9327,3749 @@
         "۱. در نوشتارِ دوم درباره‌ی روان‌نژندیِ دلهره (۱۸۹۵f)، ص. ۱۱۳ همین جلد، به این مورد و موردِ دانشجو در ادامه دوباره اشاره شده است. فروید موردِ نخست را در نامه‌ای به فلیس به تاریخِ ۶ اکتبرِ ۱۸۹۳ (۱۹۵۰a، نامه‌ی ۱۴) به‌اختصار وصف کرده بود. (یادداشتِ ویراستارانِ RSE)",
         "۲. نک. بحثِ «کارِ بیش‌ازاندازه» در نوشتارِ بعدیِ «جنسیت در سبب‌شناسیِ روان‌نژندی‌ها» (۱۸۹۸a)، ص. ۲۶۷ همین جلد. (یادداشتِ ویراستارانِ RSE)",
         "۳. فروید در اشاره‌ی دیگری به همین مورد، ص. ۱۱۳، اصطلاحِ «نوراستنیِ مغزی» را به کار می‌برد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p57",
+      "de": "Diese Ausführungen laufen auf die Behauptung hinaus, daß die spezifische sexuelle Schädlichkeit des Coitus interruptus dort, wo sie nicht imstande ist, für sich allein die Angstneurose hervorzurufen, doch wenigstens zu ihrer Erwerbung disponiert. Die Angstneurose bricht dann aus, sobald zur latenten Wirkung des spezifischen Moments die Wirkung einer anderen, banalen Schädlichkeit hinzutritt. Letztere kann das spezifische Moment quantitativ vertreten, aber nicht qualitativ ersetzen. Das spezifische Moment bleibt stets dasjenige, welches die Form der Neurose bestimmt. Ich hoffe, diesen Satz für die Ätiologie der Neurosen auch in größerem Umfang erweisen zu können.",
+      "fa": "این ملاحظات به این مدعا می‌انجامند که آسیبِ جنسیِ اختصاصیِ آمیزشِ منقطع، آنجا که به‌تنهایی قادر به ایجادِ روان‌نژندیِ دلهره نیست، دست‌کم زمینه‌ی ابتلا به آن را فراهم می‌کند. روان‌نژندیِ دلهره به‌محضِ آنکه تأثیرِ آسیبِ عادیِ دیگری به تأثیرِ نهفته‌ی عاملِ اختصاصی افزوده شود، بروز می‌کند. آسیبِ اخیر می‌تواند از حیثِ کمّی جانشینِ عاملِ اختصاصی شود، اما از حیثِ کیفی نمی‌تواند جایگزینِ آن شود. عاملِ اختصاصی همواره تعیین‌کننده‌ی صورتِ روان‌نژندی باقی می‌ماند. امیدوارم بتوانم این گزاره را در گستره‌ی وسیع‌تری از سبب‌شناسیِ روان‌نژندی‌ها نیز اثبات کنم.",
+      "en": "These considerations lead us to the conclusion that the specific sexual noxa of coitus interruptus, even when it is not able on its own account to provoke an anxiety neurosis in the subject, does at least dispose him to acquire it. The anxiety neurosis breaks out as soon as there is added to the latent effect of the specific factor the effect of another, stock noxa. The latter can act in the sense of the specific factor quantitatively but cannot replace it qualitatively. The specific factor always remains decisive for the form taken by the neurosis. I hope to be able to prove this assertion concerning the aetiology of the neuroses more comprehensively too.",
+      "trilingual": [
+        {
+          "de": "Ausführungen",
+          "fa": "ملاحظات",
+          "en": "considerations"
+        },
+        {
+          "de": "Behauptung",
+          "fa": "مدعا",
+          "en": "conclusion"
+        },
+        {
+          "de": "spezifische",
+          "fa": "اختصاصیِ",
+          "en": "specific"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "آسیبِ",
+          "en": "noxa"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "allein",
+          "fa": "به‌تنهایی",
+          "en": "on its own account"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "hervorzurufen",
+          "fa": "ایجادِ",
+          "en": "provoke"
+        },
+        {
+          "de": "wenigstens",
+          "fa": "دست‌کم",
+          "en": "at least"
+        },
+        {
+          "de": "Erwerbung",
+          "fa": "ابتلا",
+          "en": "acquire"
+        },
+        {
+          "de": "disponiert",
+          "fa": "زمینه‌ی",
+          "en": "dispose"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "bricht dann aus",
+          "fa": "بروز می‌کند",
+          "en": "breaks out"
+        },
+        {
+          "de": "latenten",
+          "fa": "نهفته‌ی",
+          "en": "latent"
+        },
+        {
+          "de": "Wirkung",
+          "fa": "تأثیرِ",
+          "en": "effect"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "اختصاصی",
+          "en": "specific"
+        },
+        {
+          "de": "Moments",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "anderen",
+          "fa": "دیگری",
+          "en": "another"
+        },
+        {
+          "de": "banalen",
+          "fa": "عادیِ",
+          "en": "stock"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "آسیبِ",
+          "en": "noxa"
+        },
+        {
+          "de": "hinzutritt",
+          "fa": "افزوده شود",
+          "en": "added"
+        },
+        {
+          "de": "quantitativ",
+          "fa": "کمّی",
+          "en": "quantitatively"
+        },
+        {
+          "de": "qualitativ",
+          "fa": "کیفی",
+          "en": "qualitatively"
+        },
+        {
+          "de": "ersetzen",
+          "fa": "جایگزینِ",
+          "en": "replace"
+        },
+        {
+          "de": "spezifische Moment",
+          "fa": "عاملِ اختصاصی",
+          "en": "specific factor"
+        },
+        {
+          "de": "stets",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "bleibt",
+          "fa": "باقی می‌ماند",
+          "en": "remains"
+        },
+        {
+          "de": "Form",
+          "fa": "صورتِ",
+          "en": "form"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "bestimmt",
+          "fa": "تعیین‌کننده‌ی",
+          "en": "decisive"
+        },
+        {
+          "de": "hoffe",
+          "fa": "امیدوارم",
+          "en": "hope"
+        },
+        {
+          "de": "Satz",
+          "fa": "گزاره",
+          "en": "assertion"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "en": "neuroses"
+        },
+        {
+          "de": "erweisen",
+          "fa": "اثبات کنم",
+          "en": "prove"
+        }
+      ]
+    },
+    {
+      "id": "p58",
+      "de": "Ferner ist in den letzten Erörterungen die an sich nicht unwahrscheinliche Annahme enthalten, daß eine sexuelle Schädlichkeit wie der Coitus interruptus sich durch Summation zur Geltung bringt. Je nach der Disposition des Individuums und der sonstigen Belastung von dessen Nervensystem wird es kürzere oder längere Zeit brauchen, ehe der Effekt dieser Summation sichtbar wird. Die Individuen, welche den Coitus interruptus scheinbar ohne Nachteil ertragen, werden in Wirklichkeit durch denselben zu Störungen der Angstneurose disponiert, die irgendeinmal spontan oder nach einem banalen, sonst unangemessenen Trauma losbrechen können, gerade wie der chronische Alkoholiker auf dem Wege der Summation endlich eine Zirrhose oder andere Erkrankung entwickelt oder unter dem Einfluß eines Fiebers in ein Delirium verfällt.",
+      "fa": "افزون بر این، در مباحثِ اخیر این فرض، که فی‌نفسه نامحتمل نیست، نهفته است که آسیبی جنسی همچون آمیزشِ منقطع از طریقِ تجمعْ اثرِ خود را آشکار می‌سازد. بسته به آمادگیِ فرد و دیگر بارهای تحمیل‌شده بر دستگاهِ عصبیِ او، زمانی کوتاه‌تر یا طولانی‌تر لازم است تا اثرِ این تجمع آشکار شود. افرادی که ظاهراً آمیزشِ منقطع را بی‌گزند تحمل می‌کنند، درواقع به‌واسطه‌ی آن مستعدِ اختلالاتِ روان‌نژندیِ دلهره می‌شوند که ممکن است زمانی خودبه‌خود یا پس از ترومایی عادی، که در غیرِ این صورت برایِ آن کفایت نمی‌کرد، بروز کنند؛ درست همان‌گونه که فردِ مبتلا به الکلیسمِ مزمن از طریقِ تجمع سرانجام به سیروز یا بیماریِ دیگری مبتلا می‌شود یا تحتِ تأثیرِ تبی به دلیریوم دچار می‌شود.¹",
+      "en": "In addition, these latter remarks contain an assumption which is not in itself improbable, to the effect that a sexual noxa like coitus interruptus comes into force through summation. A shorter or longer time is needed – depending on the individual’s disposition and any other inherited weaknesses of his nervous system – before the effect of this summation becomes visible. Those individuals who apparently tolerate coitus interruptus without harm, in fact, become disposed by it to the disorders of anxiety neurosis, and these may break out at some time or other, either spontaneously or after a stock trauma which would not ordinarily suffice for this; just as, by the path of summation, a chronic alcoholic will in the end develop a cirrhosis or some other illness, or will, under the influence of a fever, fall victim to delirium.¹",
+      "trilingual": [
+        {
+          "de": "Ferner",
+          "fa": "افزون بر این",
+          "en": "In addition"
+        },
+        {
+          "de": "letzten",
+          "fa": "اخیر",
+          "en": "latter"
+        },
+        {
+          "de": "Erörterungen",
+          "fa": "مباحثِ",
+          "en": "remarks"
+        },
+        {
+          "de": "Annahme",
+          "fa": "فرض",
+          "en": "assumption"
+        },
+        {
+          "de": "an sich",
+          "fa": "فی‌نفسه",
+          "en": "in itself"
+        },
+        {
+          "de": "unwahrscheinliche",
+          "fa": "نامحتمل",
+          "en": "improbable"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "آسیبی",
+          "en": "noxa"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Summation",
+          "fa": "تجمعْ",
+          "en": "summation"
+        },
+        {
+          "de": "Disposition",
+          "fa": "آمادگیِ",
+          "en": "disposition"
+        },
+        {
+          "de": "Individuums",
+          "fa": "فرد",
+          "en": "individual’s"
+        },
+        {
+          "de": "Nervensystem",
+          "fa": "دستگاهِ عصبیِ",
+          "en": "nervous system"
+        },
+        {
+          "de": "kürzere",
+          "fa": "کوتاه‌تر",
+          "en": "shorter"
+        },
+        {
+          "de": "längere",
+          "fa": "طولانی‌تر",
+          "en": "longer"
+        },
+        {
+          "de": "Zeit",
+          "fa": "زمانی",
+          "en": "time"
+        },
+        {
+          "de": "Effekt",
+          "fa": "اثرِ",
+          "en": "effect"
+        },
+        {
+          "de": "Summation",
+          "fa": "تجمع",
+          "en": "summation"
+        },
+        {
+          "de": "sichtbar",
+          "fa": "آشکار",
+          "en": "visible"
+        },
+        {
+          "de": "Individuen",
+          "fa": "افرادی",
+          "en": "individuals"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "scheinbar",
+          "fa": "ظاهراً",
+          "en": "apparently"
+        },
+        {
+          "de": "ohne Nachteil",
+          "fa": "بی‌گزند",
+          "en": "without harm"
+        },
+        {
+          "de": "ertragen",
+          "fa": "تحمل می‌کنند",
+          "en": "tolerate"
+        },
+        {
+          "de": "in Wirklichkeit",
+          "fa": "درواقع",
+          "en": "in fact"
+        },
+        {
+          "de": "Störungen",
+          "fa": "اختلالاتِ",
+          "en": "disorders"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "disponiert",
+          "fa": "مستعدِ",
+          "en": "disposed"
+        },
+        {
+          "de": "spontan",
+          "fa": "خودبه‌خود",
+          "en": "spontaneously"
+        },
+        {
+          "de": "banalen",
+          "fa": "عادی،",
+          "en": "stock"
+        },
+        {
+          "de": "Trauma",
+          "fa": "ترومایی",
+          "en": "trauma"
+        },
+        {
+          "de": "losbrechen",
+          "fa": "بروز کنند",
+          "en": "break out"
+        },
+        {
+          "de": "chronische",
+          "fa": "مزمن",
+          "en": "chronic"
+        },
+        {
+          "de": "Summation",
+          "fa": "تجمع",
+          "en": "summation"
+        },
+        {
+          "de": "endlich",
+          "fa": "سرانجام",
+          "en": "in the end"
+        },
+        {
+          "de": "Zirrhose",
+          "fa": "سیروز",
+          "en": "cirrhosis"
+        },
+        {
+          "de": "Erkrankung",
+          "fa": "بیماریِ",
+          "en": "illness"
+        },
+        {
+          "de": "Einfluß",
+          "fa": "تأثیرِ",
+          "en": "influence"
+        },
+        {
+          "de": "Fiebers",
+          "fa": "تبی",
+          "en": "fever"
+        },
+        {
+          "de": "Delirium",
+          "fa": "دلیریوم",
+          "en": "delirium"
+        }
+      ],
+      "notes": [
+        "۱. نک. ص. ۱۱۵ همین جلد. فروید در مطالعاتی درباره‌ی هیستری (۱۸۹۵d)، RSE، جلدِ ۲، صص. ۱۵۴–۱۵۵، درباره‌ی «تجمعِ» تروماها در هیستری بحث کرده بود. در نوشته‌ای منتشرنشده از همین حدودِ زمانی بر اهمیتِ تجمع در سبب‌شناسیِ میگرن تأکید کرد؛ نک. فروید (۱۹۵۰a)، پیش‌نویسِ I، همان، جلدِ ۱، ص. ۲۴۱؛ نیز ص. ۱۱۸ همین جلد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p59",
+      "de": "III\nAnsätze zu einer Theorie der Angstneurose\n\nDie nachstehenden Ausführungen beanspruchen nichts als den Wert eines ersten, tastenden Versuches, dessen Beurteilung die Aufnahme der im vorigen enthaltenen Tatsachen nicht beeinflussen sollte. Die Würdigung dieser „Theorie der Angstneurose“ wird ferner noch dadurch erschwert, daß sie bloß einem Bruchstücke aus einer umfassenderen Darstellung der Neurosen entspricht.",
+      "fa": "III\nگام‌های نخست به سویِ نظریه‌ای درباره‌ی روان‌نژندیِ دلهره\n\nملاحظاتِ زیر مدعیِ ارزشی بیش از یک کوششِ نخستین و جست‌وجوگرانه نیستند؛ داوری درباره‌ی آن‌ها نباید بر پذیرشِ واقعیت‌های مندرج در بخشِ پیشین تأثیر بگذارد. ارزیابیِ این «نظریه‌ی روان‌نژندیِ دلهره» از این حیث نیز دشوارتر می‌شود که صرفاً پاره‌ای از شرحی جامع‌تر درباره‌ی روان‌نژندی‌هاست.",
+      "en": "III. First steps towards a theory of anxiety neurosis\n\nThe following theoretical discussion can only claim to have the value of a first, groping attempt; criticism of it ought not to affect an acceptance of the facts which have been brought forward above. Moreover, an assessment of this ‘theory of anxiety neurosis’ is made the more difficult from being only a fragment of a more comprehensive account of the neuroses.",
+      "trilingual": [
+        {
+          "de": "Ansätze",
+          "fa": "گام‌های نخست",
+          "en": "First steps"
+        },
+        {
+          "de": "Theorie",
+          "fa": "نظریه‌ای",
+          "en": "theory"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "nachstehenden",
+          "fa": "زیر",
+          "en": "following"
+        },
+        {
+          "de": "Ausführungen",
+          "fa": "ملاحظاتِ",
+          "en": "discussion"
+        },
+        {
+          "de": "beanspruchen",
+          "fa": "مدعیِ",
+          "en": "claim"
+        },
+        {
+          "de": "Wert",
+          "fa": "ارزشی",
+          "en": "value"
+        },
+        {
+          "de": "ersten",
+          "fa": "نخستین",
+          "en": "first"
+        },
+        {
+          "de": "tastenden",
+          "fa": "جست‌وجوگرانه",
+          "en": "groping"
+        },
+        {
+          "de": "Versuches",
+          "fa": "کوششِ",
+          "en": "attempt"
+        },
+        {
+          "de": "Beurteilung",
+          "fa": "داوری",
+          "en": "criticism"
+        },
+        {
+          "de": "Aufnahme",
+          "fa": "پذیرشِ",
+          "en": "acceptance"
+        },
+        {
+          "de": "Tatsachen",
+          "fa": "واقعیت‌های",
+          "en": "facts"
+        },
+        {
+          "de": "beeinflussen",
+          "fa": "تأثیر بگذارد",
+          "en": "affect"
+        },
+        {
+          "de": "Würdigung",
+          "fa": "ارزیابیِ",
+          "en": "assessment"
+        },
+        {
+          "de": "Theorie",
+          "fa": "نظریه‌ی",
+          "en": "theory"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "erschwert",
+          "fa": "دشوارتر",
+          "en": "more difficult"
+        },
+        {
+          "de": "bloß",
+          "fa": "صرفاً",
+          "en": "only"
+        },
+        {
+          "de": "Bruchstücke",
+          "fa": "پاره‌ای",
+          "en": "fragment"
+        },
+        {
+          "de": "umfassenderen",
+          "fa": "جامع‌تر",
+          "en": "more comprehensive"
+        },
+        {
+          "de": "Darstellung",
+          "fa": "شرحی",
+          "en": "account"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌هاست",
+          "en": "neuroses"
+        }
+      ],
+      "section": "III"
+    },
+    {
+      "id": "p60",
+      "de": "In dem bisher über die Angstneurose Vorgebrachten sind bereits einige Anhaltspunkte für einen Einblick in den Mechanismus dieser Neurose enthalten. Zunächst die Vermutung, es dürfte sich um eine Anhäufung von Erregung handeln, sodann die überaus wichtige Tatsache, daß die Angst, die den Erscheinungen der Neurose zugrunde liegt, keine psychische Ableitung zuläßt. Eine solche wäre z. B. vorhanden, wenn sich als Grundlage der Angstneurose ein einmaliger oder wiederholter, berechtigter Schreck fände, der seither die Quelle der Bereitschaft zur Angst abgäbe. Allein dies ist nicht der Fall; durch einen einmaligen Schreck kann zwar eine Hysterie oder eine traumatische Neurose erworben werden, nie aber eine Angstneurose. Ich habe, da sich unter den Ursachen der Angstneurose der Coitus interruptus so sehr in den Vordergrund drängt, anfangs gemeint, die Quelle der kontinuierlichen Angst könnte in der beim Akte jedesmal sich wiederholenden Furcht liegen, die Technik könnte mißglücken und demnach Konzeption erfolgen. Ich habe aber gefunden, daß dieser Gemütszustand der Frau oder des Mannes während des Coitus interruptus für die Entstehung der Angstneurose gleichgültig ist, daß die gegen die Folgen einer möglichen Konzeption im Grunde gleichgültigen Frauen der Neurose ebenso ausgesetzt sind wie die vor dieser Möglichkeit Schaudernden, und daß es nur darauf ankam, welcher Teil bei dieser sexuellen Technik seine Befriedigung einbüßte.",
+      "fa": "در آنچه تاکنون درباره‌ی روان‌نژندیِ دلهره بیان شد، چند سرنخ برایِ شناختِ سازوکارِ این روان‌نژندی وجود دارد. نخست این گمان که احتمالاً با انباشتِ تحریک سروکار داریم؛ سپس این واقعیتِ بسیار مهم که دلهره‌ای که در شالوده‌ی تظاهراتِ روان‌نژندی قرار دارد، از هیچ منشأِ روانی استنتاج‌پذیر نیست. چنین منشأیی مثلاً هنگامی وجود می‌داشت که وحشتی موجه، یک‌باره یا مکرر، در شالوده‌ی روان‌نژندیِ دلهره یافت می‌شد که از آن پس سرچشمه‌ی آمادگی برایِ دلهره می‌بود. اما چنین نیست؛ با وحشتی یک‌باره می‌توان به هیستری یا روان‌نژندیِ تروماتیک مبتلا شد، ولی هرگز به روان‌نژندیِ دلهره نه. از آنجا که آمیزشِ منقطع در میانِ عللِ روان‌نژندیِ دلهره چنین برجسته است، ابتدا گمان می‌کردم سرچشمه‌ی دلهره‌ی مداوم ممکن است در ترسی باشد که هنگامِ هر بار آمیزش تکرار می‌شود؛ ترس از آنکه شیوه‌ی آمیزش به شکست بینجامد و درنتیجه آبستنی رخ دهد. اما دریافته‌ام که این حالتِ عاطفیِ زن یا مرد در هنگامِ آمیزشِ منقطع در پیدایشِ روان‌نژندیِ دلهره بی‌تأثیر است؛ زنانی که اساساً به پیامدهایِ آبستنیِ احتمالی بی‌اعتنایند، به همان اندازه در معرضِ این روان‌نژندی‌اند که زنانی که از این احتمال بر خود می‌لرزند؛ و همه‌چیز صرفاً به این بستگی داشت که کدام طرف در این شیوه‌ی جنسی ارضایِ خود را از دست می‌داد.",
+      "en": "What we have so far said about anxiety neurosis already provides a few starting points for gaining an insight into the mechanism of this neurosis. In the first place there was our suspicion that we had to do with an accumulation of excitation [p. 83 above]; and then there was the extremely important fact that the anxiety which underlies the clinical symptoms of the neurosis can be traced to no psychical origin. Such an origin would exist, for instance, if it was found that the anxiety neurosis was based on a single or repeated justifiable fright, and that that fright had since provided the source for the subject’s readiness for anxiety. But this is not so. Hysteria or a traumatic neurosis can be acquired from a single fright, but never anxiety neurosis. Since coitus interruptus takes such a prominent place among the causes of anxiety neurosis, I thought at first that the source of the continuous anxiety might lie in the fear, recurring every time the sexual act was performed, that the technique might go wrong and conception consequently take place. But I have found that this state of feeling, either in the man or the woman, during coitus interruptus has no influence on the generation of anxiety neurosis, that women who are basically indifferent about the consequence of a possible conception are just as liable to the neurosis as those who shudder at the possibility, and that everything depends simply on which partner has forfeited satisfaction in this sexual technique.",
+      "trilingual": [
+        {
+          "de": "bisher",
+          "fa": "تاکنون",
+          "en": "so far"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Anhaltspunkte",
+          "fa": "سرنخ",
+          "en": "starting points"
+        },
+        {
+          "de": "Einblick",
+          "fa": "شناختِ",
+          "en": "insight"
+        },
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "Zunächst",
+          "fa": "نخست",
+          "en": "first place"
+        },
+        {
+          "de": "Vermutung",
+          "fa": "گمان",
+          "en": "suspicion"
+        },
+        {
+          "de": "Anhäufung",
+          "fa": "انباشتِ",
+          "en": "accumulation"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "sodann",
+          "fa": "سپس",
+          "en": "then"
+        },
+        {
+          "de": "wichtige",
+          "fa": "مهم",
+          "en": "important"
+        },
+        {
+          "de": "Tatsache",
+          "fa": "واقعیتِ",
+          "en": "fact"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ای",
+          "en": "anxiety"
+        },
+        {
+          "de": "Erscheinungen",
+          "fa": "تظاهراتِ",
+          "en": "clinical symptoms"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "einmaliger",
+          "fa": "یک‌باره",
+          "en": "single"
+        },
+        {
+          "de": "wiederholter",
+          "fa": "مکرر",
+          "en": "repeated"
+        },
+        {
+          "de": "berechtigter",
+          "fa": "موجه",
+          "en": "justifiable"
+        },
+        {
+          "de": "Schreck",
+          "fa": "وحشتی",
+          "en": "fright"
+        },
+        {
+          "de": "seither",
+          "fa": "از آن پس",
+          "en": "since"
+        },
+        {
+          "de": "Quelle",
+          "fa": "سرچشمه‌ی",
+          "en": "source"
+        },
+        {
+          "de": "Bereitschaft",
+          "fa": "آمادگی",
+          "en": "readiness"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "Schreck",
+          "fa": "وحشتی",
+          "en": "fright"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "Hysteria"
+        },
+        {
+          "de": "traumatische",
+          "fa": "تروماتیک",
+          "en": "traumatic"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "erworben",
+          "fa": "مبتلا شد",
+          "en": "acquired"
+        },
+        {
+          "de": "nie",
+          "fa": "هرگز",
+          "en": "never"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Ursachen",
+          "fa": "عللِ",
+          "en": "causes"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "anfangs",
+          "fa": "ابتدا",
+          "en": "at first"
+        },
+        {
+          "de": "Quelle",
+          "fa": "سرچشمه‌ی",
+          "en": "source"
+        },
+        {
+          "de": "kontinuierlichen",
+          "fa": "مداوم",
+          "en": "continuous"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "anxiety"
+        },
+        {
+          "de": "Akte",
+          "fa": "آمیزش",
+          "en": "sexual act"
+        },
+        {
+          "de": "Furcht",
+          "fa": "ترسی",
+          "en": "fear"
+        },
+        {
+          "de": "Technik",
+          "fa": "شیوه‌ی آمیزش",
+          "en": "technique"
+        },
+        {
+          "de": "mißglücken",
+          "fa": "به شکست بینجامد",
+          "en": "go wrong"
+        },
+        {
+          "de": "Konzeption",
+          "fa": "آبستنی",
+          "en": "conception"
+        },
+        {
+          "de": "gefunden",
+          "fa": "دریافته‌ام",
+          "en": "found"
+        },
+        {
+          "de": "Gemütszustand",
+          "fa": "حالتِ عاطفیِ",
+          "en": "state of feeling"
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "en": "woman"
+        },
+        {
+          "de": "Mannes",
+          "fa": "مرد",
+          "en": "man"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Entstehung",
+          "fa": "پیدایشِ",
+          "en": "generation"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Folgen",
+          "fa": "پیامدهایِ",
+          "en": "consequence"
+        },
+        {
+          "de": "möglichen",
+          "fa": "احتمالی",
+          "en": "possible"
+        },
+        {
+          "de": "Konzeption",
+          "fa": "آبستنیِ",
+          "en": "conception"
+        },
+        {
+          "de": "gleichgültigen",
+          "fa": "بی‌اعتنایند",
+          "en": "indifferent"
+        },
+        {
+          "de": "Frauen",
+          "fa": "زنانی",
+          "en": "women"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی‌اند",
+          "en": "neurosis"
+        },
+        {
+          "de": "Möglichkeit",
+          "fa": "احتمال",
+          "en": "possibility"
+        },
+        {
+          "de": "Schaudernden",
+          "fa": "بر خود می‌لرزند",
+          "en": "shudder"
+        },
+        {
+          "de": "Teil",
+          "fa": "طرف",
+          "en": "partner"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Technik",
+          "fa": "شیوه‌ی",
+          "en": "technique"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضایِ",
+          "en": "satisfaction"
+        },
+        {
+          "de": "einbüßte",
+          "fa": "از دست می‌داد",
+          "en": "forfeited"
+        },
+        {
+          "de": "einige",
+          "fa": "چند",
+          "en": "few"
+        },
+        {
+          "de": "überaus",
+          "fa": "بسیار",
+          "en": "extremely"
+        },
+        {
+          "de": "zugrunde liegt",
+          "fa": "در شالوده‌ی",
+          "en": "underlies"
+        },
+        {
+          "de": "vorhanden",
+          "fa": "وجود می‌داشت",
+          "en": "exist"
+        },
+        {
+          "de": "Grundlage",
+          "fa": "شالوده‌ی",
+          "en": "based on"
+        },
+        {
+          "de": "einmaligen",
+          "fa": "یک‌باره",
+          "en": "single"
+        },
+        {
+          "de": "jedesmal",
+          "fa": "هر بار",
+          "en": "every time"
+        },
+        {
+          "de": "wiederholenden",
+          "fa": "تکرار می‌شود",
+          "en": "recurring"
+        },
+        {
+          "de": "demnach",
+          "fa": "درنتیجه",
+          "en": "consequently"
+        },
+        {
+          "de": "erfolgen",
+          "fa": "رخ دهد",
+          "en": "take place"
+        },
+        {
+          "de": "während",
+          "fa": "در هنگامِ",
+          "en": "during"
+        },
+        {
+          "de": "im Grunde",
+          "fa": "اساساً",
+          "en": "basically"
+        },
+        {
+          "de": "ebenso",
+          "fa": "به همان اندازه",
+          "en": "just as"
+        },
+        {
+          "de": "ausgesetzt",
+          "fa": "در معرضِ",
+          "en": "liable"
+        }
+      ]
+    },
+    {
+      "id": "p61",
+      "de": "Einen weiteren Anhaltspunkt bietet die noch nicht erwähnte Beobachtung, daß in ganzen Reihen von Fällen die Angstneurose mit der deutlichsten Verminderung der sexuellen Libido, der psychischen Lust, einhergeht, so daß die Kranken auf die Eröffnung, ihr Leiden rühre von „ungenügender Befriedigung“, regelmäßig antworten: Das sei unmöglich, gerade jetzt sei alles Bedürfnis bei ihnen erloschen. Aus all diesen Andeutungen, daß es sich um Anhäufung von Erregung handle, daß die Angst, welche solcher angehäuften Erregung wahrscheinlich entspricht, somatischer Herkunft sei, so daß also somatische Erregung angehäuft werde, ferner daß diese somatische Erregung sexueller Natur sei und daß eine Abnahme der psychischen Beteiligung an den Sexualvorgängen nebenher gehe — alle diese Andeutungen, sage ich, begünstigen die Erwartung, der Mechanismus der Angstneurose sei in der Ablenkung der somatischen Sexualerregung vom Psychischen und einer dadurch verursachten abnormen Verwendung dieser Erregung zu suchen.",
+      "fa": "سرنخِ دیگری را مشاهده‌ای فراهم می‌آورد که هنوز از آن یاد نشده است: در مجموعه‌های کاملی از موارد، روان‌نژندیِ دلهره با آشکارترین کاهشِ لیبیدویِ جنسی¹، یعنی میلِ روانی، همراه است؛ چنان‌که وقتی به بیماران گفته می‌شود رنجشان از «ارضایِ ناکافی» ناشی می‌شود، همواره پاسخ می‌دهند که این ناممکن است، زیرا درست اکنون هرگونه نیاز در آنان خاموش شده است. همه‌ی این نشانه‌ها، یعنی اینکه با انباشتِ تحریک روبه‌روییم؛ اینکه دلهره که احتمالاً با چنین تحریکِ انباشته‌ای متناظر است منشأِ جسمانی دارد و بنابراین تحریکِ جسمانی انباشته می‌شود؛ افزون بر این، اینکه این تحریکِ جسمانی ماهیتی جنسی دارد و با کاهشِ مشارکتِ روانی در فرایندهایِ جنسی همراه است، ـ می‌گویم همه‌ی این نشانه‌ها مؤیدِ این انتظارند که سازوکارِ روان‌نژندیِ دلهره را باید در انحرافِ تحریکِ جنسیِ جسمانی از ساحتِ روانی و کاربردِ نابهنجارِ این تحریک درنتیجه‌ی آن انحراف جست.",
+      "en": "A further point of departure is furnished by the observation, not so far mentioned, that in whole sets of cases anxiety neurosis is accompanied by a most noticeable decrease of sexual libido¹ or psychical desire [Lust]T, so that on being told that their complaint results from ‘insufficient satisfaction’, patients regularly reply that that is impossible, for precisely now all sexual need has become extinguished in them. From all these indications – that we have to do with an accumulation of excitation; that the anxiety which probably corresponds to this accumulated excitation is of somatic origin, so that what is being accumulated is a somatic excitation; and, further, that this somatic excitation is of a sexual nature and that a decrease of psychical participation in the sexual processes goes along with it – all these indications, I say, incline us to expect that the mechanism of anxiety neurosis is to be looked for in a deflection of somatic sexual excitation from the psychical sphere, and in a consequent abnormal employment of that excitation.",
+      "trilingual": [
+        {
+          "de": "weiteren",
+          "fa": "دیگری",
+          "en": "further"
+        },
+        {
+          "de": "Anhaltspunkt",
+          "fa": "سرنخِ",
+          "en": "point of departure"
+        },
+        {
+          "de": "Beobachtung",
+          "fa": "مشاهده‌ای",
+          "en": "observation"
+        },
+        {
+          "de": "erwähnte",
+          "fa": "یاد نشده",
+          "en": "mentioned"
+        },
+        {
+          "de": "Fällen",
+          "fa": "موارد",
+          "en": "cases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "deutlichsten",
+          "fa": "آشکارترین",
+          "en": "most noticeable"
+        },
+        {
+          "de": "Verminderung",
+          "fa": "کاهشِ",
+          "en": "decrease"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدویِ",
+          "en": "libido"
+        },
+        {
+          "de": "psychischen",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Lust",
+          "fa": "میلِ",
+          "en": "desire"
+        },
+        {
+          "de": "Kranken",
+          "fa": "بیماران",
+          "en": "patients"
+        },
+        {
+          "de": "Leiden",
+          "fa": "رنجشان",
+          "en": "complaint"
+        },
+        {
+          "de": "ungenügender",
+          "fa": "ناکافی",
+          "en": "insufficient"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضایِ",
+          "en": "satisfaction"
+        },
+        {
+          "de": "regelmäßig",
+          "fa": "همواره",
+          "en": "regularly"
+        },
+        {
+          "de": "antworten",
+          "fa": "پاسخ می‌دهند",
+          "en": "reply"
+        },
+        {
+          "de": "unmöglich",
+          "fa": "ناممکن",
+          "en": "impossible"
+        },
+        {
+          "de": "jetzt",
+          "fa": "اکنون",
+          "en": "now"
+        },
+        {
+          "de": "Bedürfnis",
+          "fa": "نیاز",
+          "en": "need"
+        },
+        {
+          "de": "erloschen",
+          "fa": "خاموش شده",
+          "en": "extinguished"
+        },
+        {
+          "de": "Andeutungen",
+          "fa": "نشانه‌ها",
+          "en": "indications"
+        },
+        {
+          "de": "Anhäufung",
+          "fa": "انباشتِ",
+          "en": "accumulation"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "angehäuften",
+          "fa": "انباشته‌ای",
+          "en": "accumulated"
+        },
+        {
+          "de": "wahrscheinlich",
+          "fa": "احتمالاً",
+          "en": "probably"
+        },
+        {
+          "de": "entspricht",
+          "fa": "متناظر است",
+          "en": "corresponds"
+        },
+        {
+          "de": "somatischer",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Herkunft",
+          "fa": "منشأِ",
+          "en": "origin"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "angehäuft",
+          "fa": "انباشته می‌شود",
+          "en": "accumulated"
+        },
+        {
+          "de": "sexueller",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Natur",
+          "fa": "ماهیتی",
+          "en": "nature"
+        },
+        {
+          "de": "Abnahme",
+          "fa": "کاهشِ",
+          "en": "decrease"
+        },
+        {
+          "de": "psychischen",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Beteiligung",
+          "fa": "مشارکتِ",
+          "en": "participation"
+        },
+        {
+          "de": "Sexualvorgängen",
+          "fa": "فرایندهایِ جنسی",
+          "en": "sexual processes"
+        },
+        {
+          "de": "Andeutungen",
+          "fa": "نشانه‌ها",
+          "en": "indications"
+        },
+        {
+          "de": "Erwartung",
+          "fa": "انتظارند",
+          "en": "expect"
+        },
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Ablenkung",
+          "fa": "انحرافِ",
+          "en": "deflection"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "Psychischen",
+          "fa": "ساحتِ روانی",
+          "en": "psychical sphere"
+        },
+        {
+          "de": "abnormen",
+          "fa": "نابهنجارِ",
+          "en": "abnormal"
+        },
+        {
+          "de": "Verwendung",
+          "fa": "کاربردِ",
+          "en": "employment"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "zu suchen",
+          "fa": "جست",
+          "en": "looked for"
+        },
+        {
+          "de": "ganzen",
+          "fa": "کاملی",
+          "en": "whole"
+        },
+        {
+          "de": "Reihen",
+          "fa": "مجموعه‌های",
+          "en": "sets"
+        },
+        {
+          "de": "alles",
+          "fa": "هرگونه",
+          "en": "all"
+        },
+        {
+          "de": "ferner",
+          "fa": "افزون بر این",
+          "en": "further"
+        },
+        {
+          "de": "somatische Erregung",
+          "fa": "تحریکِ جسمانی",
+          "en": "somatic excitation"
+        },
+        {
+          "de": "nebenher gehe",
+          "fa": "همراه است",
+          "en": "goes along with"
+        }
+      ],
+      "notes": [
+        "۱. نک. یادداشتِ ویراستاران، ص. ۸۰ همین جلد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p62",
+      "de": "Man kann sich diese Vorstellung vom Mechanismus der Angstneurose klarer machen, wenn man folgende Betrachtung über den Sexualvorgang akzeptiert, die sich zunächst auf den Mann bezieht. Im geschlechtsreifen männlichen Organismus wird — wahrscheinlich kontinuierlich — die somatische Sexualerregung produziert, die periodisch zu einem Reiz für das psychische Leben wird. Schalten wir, um unsere Vorstellungen darüber besser zu fixieren, ein, daß diese somatische Sexualerregung sich als Druck auf die mit Nervenendigungen versehene Wandung der Samenbläschen äußert, so wird diese viszerale Erregung zwar kontinuierlich anwachsen, aber erst von einer gewissen Höhe an imstande sein, den Widerstand der eingeschalteten Leitung bis zur Hirnrinde zu überwinden und sich als psychischer Reiz zu äußern. Dann aber wird die in der Psyche vorhandene sexuelle Vorstellungsgruppe mit Energie ausgestattet, und es entsteht der psychische Zustand libidinöser Spannung, welcher den Drang nach Aufhebung dieser Spannung mit sich bringt. Eine solche psychische Entlastung ist nur auf dem Wege möglich, den ich als spezifische oder adäquate Aktion bezeichnen will. Diese adäquate Aktion besteht für den männlichen Sexualtrieb in einem komplizierten spinalen Reflexakt, der die Entlastung jener Nervenendigungen zur Folge hat, und in allen psychisch zu leistenden Vorbereitungen für die Auslösung dieses Reflexes. Etwas anderes als die adäquate Aktion würde nichts fruchten, denn die somatische Sexualerregung setzt sich, nachdem sie einmal den Schwellenwert erreicht hat, kontinuierlich in psychische Erregung um; es muß durchaus dasjenige geschehen, was die Nervenendigungen von dem auf ihnen lastenden Druck befreit, somit die ganze derzeit vorhandene somatische Erregung aufhebt und der subkortikalen Leitung gestattet, ihren Widerstand herzustellen.",
+      "fa": "می‌توان این تصور از سازوکارِ روان‌نژندیِ دلهره را روشن‌تر کرد، اگر ملاحظه‌ی زیر را درباره‌ی فرایندِ جنسی بپذیریم که در وهله‌ی نخست ناظر به مرد است. در ارگانیسمِ مردِ بالغ از لحاظِ جنسی، تحریکِ جنسیِ جسمانی ـ احتمالاً به‌طورِ پیوسته ـ تولید می‌شود که به‌طورِ ادواری به محرکی برایِ زندگیِ روانی بدل می‌شود. برایِ تثبیتِ بهترِ تصوراتمان درباره‌ی آن، بیفزاییم که این تحریکِ جنسیِ جسمانی به‌صورتِ فشاری بر دیواره‌ی کیسه‌هایِ منی که دارایِ پایانه‌هایِ عصبی است بروز می‌کند؛ بنابراین این تحریکِ احشایی اگرچه پیوسته فزونی می‌گیرد، تنها از میزانِ معینی به بعد قادر است بر مقاومتِ مسیرِ هدایتِ واسط تا قشرِ مغز غلبه کند و به‌مثابه‌ی محرکی روانی بروز یابد.¹ اما آنگاه گروهِ تصوراتِ جنسیِ موجود در روان با انرژی مجهز می‌شود² و حالتِ روانیِ تنشِ لیبیدویی پدید می‌آید که میلِ شدید به رفعِ این تنش را با خود به همراه می‌آورد. چنین سبک‌سازیِ روانی‌ای تنها از راهی ممکن است که می‌خواهم آن را کنشِ اختصاصی یا متناسب بنامم.³ این کنشِ متناسب برایِ رانه‌ی جنسیِ مردانه عبارت است از عملِ بازتابیِ نخاعیِ پیچیده‌ای که سبک‌سازیِ آن پایانه‌هایِ عصبی را در پی دارد، و همه‌ی آماده‌سازی‌هایی که باید در روان برایِ برانگیختنِ این بازتاب انجام گیرند. چیزی جز کنشِ متناسب ثمری نخواهد داشت، زیرا تحریکِ جنسیِ جسمانی پس از آنکه یک بار به مقدارِ آستانه‌ای رسیده باشد پیوسته به تحریکِ روانی تبدیل می‌شود؛ ضرورتاً باید آنچه رخ دهد که پایانه‌هایِ عصبی را از فشارِ وارد بر آن‌ها آزاد کند و بدین‌ترتیب همه‌ی تحریکِ جسمانیِ موجود در آن هنگام را رفع کند و به مسیرِ هدایتِ زیرقشری اجازه دهد مقاومتِ خود را باز برقرار کند.",
+      "en": "This concept of the mechanism of anxiety neurosis can be made clearer if one accepts the following view of the sexual process, which applies, in the first instance, to men. In the sexually mature male organism somatic sexual excitation is produced – probably continuously – and periodically becomes a stimulus to the psyche. In order to make our ideas on this point firmer, I will add by way of interpolation that this somatic excitation is manifested as a pressure on the walls of the seminal vesicles, which are lined with nerve-endings; thus this visceral excitation will develop continuously, but it will have to reach a certain height before it is able to overcome the resistance of the intervening path of conduction to the cerebral cortex and express itself as a psychical stimulus.¹ When this has happened, however, the group of sexual ideas which is present in the psyche becomes supplied with energy² and there comes into being the psychical state of libidinal tension which brings with it an urge to remove that tension. A psychical unloading [Entlastung]T of this kind is only possible by means of what I shall call specific or adequate action.³ This adequate action consists, for the male sexual drive [Sexualtrieb]T, in a complicated spinal reflex act which brings about the unloading of the nerve-endings, and in all the psychical preparations which have to be made in order to set off that reflex. Anything other than the adequate action would be fruitless, for once the somatic sexual excitation has reached threshold value it is turned continuously into psychical excitation, and something must positively take place which will free the nerve-endings from the load of pressure on them – which will, accordingly, remove the whole of the existing somatic excitation and allow the subcortical path of conduction to re-establish its resistance.",
+      "trilingual": [
+        {
+          "de": "Vorstellung",
+          "fa": "تصور",
+          "en": "concept"
+        },
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "klarer",
+          "fa": "روشن‌تر",
+          "en": "clearer"
+        },
+        {
+          "de": "folgende",
+          "fa": "زیر",
+          "en": "following"
+        },
+        {
+          "de": "Betrachtung",
+          "fa": "ملاحظه‌ی",
+          "en": "view"
+        },
+        {
+          "de": "Sexualvorgang",
+          "fa": "فرایندِ جنسی",
+          "en": "sexual process"
+        },
+        {
+          "de": "akzeptiert",
+          "fa": "بپذیریم",
+          "en": "accepts"
+        },
+        {
+          "de": "Mann",
+          "fa": "مرد",
+          "en": "men"
+        },
+        {
+          "de": "geschlechtsreifen",
+          "fa": "بالغ از لحاظِ جنسی",
+          "en": "sexually mature"
+        },
+        {
+          "de": "männlichen",
+          "fa": "مردِ",
+          "en": "male"
+        },
+        {
+          "de": "Organismus",
+          "fa": "ارگانیسمِ",
+          "en": "organism"
+        },
+        {
+          "de": "wahrscheinlich",
+          "fa": "احتمالاً",
+          "en": "probably"
+        },
+        {
+          "de": "kontinuierlich",
+          "fa": "پیوسته",
+          "en": "continuously"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "produziert",
+          "fa": "تولید می‌شود",
+          "en": "produced"
+        },
+        {
+          "de": "periodisch",
+          "fa": "ادواری",
+          "en": "periodically"
+        },
+        {
+          "de": "Reiz",
+          "fa": "محرکی",
+          "en": "stimulus"
+        },
+        {
+          "de": "Vorstellungen",
+          "fa": "تصوراتمان",
+          "en": "ideas"
+        },
+        {
+          "de": "fixieren",
+          "fa": "تثبیتِ",
+          "en": "firmer"
+        },
+        {
+          "de": "Druck",
+          "fa": "فشاری",
+          "en": "pressure"
+        },
+        {
+          "de": "Nervenendigungen",
+          "fa": "پایانه‌هایِ عصبی",
+          "en": "nerve-endings"
+        },
+        {
+          "de": "Wandung",
+          "fa": "دیواره‌ی",
+          "en": "walls"
+        },
+        {
+          "de": "Samenbläschen",
+          "fa": "کیسه‌هایِ منی",
+          "en": "seminal vesicles"
+        },
+        {
+          "de": "viszerale",
+          "fa": "احشایی",
+          "en": "visceral"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "kontinuierlich",
+          "fa": "پیوسته",
+          "en": "continuously"
+        },
+        {
+          "de": "anwachsen",
+          "fa": "فزونی می‌گیرد",
+          "en": "develop"
+        },
+        {
+          "de": "gewissen",
+          "fa": "معینی",
+          "en": "certain"
+        },
+        {
+          "de": "Höhe",
+          "fa": "میزانِ",
+          "en": "height"
+        },
+        {
+          "de": "Widerstand",
+          "fa": "مقاومتِ",
+          "en": "resistance"
+        },
+        {
+          "de": "Leitung",
+          "fa": "مسیرِ هدایتِ",
+          "en": "path of conduction"
+        },
+        {
+          "de": "Hirnrinde",
+          "fa": "قشرِ مغز",
+          "en": "cerebral cortex"
+        },
+        {
+          "de": "überwinden",
+          "fa": "غلبه کند",
+          "en": "overcome"
+        },
+        {
+          "de": "psychischer",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Reiz",
+          "fa": "محرکی",
+          "en": "stimulus"
+        },
+        {
+          "de": "Psyche",
+          "fa": "روان",
+          "en": "psyche"
+        },
+        {
+          "de": "sexuelle Vorstellungsgruppe",
+          "fa": "گروهِ تصوراتِ جنسیِ",
+          "en": "group of sexual ideas"
+        },
+        {
+          "de": "Energie",
+          "fa": "انرژی",
+          "en": "energy"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانیِ",
+          "en": "psychical"
+        },
+        {
+          "de": "Zustand",
+          "fa": "حالتِ",
+          "en": "state"
+        },
+        {
+          "de": "libidinöser",
+          "fa": "لیبیدویی",
+          "en": "libidinal"
+        },
+        {
+          "de": "Spannung",
+          "fa": "تنشِ",
+          "en": "tension"
+        },
+        {
+          "de": "Drang",
+          "fa": "میلِ شدید",
+          "en": "urge"
+        },
+        {
+          "de": "Aufhebung",
+          "fa": "رفعِ",
+          "en": "remove"
+        },
+        {
+          "de": "Spannung",
+          "fa": "تنش",
+          "en": "tension"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانی‌ای",
+          "en": "psychical"
+        },
+        {
+          "de": "Entlastung",
+          "fa": "سبک‌سازیِ",
+          "en": "unloading"
+        },
+        {
+          "de": "möglich",
+          "fa": "ممکن",
+          "en": "possible"
+        },
+        {
+          "de": "spezifische",
+          "fa": "اختصاصی",
+          "en": "specific"
+        },
+        {
+          "de": "adäquate",
+          "fa": "متناسب",
+          "en": "adequate"
+        },
+        {
+          "de": "Aktion",
+          "fa": "کنشِ",
+          "en": "action"
+        },
+        {
+          "de": "männlichen",
+          "fa": "مردانه",
+          "en": "male"
+        },
+        {
+          "de": "Sexualtrieb",
+          "fa": "رانه‌ی جنسیِ",
+          "en": "sexual drive"
+        },
+        {
+          "de": "komplizierten",
+          "fa": "پیچیده‌ای",
+          "en": "complicated"
+        },
+        {
+          "de": "spinalen",
+          "fa": "نخاعیِ",
+          "en": "spinal"
+        },
+        {
+          "de": "Reflexakt",
+          "fa": "عملِ بازتابیِ",
+          "en": "reflex act"
+        },
+        {
+          "de": "Entlastung",
+          "fa": "سبک‌سازیِ",
+          "en": "unloading"
+        },
+        {
+          "de": "Nervenendigungen",
+          "fa": "پایانه‌هایِ عصبی",
+          "en": "nerve-endings"
+        },
+        {
+          "de": "Vorbereitungen",
+          "fa": "آماده‌سازی‌هایی",
+          "en": "preparations"
+        },
+        {
+          "de": "Auslösung",
+          "fa": "برانگیختنِ",
+          "en": "set off"
+        },
+        {
+          "de": "Reflexes",
+          "fa": "بازتاب",
+          "en": "reflex"
+        },
+        {
+          "de": "adäquate Aktion",
+          "fa": "کنشِ متناسب",
+          "en": "adequate action"
+        },
+        {
+          "de": "nichts fruchten",
+          "fa": "ثمری نخواهد داشت",
+          "en": "fruitless"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "Schwellenwert",
+          "fa": "مقدارِ آستانه‌ای",
+          "en": "threshold value"
+        },
+        {
+          "de": "erreicht",
+          "fa": "رسیده باشد",
+          "en": "reached"
+        },
+        {
+          "de": "kontinuierlich",
+          "fa": "پیوسته",
+          "en": "continuously"
+        },
+        {
+          "de": "psychische Erregung",
+          "fa": "تحریکِ روانی",
+          "en": "psychical excitation"
+        },
+        {
+          "de": "Nervenendigungen",
+          "fa": "پایانه‌هایِ عصبی",
+          "en": "nerve-endings"
+        },
+        {
+          "de": "Druck",
+          "fa": "فشارِ",
+          "en": "pressure"
+        },
+        {
+          "de": "befreit",
+          "fa": "آزاد کند",
+          "en": "free"
+        },
+        {
+          "de": "somatische Erregung",
+          "fa": "تحریکِ جسمانیِ",
+          "en": "somatic excitation"
+        },
+        {
+          "de": "aufhebt",
+          "fa": "رفع کند",
+          "en": "remove"
+        },
+        {
+          "de": "subkortikalen",
+          "fa": "زیرقشری",
+          "en": "subcortical"
+        },
+        {
+          "de": "Leitung",
+          "fa": "مسیرِ هدایتِ",
+          "en": "path of conduction"
+        },
+        {
+          "de": "Widerstand",
+          "fa": "مقاومتِ",
+          "en": "resistance"
+        },
+        {
+          "de": "herzustellen",
+          "fa": "باز برقرار کند",
+          "en": "re-establish"
+        },
+        {
+          "de": "zunächst",
+          "fa": "در وهله‌ی نخست",
+          "en": "in the first instance"
+        },
+        {
+          "de": "äußert",
+          "fa": "بروز می‌کند",
+          "en": "manifested"
+        },
+        {
+          "de": "versehene",
+          "fa": "دارایِ",
+          "en": "lined with"
+        },
+        {
+          "de": "eingeschalteten",
+          "fa": "واسط",
+          "en": "intervening"
+        },
+        {
+          "de": "vorhandene",
+          "fa": "موجود",
+          "en": "present"
+        },
+        {
+          "de": "ausgestattet",
+          "fa": "مجهز می‌شود",
+          "en": "supplied"
+        },
+        {
+          "de": "entsteht",
+          "fa": "پدید می‌آید",
+          "en": "comes into being"
+        },
+        {
+          "de": "nur",
+          "fa": "تنها",
+          "en": "only"
+        },
+        {
+          "de": "bezeichnen",
+          "fa": "بنامم",
+          "en": "call"
+        },
+        {
+          "de": "allen",
+          "fa": "همه‌ی",
+          "en": "all"
+        },
+        {
+          "de": "ganze",
+          "fa": "همه‌ی",
+          "en": "whole"
+        },
+        {
+          "de": "gestattet",
+          "fa": "اجازه دهد",
+          "en": "allow"
+        }
+      ],
+      "notes": [
+        "۱. فروید این نظریه درباره‌ی فرایندِ تحریکِ جنسی را در بخشِ دوم از سومین مقاله‌ی سه مقاله درباره‌ی نظریه‌ی جنسی (۱۹۰۵d)، RSE، جلدِ ۷، ص. ۱۸۸ به بعد، دوباره بیان کرد و اعتراض‌هایی نیز بر آن وارد دانست. (یادداشتِ ویراستارانِ RSE)",
+        "۲. نک. پانویسِ ۱، ص. ۴۶ همین جلد. (یادداشتِ ویراستارانِ RSE)",
+        "۳. شرحِ حاضر با عباراتی مشابه در پیش‌نویسِ E، «دلهره چگونه پدید می‌آید»، در مکاتباتِ فلیس (۱۹۵۰a)، RSE، جلدِ ۱، ص. ۲۱۷ به بعد، تکرار شده و با نموداری در پیش‌نویسِ G، همان، ص. ۲۳۰، توضیح یافته است؛ نک. یادداشتِ ویراستاران، ص. ۸۰ همین جلد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p63",
+      "de": "Ich werde es mir versagen, kompliziertere Fälle des Sexualvorganges in ähnlicher Weise darzustellen. Ich will nur noch die Behauptung aufstellen, daß dieses Schema im wesentlichen auch auf die Frau zu übertragen ist, trotz aller das Problem verwirrenden, artefiziellen Verzögerung und Verkümmerung des weiblichen Geschlechtstriebes. Es ist auch bei der Frau eine somatische Sexualerregung anzunehmen und ein Zustand, in dem diese Erregung psychischer Reiz wird, Libido, und den Drang nach der spezifischen Aktion hervorruft, an welche sich das Wollustgefühl knüpft. Nur ist man bei der Frau nicht imstande anzugeben, was etwa der Entspannung der Samenbläschen hier analog wäre.",
+      "fa": "از شرحِ مواردِ پیچیده‌ترِ فرایندِ جنسی به شیوه‌ای مشابه خودداری خواهم کرد. تنها می‌خواهم این مدعا را مطرح کنم که این طرح‌واره اساساً به زن نیز قابلِ تعمیم است، با وجودِ همه‌ی تأخیرِ مصنوعی و رشدنایافتگیِ رانه‌ی جنسیِ زنانه که مسئله را پیچیده می‌کند. در زن نیز باید تحریکِ جنسیِ جسمانی و حالتی را مفروض دانست که در آن این تحریک به محرکِ روانی، یعنی لیبیدو، بدل می‌شود و میلِ شدید به کنشِ اختصاصی‌ای را برمی‌انگیزد که احساسِ لذتِ جنسی بدان پیوند می‌خورد. فقط در موردِ زن نمی‌توان مشخص کرد که چه چیزی در اینجا مشابهِ رفعِ تنشِ کیسه‌هایِ منی است.",
+      "en": "I shall refrain [versagen] from describing more complicated instances of the sexual process in a similar way. I will only state that in essentials this formula is applicable [zu übertragen] to women as well, in spite of the confusion introduced into the problem by all the artificial retarding and stunting of the female sexual drive [Geschlechtstriebes]. In women too we must postulate a somatic sexual excitation and a state in which this excitation becomes a psychical stimulus – libido – and provokes the urge to the specific action to which voluptuous feeling is attached. Where women are concerned, however, we are not in a position to say what the process analogous to the relaxation of tension of the seminal vesicles may be.",
+      "trilingual": [
+        {
+          "de": "versagen",
+          "fa": "خودداری خواهم کرد",
+          "en": "refrain"
+        },
+        {
+          "de": "kompliziertere",
+          "fa": "پیچیده‌ترِ",
+          "en": "more complicated"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "instances"
+        },
+        {
+          "de": "Sexualvorganges",
+          "fa": "فرایندِ جنسی",
+          "en": "sexual process"
+        },
+        {
+          "de": "ähnlicher",
+          "fa": "مشابه",
+          "en": "similar"
+        },
+        {
+          "de": "darzustellen",
+          "fa": "شرحِ",
+          "en": "describing"
+        },
+        {
+          "de": "Schema",
+          "fa": "طرح‌واره",
+          "en": "formula"
+        },
+        {
+          "de": "im wesentlichen",
+          "fa": "اساساً",
+          "en": "in essentials"
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "en": "women"
+        },
+        {
+          "de": "zu übertragen",
+          "fa": "قابلِ تعمیم",
+          "en": "applicable"
+        },
+        {
+          "de": "Problem",
+          "fa": "مسئله",
+          "en": "problem"
+        },
+        {
+          "de": "artefiziellen",
+          "fa": "مصنوعی",
+          "en": "artificial"
+        },
+        {
+          "de": "Verzögerung",
+          "fa": "تأخیرِ",
+          "en": "retarding"
+        },
+        {
+          "de": "Verkümmerung",
+          "fa": "رشدنایافتگیِ",
+          "en": "stunting"
+        },
+        {
+          "de": "weiblichen",
+          "fa": "زنانه",
+          "en": "female"
+        },
+        {
+          "de": "Geschlechtstriebes",
+          "fa": "رانه‌ی جنسیِ",
+          "en": "sexual drive"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "anzunehmen",
+          "fa": "مفروض دانست",
+          "en": "postulate"
+        },
+        {
+          "de": "Zustand",
+          "fa": "حالتی",
+          "en": "state"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "psychischer",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Reiz",
+          "fa": "محرکِ",
+          "en": "stimulus"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libido"
+        },
+        {
+          "de": "Drang",
+          "fa": "میلِ شدید",
+          "en": "urge"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "اختصاصی‌ای",
+          "en": "specific"
+        },
+        {
+          "de": "Aktion",
+          "fa": "کنشِ",
+          "en": "action"
+        },
+        {
+          "de": "hervorruft",
+          "fa": "برمی‌انگیزد",
+          "en": "provokes"
+        },
+        {
+          "de": "Wollustgefühl",
+          "fa": "احساسِ لذتِ جنسی",
+          "en": "voluptuous feeling"
+        },
+        {
+          "de": "knüpft",
+          "fa": "پیوند می‌خورد",
+          "en": "attached"
+        },
+        {
+          "de": "Entspannung",
+          "fa": "رفعِ تنشِ",
+          "en": "relaxation of tension"
+        },
+        {
+          "de": "Samenbläschen",
+          "fa": "کیسه‌هایِ منی",
+          "en": "seminal vesicles"
+        },
+        {
+          "de": "analog",
+          "fa": "مشابهِ",
+          "en": "analogous"
+        },
+        {
+          "de": "nur",
+          "fa": "تنها",
+          "en": "only"
+        },
+        {
+          "de": "Behauptung",
+          "fa": "مدعا",
+          "en": "state"
+        },
+        {
+          "de": "verwirrenden",
+          "fa": "پیچیده می‌کند",
+          "en": "confusion"
+        },
+        {
+          "de": "nicht imstande",
+          "fa": "نمی‌توان",
+          "en": "not in a position"
+        }
+      ]
+    },
+    {
+      "id": "p64",
+      "de": "In den Rahmen dieser Darstellung des Sexualvorganges läßt sich nun sowohl die Ätiologie der echten Neurasthenie als die der Angstneurose eintragen. Neurasthenie entsteht jedesmal, wenn die adäquate (Aktion) Entlastung durch eine minder adäquate ersetzt wird, der normale Koitus unter den günstigsten Bedingungen also durch eine Masturbation oder spontane Pollution; zur Angstneurose aber führen alle Momente, welche die psychische Verarbeitung der somatischen Sexualerregung verhindern. Die Erscheinungen der Angstneurose kommen zustande, indem die von der Psyche abgelenkte somatische Sexualerregung sich subkortikal, in ganz und gar nicht adäquaten Reaktionen ausgibt.",
+      "fa": "اکنون می‌توان در چارچوبِ این شرحِ فرایندِ جنسی هم سبب‌شناسیِ نوراستنیِ حقیقی و هم سبب‌شناسیِ روان‌نژندیِ دلهره را جای داد. نوراستنی هر بار پدید می‌آید که سبک‌سازیِ متناسب (کنشِ متناسب) با سبک‌سازی‌ای کمتر متناسب جایگزین شود، یعنی آمیزشِ بهنجار تحتِ مساعدترین شرایط با خودارضایی یا انزالِ خودبه‌خودی جایگزین شود؛¹ اما همه‌ی عواملی که از پردازشِ روانیِ تحریکِ جنسیِ جسمانی جلوگیری می‌کنند به روان‌نژندیِ دلهره می‌انجامند.² تظاهراتِ روان‌نژندیِ دلهره از آنجا پدید می‌آیند که تحریکِ جنسیِ جسمانیِ منحرف‌شده از روان، در سطحِ زیرقشری، در واکنش‌هایی کاملاً نامتناسب مصرف می‌شود.³",
+      "en": "We can include within the framework of this description of the sexual process not only the aetiology of anxiety neurosis but that of genuine neurasthenia. Neurasthenia develops whenever the adequate unloading (the adequate action) is replaced by a less adequate one – thus, when normal coition, carried out in the most favourable conditions, is replaced by masturbation or spontaneous emission.¹ Anxiety neurosis, on the other hand, is the product of all those factors which prevent the somatic sexual excitation from being worked over psychically.² The manifestations of anxiety neurosis appear when the somatic excitation which has been deflected from the psyche is expended subcortically in totally inadequate reactions.³",
+      "trilingual": [
+        {
+          "de": "Rahmen",
+          "fa": "چارچوبِ",
+          "en": "framework"
+        },
+        {
+          "de": "Darstellung",
+          "fa": "شرحِ",
+          "en": "description"
+        },
+        {
+          "de": "Sexualvorganges",
+          "fa": "فرایندِ جنسی",
+          "en": "sexual process"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "echten",
+          "fa": "حقیقی",
+          "en": "genuine"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنیِ",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "Neurasthenia"
+        },
+        {
+          "de": "entsteht",
+          "fa": "پدید می‌آید",
+          "en": "develops"
+        },
+        {
+          "de": "jedesmal",
+          "fa": "هر بار",
+          "en": "whenever"
+        },
+        {
+          "de": "adäquate",
+          "fa": "متناسب",
+          "en": "adequate"
+        },
+        {
+          "de": "Aktion",
+          "fa": "کنشِ",
+          "en": "action"
+        },
+        {
+          "de": "Entlastung",
+          "fa": "سبک‌سازیِ",
+          "en": "unloading"
+        },
+        {
+          "de": "minder",
+          "fa": "کمتر",
+          "en": "less"
+        },
+        {
+          "de": "ersetzt",
+          "fa": "جایگزین شود",
+          "en": "replaced"
+        },
+        {
+          "de": "normale",
+          "fa": "بهنجار",
+          "en": "normal"
+        },
+        {
+          "de": "Koitus",
+          "fa": "آمیزشِ",
+          "en": "coition"
+        },
+        {
+          "de": "günstigsten",
+          "fa": "مساعدترین",
+          "en": "most favourable"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایط",
+          "en": "conditions"
+        },
+        {
+          "de": "Masturbation",
+          "fa": "خودارضایی",
+          "en": "masturbation"
+        },
+        {
+          "de": "spontane",
+          "fa": "خودبه‌خودی",
+          "en": "spontaneous"
+        },
+        {
+          "de": "Pollution",
+          "fa": "انزالِ",
+          "en": "emission"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "Anxiety neurosis"
+        },
+        {
+          "de": "Momente",
+          "fa": "عواملی",
+          "en": "factors"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانیِ",
+          "en": "psychically"
+        },
+        {
+          "de": "Verarbeitung",
+          "fa": "پردازشِ",
+          "en": "worked over"
+        },
+        {
+          "de": "somatischen",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "verhindern",
+          "fa": "جلوگیری می‌کنند",
+          "en": "prevent"
+        },
+        {
+          "de": "Erscheinungen",
+          "fa": "تظاهراتِ",
+          "en": "manifestations"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Psyche",
+          "fa": "روان",
+          "en": "psyche"
+        },
+        {
+          "de": "abgelenkte",
+          "fa": "منحرف‌شده",
+          "en": "deflected"
+        },
+        {
+          "de": "subkortikal",
+          "fa": "زیرقشری",
+          "en": "subcortically"
+        },
+        {
+          "de": "Reaktionen",
+          "fa": "واکنش‌هایی",
+          "en": "reactions"
+        },
+        {
+          "de": "ausgibt",
+          "fa": "مصرف می‌شود",
+          "en": "expended"
+        },
+        {
+          "de": "ganz und gar",
+          "fa": "کاملاً",
+          "en": "totally"
+        },
+        {
+          "de": "nicht adäquaten",
+          "fa": "نامتناسب",
+          "en": "inadequate"
+        }
+      ],
+      "notes": [
+        "۱. نقشِ خودارضایی در سبب‌شناسیِ نوراستنی در «وراثت و سبب‌شناسیِ روان‌نژندی‌ها» (۱۸۹۶a)، ص. ۱۵۹ همین جلد، به‌اختصار ذکر شده و در «جنسیت در سبب‌شناسیِ روان‌نژندی‌ها» (۱۸۹۸a)، ص. ۲۶۹ به بعد، مفصل‌تر بررسی شده است. (یادداشتِ ویراستارانِ RSE)",
+        "۲. فروید این عبارت را در بخشِ هشتمِ بازداری‌ها، نشانه‌ها و دلهره (۱۹۲۶d)، RSE، جلدِ ۲۰، ص. ۱۲۵، همچنان با تأیید تکرار کرد. (یادداشتِ ویراستارانِ RSE)",
+        "۳. به نظر می‌رسد فروید در اینجا روان را با قشرِ مغز و تلویحاً با آگاهی یکسان می‌شمارد. نک. یادداشتِ ویراستاران، ص. ۸۰ همین جلد. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p65",
+      "de": "Ich will es nun versuchen, die vorhin angegebenen ätiologischen Bedingungen der Angstneurose daraufhin zu prüfen, ob sie den von mir aufgestellten gemeinsamen Charakter erkennen lassen. Als erstes ätiologisches Moment habe ich für den Mann die absichtliche Abstinenz angeführt. Abstinenz besteht in der Versagung der spezifischen Aktion, die sonst auf die Libido erfolgt. Eine solche Versagung wird zwei Konsequenzen haben können, nämlich, daß die somatische Erregung sich anhäuft, und dann zunächst, daß sie auf andere Wege abgelenkt wird, auf denen ihr eher Entladung winkt als auf dem Wege über die Psyche. Es wird also die Libido endlich sinken und die Erregung subkortikal als Angst sich äußern. Wo die Libido nicht verringert wird, oder die somatische Erregung auf kurzem Wege in Pollutionen verausgabt wird oder infolge der Zurückdrängung wirklich versiegt, da entsteht eben alles andere als Angstneurose. Auf solche Weise führt die Abstinenz zur Angstneurose. Die Abstinenz ist aber auch das Wirksame an der zweiten ätiologischen Gruppe, der frustranen Erregung. Der dritte Fall, der des rücksichtsvollen Coitus reservatus, wirkt dadurch, daß er die psychische Bereitschaft für den Sexualablauf stört, indem er neben der Bewältigung des Sexualaffekts eine andere, ablenkende, psychische Aufgabe einführt. Auch durch diese psychische Ablenkung schwindet allmählich die Libido, der weitere Verlauf ist dann derselbe wie im Falle der Abstinenz. Die Angst im Senium (Klimakterium der Männer) erfordert eine andere Erklärung. Hier läßt die Libido nicht nach; es findet aber, wie während des Klimakteriums der Weiber, eine solche Steigerung in der Produktion der somatischen Erregung statt, daß die Psyche für die Bewältigung derselben sich als relativ insuffizient erweist.",
+      "fa": "اکنون می‌کوشم شرایطِ سبب‌شناختیِ روان‌نژندیِ دلهره را که پیش‌تر ذکر کردم بررسی کنم تا ببینم آیا ویژگیِ مشترکی را که مطرح کرده‌ام نشان می‌دهند یا نه. به‌عنوانِ نخستین عاملِ سبب‌شناختی در مرد، پرهیزِ عامدانه را ذکر کردم. پرهیز عبارت است از دریغ‌داشتنِ کنشِ اختصاصی‌ای که معمولاً در پیِ لیبیدو رخ می‌دهد. چنین دریغ‌داشتنی می‌تواند دو پیامد داشته باشد: تحریکِ جسمانی انباشته می‌شود و سپس، نخست، به مسیرهایِ دیگری منحرف می‌شود که امکانِ تخلیه در آن‌ها بیش از مسیرِ گذرنده از روان است. پس لیبیدو سرانجام کاهش می‌یابد و تحریکْ در سطحِ زیرقشری به‌صورتِ دلهره بروز می‌کند. هرجا لیبیدو کاهش نیابد، یا تحریکِ جسمانی از راهی کوتاه در انزال‌هایِ خودبه‌خودی مصرف شود، یا درنتیجه‌ی واپس‌راندن واقعاً فروکش کند، هرچیزی جز روان‌نژندیِ دلهره پدید می‌آید. پرهیز بدین‌گونه به روان‌نژندیِ دلهره می‌انجامد. اما پرهیز عاملِ مؤثر در دومین گروهِ سبب‌شناختی، یعنی تحریکِ ناکام، نیز هست. موردِ سوم، یعنی آمیزشِ مهارشده با ملاحظه‌ی زن، از آن‌رو اثر می‌کند که آمادگیِ روانی برایِ سیرِ جنسی را مختل می‌کند؛ بدین‌ترتیب که در کنارِ تسلط بر عاطفه‌ی جنسی، تکلیفِ روانیِ دیگری را که انحراف‌آور است وارد می‌کند. بر اثرِ این انحرافِ روانی نیز لیبیدو به‌تدریج زایل می‌شود و سیرِ بعدی همانندِ موردِ پرهیز است. دلهره در سالمندی (دوره‌ی تغییراتِ جنسیِ مردان) مستلزمِ تبیینِ دیگری است. در اینجا لیبیدو کاهش نمی‌یابد، اما مانندِ دوره‌ی تغییراتِ جنسیِ زنان، افزایشِ تولیدِ تحریکِ جسمانی چنان است که روان برایِ تسلط بر آن نسبتاً ناکافی از کار درمی‌آید.",
+      "en": "I will now attempt to discover whether the aetiological conditions for anxiety neurosis which I set out above [p. 89 ff.] exhibit the common character that I have just attributed to them. The first aetiological factor I postulated for men was intentional abstinence [p. 90 f.]. Abstinence consists in the withholding [Versagung] of the specific action which ordinarily follows upon libido. Such withholding may have two consequences. In the first place, the somatic excitation accumulates; it is then deflected into other paths, which hold out greater promise of discharge [Entladung] than does the path through the psyche. Thus the libido will in the end sink, and the excitation will manifest itself subcortically as anxiety. In the second place, if the libido is not diminished, or if the somatic excitation is expended, by a shortcut, in emissions, or if, in consequence of being forced back, the excitation really ceases, then all kinds of things other than an anxiety neurosis will ensue. Abstinence, then, leads to anxiety neurosis in the manner described above. But it is also the operative agent in my second aetiological group, that of unconsummated excitation [p. 91]. My third group, that of coitus reservatus with consideration for the woman [ibid.], operates by disturbing the man’s psychical preparedness for the sexual process, in that it introduces alongside of the task of mastering the sexual affect another psychical task, one of a deflecting sort. In consequence of this psychical deflection, once more, libido gradually disappears, and the further course of things is then the same as in the case of abstinence. Anxiety in senescence (the male climacteric) [p. 91] requires another explanation. Here there is no diminution of libido; but, as in the female climacteric, so great an increase occurs in the production of somatic excitation that the psyche proves relatively insufficient to master it.",
+      "trilingual": [
+        {
+          "de": "versuchen",
+          "fa": "می‌کوشم",
+          "en": "attempt"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "gemeinsamen",
+          "fa": "مشترکی",
+          "en": "common"
+        },
+        {
+          "de": "Charakter",
+          "fa": "ویژگیِ",
+          "en": "character"
+        },
+        {
+          "de": "erstes",
+          "fa": "نخستین",
+          "en": "first"
+        },
+        {
+          "de": "ätiologisches",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Moment",
+          "fa": "عاملِ",
+          "en": "factor"
+        },
+        {
+          "de": "Mann",
+          "fa": "مرد",
+          "en": "men"
+        },
+        {
+          "de": "absichtliche",
+          "fa": "عامدانه",
+          "en": "intentional"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیزِ",
+          "en": "abstinence"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "Abstinence"
+        },
+        {
+          "de": "Versagung",
+          "fa": "دریغ‌داشتنِ",
+          "en": "withholding"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "اختصاصی‌ای",
+          "en": "specific"
+        },
+        {
+          "de": "Aktion",
+          "fa": "کنشِ",
+          "en": "action"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libido"
+        },
+        {
+          "de": "Versagung",
+          "fa": "دریغ‌داشتنی",
+          "en": "withholding"
+        },
+        {
+          "de": "zwei",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "Konsequenzen",
+          "fa": "پیامد",
+          "en": "consequences"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "anhäuft",
+          "fa": "انباشته می‌شود",
+          "en": "accumulates"
+        },
+        {
+          "de": "abgelenkt",
+          "fa": "منحرف می‌شود",
+          "en": "deflected"
+        },
+        {
+          "de": "Wege",
+          "fa": "مسیرهایِ",
+          "en": "paths"
+        },
+        {
+          "de": "Entladung",
+          "fa": "تخلیه",
+          "en": "discharge"
+        },
+        {
+          "de": "Psyche",
+          "fa": "روان",
+          "en": "psyche"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libido"
+        },
+        {
+          "de": "endlich",
+          "fa": "سرانجام",
+          "en": "in the end"
+        },
+        {
+          "de": "sinken",
+          "fa": "کاهش می‌یابد",
+          "en": "sink"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکْ",
+          "en": "excitation"
+        },
+        {
+          "de": "subkortikal",
+          "fa": "زیرقشری",
+          "en": "subcortically"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "äußern",
+          "fa": "بروز می‌کند",
+          "en": "manifest"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libido"
+        },
+        {
+          "de": "verringert",
+          "fa": "کاهش نیابد",
+          "en": "not diminished"
+        },
+        {
+          "de": "somatische Erregung",
+          "fa": "تحریکِ جسمانی",
+          "en": "somatic excitation"
+        },
+        {
+          "de": "Pollutionen",
+          "fa": "انزال‌هایِ خودبه‌خودی",
+          "en": "emissions"
+        },
+        {
+          "de": "verausgabt",
+          "fa": "مصرف شود",
+          "en": "expended"
+        },
+        {
+          "de": "Zurückdrängung",
+          "fa": "واپس‌راندن",
+          "en": "forced back"
+        },
+        {
+          "de": "wirklich",
+          "fa": "واقعاً",
+          "en": "really"
+        },
+        {
+          "de": "versiegt",
+          "fa": "فروکش کند",
+          "en": "ceases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "Abstinence"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Wirksame",
+          "fa": "عاملِ مؤثر",
+          "en": "operative agent"
+        },
+        {
+          "de": "zweiten",
+          "fa": "دومین",
+          "en": "second"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Gruppe",
+          "fa": "گروهِ",
+          "en": "group"
+        },
+        {
+          "de": "frustranen",
+          "fa": "ناکام",
+          "en": "unconsummated"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "dritte",
+          "fa": "سوم",
+          "en": "third"
+        },
+        {
+          "de": "Coitus reservatus",
+          "fa": "آمیزشِ مهارشده",
+          "en": "coitus reservatus"
+        },
+        {
+          "de": "rücksichtsvollen",
+          "fa": "با ملاحظه‌ی زن",
+          "en": "consideration for the woman"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Bereitschaft",
+          "fa": "آمادگیِ",
+          "en": "preparedness"
+        },
+        {
+          "de": "Sexualablauf",
+          "fa": "سیرِ جنسی",
+          "en": "sexual process"
+        },
+        {
+          "de": "stört",
+          "fa": "مختل می‌کند",
+          "en": "disturbing"
+        },
+        {
+          "de": "Bewältigung",
+          "fa": "تسلط",
+          "en": "mastering"
+        },
+        {
+          "de": "Sexualaffekts",
+          "fa": "عاطفه‌ی جنسی",
+          "en": "sexual affect"
+        },
+        {
+          "de": "Aufgabe",
+          "fa": "تکلیفِ",
+          "en": "task"
+        },
+        {
+          "de": "andere",
+          "fa": "دیگری",
+          "en": "another"
+        },
+        {
+          "de": "ablenkende",
+          "fa": "انحراف‌آور",
+          "en": "deflecting"
+        },
+        {
+          "de": "psychische Ablenkung",
+          "fa": "انحرافِ روانی",
+          "en": "psychical deflection"
+        },
+        {
+          "de": "allmählich",
+          "fa": "به‌تدریج",
+          "en": "gradually"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libido"
+        },
+        {
+          "de": "Verlauf",
+          "fa": "سیرِ",
+          "en": "course"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "abstinence"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "Anxiety"
+        },
+        {
+          "de": "Senium",
+          "fa": "سالمندی",
+          "en": "senescence"
+        },
+        {
+          "de": "Erklärung",
+          "fa": "تبیینِ",
+          "en": "explanation"
+        },
+        {
+          "de": "Steigerung",
+          "fa": "افزایشِ",
+          "en": "increase"
+        },
+        {
+          "de": "Produktion",
+          "fa": "تولیدِ",
+          "en": "production"
+        },
+        {
+          "de": "somatischen Erregung",
+          "fa": "تحریکِ جسمانی",
+          "en": "somatic excitation"
+        },
+        {
+          "de": "Psyche",
+          "fa": "روان",
+          "en": "psyche"
+        },
+        {
+          "de": "Bewältigung",
+          "fa": "تسلط",
+          "en": "master"
+        },
+        {
+          "de": "relativ",
+          "fa": "نسبتاً",
+          "en": "relatively"
+        },
+        {
+          "de": "insuffizient",
+          "fa": "ناکافی",
+          "en": "insufficient"
+        },
+        {
+          "de": "vorhin",
+          "fa": "پیش‌تر",
+          "en": "above"
+        },
+        {
+          "de": "angegebenen",
+          "fa": "ذکر کردم",
+          "en": "set out"
+        },
+        {
+          "de": "sonst",
+          "fa": "معمولاً",
+          "en": "ordinarily"
+        },
+        {
+          "de": "andere",
+          "fa": "دیگری",
+          "en": "other"
+        },
+        {
+          "de": "kurzem Wege",
+          "fa": "راهی کوتاه",
+          "en": "shortcut"
+        },
+        {
+          "de": "Falle",
+          "fa": "موردِ",
+          "en": "case"
+        },
+        {
+          "de": "Klimakterium der Männer",
+          "fa": "دوره‌ی تغییراتِ جنسیِ مردان",
+          "en": "male climacteric"
+        },
+        {
+          "de": "erfordert",
+          "fa": "مستلزمِ",
+          "en": "requires"
+        },
+        {
+          "de": "Klimakteriums der Weiber",
+          "fa": "دوره‌ی تغییراتِ جنسیِ زنان",
+          "en": "female climacteric"
+        },
+        {
+          "de": "weitere",
+          "fa": "بعدی",
+          "en": "further"
+        }
+      ]
+    },
+    {
+      "id": "p66",
+      "de": "Keine größeren Schwierigkeiten bereitet die Subsumierung der ätiologischen Bedingungen bei der Frau unter den angeführten Gesichtspunkt. Der Fall der virginalen Angst ist besonders klar. Hier sind eben die Vorstellungsgruppen noch nicht genug entwickelt, mit denen sich die somatische Sexualerregung verknüpfen soll. Bei der anästhetischen Neuvermählten tritt die Angst nur dann auf, wenn die ersten Kohabitationen ein genügendes Maß von somatischer Erregung wecken. Wo die lokalen Zeichen solcher Erregtheit (wie spontane Reizempfindung, Harndrang u. dgl.) fehlen, da bleibt auch die Angst aus. Der Fall der Ejaculatio praecox, des Coitus interruptus, erklärt sich ähnlich wie beim Manne dadurch, daß für den psychisch unbefriedigenden Akt allmählich die Libido schwindet, während die dabei wachgerufene Erregung subkortikal ausgegeben wird. Die Herstellung einer Entfremdung zwischen dem Somatischen und dem Psychischen im Ablauf der Sexualerregung erfolgt beim Weibe rascher und ist schwerer zu beseitigen als beim Manne. Der Fall der Witwenschaft und der gewollten Abstinenz sowie der Fall des Klimakteriums erledigt sich beim Weibe wohl ebenso wie beim Manne, doch kommt für den Fall der Abstinenz gewiß noch die absichtliche Verdrängung des sexuellen Vorstellungskreises hinzu, zu welcher die mit der Versuchung kämpfende abstinente Frau sich häufig entschließen muß, und ähnlich mag in der Zeit der Menopause der Abscheu wirken, den die alternde Frau gegen die übergroß gewordene Libido empfindet.",
+      "fa": "گنجاندنِ شرایطِ سبب‌شناختیِ زن ذیلِ دیدگاهِ یادشده دشواریِ بیشتری ندارد. موردِ دلهره‌ی دوشیزگی به‌ویژه روشن است. در اینجا گروه‌هایِ تصورات که تحریکِ جنسیِ جسمانی باید با آن‌ها پیوند یابد هنوز به حدِ کافی رشد نکرده‌اند. در زنِ تازه‌ازدواج‌کرده‌ی فاقدِ حساسیتِ جنسی، تنها هنگامی دلهره پدید می‌آید که نخستین آمیزش‌ها میزانِ کافیِ تحریکِ جسمانی را برانگیزند. هرجا نشانه‌هایِ موضعیِ چنین برانگیختگی‌ای (مانندِ احساسِ تحریکِ خودبه‌خودی، فوریتِ ادرار و نظایرِ آن) غایب باشند، دلهره نیز پدید نمی‌آید. موردِ انزالِ زودرس و آمیزشِ منقطع، همانندِ مرد، از این طریق توضیح داده می‌شود که لیبیدو برایِ آمیزشِ از لحاظِ روانی ارضاناکننده به‌تدریج زایل می‌شود، حال آنکه تحریکِ برانگیخته‌شده در آن آمیزش به‌صورتِ زیرقشری مصرف می‌شود. بیگانگیِ میانِ ساحتِ جسمانی و ساحتِ روانی¹ در سیرِ تحریکِ جنسی در زن سریع‌تر پدید می‌آید و رفعِ آن دشوارتر از مرد است. موردِ بیوگی و پرهیزِ ارادی و نیز موردِ دوره‌ی تغییراتِ جنسی در زن احتمالاً همانندِ مرد توضیح‌پذیرند؛ اما در موردِ پرهیز بی‌گمان واپس‌رانیِ عامدانه‌ی حوزه‌ی تصوراتِ جنسی نیز بدان افزوده می‌شود که زنِ پرهیزکار برایِ مبارزه با وسوسه اغلب ناگزیر به تصمیم‌گیری درباره‌ی آن است؛ و در هنگامِ یائسگی نیز ممکن است انزجاری که زنِ سالخورده نسبت به لیبیدویِ بیش‌ازاندازه‌افزایش‌یافته‌ی خود احساس می‌کند، به‌نحوی مشابه عمل کند.",
+      "en": "The aetiological conditions applying to women can be brought into the framework of my scheme with no greater difficulties than in the case of men. Virginal anxiety [p. 89 above] is a particularly clear example. For here the groups of ideas to which the somatic sexual excitation should become attached are not yet enough developed. In the newly married woman who is anaesthetic [p. 89 f.], anxiety only appears if the first cohabitations arouse a sufficient amount of somatic excitation. When the local indications of such excitement (spontaneous sensations of stimulation, desire to micturate and so on) are lacking, anxiety is also absent. The case of ejaculatio praecox and of coitus interruptus [p. 90] can be explained on the same lines as in men, namely that the libidinal desire for the psychically unsatisfying act gradually disappears, while the excitation which has been aroused during the act is expended subcortically. The alienation between the somatic and the psychical sphere¹ in the course taken by sexual excitation is established more readily and is more difficult to remove in women than in men. The cases of widowhood and of voluntary abstinence, and also that of the climacteric [p. 90], are dealt with in the same way in both sexes; but where abstinence is concerned there is in the case of women no doubt the further matter of intentional repression [Verdrängung]T of the sexual circle of ideas, to which an abstinent woman, in her struggle against temptation, must often make up her mind. The horror which, at the time of the menopause, an ageing woman feels at her unduly increased libido may act in a similar sense.",
+      "trilingual": [
+        {
+          "de": "größeren",
+          "fa": "بیشتری",
+          "en": "greater"
+        },
+        {
+          "de": "Schwierigkeiten",
+          "fa": "دشواریِ",
+          "en": "difficulties"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "Frau",
+          "fa": "زن",
+          "en": "women"
+        },
+        {
+          "de": "Gesichtspunkt",
+          "fa": "دیدگاهِ",
+          "en": "scheme"
+        },
+        {
+          "de": "virginalen",
+          "fa": "دوشیزگی",
+          "en": "Virginal"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "anxiety"
+        },
+        {
+          "de": "besonders",
+          "fa": "به‌ویژه",
+          "en": "particularly"
+        },
+        {
+          "de": "klar",
+          "fa": "روشن",
+          "en": "clear"
+        },
+        {
+          "de": "Vorstellungsgruppen",
+          "fa": "گروه‌هایِ تصورات",
+          "en": "groups of ideas"
+        },
+        {
+          "de": "genug",
+          "fa": "حدِ کافی",
+          "en": "enough"
+        },
+        {
+          "de": "entwickelt",
+          "fa": "رشد نکرده‌اند",
+          "en": "developed"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "verknüpfen",
+          "fa": "پیوند یابد",
+          "en": "attached"
+        },
+        {
+          "de": "anästhetischen",
+          "fa": "فاقدِ حساسیتِ جنسی",
+          "en": "anaesthetic"
+        },
+        {
+          "de": "Neuvermählten",
+          "fa": "زنِ تازه‌ازدواج‌کرده‌ی",
+          "en": "newly married woman"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "ersten",
+          "fa": "نخستین",
+          "en": "first"
+        },
+        {
+          "de": "Kohabitationen",
+          "fa": "آمیزش‌ها",
+          "en": "cohabitations"
+        },
+        {
+          "de": "genügendes",
+          "fa": "کافیِ",
+          "en": "sufficient"
+        },
+        {
+          "de": "Maß",
+          "fa": "میزانِ",
+          "en": "amount"
+        },
+        {
+          "de": "somatischer Erregung",
+          "fa": "تحریکِ جسمانی",
+          "en": "somatic excitation"
+        },
+        {
+          "de": "wecken",
+          "fa": "برانگیزند",
+          "en": "arouse"
+        },
+        {
+          "de": "lokalen",
+          "fa": "موضعیِ",
+          "en": "local"
+        },
+        {
+          "de": "Zeichen",
+          "fa": "نشانه‌هایِ",
+          "en": "indications"
+        },
+        {
+          "de": "Erregtheit",
+          "fa": "برانگیختگی‌ای",
+          "en": "excitement"
+        },
+        {
+          "de": "spontane",
+          "fa": "خودبه‌خودی",
+          "en": "spontaneous"
+        },
+        {
+          "de": "Reizempfindung",
+          "fa": "احساسِ تحریکِ",
+          "en": "sensations of stimulation"
+        },
+        {
+          "de": "Harndrang",
+          "fa": "فوریتِ ادرار",
+          "en": "desire to micturate"
+        },
+        {
+          "de": "fehlen",
+          "fa": "غایب باشند",
+          "en": "lacking"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "Ejaculatio praecox",
+          "fa": "انزالِ زودرس",
+          "en": "ejaculatio praecox"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Manne",
+          "fa": "مرد",
+          "en": "men"
+        },
+        {
+          "de": "psychisch",
+          "fa": "روانی",
+          "en": "psychically"
+        },
+        {
+          "de": "unbefriedigenden",
+          "fa": "ارضاناکننده",
+          "en": "unsatisfying"
+        },
+        {
+          "de": "Akt",
+          "fa": "آمیزشِ",
+          "en": "act"
+        },
+        {
+          "de": "allmählich",
+          "fa": "به‌تدریج",
+          "en": "gradually"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libidinal desire"
+        },
+        {
+          "de": "schwindet",
+          "fa": "زایل می‌شود",
+          "en": "disappears"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "subkortikal",
+          "fa": "زیرقشری",
+          "en": "subcortically"
+        },
+        {
+          "de": "ausgegeben",
+          "fa": "مصرف می‌شود",
+          "en": "expended"
+        },
+        {
+          "de": "Entfremdung",
+          "fa": "بیگانگیِ",
+          "en": "alienation"
+        },
+        {
+          "de": "Somatischen",
+          "fa": "ساحتِ جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Psychischen",
+          "fa": "ساحتِ روانی",
+          "en": "psychical sphere"
+        },
+        {
+          "de": "Ablauf",
+          "fa": "سیرِ",
+          "en": "course"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسی",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "Weibe",
+          "fa": "زن",
+          "en": "women"
+        },
+        {
+          "de": "schwerer",
+          "fa": "دشوارتر",
+          "en": "more difficult"
+        },
+        {
+          "de": "beseitigen",
+          "fa": "رفعِ",
+          "en": "remove"
+        },
+        {
+          "de": "Manne",
+          "fa": "مرد",
+          "en": "men"
+        },
+        {
+          "de": "Witwenschaft",
+          "fa": "بیوگی",
+          "en": "widowhood"
+        },
+        {
+          "de": "gewollten",
+          "fa": "ارادی",
+          "en": "voluntary"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیزِ",
+          "en": "abstinence"
+        },
+        {
+          "de": "Klimakteriums",
+          "fa": "دوره‌ی تغییراتِ جنسی",
+          "en": "climacteric"
+        },
+        {
+          "de": "absichtliche",
+          "fa": "عامدانه‌ی",
+          "en": "intentional"
+        },
+        {
+          "de": "Verdrängung",
+          "fa": "واپس‌رانیِ",
+          "en": "repression"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Vorstellungskreises",
+          "fa": "حوزه‌ی تصوراتِ",
+          "en": "circle of ideas"
+        },
+        {
+          "de": "Versuchung",
+          "fa": "وسوسه",
+          "en": "temptation"
+        },
+        {
+          "de": "kämpfende",
+          "fa": "مبارزه",
+          "en": "struggle"
+        },
+        {
+          "de": "abstinente",
+          "fa": "پرهیزکار",
+          "en": "abstinent"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنِ",
+          "en": "woman"
+        },
+        {
+          "de": "häufig",
+          "fa": "اغلب",
+          "en": "often"
+        },
+        {
+          "de": "Menopause",
+          "fa": "یائسگی",
+          "en": "menopause"
+        },
+        {
+          "de": "Abscheu",
+          "fa": "انزجاری",
+          "en": "horror"
+        },
+        {
+          "de": "alternde",
+          "fa": "سالخورده",
+          "en": "ageing"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدویِ",
+          "en": "libido"
+        },
+        {
+          "de": "empfindet",
+          "fa": "احساس می‌کند",
+          "en": "feels"
+        },
+        {
+          "de": "ähnlich",
+          "fa": "همانندِ",
+          "en": "on the same lines"
+        },
+        {
+          "de": "erklärt",
+          "fa": "توضیح داده می‌شود",
+          "en": "explained"
+        },
+        {
+          "de": "wachgerufene",
+          "fa": "برانگیخته‌شده",
+          "en": "aroused"
+        },
+        {
+          "de": "gewiß",
+          "fa": "بی‌گمان",
+          "en": "no doubt"
+        },
+        {
+          "de": "Zeit",
+          "fa": "هنگامِ",
+          "en": "time"
+        },
+        {
+          "de": "übergroß gewordene",
+          "fa": "بیش‌ازاندازه‌افزایش‌یافته‌ی",
+          "en": "unduly increased"
+        },
+        {
+          "de": "ähnlich",
+          "fa": "مشابه",
+          "en": "similar"
+        },
+        {
+          "de": "wirken",
+          "fa": "عمل کند",
+          "en": "act"
+        }
+      ],
+      "notes": [
+        "۱. این عبارت در اواخرِ پیش‌نویسِ E و در بحثِ موردِ ۱ در پیش‌نویسِ F از اوراقِ فلیس (۱۹۵۰a)، RSE، جلدِ ۱، صص. ۲۲۱–۲۲۲ و ۲۲۵، آمده است. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p67",
+      "de": "Auch die beiden zuletzt angeführten ätiologischen Bedingungen scheinen sich ohne Schwierigkeit einzuordnen.",
+      "fa": "به نظر می‌رسد دو شرطِ سبب‌شناختیِ آخرِ ذکرشده نیز بدونِ دشواری در این چارچوب جای می‌گیرند.",
+      "en": "The two last aetiological conditions on our list seem to fall into place without difficulty.",
+      "trilingual": [
+        {
+          "de": "beiden",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "zuletzt",
+          "fa": "آخرِ",
+          "en": "last"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "scheinen",
+          "fa": "به نظر می‌رسد",
+          "en": "seem"
+        },
+        {
+          "de": "Schwierigkeit",
+          "fa": "دشواری",
+          "en": "difficulty"
+        },
+        {
+          "de": "einzuordnen",
+          "fa": "جای می‌گیرند",
+          "en": "fall into place"
+        }
+      ]
+    },
+    {
+      "id": "p68",
+      "de": "Die Angstneigung der neurasthenisch gewordenen Masturbanten erklärt sich daraus, daß diese Personen so leicht in den Zustand der „Abstinenz“ geraten, nachdem sie sich so lange gewöhnt hatten, jeder kleinen Quantität somatischer Erregung eine allerdings fehlerhafte Abfuhr zu schaffen. Endlich läßt der letzte Fall, die Entstehung der Angstneurose durch schwere Krankheit, Überarbeitung, erschöpfende Krankenpflege u. dgl., in Anlehnung an die Wirkungsweise des Coitus interruptus die zwanglose Deutung zu, die Psyche werde hier durch Ablenkung insuffizient zur Bewältigung der somatischen Sexualerregung, einer Aufgabe, die ihr ja kontinuierlich obliegt. Man weiß, wie tief unter solchen Bedingungen die Libido sinken kann, und man hat hier ein schönes Beispiel einer Neurose, die zwar keine sexuelle Ätiologie, aber doch einen sexuellen Mechanismus erkennen läßt.",
+      "fa": "گرایش به دلهره در خودارضاکنندگانی که به نوراستنی مبتلا شده‌اند از این واقعیت توضیح می‌یابد که این اشخاص پس از آنکه زمانی طولانی عادت کرده بودند برایِ هر مقدارِ اندکِ تحریکِ جسمانی تخلیه‌ای فراهم کنند که البته معیوب است، به‌آسانی به حالتِ «پرهیز» درمی‌افتند. سرانجام آخرین مورد، یعنی پیدایشِ روان‌نژندیِ دلهره بر اثرِ بیماریِ شدید، کارِ بیش‌ازاندازه، پرستاریِ فرساینده از بیمار و نظایرِ آن، با توجه به شیوه‌ی اثرگذاریِ آمیزشِ منقطع تفسیرِ بی‌تکلفِ زیر را می‌پذیرد: روان در اینجا بر اثرِ انحراف برایِ تسلط بر تحریکِ جنسیِ جسمانی ناکافی می‌شود؛ تکلیفی که همواره بر عهده‌ی آن است. می‌دانیم که لیبیدو در چنین شرایطی تا چه حد می‌تواند افت کند؛ و در اینجا نمونه‌ی روشنی از روان‌نژندی‌ای داریم که اگرچه سبب‌شناسیِ جنسی ندارد، سازوکاری جنسی را آشکار می‌سازد.",
+      "en": "The tendency to anxiety in masturbators who have become neurasthenic [p. 91 f.] is explained by the fact that it is very easy for them to pass into a state of ‘abstinence’ after they have been accustomed for so long to discharging even the smallest quantity of somatic excitation, faulty though that discharge is. Finally, the last case – the generation of anxiety neurosis through severe illness, overwork, exhausting sick-nursing, etc. [p. 92] – finds an easy interpretation when brought into relation with the effects of coitus interruptus. Here the psyche, on account of its deflection, would seem to be no longer capable of mastering the somatic excitation, a task on which, as we know, it is continuously engaged. We are aware to what a low level libido can sink under these conditions; and we have here a good example of a neurosis which, although it exhibits no sexual aetiology, nevertheless exhibits a sexual mechanism.",
+      "trilingual": [
+        {
+          "de": "Angstneigung",
+          "fa": "گرایش به دلهره",
+          "en": "tendency to anxiety"
+        },
+        {
+          "de": "neurasthenisch",
+          "fa": "نوراستنی",
+          "en": "neurasthenic"
+        },
+        {
+          "de": "Masturbanten",
+          "fa": "خودارضاکنندگانی",
+          "en": "masturbators"
+        },
+        {
+          "de": "erklärt",
+          "fa": "توضیح می‌یابد",
+          "en": "explained"
+        },
+        {
+          "de": "leicht",
+          "fa": "به‌آسانی",
+          "en": "easy"
+        },
+        {
+          "de": "Zustand",
+          "fa": "حالتِ",
+          "en": "state"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "abstinence"
+        },
+        {
+          "de": "gewöhnt",
+          "fa": "عادت کرده بودند",
+          "en": "accustomed"
+        },
+        {
+          "de": "kleinen",
+          "fa": "اندکِ",
+          "en": "smallest"
+        },
+        {
+          "de": "Quantität",
+          "fa": "مقدارِ",
+          "en": "quantity"
+        },
+        {
+          "de": "somatischer",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "fehlerhafte",
+          "fa": "معیوب",
+          "en": "faulty"
+        },
+        {
+          "de": "Abfuhr",
+          "fa": "تخلیه‌ای",
+          "en": "discharge"
+        },
+        {
+          "de": "Endlich",
+          "fa": "سرانجام",
+          "en": "Finally"
+        },
+        {
+          "de": "letzte",
+          "fa": "آخرین",
+          "en": "last"
+        },
+        {
+          "de": "Fall",
+          "fa": "مورد",
+          "en": "case"
+        },
+        {
+          "de": "Entstehung",
+          "fa": "پیدایشِ",
+          "en": "generation"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "schwere",
+          "fa": "شدید",
+          "en": "severe"
+        },
+        {
+          "de": "Krankheit",
+          "fa": "بیماریِ",
+          "en": "illness"
+        },
+        {
+          "de": "Überarbeitung",
+          "fa": "کارِ بیش‌ازاندازه",
+          "en": "overwork"
+        },
+        {
+          "de": "erschöpfende",
+          "fa": "فرساینده",
+          "en": "exhausting"
+        },
+        {
+          "de": "Krankenpflege",
+          "fa": "پرستاریِ",
+          "en": "sick-nursing"
+        },
+        {
+          "de": "Wirkungsweise",
+          "fa": "شیوه‌ی اثرگذاریِ",
+          "en": "effects"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Deutung",
+          "fa": "تفسیرِ",
+          "en": "interpretation"
+        },
+        {
+          "de": "Psyche",
+          "fa": "روان",
+          "en": "psyche"
+        },
+        {
+          "de": "Ablenkung",
+          "fa": "انحراف",
+          "en": "deflection"
+        },
+        {
+          "de": "Bewältigung",
+          "fa": "تسلط",
+          "en": "mastering"
+        },
+        {
+          "de": "somatischen",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسیِ",
+          "en": "excitation"
+        },
+        {
+          "de": "Aufgabe",
+          "fa": "تکلیفی",
+          "en": "task"
+        },
+        {
+          "de": "kontinuierlich",
+          "fa": "همواره",
+          "en": "continuously"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطی",
+          "en": "conditions"
+        },
+        {
+          "de": "Libido",
+          "fa": "لیبیدو",
+          "en": "libido"
+        },
+        {
+          "de": "sinken",
+          "fa": "افت کند",
+          "en": "sink"
+        },
+        {
+          "de": "Beispiel",
+          "fa": "نمونه‌ی",
+          "en": "example"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی‌ای",
+          "en": "neurosis"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "sexuellen",
+          "fa": "جنسی",
+          "en": "sexual"
+        },
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکاری",
+          "en": "mechanism"
+        },
+        {
+          "de": "lange",
+          "fa": "زمانی طولانی",
+          "en": "so long"
+        },
+        {
+          "de": "geraten",
+          "fa": "درمی‌افتند",
+          "en": "pass into"
+        },
+        {
+          "de": "zwanglose",
+          "fa": "بی‌تکلفِ",
+          "en": "easy"
+        },
+        {
+          "de": "tief",
+          "fa": "تا چه حد",
+          "en": "low level"
+        },
+        {
+          "de": "schönes",
+          "fa": "روشنی",
+          "en": "good"
+        }
+      ]
+    },
+    {
+      "id": "p69",
+      "de": "Die hier entwickelte Auffassung stellt die Symptome der Angstneurose gewissermaßen als Surrogate der unterlassenen spezifischen Aktion auf die Sexualerregung dar. Ich erinnere zur weiteren Unterstützung derselben daran, daß auch beim normalen Koitus die Erregung sich nebstbei als Atembeschleunigung, Herzklopfen, Schweißausbruch, Kongestion u. dgl. ausgibt. Im entsprechenden Angstanfalle unserer Neurose hat man die Dyspnoe, das Herzklopfen u. dgl. des Koitus isoliert und gesteigert vor sich.",
+      "fa": "دیدگاهی که در اینجا بسط یافته است نشانه‌هایِ روان‌نژندیِ دلهره را به‌نوعی جانشین‌هایِ کنشِ اختصاصیِ انجام‌نشده در پاسخ به تحریکِ جنسی می‌داند. برایِ تأییدِ بیشترِ آن یادآور می‌شوم که در آمیزشِ بهنجار نیز تحریکْ از جمله به‌صورتِ تسریعِ تنفس، تپشِ قلب، تعریق، احتقان و نظایرِ آن مصرف می‌شود. در حمله‌ی دلهره‌ی متناظر در روان‌نژندیِ موردِ بحثِ ما، تنگیِ نفس، تپشِ قلب و نظایرِ آن در آمیزش را به‌شکلی مجزا و تشدیدشده در برابرِ خود داریم.¹",
+      "en": "The view here developed depicts the symptoms of anxiety neurosis as being in a sense surrogates of the omitted specific action following on sexual excitation. In further support of this view, I may point out that in normal copulation too the excitation expends itself, among other things, in accelerated breathing, palpitation, sweating, congestion, and so on. In the corresponding anxiety attacks of our neurosis we have before us the dyspnoea, palpitations, etc. of copulation in an isolated and exaggerated form.¹",
+      "trilingual": [
+        {
+          "de": "entwickelte",
+          "fa": "بسط یافته",
+          "en": "developed"
+        },
+        {
+          "de": "Auffassung",
+          "fa": "دیدگاهی",
+          "en": "view"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌هایِ",
+          "en": "symptoms"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "gewissermaßen",
+          "fa": "به‌نوعی",
+          "en": "in a sense"
+        },
+        {
+          "de": "Surrogate",
+          "fa": "جانشین‌هایِ",
+          "en": "surrogates"
+        },
+        {
+          "de": "unterlassenen",
+          "fa": "انجام‌نشده",
+          "en": "omitted"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "اختصاصیِ",
+          "en": "specific"
+        },
+        {
+          "de": "Aktion",
+          "fa": "کنشِ",
+          "en": "action"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسی",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "weiteren",
+          "fa": "بیشترِ",
+          "en": "further"
+        },
+        {
+          "de": "Unterstützung",
+          "fa": "تأییدِ",
+          "en": "support"
+        },
+        {
+          "de": "normalen",
+          "fa": "بهنجار",
+          "en": "normal"
+        },
+        {
+          "de": "Koitus",
+          "fa": "آمیزشِ",
+          "en": "copulation"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکْ",
+          "en": "excitation"
+        },
+        {
+          "de": "Atembeschleunigung",
+          "fa": "تسریعِ تنفس",
+          "en": "accelerated breathing"
+        },
+        {
+          "de": "Herzklopfen",
+          "fa": "تپشِ قلب",
+          "en": "palpitation"
+        },
+        {
+          "de": "Schweißausbruch",
+          "fa": "تعریق",
+          "en": "sweating"
+        },
+        {
+          "de": "Kongestion",
+          "fa": "احتقان",
+          "en": "congestion"
+        },
+        {
+          "de": "ausgibt",
+          "fa": "مصرف می‌شود",
+          "en": "expends"
+        },
+        {
+          "de": "entsprechenden",
+          "fa": "متناظر",
+          "en": "corresponding"
+        },
+        {
+          "de": "Angstanfalle",
+          "fa": "حمله‌ی دلهره‌ی",
+          "en": "anxiety attacks"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "Dyspnoe",
+          "fa": "تنگیِ نفس",
+          "en": "dyspnoea"
+        },
+        {
+          "de": "Herzklopfen",
+          "fa": "تپشِ قلب",
+          "en": "palpitations"
+        },
+        {
+          "de": "Koitus",
+          "fa": "آمیزش",
+          "en": "copulation"
+        },
+        {
+          "de": "isoliert",
+          "fa": "مجزا",
+          "en": "isolated"
+        },
+        {
+          "de": "gesteigert",
+          "fa": "تشدیدشده",
+          "en": "exaggerated"
+        }
+      ],
+      "notes": [
+        "۱. این نظریه که در پیش‌نویسِ E از اوراقِ فلیس (۱۹۵۰a) مطرح شده بود، در بخشِ دومِ شرحِ حالِ «دورا» (۱۹۰۵e)، RSE، جلدِ ۷، ص. ۷۱، دوباره مطرح شد. بعدها در بخشِ هشتمِ بازداری‌ها، نشانه‌ها و دلهره (۱۹۲۶d)، همان، جلدِ ۲۰، صص. ۱۱۷–۱۱۸، فروید همین نشانه‌هایِ دلهره را با پدیده‌هایِ همراهِ تولد مرتبط دانست. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p70",
+      "de": "Es könnte noch gefragt werden: Warum gerät denn das Nervensystem unter solchen Umständen, bei psychischer Unzulänglichkeit zur Bewältigung der Sexualerregung, in den eigentümlichen Affektzustand der Angst? Darauf ist andeutungsweise zu erwidern: Die Psyche gerät in den Affekt der Angst, wenn sie sich unfähig fühlt, eine von außen nahende Aufgabe (Gefahr) durch entsprechende Reaktion zu erledigen; sie gerät in die Neurose der Angst, wenn sie sich unfähig merkt, die endogen entstandene (Sexual-) Erregung auszugleichen. Sie benimmt sich also, als projizierte sie diese Erregung nach außen. Der Affekt und die ihm entsprechende Neurose stehen in fester Beziehung zueinander, der erstere ist die Reaktion auf eine exogene, die letztere die Reaktion auf die analoge endogene Erregung. Der Affekt ist ein rasch vorübergehender Zustand, die Neurose ein chronischer, weil die exogene Erregung wie ein einmaliger Stoß, die endogene wie eine konstante Kraft wirkt. Das Nervensystem reagiert in der Neurose gegen eine innere Erregungsquelle wie in dem entsprechenden Affekt gegen eine analoge äußere.",
+      "fa": "هنوز می‌توان پرسید: چرا دستگاهِ عصبی در چنین شرایطی، یعنی هنگامِ نابسندگیِ روانی برایِ تسلط بر تحریکِ جنسی، به حالتِ عاطفیِ ویژه‌ی دلهره درمی‌افتد؟ به این پرسش می‌توان به‌اشاره چنین پاسخ داد: روان هنگامی دستخوشِ عاطفه‌ی دلهره می‌شود که احساس کند از عهده‌ی تکلیفی (خطری) که از بیرون نزدیک می‌شود از طریقِ واکنشی متناسب برنمی‌آید؛ و هنگامی به روان‌نژندیِ دلهره درمی‌افتد که درمی‌یابد قادر به موازنه‌ی تحریکِ (جنسیِ) درون‌زاد نیست. پس به‌گونه‌ای رفتار می‌کند که گویی این تحریک را به بیرون فرافکنی می‌کند. عاطفه و روان‌نژندیِ متناظر با آن در رابطه‌ای استوار با یکدیگر قرار دارند: اولی واکنشی به تحریکِ برون‌زاد و دومی واکنشی به تحریکِ درون‌زادِ مشابه است. عاطفه حالتی است زودگذر، ولی روان‌نژندی حالتی مزمن؛ زیرا تحریکِ برون‌زاد همچون ضربه‌ای یک‌باره و تحریکِ درون‌زاد همچون نیرویی ثابت عمل می‌کند.² دستگاهِ عصبی در روان‌نژندی در برابرِ سرچشمه‌ی درونیِ تحریک همان‌گونه واکنش نشان می‌دهد که در عاطفه‌ی متناظر در برابرِ سرچشمه‌ی بیرونیِ مشابه.",
+      "en": "A further question may be asked. Why, under such conditions of psychical insufficiency in mastering sexual excitation, does the nervous system find itself in the peculiar affective state of anxiety? An answer may be suggested as follows. The psyche finds itself in the affect of anxiety if it feels unable to deal by appropriate reaction with a task (a danger) approaching from outside; it finds itself in the neurosis of anxiety if it notices that it is unable to even out the (sexual) excitation originating from within – that is to say, it behaves as though it were projecting [projizierte] that excitation outwards. The affect and its corresponding neurosis are firmly related to each other. The first is a reaction to an exogenous excitation, the second a reaction to the analogous endogenous one. The affect is a state which passes rapidly, the neurosis is a chronic one; because, while exogenous excitation operates with a single impact, the endogenous excitation operates as a constant force.² In the neurosis, the nervous system is reacting against a source of excitation which is internal, whereas in the corresponding affect it is reacting against an analogous source of excitation which is external.",
+      "trilingual": [
+        {
+          "de": "gefragt",
+          "fa": "پرسید",
+          "en": "question"
+        },
+        {
+          "de": "Warum",
+          "fa": "چرا",
+          "en": "Why"
+        },
+        {
+          "de": "Nervensystem",
+          "fa": "دستگاهِ عصبی",
+          "en": "nervous system"
+        },
+        {
+          "de": "Umständen",
+          "fa": "شرایطی",
+          "en": "conditions"
+        },
+        {
+          "de": "psychischer",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Unzulänglichkeit",
+          "fa": "نابسندگیِ",
+          "en": "insufficiency"
+        },
+        {
+          "de": "Bewältigung",
+          "fa": "تسلط",
+          "en": "mastering"
+        },
+        {
+          "de": "Sexualerregung",
+          "fa": "تحریکِ جنسی",
+          "en": "sexual excitation"
+        },
+        {
+          "de": "eigentümlichen",
+          "fa": "ویژه‌ی",
+          "en": "peculiar"
+        },
+        {
+          "de": "Affektzustand",
+          "fa": "حالتِ عاطفیِ",
+          "en": "affective state"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "erwidern",
+          "fa": "پاسخ داد",
+          "en": "answer"
+        },
+        {
+          "de": "Psyche",
+          "fa": "روان",
+          "en": "psyche"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه‌ی",
+          "en": "affect"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره",
+          "en": "anxiety"
+        },
+        {
+          "de": "fühlt",
+          "fa": "احساس کند",
+          "en": "feels"
+        },
+        {
+          "de": "außen",
+          "fa": "بیرون",
+          "en": "outside"
+        },
+        {
+          "de": "nahende",
+          "fa": "نزدیک می‌شود",
+          "en": "approaching"
+        },
+        {
+          "de": "Aufgabe",
+          "fa": "تکلیفی",
+          "en": "task"
+        },
+        {
+          "de": "Gefahr",
+          "fa": "خطری",
+          "en": "danger"
+        },
+        {
+          "de": "entsprechende",
+          "fa": "متناسب",
+          "en": "appropriate"
+        },
+        {
+          "de": "Reaktion",
+          "fa": "واکنشی",
+          "en": "reaction"
+        },
+        {
+          "de": "Neurose der Angst",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "neurosis of anxiety"
+        },
+        {
+          "de": "merkt",
+          "fa": "درمی‌یابد",
+          "en": "notices"
+        },
+        {
+          "de": "endogen",
+          "fa": "درون‌زاد",
+          "en": "originating from within"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "auszugleichen",
+          "fa": "موازنه‌ی",
+          "en": "even out"
+        },
+        {
+          "de": "benimmt",
+          "fa": "رفتار می‌کند",
+          "en": "behaves"
+        },
+        {
+          "de": "projizierte",
+          "fa": "فرافکنی می‌کند",
+          "en": "projecting"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "außen",
+          "fa": "بیرون",
+          "en": "outwards"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه",
+          "en": "affect"
+        },
+        {
+          "de": "entsprechende",
+          "fa": "متناظر",
+          "en": "corresponding"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "fester",
+          "fa": "استوار",
+          "en": "firmly"
+        },
+        {
+          "de": "Beziehung",
+          "fa": "رابطه‌ای",
+          "en": "related"
+        },
+        {
+          "de": "erstere",
+          "fa": "اولی",
+          "en": "first"
+        },
+        {
+          "de": "Reaktion",
+          "fa": "واکنشی",
+          "en": "reaction"
+        },
+        {
+          "de": "exogene",
+          "fa": "برون‌زاد",
+          "en": "exogenous"
+        },
+        {
+          "de": "letztere",
+          "fa": "دومی",
+          "en": "second"
+        },
+        {
+          "de": "analoge",
+          "fa": "مشابه",
+          "en": "analogous"
+        },
+        {
+          "de": "endogene",
+          "fa": "درون‌زادِ",
+          "en": "endogenous"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه",
+          "en": "affect"
+        },
+        {
+          "de": "Zustand",
+          "fa": "حالتی",
+          "en": "state"
+        },
+        {
+          "de": "rasch vorübergehender",
+          "fa": "زودگذر",
+          "en": "passes rapidly"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "chronischer",
+          "fa": "مزمن",
+          "en": "chronic"
+        },
+        {
+          "de": "exogene",
+          "fa": "برون‌زاد",
+          "en": "exogenous"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "einmaliger",
+          "fa": "یک‌باره",
+          "en": "single"
+        },
+        {
+          "de": "Stoß",
+          "fa": "ضربه‌ای",
+          "en": "impact"
+        },
+        {
+          "de": "endogene",
+          "fa": "درون‌زاد",
+          "en": "endogenous"
+        },
+        {
+          "de": "konstante",
+          "fa": "ثابت",
+          "en": "constant"
+        },
+        {
+          "de": "Kraft",
+          "fa": "نیرویی",
+          "en": "force"
+        },
+        {
+          "de": "wirkt",
+          "fa": "عمل می‌کند",
+          "en": "operates"
+        },
+        {
+          "de": "Nervensystem",
+          "fa": "دستگاهِ عصبی",
+          "en": "nervous system"
+        },
+        {
+          "de": "reagiert",
+          "fa": "واکنش نشان می‌دهد",
+          "en": "reacting"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "innere",
+          "fa": "درونیِ",
+          "en": "internal"
+        },
+        {
+          "de": "Erregungsquelle",
+          "fa": "سرچشمه‌ی",
+          "en": "source of excitation"
+        },
+        {
+          "de": "entsprechenden",
+          "fa": "متناظر",
+          "en": "corresponding"
+        },
+        {
+          "de": "Affekt",
+          "fa": "عاطفه‌ی",
+          "en": "affect"
+        },
+        {
+          "de": "analoge",
+          "fa": "مشابه",
+          "en": "analogous"
+        },
+        {
+          "de": "äußere",
+          "fa": "بیرونیِ",
+          "en": "external"
+        },
+        {
+          "de": "unter",
+          "fa": "در",
+          "en": "under"
+        },
+        {
+          "de": "solchen",
+          "fa": "چنین",
+          "en": "such"
+        },
+        {
+          "de": "also",
+          "fa": "پس",
+          "en": "that is to say"
+        },
+        {
+          "de": "zueinander",
+          "fa": "با یکدیگر",
+          "en": "each other"
+        }
+      ],
+      "notes": [
+        "۲. فروید بیست سال بعد همین نکته را تقریباً با همان عبارات بیان کرد، جز آنکه به جای «تحریکِ برون‌زاد» و «تحریکِ درون‌زاد» از «محرک» و «رانه» سخن گفت. نک. نوشتارِ فراروان‌شناختیِ «رانه‌ها و سرنوشت‌هایشان» (۱۹۱۵c)، همان، جلدِ ۱۴، ص. ۱۰۴. (یادداشتِ ویراستارانِ RSE)"
       ]
     }
   ]
