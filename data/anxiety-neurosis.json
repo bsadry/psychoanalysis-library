@@ -4,9 +4,9 @@
   "title_en": "On the Grounds for Detaching a Particular Syndrome from Neurasthenia under the Description ‘Anxiety Neurosis’",
   "year": 1895,
   "source_lang": "de",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۳۹",
-  "english_reference": "RSE, vol. 3, pp. 81–100",
-  "status": "در دستِ تکمیل — بندهای ۱ تا ۷۰.",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد اول، ص. ۳۱۵–۳۴۲",
+  "english_reference": "RSE, vol. 3, pp. 81–103",
+  "status": "تکمیل‌شده — بندهای ۱ تا ۸۰.",
   "paragraphs": [
     {
       "id": "p1",
@@ -13070,6 +13070,1961 @@
       ],
       "notes": [
         "۲. فروید بیست سال بعد همین نکته را تقریباً با همان عبارات بیان کرد، جز آنکه به جای «تحریکِ برون‌زاد» و «تحریکِ درون‌زاد» از «محرک» و «رانه» سخن گفت. نک. نوشتارِ فراروان‌شناختیِ «رانه‌ها و سرنوشت‌هایشان» (۱۹۱۵c)، همان، جلدِ ۱۴، ص. ۱۰۴. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p71",
+      "de": "IV\nBeziehung zu anderen Neurosen\n\nEs erübrigen noch einige Bemerkungen über die Beziehungen der Angstneurose zu den anderen Neurosen nach Vorkommen und innerer Verwandtschaft.",
+      "fa": "IV\nرابطه با دیگر روان‌نژندی‌ها\n\nهنوز چند ملاحظه درباره‌ی روابطِ روان‌نژندیِ دلهره با دیگر روان‌نژندی‌ها، از حیثِ وقوع و خویشاوندیِ درونی، باقی مانده است.",
+      "en": "IV. Relation to other neuroses\n\nThere are still a few words to be said about the relations of anxiety neurosis to the other neuroses as regards their onset and their internal connections.",
+      "trilingual": [
+        {
+          "de": "Beziehung",
+          "fa": "رابطه",
+          "en": "Relation"
+        },
+        {
+          "de": "anderen",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "en": "neuroses"
+        },
+        {
+          "de": "noch",
+          "fa": "هنوز",
+          "en": "still"
+        },
+        {
+          "de": "einige",
+          "fa": "چند",
+          "en": "a few"
+        },
+        {
+          "de": "Bemerkungen",
+          "fa": "ملاحظه",
+          "en": "words"
+        },
+        {
+          "de": "Beziehungen",
+          "fa": "روابطِ",
+          "en": "relations"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "anderen",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "en": "neuroses"
+        },
+        {
+          "de": "Vorkommen",
+          "fa": "وقوع",
+          "en": "onset"
+        },
+        {
+          "de": "innerer",
+          "fa": "درونی",
+          "en": "internal"
+        },
+        {
+          "de": "Verwandtschaft",
+          "fa": "خویشاوندیِ",
+          "en": "connections"
+        }
+      ],
+      "section": "IV"
+    },
+    {
+      "id": "p72",
+      "de": "Die reinsten Fälle von Angstneurose sind auch meist die ausgeprägtesten. Sie finden sich bei potenten jugendlichen Individuen, bei einheitlicher Ätiologie und nicht zu langem Bestände des Krankseins.",
+      "fa": "خالص‌ترین مواردِ روان‌نژندیِ دلهره غالباً بارزترینِ آن‌ها نیز هستند. این موارد در اشخاصِ جوانِ برخوردار از تواناییِ جنسی، با سبب‌شناسیِ واحد و بیماری‌ای که مدتِ چندان طولانی دوام نداشته، یافت می‌شوند.",
+      "en": "The purest cases of anxiety neurosis are usually the most marked. They are found in sexually potent youthful individuals, with an undivided aetiology, and an illness that is not of too long standing.",
+      "trilingual": [
+        {
+          "de": "reinsten",
+          "fa": "خالص‌ترین",
+          "en": "purest"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "meist",
+          "fa": "غالباً",
+          "en": "usually"
+        },
+        {
+          "de": "ausgeprägtesten",
+          "fa": "بارزترینِ",
+          "en": "most marked"
+        },
+        {
+          "de": "finden",
+          "fa": "یافت می‌شوند",
+          "en": "found"
+        },
+        {
+          "de": "potenten",
+          "fa": "تواناییِ جنسی",
+          "en": "sexually potent"
+        },
+        {
+          "de": "jugendlichen",
+          "fa": "جوانِ",
+          "en": "youthful"
+        },
+        {
+          "de": "Individuen",
+          "fa": "اشخاصِ",
+          "en": "individuals"
+        },
+        {
+          "de": "einheitlicher",
+          "fa": "واحد",
+          "en": "undivided"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "langem",
+          "fa": "طولانی",
+          "en": "long"
+        },
+        {
+          "de": "Bestände",
+          "fa": "دوام",
+          "en": "standing"
+        },
+        {
+          "de": "Krankseins",
+          "fa": "بیماری‌ای",
+          "en": "illness"
+        }
+      ]
+    },
+    {
+      "id": "p73",
+      "de": "Häufiger ist allerdings das gleichzeitige und gemeinsame Vorkommen von Angstsymptomen mit solchen der Neurasthenie, Hysterie, der Zwangsvorstellungen, der Melancholie. Wollte man sich durch solche klinische Vermengung abhalten lassen, die Angstneurose als eine selbständige Einheit anzuerkennen, so müßte man konsequenterweise auch auf die mühsam erworbene Trennung von Hysterie und Neurasthenie wieder verzichten.",
+      "fa": "البته وقوعِ هم‌زمان و توأمانِ نشانه‌هایِ دلهره با نشانه‌هایِ نوراستنی، هیستری، تصوراتِ وسواسی و مالیخولیا بیشتر روی می‌دهد. اگر بنا بود چنین درآمیختگیِ بالینی‌ای ما را از به‌رسمیت‌شناختنِ روان‌نژندیِ دلهره به‌منزله‌ی واحدی مستقل بازدارد، آنگاه منطقاً باید از تفکیکِ هیستری و نوراستنی نیز که با دشواری به دست آمده است، دوباره صرف‌نظر می‌کردیم.",
+      "en": "More often, however, symptoms of anxiety occur at the same time as, and in combination with, symptoms of neurasthenia, hysteria, obsessions or melancholia. If we were to allow ourselves to be restrained by a clinical intermixture like this from acknowledging anxiety neurosis as an independent entity, we ought, logically, also to abandon once more the separation which has been so laboriously achieved between hysteria and neurasthenia.",
+      "trilingual": [
+        {
+          "de": "Häufiger",
+          "fa": "بیشتر",
+          "en": "More often"
+        },
+        {
+          "de": "allerdings",
+          "fa": "البته",
+          "en": "however"
+        },
+        {
+          "de": "gleichzeitige",
+          "fa": "هم‌زمان",
+          "en": "at the same time"
+        },
+        {
+          "de": "gemeinsame",
+          "fa": "توأمانِ",
+          "en": "in combination"
+        },
+        {
+          "de": "Vorkommen",
+          "fa": "وقوعِ",
+          "en": "occur"
+        },
+        {
+          "de": "Angstsymptomen",
+          "fa": "نشانه‌هایِ دلهره",
+          "en": "symptoms of anxiety"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی",
+          "en": "obsessions"
+        },
+        {
+          "de": "Melancholie",
+          "fa": "مالیخولیا",
+          "en": "melancholia"
+        },
+        {
+          "de": "klinische",
+          "fa": "بالینی‌ای",
+          "en": "clinical"
+        },
+        {
+          "de": "Vermengung",
+          "fa": "درآمیختگیِ",
+          "en": "intermixture"
+        },
+        {
+          "de": "abhalten",
+          "fa": "بازدارد",
+          "en": "restrained"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "selbständige",
+          "fa": "مستقل",
+          "en": "independent"
+        },
+        {
+          "de": "Einheit",
+          "fa": "واحدی",
+          "en": "entity"
+        },
+        {
+          "de": "anzuerkennen",
+          "fa": "به‌رسمیت‌شناختنِ",
+          "en": "acknowledging"
+        },
+        {
+          "de": "konsequenterweise",
+          "fa": "منطقاً",
+          "en": "logically"
+        },
+        {
+          "de": "mühsam",
+          "fa": "با دشواری",
+          "en": "laboriously"
+        },
+        {
+          "de": "erworbene",
+          "fa": "به دست آمده",
+          "en": "achieved"
+        },
+        {
+          "de": "Trennung",
+          "fa": "تفکیکِ",
+          "en": "separation"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "wieder",
+          "fa": "دوباره",
+          "en": "once more"
+        },
+        {
+          "de": "verzichten",
+          "fa": "صرف‌نظر می‌کردیم",
+          "en": "abandon"
+        }
+      ]
+    },
+    {
+      "id": "p74",
+      "de": "Für die Analyse der „gemischten Neurosen“ kann ich den wichtigen Satz vertreten: Wo sich eine gemischte Neurose vorfindet, da läßt sich eine Vermengung mehrerer spezifischer Ätiologien nachweisen.",
+      "fa": "برایِ تحلیلِ «روان‌نژندی‌هایِ مختلط» می‌توانم از این گزاره‌ی مهم دفاع کنم: هرجا روان‌نژندیِ مختلطی یافت شود، می‌توان درآمیختگیِ چند سبب‌شناسیِ اختصاصی را اثبات کرد.",
+      "en": "For the purposes of analysing ‘mixed neuroses’ I can state this important truth: Wherever a mixed neurosis is present, it will be possible to discover an intermixture of several specific aetiologies.",
+      "trilingual": [
+        {
+          "de": "Analyse",
+          "fa": "تحلیلِ",
+          "en": "analysing"
+        },
+        {
+          "de": "gemischten",
+          "fa": "مختلط",
+          "en": "mixed"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌هایِ",
+          "en": "neuroses"
+        },
+        {
+          "de": "wichtigen",
+          "fa": "مهم",
+          "en": "important"
+        },
+        {
+          "de": "Satz",
+          "fa": "گزاره‌ی",
+          "en": "truth"
+        },
+        {
+          "de": "vertreten",
+          "fa": "دفاع کنم",
+          "en": "state"
+        },
+        {
+          "de": "Wo",
+          "fa": "هرجا",
+          "en": "Wherever"
+        },
+        {
+          "de": "gemischte",
+          "fa": "مختلطی",
+          "en": "mixed"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "vorfindet",
+          "fa": "یافت شود",
+          "en": "is present"
+        },
+        {
+          "de": "Vermengung",
+          "fa": "درآمیختگیِ",
+          "en": "intermixture"
+        },
+        {
+          "de": "mehrerer",
+          "fa": "چند",
+          "en": "several"
+        },
+        {
+          "de": "spezifischer",
+          "fa": "اختصاصی",
+          "en": "specific"
+        },
+        {
+          "de": "Ätiologien",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiologies"
+        },
+        {
+          "de": "nachweisen",
+          "fa": "اثبات کرد",
+          "en": "discover"
+        }
+      ]
+    },
+    {
+      "id": "p75",
+      "de": "Eine solche Vielheit ätiologischer Momente, die eine gemischte Neurose bedingt, kann bloß zufällig zustande kommen, etwa indem eine neu hinzutretende Schädlichkeit ihre Wirkungen zu denen einer früher vorhandenen addiert; z. B. eine Frau, die von jeher Hysterica war, tritt zu einer gewissen Zeit ihrer Ehe in den Coitus reservatus ein und erwirbt jetzt zu ihrer Hysterie eine Angstneurose; ein Mann, der bisher masturbiert hatte und neurasthenisch wurde, wird Bräutigam, erregt sich bei seiner Braut, und jetzt gesellt sich zur Neurasthenie eine frische Angstneurose hinzu.",
+      "fa": "چنین تکثری از عواملِ سبب‌شناختی که موجبِ روان‌نژندیِ مختلط می‌شود، ممکن است صرفاً به‌تصادف پدید آید؛ مثلاً هنگامی که آسیبِ تازه‌ای تأثیراتِ خود را به تأثیراتِ آسیبی که پیش‌تر وجود داشته است می‌افزاید. برایِ مثال، زنی که همواره هیستریک بوده است، در مقطعی از زندگیِ زناشویی‌اش به آمیزشِ مهارشده روی می‌آورد و اکنون افزون بر هیستریِ خود به روان‌نژندیِ دلهره نیز مبتلا می‌شود؛ مردی که تاکنون خودارضایی می‌کرده و به نوراستنی مبتلا شده است، نامزد می‌کند و در کنارِ نامزدش برانگیخته می‌شود و اکنون روان‌نژندیِ دلهره‌ی تازه‌ای به نوراستنیِ او افزوده می‌شود.",
+      "en": "A multiplicity of aetiological factors such as this, which determine a mixed neurosis, may occur purely fortuitously. For instance, a fresh noxa may add its effects to those of an already existing one. Thus, a woman who has always been hysterical may begin at a certain point in her marriage to experience coitus reservatus; she will then acquire an anxiety neurosis in addition to her hysteria. Or again, a man who has hitherto masturbated and has become neurasthenic may get engaged and become sexually excited by his fiancée; his neurasthenia will now be joined by a new anxiety neurosis.",
+      "trilingual": [
+        {
+          "de": "Vielheit",
+          "fa": "تکثری",
+          "en": "multiplicity"
+        },
+        {
+          "de": "ätiologischer",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Momente",
+          "fa": "عواملِ",
+          "en": "factors"
+        },
+        {
+          "de": "gemischte",
+          "fa": "مختلط",
+          "en": "mixed"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندیِ",
+          "en": "neurosis"
+        },
+        {
+          "de": "bedingt",
+          "fa": "موجبِ",
+          "en": "determine"
+        },
+        {
+          "de": "bloß",
+          "fa": "صرفاً",
+          "en": "purely"
+        },
+        {
+          "de": "zufällig",
+          "fa": "به‌تصادف",
+          "en": "fortuitously"
+        },
+        {
+          "de": "zustande kommen",
+          "fa": "پدید آید",
+          "en": "occur"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "آسیبِ",
+          "en": "noxa"
+        },
+        {
+          "de": "neu hinzutretende",
+          "fa": "تازه‌ای",
+          "en": "fresh"
+        },
+        {
+          "de": "Wirkungen",
+          "fa": "تأثیراتِ",
+          "en": "effects"
+        },
+        {
+          "de": "früher vorhandenen",
+          "fa": "پیش‌تر وجود داشته",
+          "en": "already existing"
+        },
+        {
+          "de": "addiert",
+          "fa": "می‌افزاید",
+          "en": "add"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنی",
+          "en": "woman"
+        },
+        {
+          "de": "von jeher",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "Hysterica",
+          "fa": "هیستریک",
+          "en": "hysterical"
+        },
+        {
+          "de": "Zeit",
+          "fa": "مقطعی",
+          "en": "point"
+        },
+        {
+          "de": "Ehe",
+          "fa": "زناشویی‌اش",
+          "en": "marriage"
+        },
+        {
+          "de": "Coitus reservatus",
+          "fa": "آمیزشِ مهارشده",
+          "en": "coitus reservatus"
+        },
+        {
+          "de": "erwirbt",
+          "fa": "مبتلا می‌شود",
+          "en": "acquire"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستریِ",
+          "en": "hysteria"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Mann",
+          "fa": "مردی",
+          "en": "man"
+        },
+        {
+          "de": "bisher",
+          "fa": "تاکنون",
+          "en": "hitherto"
+        },
+        {
+          "de": "masturbiert",
+          "fa": "خودارضایی می‌کرده",
+          "en": "masturbated"
+        },
+        {
+          "de": "neurasthenisch",
+          "fa": "نوراستنی",
+          "en": "neurasthenic"
+        },
+        {
+          "de": "Bräutigam",
+          "fa": "نامزد می‌کند",
+          "en": "get engaged"
+        },
+        {
+          "de": "erregt",
+          "fa": "برانگیخته می‌شود",
+          "en": "excited"
+        },
+        {
+          "de": "Braut",
+          "fa": "نامزدش",
+          "en": "fiancée"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنیِ",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "frische",
+          "fa": "تازه‌ای",
+          "en": "new"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره‌ی",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "hinzu",
+          "fa": "افزوده می‌شود",
+          "en": "joined"
+        },
+        {
+          "de": "jetzt",
+          "fa": "اکنون",
+          "en": "now"
+        }
+      ]
+    },
+    {
+      "id": "p76",
+      "de": "In anderen Fällen ist die Mehrheit ätiologischer Momente keine zufällige, sondern das eine derselben hat das andere mit zur Wirkung gebracht; z. B. eine Frau, mit welcher ihr Mann Coitus reservatus ohne Rücksicht auf ihre Befriedigung übt, sieht sich genötigt, die peinliche Erregung nach einem solchen Akt durch Masturbation zu beenden; sie zeigt infolgedessen nicht reine Angstneurose, sondern daneben Symptome von Neurasthenie; eine zweite Frau wird unter derselben Schädlichkeit mit lüsternen Bildern zu kämpfen haben, deren sie sich erwehren will, und wird auf solche Weise durch den Coitus interruptus nebst der Angstneurose Zwangsvorstellungen erwerben; eine dritte Frau endlich wird infolge des Coitus interruptus die Neigung zu ihrem Manne einbüßen, eine andere Neigung erwerben, welche sie sorgfältig geheim hält, und wird infolgedessen ein Gemenge von Angstneurose und Hysterie zeigen.",
+      "fa": "در مواردِ دیگر، تعددِ عواملِ سبب‌شناختی تصادفی نیست، بلکه یکی از آن‌ها دیگری را نیز به اثرگذاری واداشته است؛ برایِ مثال، زنی که شوهرش بدونِ ملاحظه‌ی ارضایِ او با وی آمیزشِ مهارشده می‌کند، خود را ناگزیر می‌بیند که به تحریکِ رنج‌آورِ پس از چنین آمیزشی از طریقِ خودارضایی پایان دهد؛ درنتیجه نه روان‌نژندیِ دلهره‌ی خالص، بلکه نشانه‌هایِ نوراستنی را نیز در کنارِ آن بروز می‌دهد. زنِ دومی که متحملِ همان آسیب است، ناگزیر خواهد بود با تصاویرِ شهوانی‌ای که می‌خواهد در برابرشان از خود دفاع کند بجنگد؛ و بدین‌گونه بر اثرِ آمیزشِ منقطع افزون بر روان‌نژندیِ دلهره به تصوراتِ وسواسی نیز دچار می‌شود. سرانجام زنِ سومی بر اثرِ آمیزشِ منقطع گرایشِ خود را به شوهرش از دست خواهد داد، گرایشِ دیگری در او پدید خواهد آمد که با دقت پنهانش می‌کند و درنتیجه آمیزه‌ای از روان‌نژندیِ دلهره و هیستری را بروز خواهد داد.",
+      "en": "In other cases the multiplicity of aetiological factors is by no means fortuitous: one of the factors has brought the other into operation. For example, a woman with whom her husband practises coitus reservatus without regard to her satisfaction may find herself compelled to masturbate in order to put an end to the distressing excitation that follows such an act; as a result, she will produce, not an anxiety neurosis pure and simple, but an anxiety neurosis accompanied by symptoms of neurasthenia. Another woman suffering from the same noxa may have to fight against lascivious images against which she tries to defend herself; and in this way she will, through the coitus interruptus, acquire obsessions as well as an anxiety neurosis. Finally, as a result of coitus interruptus, a third woman may lose her affection for her husband and feel an attraction for another man, which she carefully keeps secret; in consequence, she will exhibit a mixture of anxiety neurosis and hysteria.",
+      "trilingual": [
+        {
+          "de": "anderen",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "Fällen",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "Mehrheit",
+          "fa": "تعددِ",
+          "en": "multiplicity"
+        },
+        {
+          "de": "ätiologischer",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Momente",
+          "fa": "عواملِ",
+          "en": "factors"
+        },
+        {
+          "de": "zufällige",
+          "fa": "تصادفی",
+          "en": "fortuitous"
+        },
+        {
+          "de": "andere",
+          "fa": "دیگری",
+          "en": "other"
+        },
+        {
+          "de": "Wirkung",
+          "fa": "اثرگذاری",
+          "en": "operation"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنی",
+          "en": "woman"
+        },
+        {
+          "de": "Mann",
+          "fa": "شوهرش",
+          "en": "husband"
+        },
+        {
+          "de": "Coitus reservatus",
+          "fa": "آمیزشِ مهارشده",
+          "en": "coitus reservatus"
+        },
+        {
+          "de": "Rücksicht",
+          "fa": "ملاحظه‌ی",
+          "en": "regard"
+        },
+        {
+          "de": "Befriedigung",
+          "fa": "ارضایِ",
+          "en": "satisfaction"
+        },
+        {
+          "de": "genötigt",
+          "fa": "ناگزیر",
+          "en": "compelled"
+        },
+        {
+          "de": "peinliche",
+          "fa": "رنج‌آورِ",
+          "en": "distressing"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکِ",
+          "en": "excitation"
+        },
+        {
+          "de": "Akt",
+          "fa": "آمیزشی",
+          "en": "act"
+        },
+        {
+          "de": "Masturbation",
+          "fa": "خودارضایی",
+          "en": "masturbate"
+        },
+        {
+          "de": "beenden",
+          "fa": "پایان دهد",
+          "en": "put an end"
+        },
+        {
+          "de": "infolgedessen",
+          "fa": "درنتیجه",
+          "en": "as a result"
+        },
+        {
+          "de": "reine",
+          "fa": "خالص",
+          "en": "pure and simple"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره‌ی",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌هایِ",
+          "en": "symptoms"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنِ",
+          "en": "woman"
+        },
+        {
+          "de": "derselben",
+          "fa": "همان",
+          "en": "same"
+        },
+        {
+          "de": "Schädlichkeit",
+          "fa": "آسیب",
+          "en": "noxa"
+        },
+        {
+          "de": "lüsternen",
+          "fa": "شهوانی‌ای",
+          "en": "lascivious"
+        },
+        {
+          "de": "Bildern",
+          "fa": "تصاویرِ",
+          "en": "images"
+        },
+        {
+          "de": "kämpfen",
+          "fa": "بجنگد",
+          "en": "fight"
+        },
+        {
+          "de": "erwehren",
+          "fa": "دفاع کند",
+          "en": "defend"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسی",
+          "en": "obsessions"
+        },
+        {
+          "de": "erwerben",
+          "fa": "دچار می‌شود",
+          "en": "acquire"
+        },
+        {
+          "de": "dritte",
+          "fa": "سومی",
+          "en": "third"
+        },
+        {
+          "de": "Frau",
+          "fa": "زنِ",
+          "en": "woman"
+        },
+        {
+          "de": "endlich",
+          "fa": "سرانجام",
+          "en": "Finally"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Neigung",
+          "fa": "گرایشِ",
+          "en": "affection"
+        },
+        {
+          "de": "Manne",
+          "fa": "شوهرش",
+          "en": "husband"
+        },
+        {
+          "de": "einbüßen",
+          "fa": "از دست خواهد داد",
+          "en": "lose"
+        },
+        {
+          "de": "Neigung",
+          "fa": "گرایشِ",
+          "en": "attraction"
+        },
+        {
+          "de": "sorgfältig",
+          "fa": "با دقت",
+          "en": "carefully"
+        },
+        {
+          "de": "geheim hält",
+          "fa": "پنهانش می‌کند",
+          "en": "keeps secret"
+        },
+        {
+          "de": "infolgedessen",
+          "fa": "درنتیجه",
+          "en": "in consequence"
+        },
+        {
+          "de": "Gemenge",
+          "fa": "آمیزه‌ای",
+          "en": "mixture"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "zeigen",
+          "fa": "بروز خواهد داد",
+          "en": "exhibit"
+        }
+      ]
+    },
+    {
+      "id": "p77",
+      "de": "In einer dritten Kategorie von gemischten Neurosen ist der Zusammenhang der Symptome ein noch innigerer, indem die nämliche ätiologische Bedingung gesetzmäßig und gleichzeitig beide Neurosen hervorruft. So z. B. erzeugt die plötzliche sexuelle Aufklärung, die wir bei der virginalen Angst gefunden haben, immer auch Hysterie; die allermeisten Fälle von absichtlicher Abstinenz verknüpfen sich von Anfang an mit echten Zwangsvorstellungen; der Coitus interruptus der Männer scheint mir niemals reine Angstneurose provozieren zu können, sondern stets eine Vermengung derselben mit Neurasthenie u. dgl.",
+      "fa": "در دسته‌ی سومی از روان‌نژندی‌هایِ مختلط، پیوندِ نشانه‌ها باز هم تنگاتنگ‌تر است؛ زیرا همان شرطِ سبب‌شناختی بر وفقِ قاعده و به‌طورِ هم‌زمان هر دو روان‌نژندی را پدید می‌آورد. بدین‌ترتیب، برایِ مثال، آگاه‌سازیِ جنسیِ ناگهانی که در دلهره‌ی دوشیزگی با آن مواجه شده بودیم، همواره هیستری را نیز ایجاد می‌کند؛ اکثریتِ قریب‌به‌اتفاقِ مواردِ پرهیزِ عامدانه از همان آغاز با تصوراتِ وسواسیِ حقیقی پیوند می‌یابند؛ به نظرِ من آمیزشِ منقطع در مردان هرگز نمی‌تواند روان‌نژندیِ دلهره‌ی خالص را برانگیزد، بلکه همواره درآمیختگیِ آن با نوراستنی و نظایرِ آن را پدید می‌آورد.",
+      "en": "In a third category of mixed neuroses the interconnection between the symptoms is still more intimate, in that the same aetiological determinant regularly and simultaneously provokes both neuroses. Thus, for instance, the sudden sexual enlightenment, which we have found present in virginal anxiety, always gives rise to hysteria as well [as anxiety neurosis]; by far the majority of cases of intentional abstinence become linked from the beginning with true obsessional ideas; coitus interruptus in men never seems to me to be able to provoke a pure anxiety neurosis, but always a mixture of it with neurasthenia.",
+      "trilingual": [
+        {
+          "de": "dritten",
+          "fa": "سومی",
+          "en": "third"
+        },
+        {
+          "de": "Kategorie",
+          "fa": "دسته‌ی",
+          "en": "category"
+        },
+        {
+          "de": "gemischten",
+          "fa": "مختلط",
+          "en": "mixed"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌هایِ",
+          "en": "neuroses"
+        },
+        {
+          "de": "Zusammenhang",
+          "fa": "پیوندِ",
+          "en": "interconnection"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌ها",
+          "en": "symptoms"
+        },
+        {
+          "de": "noch",
+          "fa": "باز هم",
+          "en": "still"
+        },
+        {
+          "de": "innigerer",
+          "fa": "تنگاتنگ‌تر",
+          "en": "more intimate"
+        },
+        {
+          "de": "nämliche",
+          "fa": "همان",
+          "en": "same"
+        },
+        {
+          "de": "ätiologische",
+          "fa": "سبب‌شناختی",
+          "en": "aetiological"
+        },
+        {
+          "de": "Bedingung",
+          "fa": "شرطِ",
+          "en": "determinant"
+        },
+        {
+          "de": "gesetzmäßig",
+          "fa": "بر وفقِ قاعده",
+          "en": "regularly"
+        },
+        {
+          "de": "gleichzeitig",
+          "fa": "هم‌زمان",
+          "en": "simultaneously"
+        },
+        {
+          "de": "beide",
+          "fa": "هر دو",
+          "en": "both"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی",
+          "en": "neuroses"
+        },
+        {
+          "de": "hervorruft",
+          "fa": "پدید می‌آورد",
+          "en": "provokes"
+        },
+        {
+          "de": "plötzliche",
+          "fa": "ناگهانی",
+          "en": "sudden"
+        },
+        {
+          "de": "sexuelle",
+          "fa": "جنسیِ",
+          "en": "sexual"
+        },
+        {
+          "de": "Aufklärung",
+          "fa": "آگاه‌سازیِ",
+          "en": "enlightenment"
+        },
+        {
+          "de": "virginalen",
+          "fa": "دوشیزگی",
+          "en": "virginal"
+        },
+        {
+          "de": "Angst",
+          "fa": "دلهره‌ی",
+          "en": "anxiety"
+        },
+        {
+          "de": "immer",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "allermeisten",
+          "fa": "اکثریتِ قریب‌به‌اتفاقِ",
+          "en": "by far the majority"
+        },
+        {
+          "de": "Fälle",
+          "fa": "مواردِ",
+          "en": "cases"
+        },
+        {
+          "de": "absichtlicher",
+          "fa": "عامدانه",
+          "en": "intentional"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیزِ",
+          "en": "abstinence"
+        },
+        {
+          "de": "verknüpfen",
+          "fa": "پیوند می‌یابند",
+          "en": "become linked"
+        },
+        {
+          "de": "Anfang",
+          "fa": "آغاز",
+          "en": "beginning"
+        },
+        {
+          "de": "echten",
+          "fa": "حقیقی",
+          "en": "true"
+        },
+        {
+          "de": "Zwangsvorstellungen",
+          "fa": "تصوراتِ وسواسیِ",
+          "en": "obsessional ideas"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Männer",
+          "fa": "مردان",
+          "en": "men"
+        },
+        {
+          "de": "niemals",
+          "fa": "هرگز",
+          "en": "never"
+        },
+        {
+          "de": "reine",
+          "fa": "خالص",
+          "en": "pure"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره‌ی",
+          "en": "anxiety neurosis",
+          "enOccurrence": 2
+        },
+        {
+          "de": "provozieren",
+          "fa": "برانگیزد",
+          "en": "provoke"
+        },
+        {
+          "de": "stets",
+          "fa": "همواره",
+          "en": "always"
+        },
+        {
+          "de": "Vermengung",
+          "fa": "درآمیختگیِ",
+          "en": "mixture"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        }
+      ]
+    },
+    {
+      "id": "p78",
+      "de": "Es geht aus diesen Erörterungen hervor, daß man die ätiologischen Bedingungen des Vorkommens noch unterscheiden muß von den spezifischen ätiologischen Momenten der Neurosen. Erstere, z. B. der Coitus interruptus, die Masturbation, die Abstinenz, sind noch vieldeutig und können ein jedes verschiedene Neurosen produzieren; erst die aus ihnen abstrahierten ätiologischen Momente, wie inadäquate Entlastung, psychische Unzulänglichkeit, Abwehr mit Substitution, haben eine unzweideutige und spezifische Beziehung zur Ätiologie der einzelnen großen Neurosen.",
+      "fa": "از این مباحث برمی‌آید که باید میانِ شرایطِ سبب‌شناختیِ وقوع و عواملِ سبب‌شناختیِ اختصاصیِ روان‌نژندی‌ها نیز تمایز قائل شد. دسته‌ی نخست، مثلاً آمیزشِ منقطع، خودارضایی و پرهیز، هنوز چندمعنایی‌اند و هرکدام می‌توانند روان‌نژندی‌هایِ متفاوتی تولید کنند؛ تنها عواملِ سبب‌شناختیِ منتزع‌شده از آن‌ها، همچون سبک‌سازیِ نامتناسب، نابسندگیِ روانی و دفاعِ همراه با جانشینی، رابطه‌ای بی‌ابهام و اختصاصی با سبب‌شناسیِ هریک از روان‌نژندی‌هایِ عمده دارند.¹",
+      "en": "From these considerations it appears that we must further distinguish the aetiological conditions for the onset of the neuroses from their specific aetiological factors. The former – for example, coitus interruptus, masturbation or abstinence – are still ambiguous, and each of them can produce different neuroses. Only the aetiological factors which can be picked out in them, such as inadequate disburdening [Entlastung], psychical insufficiency or defence accompanied by substitution, have an unambiguous and specific relation to the aetiology of the individual major neuroses.¹",
+      "trilingual": [
+        {
+          "de": "Erörterungen",
+          "fa": "مباحث",
+          "en": "considerations"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Bedingungen",
+          "fa": "شرایطِ",
+          "en": "conditions"
+        },
+        {
+          "de": "Vorkommens",
+          "fa": "وقوع",
+          "en": "onset"
+        },
+        {
+          "de": "unterscheiden",
+          "fa": "تمایز قائل شد",
+          "en": "distinguish"
+        },
+        {
+          "de": "spezifischen",
+          "fa": "اختصاصیِ",
+          "en": "specific"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Momenten",
+          "fa": "عواملِ",
+          "en": "factors"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "en": "neuroses"
+        },
+        {
+          "de": "Erstere",
+          "fa": "دسته‌ی نخست",
+          "en": "former"
+        },
+        {
+          "de": "Coitus interruptus",
+          "fa": "آمیزشِ منقطع",
+          "en": "coitus interruptus"
+        },
+        {
+          "de": "Masturbation",
+          "fa": "خودارضایی",
+          "en": "masturbation"
+        },
+        {
+          "de": "Abstinenz",
+          "fa": "پرهیز",
+          "en": "abstinence"
+        },
+        {
+          "de": "noch",
+          "fa": "هنوز",
+          "en": "still"
+        },
+        {
+          "de": "vieldeutig",
+          "fa": "چندمعنایی‌اند",
+          "en": "ambiguous"
+        },
+        {
+          "de": "ein jedes",
+          "fa": "هرکدام",
+          "en": "each"
+        },
+        {
+          "de": "verschiedene",
+          "fa": "متفاوتی",
+          "en": "different"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌هایِ",
+          "en": "neuroses"
+        },
+        {
+          "de": "produzieren",
+          "fa": "تولید کنند",
+          "en": "produce"
+        },
+        {
+          "de": "abstrahierten",
+          "fa": "منتزع‌شده",
+          "en": "picked out"
+        },
+        {
+          "de": "ätiologischen",
+          "fa": "سبب‌شناختیِ",
+          "en": "aetiological"
+        },
+        {
+          "de": "Momente",
+          "fa": "عواملِ",
+          "en": "factors"
+        },
+        {
+          "de": "inadäquate",
+          "fa": "نامتناسب",
+          "en": "inadequate"
+        },
+        {
+          "de": "Entlastung",
+          "fa": "سبک‌سازیِ",
+          "en": "disburdening"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Unzulänglichkeit",
+          "fa": "نابسندگیِ",
+          "en": "insufficiency"
+        },
+        {
+          "de": "Abwehr",
+          "fa": "دفاعِ",
+          "en": "defence"
+        },
+        {
+          "de": "Substitution",
+          "fa": "جانشینی",
+          "en": "substitution"
+        },
+        {
+          "de": "unzweideutige",
+          "fa": "بی‌ابهام",
+          "en": "unambiguous"
+        },
+        {
+          "de": "spezifische",
+          "fa": "اختصاصی",
+          "en": "specific"
+        },
+        {
+          "de": "Beziehung",
+          "fa": "رابطه‌ای",
+          "en": "relation"
+        },
+        {
+          "de": "Ätiologie",
+          "fa": "سبب‌شناسیِ",
+          "en": "aetiology"
+        },
+        {
+          "de": "einzelnen",
+          "fa": "هریک",
+          "en": "individual"
+        },
+        {
+          "de": "großen",
+          "fa": "عمده",
+          "en": "major"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌هایِ",
+          "en": "neuroses"
+        }
+      ],
+      "notes": [
+        "۱. مسئله‌ی سبب‌شناسی در نوشتارِ بعدی (۱۸۹۵f)، ص. ۱۱۹ به بعدِ همین جلد، به‌تفصیل بیشتری بررسی شده است. (یادداشتِ ویراستارانِ RSE)"
+      ]
+    },
+    {
+      "id": "p79",
+      "de": "Ihrem inneren Wesen nach zeigt die Angstneurose die interessantesten Übereinstimmungen und Verschiedenheiten gegen die anderen großen Neurosen, besonders gegen Neurasthenie und Hysterie. Mit der Neurasthenie teilt sie den einen Hauptcharakter, daß die Erregungsquelle, der Anlaß zur Störung, auf somatischem Gebiete liegt, anstatt wie bei Hysterie und Zwangsneurose auf psychischem. Im übrigen läßt sich eher eine Art von Gegensätzlichkeit zwischen den Symptomen der Neurasthenie und denen der Angstneurose erkennen, die etwa in den Schlagworten: Anhäufung — Verarmung an Erregung, ihren Ausdruck fände. Diese Gegensätzlichkeit hindert nicht, daß sich die beiden Neurosen miteinander vermengen, zeigt sich aber doch darin, daß die extremsten Formen in beiden Fällen auch die reinsten sind.",
+      "fa": "روان‌نژندیِ دلهره از حیثِ ماهیتِ درونیِ خود جالب‌ترین وجوهِ اشتراک و تفاوت را با دیگر روان‌نژندی‌هایِ عمده، به‌ویژه با نوراستنی و هیستری، نشان می‌دهد. با نوراستنی در یک ویژگیِ اصلی مشترک است: سرچشمه‌ی تحریک، یعنی عاملِ برانگیزاننده‌ی اختلال، در حیطه‌ی جسمانی واقع است، نه مانندِ هیستری و روان‌نژندیِ وسواسی در حیطه‌ی روانی. در سایرِ جنبه‌ها بیشتر می‌توان نوعی تقابل میانِ نشانه‌هایِ نوراستنی و نشانه‌هایِ روان‌نژندیِ دلهره تشخیص داد که چه‌بسا بتوان آن را با تعبیرهایِ موجزِ «انباشتِ تحریک» و «تهی‌شدگی از تحریک» بیان کرد. این تقابل مانع از درآمیختنِ دو روان‌نژندی با یکدیگر نیست، اما در این واقعیت نمایان می‌شود که شدیدترین صورت‌ها در هر دو مورد خالص‌ترین صورت‌ها نیز هستند.",
+      "en": "As regards its intimate nature, anxiety neurosis presents the most interesting agreements with, and differences from, the other major neuroses, in particular neurasthenia and hysteria. It shares with neurasthenia one main characteristic – namely that the source of excitation, the precipitating cause of the disturbance, lies in the somatic field instead of the psychical one, as is the case in hysteria and obsessional neurosis. In other respects we rather find a kind of antithesis between the symptoms of anxiety neurosis and of neurasthenia, which might be brought out by such labels as ‘accumulation of excitation’ and ‘impoverishment of excitation’. This antithesis does not prevent the two neuroses from being intermixed with each other; but it nevertheless shows itself in the fact that the most extreme forms of each are in both cases also the purest.",
+      "trilingual": [
+        {
+          "de": "inneren",
+          "fa": "درونیِ",
+          "en": "intimate"
+        },
+        {
+          "de": "Wesen",
+          "fa": "ماهیتِ",
+          "en": "nature"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "interessantesten",
+          "fa": "جالب‌ترین",
+          "en": "most interesting"
+        },
+        {
+          "de": "Übereinstimmungen",
+          "fa": "وجوهِ اشتراک",
+          "en": "agreements"
+        },
+        {
+          "de": "Verschiedenheiten",
+          "fa": "تفاوت",
+          "en": "differences"
+        },
+        {
+          "de": "anderen",
+          "fa": "دیگر",
+          "en": "other"
+        },
+        {
+          "de": "großen",
+          "fa": "عمده",
+          "en": "major"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌هایِ",
+          "en": "neuroses"
+        },
+        {
+          "de": "besonders",
+          "fa": "به‌ویژه",
+          "en": "in particular"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "teilt",
+          "fa": "مشترک است",
+          "en": "shares"
+        },
+        {
+          "de": "Hauptcharakter",
+          "fa": "ویژگیِ اصلی",
+          "en": "main characteristic"
+        },
+        {
+          "de": "Erregungsquelle",
+          "fa": "سرچشمه‌ی تحریک",
+          "en": "source of excitation"
+        },
+        {
+          "de": "Anlaß",
+          "fa": "عاملِ برانگیزاننده‌ی",
+          "en": "precipitating cause"
+        },
+        {
+          "de": "Störung",
+          "fa": "اختلال",
+          "en": "disturbance"
+        },
+        {
+          "de": "somatischem",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Gebiete",
+          "fa": "حیطه‌ی",
+          "en": "field"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Zwangsneurose",
+          "fa": "روان‌نژندیِ وسواسی",
+          "en": "obsessional neurosis"
+        },
+        {
+          "de": "psychischem",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Art",
+          "fa": "نوعی",
+          "en": "kind"
+        },
+        {
+          "de": "Gegensätzlichkeit",
+          "fa": "تقابل",
+          "en": "antithesis"
+        },
+        {
+          "de": "Symptomen",
+          "fa": "نشانه‌هایِ",
+          "en": "symptoms"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Schlagworten",
+          "fa": "تعبیرهایِ موجزِ",
+          "en": "labels"
+        },
+        {
+          "de": "Anhäufung",
+          "fa": "انباشتِ",
+          "en": "accumulation"
+        },
+        {
+          "de": "Verarmung",
+          "fa": "تهی‌شدگی",
+          "en": "impoverishment"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "Gegensätzlichkeit",
+          "fa": "تقابل",
+          "en": "antithesis"
+        },
+        {
+          "de": "hindert",
+          "fa": "مانع",
+          "en": "prevent"
+        },
+        {
+          "de": "beiden",
+          "fa": "دو",
+          "en": "two"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی",
+          "en": "neuroses"
+        },
+        {
+          "de": "miteinander",
+          "fa": "با یکدیگر",
+          "en": "with each other"
+        },
+        {
+          "de": "vermengen",
+          "fa": "درآمیختنِ",
+          "en": "intermixed"
+        },
+        {
+          "de": "extremsten",
+          "fa": "شدیدترین",
+          "en": "most extreme"
+        },
+        {
+          "de": "Formen",
+          "fa": "صورت‌ها",
+          "en": "forms"
+        },
+        {
+          "de": "Fällen",
+          "fa": "مورد",
+          "en": "cases"
+        },
+        {
+          "de": "reinsten",
+          "fa": "خالص‌ترین",
+          "en": "purest"
+        }
+      ]
+    },
+    {
+      "id": "p80",
+      "de": "Mit der Hysterie zeigt die Angstneurose zunächst eine Reihe von Übereinstimmungen in der Symptomatologie, deren genauere Würdigung noch aussteht. Das Auftreten der Erscheinungen als Dauersymptome oder in Anfällen, die auraartig gruppierten Parästhesien, die Hyperästhesien und Druckpunkte, die sich bei gewissen Surrogaten des Angstanfalles, bei der Dyspnoe und dem Herzanfalle finden, die Steigerung der etwa organisch berechtigten Schmerzen (durch Konversion): — diese und andere gemeinschaftliche Züge lassen sogar vermuten, daß manches, was man der Hysterie zurechnet, mit mehr Fug und Recht zur Angstneurose geschlagen werden dürfte. Geht man auf den Mechanismus der beiden Neurosen ein, soweit er sich bis jetzt hat durchschauen lassen, so ergeben sich Gesichtspunkte, welche die Angstneurose geradezu als das somatische Seitenstück zur Hysterie erscheinen lassen. Hier wie dort Anhäufung von Erregung — worin vielleicht die vorhin geschilderte Ähnlichkeit der Symptome gegründet ist; — hier wie dort eine psychische Unzulänglichkeit, der zufolge abnorme somatische Vorgänge zustande kommen. Hier wie dort tritt an Stelle einer psychischen Verarbeitung eine Ablenkung der Erregung in das Somatische ein; der Unterschied liegt bloß darin, daß die Erregung, in deren Verschiebung sich die Neurose äußert, bei der Angstneurose eine rein somatische (die somatische Sexualerregung), bei der Hysterie eine psychische (durch Konflikt hervorgerufene) ist. Es kann daher nicht wundernehmen, daß Hysterie und Angstneurose sich gesetzmäßig miteinander kombinieren wie bei der „virginalen Angst“ oder der „sexuellen Hysterie“, daß die Hysterie eine Anzahl von Symptomen einfach der Angstneurose entlehnt u. dgl. Diese innigen Beziehungen der Angstneurose zur Hysterie geben auch ein neues Argument ab, um die Trennung der Angstneurose von der Neurasthenie zu fordern; denn verweigert man diese, so kann man auch die so mühsam erworbene und für die Theorie der Neurosen so unentbehrliche Unterscheidung von Neurasthenie und Hysterie nicht mehr aufrecht erhalten.\n\nWien, im Dezember 1894",
+      "fa": "روان‌نژندیِ دلهره در وهله‌ی نخست از حیثِ نشانه‌شناسی رشته‌ای از وجوهِ اشتراک با هیستری دارد که بررسیِ دقیق‌ترِ آن‌ها هنوز انجام نشده است. ظهورِ تظاهرات به‌صورتِ نشانه‌هایِ پایدار یا به‌شکلِ حمله، پارستزی‌هایی که به‌شیوه‌ی پیش‌نشانگان (آئورا) گروه‌بندی شده‌اند، افزایشِ حساسیت‌ها و نقاطِ فشار که در برخی از جانشین‌هایِ حمله‌ی دلهره، یعنی در تنگیِ نفس و حمله‌ی قلبی، یافت می‌شوند، و تشدیدِ دردهایی که چه‌بسا مبنایی اندامی دارند (از طریقِ تبدیل)، ـ این ویژگی‌ها و دیگر خصایصِ مشترک حتی این گمان را برمی‌انگیزند که بخشی از آنچه به هیستری نسبت داده می‌شود، به‌حق سزاوارِ انتساب به روان‌نژندیِ دلهره است. اگر به سازوکارِ هر دو روان‌نژندی، تا آنجا که تاکنون امکانِ شناختش فراهم بوده است، بپردازیم، دیدگاه‌هایی حاصل می‌شوند که روان‌نژندیِ دلهره را درست به‌منزله‌ی همتایِ جسمانیِ هیستری می‌نمایانند. هم در اینجا و هم در آنجا انباشتِ تحریک روی می‌دهد ـ که شاید شباهتِ پیش‌تر وصف‌شده‌ی نشانه‌ها از آن سرچشمه می‌گیرد؛ ـ هم در اینجا و هم در آنجا نابسندگی‌ای روانی وجود دارد که درنتیجه‌ی آن فرایندهایِ نابهنجارِ جسمانی پدید می‌آیند. هم در اینجا و هم در آنجا، به‌جایِ پردازشِ روانی، انحرافِ تحریک به ساحتِ جسمانی رخ می‌دهد؛ تفاوت صرفاً در این است که تحریکی که روان‌نژندی در جابه‌جاییِ آن بروز می‌یابد، در روان‌نژندیِ دلهره تحریکی صرفاً جسمانی (تحریکِ جنسیِ جسمانی) و در هیستری تحریکی روانی (برانگیخته‌شده بر اثرِ تعارض) است. بنابراین جایِ شگفتی نیست که هیستری و روان‌نژندیِ دلهره بر وفقِ قاعده با یکدیگر ترکیب می‌شوند، مانندِ «دلهره‌ی دوشیزگی» یا «هیستریِ جنسی»، و اینکه هیستری شماری از نشانه‌ها را به‌سادگی از روان‌نژندیِ دلهره وام می‌گیرد و نظایرِ آن. این روابطِ تنگاتنگِ روان‌نژندیِ دلهره با هیستری استدلالِ تازه‌ای نیز برایِ مطالبه‌ی تفکیکِ روان‌نژندیِ دلهره از نوراستنی به دست می‌دهند؛ زیرا اگر این تفکیک را نپذیریم، دیگر نمی‌توانیم تمایزِ میانِ نوراستنی و هیستری را نیز که با چنان زحمتی حاصل شده و برایِ نظریه‌ی روان‌نژندی‌ها چنین ضروری است، حفظ کنیم.\n\nوین، دسامبرِ ۱۸۹۴",
+      "en": "The symptomatology of hysteria and anxiety neurosis show many points in common, which have not yet been sufficiently considered. The appearance of symptoms either in a chronic form or in attacks, the paraesthesias, grouped like aurae, the hyperaesthesias and pressure points which are found in certain surrogates of an anxiety attack (in dyspnoea and heart attacks), the intensification, through conversion, of pains which perhaps have an organic justification – these and other features which the two illnesses have in common even allow of a suspicion that not a little of what is attributed to hysteria might with more justice be put to the account of anxiety neurosis. If one goes into the mechanism of the two neuroses, so far as it has been possible to discover it hitherto, aspects come to light which suggest that anxiety neurosis is actually the somatic counterpart to hysteria. In the latter just as in the former there is an accumulation of excitation (which is perhaps the basis for the similarity between their symptoms we have mentioned). In the latter just as in the former we find a psychical insufficiency, as a consequence of which abnormal somatic processes arise. In the latter just as in the former, too, instead of a psychical working over of the excitation, a deflection of it occurs into the somatic field; the difference is merely that in anxiety neurosis the excitation, in whose displacement the neurosis expresses itself, is purely somatic (somatic sexual excitation), whereas in hysteria it is psychical (provoked by conflict). Thus it is not to be wondered at that hysteria and anxiety neurosis regularly combine with each other, as is seen in ‘virginal anxiety’ or in ‘sexual hysteria’, and that hysteria simply borrows a number of its symptoms from anxiety neurosis, and so on. These intimate relations which anxiety neurosis has with hysteria provide a fresh argument, moreover, for insisting on the detachment of anxiety neurosis from neurasthenia; for if this detachment is not granted, we shall also be unable any longer to maintain the distinction which has been acquired with so much labour and which is so indispensable for the theory of the neuroses, between neurasthenia and hysteria.\n\nVienna, December, 1894",
+      "trilingual": [
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Übereinstimmungen",
+          "fa": "وجوهِ اشتراک",
+          "en": "points in common"
+        },
+        {
+          "de": "Symptomatologie",
+          "fa": "نشانه‌شناسی",
+          "en": "symptomatology"
+        },
+        {
+          "de": "Würdigung",
+          "fa": "بررسیِ",
+          "en": "considered"
+        },
+        {
+          "de": "noch",
+          "fa": "هنوز",
+          "en": "not yet"
+        },
+        {
+          "de": "Auftreten",
+          "fa": "ظهورِ",
+          "en": "appearance"
+        },
+        {
+          "de": "Erscheinungen",
+          "fa": "تظاهرات",
+          "en": "symptoms"
+        },
+        {
+          "de": "Dauersymptome",
+          "fa": "نشانه‌هایِ پایدار",
+          "en": "chronic form"
+        },
+        {
+          "de": "Anfällen",
+          "fa": "حمله",
+          "en": "attacks"
+        },
+        {
+          "de": "auraartig",
+          "fa": "پیش‌نشانگان",
+          "en": "like aurae"
+        },
+        {
+          "de": "gruppierten",
+          "fa": "گروه‌بندی شده‌اند",
+          "en": "grouped"
+        },
+        {
+          "de": "Parästhesien",
+          "fa": "پارستزی‌هایی",
+          "en": "paraesthesias"
+        },
+        {
+          "de": "Hyperästhesien",
+          "fa": "افزایشِ حساسیت‌ها",
+          "en": "hyperaesthesias"
+        },
+        {
+          "de": "Druckpunkte",
+          "fa": "نقاطِ فشار",
+          "en": "pressure points"
+        },
+        {
+          "de": "gewissen",
+          "fa": "برخی",
+          "en": "certain"
+        },
+        {
+          "de": "Surrogaten",
+          "fa": "جانشین‌هایِ",
+          "en": "surrogates"
+        },
+        {
+          "de": "Angstanfalles",
+          "fa": "حمله‌ی دلهره",
+          "en": "anxiety attack"
+        },
+        {
+          "de": "Dyspnoe",
+          "fa": "تنگیِ نفس",
+          "en": "dyspnoea"
+        },
+        {
+          "de": "Herzanfalle",
+          "fa": "حمله‌ی قلبی",
+          "en": "heart attacks"
+        },
+        {
+          "de": "finden",
+          "fa": "یافت می‌شوند",
+          "en": "found"
+        },
+        {
+          "de": "Steigerung",
+          "fa": "تشدیدِ",
+          "en": "intensification"
+        },
+        {
+          "de": "organisch",
+          "fa": "اندامی",
+          "en": "organic"
+        },
+        {
+          "de": "berechtigten",
+          "fa": "مبنایی",
+          "en": "justification"
+        },
+        {
+          "de": "Schmerzen",
+          "fa": "دردهایی",
+          "en": "pains"
+        },
+        {
+          "de": "Konversion",
+          "fa": "تبدیل",
+          "en": "conversion"
+        },
+        {
+          "de": "Züge",
+          "fa": "ویژگی‌ها",
+          "en": "features"
+        },
+        {
+          "de": "vermuten",
+          "fa": "گمان",
+          "en": "suspicion"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "zurechnet",
+          "fa": "نسبت داده می‌شود",
+          "en": "attributed"
+        },
+        {
+          "de": "Fug und Recht",
+          "fa": "به‌حق",
+          "en": "with more justice"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Mechanismus",
+          "fa": "سازوکارِ",
+          "en": "mechanism"
+        },
+        {
+          "de": "beiden",
+          "fa": "هر دو",
+          "en": "two"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی",
+          "en": "neuroses"
+        },
+        {
+          "de": "bis jetzt",
+          "fa": "تاکنون",
+          "en": "hitherto"
+        },
+        {
+          "de": "Gesichtspunkte",
+          "fa": "دیدگاه‌هایی",
+          "en": "aspects"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانیِ",
+          "en": "somatic"
+        },
+        {
+          "de": "Seitenstück",
+          "fa": "همتایِ",
+          "en": "counterpart"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Anhäufung",
+          "fa": "انباشتِ",
+          "en": "accumulation"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "vielleicht",
+          "fa": "شاید",
+          "en": "perhaps"
+        },
+        {
+          "de": "Ähnlichkeit",
+          "fa": "شباهتِ",
+          "en": "similarity"
+        },
+        {
+          "de": "Symptome",
+          "fa": "نشانه‌ها",
+          "en": "symptoms"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Unzulänglichkeit",
+          "fa": "نابسندگی‌ای",
+          "en": "insufficiency"
+        },
+        {
+          "de": "abnorme",
+          "fa": "نابهنجارِ",
+          "en": "abnormal"
+        },
+        {
+          "de": "somatische",
+          "fa": "جسمانی",
+          "en": "somatic"
+        },
+        {
+          "de": "Vorgänge",
+          "fa": "فرایندهایِ",
+          "en": "processes"
+        },
+        {
+          "de": "zustande kommen",
+          "fa": "پدید می‌آیند",
+          "en": "arise"
+        },
+        {
+          "de": "psychischen",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Verarbeitung",
+          "fa": "پردازشِ",
+          "en": "working over"
+        },
+        {
+          "de": "Ablenkung",
+          "fa": "انحرافِ",
+          "en": "deflection"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریک",
+          "en": "excitation"
+        },
+        {
+          "de": "Somatische",
+          "fa": "ساحتِ جسمانی",
+          "en": "somatic field"
+        },
+        {
+          "de": "Unterschied",
+          "fa": "تفاوت",
+          "en": "difference"
+        },
+        {
+          "de": "bloß",
+          "fa": "صرفاً",
+          "en": "merely"
+        },
+        {
+          "de": "Erregung",
+          "fa": "تحریکی",
+          "en": "excitation"
+        },
+        {
+          "de": "Verschiebung",
+          "fa": "جابه‌جاییِ",
+          "en": "displacement"
+        },
+        {
+          "de": "Neurose",
+          "fa": "روان‌نژندی",
+          "en": "neurosis"
+        },
+        {
+          "de": "äußert",
+          "fa": "بروز می‌یابد",
+          "en": "expresses itself"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "rein",
+          "fa": "صرفاً",
+          "en": "purely"
+        },
+        {
+          "de": "somatische Sexualerregung",
+          "fa": "تحریکِ جنسیِ جسمانی",
+          "en": "somatic sexual excitation"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "psychische",
+          "fa": "روانی",
+          "en": "psychical"
+        },
+        {
+          "de": "Konflikt",
+          "fa": "تعارض",
+          "en": "conflict"
+        },
+        {
+          "de": "hervorgerufene",
+          "fa": "برانگیخته‌شده",
+          "en": "provoked"
+        },
+        {
+          "de": "wundernehmen",
+          "fa": "شگفتی",
+          "en": "wondered"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "gesetzmäßig",
+          "fa": "بر وفقِ قاعده",
+          "en": "regularly"
+        },
+        {
+          "de": "miteinander",
+          "fa": "با یکدیگر",
+          "en": "with each other"
+        },
+        {
+          "de": "kombinieren",
+          "fa": "ترکیب می‌شوند",
+          "en": "combine"
+        },
+        {
+          "de": "virginalen Angst",
+          "fa": "دلهره‌ی دوشیزگی",
+          "en": "virginal anxiety"
+        },
+        {
+          "de": "sexuellen Hysterie",
+          "fa": "هیستریِ جنسی",
+          "en": "sexual hysteria"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "Anzahl",
+          "fa": "شماری",
+          "en": "number"
+        },
+        {
+          "de": "Symptomen",
+          "fa": "نشانه‌ها",
+          "en": "symptoms"
+        },
+        {
+          "de": "einfach",
+          "fa": "به‌سادگی",
+          "en": "simply"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "entlehnt",
+          "fa": "وام می‌گیرد",
+          "en": "borrows"
+        },
+        {
+          "de": "innigen",
+          "fa": "تنگاتنگِ",
+          "en": "intimate"
+        },
+        {
+          "de": "Beziehungen",
+          "fa": "روابطِ",
+          "en": "relations"
+        },
+        {
+          "de": "Angstneurose",
+          "fa": "روان‌نژندیِ دلهره",
+          "en": "anxiety neurosis"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "neues",
+          "fa": "تازه‌ای",
+          "en": "fresh"
+        },
+        {
+          "de": "Argument",
+          "fa": "استدلالِ",
+          "en": "argument"
+        },
+        {
+          "de": "Trennung",
+          "fa": "تفکیکِ",
+          "en": "detachment"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "fordern",
+          "fa": "مطالبه‌ی",
+          "en": "insisting"
+        },
+        {
+          "de": "verweigert",
+          "fa": "نپذیریم",
+          "en": "not granted"
+        },
+        {
+          "de": "mühsam",
+          "fa": "زحمتی",
+          "en": "labour"
+        },
+        {
+          "de": "erworbene",
+          "fa": "حاصل شده",
+          "en": "acquired"
+        },
+        {
+          "de": "Theorie",
+          "fa": "نظریه‌ی",
+          "en": "theory"
+        },
+        {
+          "de": "Neurosen",
+          "fa": "روان‌نژندی‌ها",
+          "en": "neuroses"
+        },
+        {
+          "de": "unentbehrliche",
+          "fa": "ضروری",
+          "en": "indispensable"
+        },
+        {
+          "de": "Unterscheidung",
+          "fa": "تمایزِ",
+          "en": "distinction"
+        },
+        {
+          "de": "Neurasthenie",
+          "fa": "نوراستنی",
+          "en": "neurasthenia"
+        },
+        {
+          "de": "Hysterie",
+          "fa": "هیستری",
+          "en": "hysteria"
+        },
+        {
+          "de": "aufrecht erhalten",
+          "fa": "حفظ کنیم",
+          "en": "maintain"
+        },
+        {
+          "de": "Wien",
+          "fa": "وین",
+          "en": "Vienna"
+        },
+        {
+          "de": "Dezember",
+          "fa": "دسامبرِ",
+          "en": "December"
+        }
       ]
     }
   ]
