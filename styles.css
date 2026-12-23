@@ -15,3 +15,22 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
 .toolbar > button{font:inherit;font-size:13px;line-height:normal;color:var(--ink);min-width:75px;padding:7px 10px;border:1px solid var(--rule);border-radius:3px;background:rgba(255,255,255,.25);cursor:pointer;align-self:end;white-space:nowrap}
 .toolbar > button:hover{background:rgba(255,255,255,.38)}
 .toolbar > button:focus-visible{outline:2px solid var(--muted);outline-offset:2px}
+
+/* Mobile reader: Persian by default; independent optional translations. */
+.mobile-languages{display:none}
+@media(max-width:900px){
+ .reader{min-width:0;width:100%;padding:12px 12px 28px;overflow-x:visible}
+ .site-header{padding:14px 12px}.toolbar{gap:8px}.toolbar select{max-width:100%;min-width:0}.toolbar label{max-width:100%}
+ .library-home{padding:16px 14px 30px}
+ .mobile-languages{display:flex;flex-wrap:wrap;gap:8px 16px;padding:12px 0;font-size:14px}
+ .mobile-languages label{display:flex;align-items:center;gap:5px;cursor:pointer}
+ .mobile-languages input{accent-color:#78664d}
+ .column-headings,.text-row{grid-template-columns:32px minmax(0,1fr)}
+ .column-headings h3:nth-child(2),.column-headings h3:nth-child(4),.text-row .german,.text-row .english{display:none}
+ .reader:has(#mobile-original:checked) :is(.column-headings,.text-row),.reader:has(#mobile-english:checked) :is(.column-headings,.text-row){grid-template-columns:32px repeat(2,minmax(0,1fr))}
+ .reader:has(#mobile-original:checked):has(#mobile-english:checked) :is(.column-headings,.text-row){grid-template-columns:32px repeat(3,minmax(0,1fr))}
+ .reader:has(#mobile-original:checked) .column-headings h3:nth-child(2),.reader:has(#mobile-english:checked) .column-headings h3:nth-child(4){display:flex}
+ .reader:has(#mobile-original:checked) .text-row .german,.reader:has(#mobile-english:checked) .text-row .english{display:block}
+ .language{padding:10px 6px;min-width:0}.column-headings h3{padding:8px 3px;font-size:12px;overflow-wrap:anywhere}
+ .paragraph-number{padding:10px 2px}
+}
