@@ -6,7 +6,7 @@
   "source_lang": "de",
   "source": "Gesammelte Werke, Bd. 1, S. 357–376 (PDF-Seiten 363–382)",
   "english_reference": "Revised Standard Edition, vol. 3, pp. 109–126",
-  "status": "در حال تکمیل — ۱۸ بند از ۴۸ بند",
+  "status": "در حال تکمیل — ۳۶ بند از ۴۸ بند",
   "total_paragraphs": 48,
   "paragraphs": [
     {
@@ -2569,7 +2569,7 @@
     },
     {
       "id": "p18",
-      "de": "3) Um die Widerlegung der nächsten Bemerkungen Löwenfelds brauche ich mich weniger zu bemühen, da dieselben einerseits meiner Lehre wenig anhaben, anderseits Schwierigkeiten hervorheben, die ich als vorhanden anerkenne. Löwenfeldsagt:",
+      "de": "3) Um die Widerlegung der nächsten Bemerkungen Löwenfelds brauche ich mich weniger zu bemühen, da dieselben einerseits meiner Lehre wenig anhaben, anderseits Schwierigkeiten hervorheben, die ich als vorhanden anerkenne. Löwenfeld sagt:",
       "fa": "۳) برای ردّ ملاحظاتِ بعدیِ لوونفلد کمتر نیاز به کوشش دارم، زیرا از یک‌سو آسیبِ اندکی به آموزه‌ام می‌زنند و از سوی دیگر دشواری‌هایی را برجسته می‌سازند که وجودشان را می‌پذیرم. لوونفلد می‌گوید:",
       "en": "(3) I need not concern myself so much about refuting Löwenfeld’s next comments, since on the one hand they damage my theory very little and on the other they raise difficulties whose existence I acknowledge. Löwenfeld writes:",
       "trilingual": [
@@ -2597,6 +2597,6700 @@
           "de": "anerkenne",
           "fa": "می‌پذیرم",
           "en": "acknowledge"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "de": "„Die Freudsche Theorie ist aber ganz und gar ungenügend, das Auftreten und Ausbleiben der Angstanfälle im einzelnen zu erklären. Wenn die Angstzustände, i. e. die Erscheinungen der Angstneurose, lediglich durch subkortikale Aufspeicherung der somatischen Sexualerregung und abnorme Verwendung derselben zustande kommen würden, so müßte jeder mit Angstzuständen Behaftete, so lange keine Änderungen in seinem sexuellen Leben eintreten, von Zeit zu Zeit einen Angstanfall haben, wie der Epileptische seinen Anfall von grand und petit mal hat. Dies ist aber, wie die alltägliche Erfahrung zeigt, durchaus nicht der Fall. Die Angstanfälle treten weit überwiegend nur bei bestimmten Anlässen ein; wenn der Patient diese meidet oder durch irgend eine Vorkehrung deren Einfluß zu paralysieren weiß, so bleibt er von Angstanfällen verschont, er mag dem Congressus interruptus oder der Abstinenz andauernd huldigen oder sich einer normalen vita sexualis erfreuen.\"",
+      "fa": "«اما نظریه‌ی فروید به‌تمامی برای توضیحِ وقوع و عدمِ وقوعِ حمله‌های دلهره در مواردِ منفرد ناکافی است. اگر حالت‌های دلهره، یعنی نمودهای روان‌نژندیِ دلهره، صرفاً از طریقِ انباشتِ زیرقشریِ برانگیختگیِ جنسیِ جسمانی و کاربردِ نابهنجارِ آن پدید می‌آمدند، آنگاه هر فردِ مبتلا به حالت‌های دلهره، مادامی که هیچ تغییری در حیاتِ جنسی‌اش رخ ندهد، می‌بایست گاه‌به‌گاه حمله‌ای از دلهره داشته باشد، درست همان‌گونه که فردِ مبتلا به صرع حمله‌ی بزرگ و کوچکِ خود [grand et petit mal] را دارد. اما، چنان‌که تجربه‌ی روزمره نشان می‌دهد، به‌هیچ‌روی چنین نیست. حمله‌های دلهره در اکثریتِ قریب‌به‌اتفاقِ موارد تنها به مناسبت‌های معیّنی بروز می‌یابند؛ اگر بیمار از این مناسبت‌ها اجتناب کند یا بداند چگونه با تدبیری اثرِ آن‌ها را خنثی کند، از حمله‌های دلهره در امان می‌ماند، خواه پیوسته به آمیزشِ منقطع یا پرهیزِ جنسی پایبند باشد، خواه از حیاتِ جنسیِ بهنجاری برخوردار باشد.»",
+      "en": "‘The Freudian theory is totally insufficient to explain the appearance or non-appearance of anxiety attacks in individual instances. If anxiety states – i.e. the clinical symptoms of anxiety neurosis – occurred solely through a subcortical storing up of somatic sexual excitation and an abnormal employment of it, then every person who is afflicted with anxiety states ought, so long as no changes take place in his sexual life, to have an anxiety attack from time to time, just as an epileptic has his attack of grand and petit mal. But this, as everyday experience shows, is by no means so. The anxiety attacks happen in the great majority of instances only on definite occasions; if the patient avoids these occasions or is able to paralyse their influence by taking some precaution, he remains exempt from anxiety attacks, whether he is consistently given over to coitus interruptus or to abstinence, or whether he enjoys a normal sexual life.’",
+      "trilingual": [
+        {
+          "de": "Freudsche",
+          "deOccurrence": 1,
+          "fa": "فروید",
+          "faOccurrence": 1,
+          "en": "Freudian",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 1,
+          "fa": "نظریه‌ی",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ganz und gar",
+          "deOccurrence": 1,
+          "fa": "به‌تمامی",
+          "faOccurrence": 1,
+          "en": "totally",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ungenügend",
+          "deOccurrence": 1,
+          "fa": "ناکافی",
+          "faOccurrence": 1,
+          "en": "insufficient",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Auftreten",
+          "deOccurrence": 1,
+          "fa": "وقوع",
+          "faOccurrence": 1,
+          "en": "appearance",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ausbleiben",
+          "deOccurrence": 1,
+          "fa": "عدمِ وقوعِ",
+          "faOccurrence": 1,
+          "en": "non-appearance",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfälle",
+          "deOccurrence": 1,
+          "fa": "حمله‌های دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety attacks",
+          "enOccurrence": 1
+        },
+        {
+          "de": "im einzelnen",
+          "deOccurrence": 1,
+          "fa": "در مواردِ منفرد",
+          "faOccurrence": 1,
+          "en": "in individual instances",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erklären",
+          "deOccurrence": 1,
+          "fa": "توضیحِ",
+          "faOccurrence": 1,
+          "en": "explain",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Wenn",
+          "deOccurrence": 1,
+          "fa": "اگر",
+          "faOccurrence": 1,
+          "en": "If",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstzustände",
+          "deOccurrence": 1,
+          "fa": "حالت‌های دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety states",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erscheinungen",
+          "deOccurrence": 1,
+          "fa": "نمودهای",
+          "faOccurrence": 1,
+          "en": "clinical symptoms",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "lediglich",
+          "deOccurrence": 1,
+          "fa": "صرفاً",
+          "faOccurrence": 1,
+          "en": "solely",
+          "enOccurrence": 1
+        },
+        {
+          "de": "subkortikale",
+          "deOccurrence": 1,
+          "fa": "زیرقشریِ",
+          "faOccurrence": 1,
+          "en": "subcortical",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Aufspeicherung",
+          "deOccurrence": 1,
+          "fa": "انباشتِ",
+          "faOccurrence": 1,
+          "en": "storing up",
+          "enOccurrence": 1
+        },
+        {
+          "de": "somatischen",
+          "deOccurrence": 1,
+          "fa": "جسمانی",
+          "faOccurrence": 1,
+          "en": "somatic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualerregung",
+          "deOccurrence": 1,
+          "fa": "برانگیختگیِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual excitation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "abnorme",
+          "deOccurrence": 1,
+          "fa": "نابهنجارِ",
+          "faOccurrence": 1,
+          "en": "abnormal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verwendung",
+          "deOccurrence": 1,
+          "fa": "کاربردِ",
+          "faOccurrence": 1,
+          "en": "employment",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zustande kommen",
+          "deOccurrence": 1,
+          "fa": "پدید می‌آمدند",
+          "faOccurrence": 1,
+          "en": "occurred",
+          "enOccurrence": 1
+        },
+        {
+          "de": "jeder",
+          "deOccurrence": 1,
+          "fa": "هر",
+          "faOccurrence": 1,
+          "en": "every",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstzuständen",
+          "deOccurrence": 1,
+          "fa": "حالت‌های دلهره",
+          "faOccurrence": 2,
+          "en": "anxiety states",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Behaftete",
+          "deOccurrence": 1,
+          "fa": "فردِ مبتلا",
+          "faOccurrence": 1,
+          "en": "person",
+          "enOccurrence": 1
+        },
+        {
+          "de": "so lange",
+          "deOccurrence": 1,
+          "fa": "مادامی که",
+          "faOccurrence": 1,
+          "en": "so long as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "keine",
+          "deOccurrence": 1,
+          "fa": "هیچ",
+          "faOccurrence": 1,
+          "en": "no",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Änderungen",
+          "deOccurrence": 1,
+          "fa": "تغییری",
+          "faOccurrence": 1,
+          "en": "changes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sexuellen Leben",
+          "deOccurrence": 1,
+          "fa": "حیاتِ جنسی‌اش",
+          "faOccurrence": 1,
+          "en": "sexual life",
+          "enOccurrence": 1
+        },
+        {
+          "de": "eintreten",
+          "deOccurrence": 1,
+          "fa": "رخ ندهد",
+          "faOccurrence": 1,
+          "en": "take place",
+          "enOccurrence": 1
+        },
+        {
+          "de": "von Zeit zu Zeit",
+          "deOccurrence": 1,
+          "fa": "گاه‌به‌گاه",
+          "faOccurrence": 1,
+          "en": "from time to time",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfall",
+          "deOccurrence": 1,
+          "fa": "حمله‌ای از دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety attack",
+          "enOccurrence": 1
+        },
+        {
+          "de": "haben",
+          "deOccurrence": 1,
+          "fa": "داشته باشد",
+          "faOccurrence": 1,
+          "en": "have",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Epileptische",
+          "deOccurrence": 1,
+          "fa": "فردِ مبتلا به صرع",
+          "faOccurrence": 1,
+          "en": "epileptic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anfall",
+          "deOccurrence": 1,
+          "fa": "حمله‌ی",
+          "faOccurrence": 1,
+          "en": "attack",
+          "enOccurrence": 2
+        },
+        {
+          "de": "grand und petit mal",
+          "deOccurrence": 1,
+          "fa": "بزرگ و کوچکِ",
+          "faOccurrence": 1,
+          "en": "grand and petit mal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "alltägliche",
+          "deOccurrence": 1,
+          "fa": "روزمره",
+          "faOccurrence": 1,
+          "en": "everyday",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erfahrung",
+          "deOccurrence": 1,
+          "fa": "تجربه‌ی",
+          "faOccurrence": 1,
+          "en": "experience",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zeigt",
+          "deOccurrence": 1,
+          "fa": "نشان می‌دهد",
+          "faOccurrence": 1,
+          "en": "shows",
+          "enOccurrence": 1
+        },
+        {
+          "de": "durchaus nicht",
+          "deOccurrence": 1,
+          "fa": "به‌هیچ‌روی",
+          "faOccurrence": 1,
+          "en": "by no means",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfälle",
+          "deOccurrence": 2,
+          "fa": "حمله‌های دلهره",
+          "faOccurrence": 2,
+          "en": "anxiety attacks",
+          "enOccurrence": 2
+        },
+        {
+          "de": "überwiegend",
+          "deOccurrence": 1,
+          "fa": "اکثریتِ قریب‌به‌اتفاقِ",
+          "faOccurrence": 1,
+          "en": "great majority",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nur",
+          "deOccurrence": 1,
+          "fa": "تنها",
+          "faOccurrence": 1,
+          "en": "only",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bestimmten",
+          "deOccurrence": 1,
+          "fa": "معیّنی",
+          "faOccurrence": 1,
+          "en": "definite",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anlässen",
+          "deOccurrence": 1,
+          "fa": "مناسبت‌های",
+          "faOccurrence": 1,
+          "en": "occasions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Patient",
+          "deOccurrence": 1,
+          "fa": "بیمار",
+          "faOccurrence": 1,
+          "en": "patient",
+          "enOccurrence": 1
+        },
+        {
+          "de": "meidet",
+          "deOccurrence": 1,
+          "fa": "اجتناب کند",
+          "faOccurrence": 1,
+          "en": "avoids",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vorkehrung",
+          "deOccurrence": 1,
+          "fa": "تدبیری",
+          "faOccurrence": 1,
+          "en": "precaution",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Einfluß",
+          "deOccurrence": 1,
+          "fa": "اثرِ",
+          "faOccurrence": 1,
+          "en": "influence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "paralysieren",
+          "deOccurrence": 1,
+          "fa": "خنثی کند",
+          "faOccurrence": 1,
+          "en": "paralyse",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfällen",
+          "deOccurrence": 1,
+          "fa": "حمله‌های دلهره",
+          "faOccurrence": 3,
+          "en": "anxiety attacks",
+          "enOccurrence": 3
+        },
+        {
+          "de": "verschont",
+          "deOccurrence": 1,
+          "fa": "در امان",
+          "faOccurrence": 1,
+          "en": "exempt",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Congressus interruptus",
+          "deOccurrence": 1,
+          "fa": "آمیزشِ منقطع",
+          "faOccurrence": 1,
+          "en": "coitus interruptus",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Abstinenz",
+          "deOccurrence": 1,
+          "fa": "پرهیزِ جنسی",
+          "faOccurrence": 1,
+          "en": "abstinence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "andauernd",
+          "deOccurrence": 1,
+          "fa": "پیوسته",
+          "faOccurrence": 1,
+          "en": "consistently",
+          "enOccurrence": 1
+        },
+        {
+          "de": "huldigen",
+          "deOccurrence": 1,
+          "fa": "پایبند باشد",
+          "faOccurrence": 1,
+          "en": "given over",
+          "enOccurrence": 1
+        },
+        {
+          "de": "normalen",
+          "deOccurrence": 1,
+          "fa": "بهنجاری",
+          "faOccurrence": 1,
+          "en": "normal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vita sexualis",
+          "deOccurrence": 1,
+          "fa": "حیاتِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual life",
+          "enOccurrence": 2
+        },
+        {
+          "de": "erfreuen",
+          "deOccurrence": 1,
+          "fa": "برخوردار باشد",
+          "faOccurrence": 1,
+          "en": "enjoys",
+          "enOccurrence": 1
+        },
+        {
+          "de": "i. e.",
+          "deOccurrence": 1,
+          "fa": "یعنی",
+          "faOccurrence": 1,
+          "en": "i.e.",
+          "enOccurrence": 1
+        },
+        {
+          "de": "durch",
+          "deOccurrence": 1,
+          "fa": "از طریقِ",
+          "faOccurrence": 1,
+          "en": "through",
+          "enOccurrence": 1
+        },
+        {
+          "de": "derselben",
+          "deOccurrence": 1,
+          "fa": "آن",
+          "faOccurrence": 1,
+          "en": "it",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wie",
+          "deOccurrence": 1,
+          "fa": "همان‌گونه",
+          "faOccurrence": 1,
+          "en": "just as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "seinen",
+          "deOccurrence": 1,
+          "fa": "خود",
+          "faOccurrence": 1,
+          "en": "his",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Dies",
+          "deOccurrence": 1,
+          "fa": "چنین",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "treten",
+          "deOccurrence": 1,
+          "fa": "بروز می‌یابند",
+          "faOccurrence": 1,
+          "en": "happen",
+          "enOccurrence": 1
+        },
+        {
+          "de": "diese",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 1,
+          "en": "these",
+          "enOccurrence": 1
+        },
+        {
+          "de": "weiß",
+          "deOccurrence": 1,
+          "fa": "بداند چگونه",
+          "faOccurrence": 1,
+          "en": "is able",
+          "enOccurrence": 1
+        },
+        {
+          "de": "deren",
+          "deOccurrence": 1,
+          "fa": "آن‌ها",
+          "faOccurrence": 1,
+          "en": "their",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bleibt",
+          "deOccurrence": 1,
+          "fa": "می‌ماند",
+          "faOccurrence": 1,
+          "en": "remains",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hat",
+          "deOccurrence": 1,
+          "fa": "دارد",
+          "faOccurrence": 1,
+          "en": "has",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aber",
+          "deOccurrence": 2,
+          "fa": "اما",
+          "faOccurrence": 2,
+          "en": "But",
+          "enOccurrence": 1
+        },
+        {
+          "de": "er mag",
+          "deOccurrence": 1,
+          "fa": "خواه",
+          "faOccurrence": 1,
+          "en": "whether",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder sich",
+          "deOccurrence": 1,
+          "fa": "خواه",
+          "faOccurrence": 2,
+          "en": "or whether",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 2,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wie",
+          "deOccurrence": 2,
+          "fa": "چنان‌که",
+          "faOccurrence": 1,
+          "en": "as",
+          "enOccurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "de": "Darüber ist nun sehr viel zu sagen. Zunächst, daß Löwenfeld meiner Theorie eine Folgerung aufnötigt, die sie nicht zu akzeptieren braucht. Daß es bei der Aufspeicherung der somatischen Sexualerregung so zugehen müsse wie bei der Anhäufung des Reizes zum epileptischen Krämpfe, ist eine allzu detaillierte Aufstellung, zu welcher ich keinen Anlaß gegeben habe, und ist nicht die einzige, die sich darbietet. Ich brauche nur anzunehmen, daß das Nervensystem ein gewisses Maß von somatischer Sexualerregung, auch wenn diese von ihrem Ziele abgelenkt sei, zu bewältigen vermöge, und daß Störungen nur dann entstehen, wenn das Quantum dieser Erregung eine plötzliche Steigerung erfährt, und die Anforderung Löwenfelds wäre beseitigt. Ich habe mich nicht getraut, meine Theorie nach dieser Richtung hin auszubauen, hauptsächlich darum, weil ich keine sicheren Stützpunkte auf dem Wege dahin zu finden erwartete. Ich will bloß andeuten, daß wir uns die Produktion von Sexualspannung nicht unabhängig von ihrer Verausgabung vorstellen dürfen, daß im normalen Sexualleben diese Produktion bei Anregung durch das Sexualobjekt sich wesentlich anders gestaltet als bei psychischer Ruhe u. dgl.",
+      "fa": "اکنون درباره‌ی این نکته مطالبِ بسیار می‌توان گفت. نخست اینکه لوونفلد نتیجه‌گیری‌ای را بر نظریه‌ام تحمیل می‌کند که نظریه ملزم به پذیرشِ آن نیست. اینکه در انباشتِ برانگیختگیِ جنسیِ جسمانی باید همان‌گونه عمل شود که در تجمعِ محرکِ تشنجِ صرعی، فرضیه‌پردازیِ بیش از حد جزئی‌ای است که من هیچ موجبی برای آن فراهم نکرده‌ام و تنها فرضیه‌ی ممکن نیز نیست. کافی است فرض کنم که دستگاهِ عصبی قادر است مقدارِ معیّنی از برانگیختگیِ جنسیِ جسمانی را، حتی هنگامی که از هدفش منحرف شده باشد، مهار کند و اختلال‌ها تنها هنگامی پدید می‌آیند که کمّیتِ این برانگیختگی دستخوشِ افزایشی ناگهانی شود؛ در این صورت مطالبه‌ی لوونفلد برطرف می‌شد. جرئت نکرده‌ام نظریه‌ام را در این جهت بسط دهم، عمدتاً از آن رو که انتظار نداشتم در این مسیر نقاطِ اتکای مطمئنی بیابم. فقط می‌خواهم اشاره کنم که نباید تولیدِ تنشِ جنسی را مستقل از مصرفِ آن تصور کنیم؛ اینکه در حیاتِ جنسیِ بهنجار، این تولید بر اثرِ تحریک از جانبِ ابژه‌ی جنسی به نحوی اساساً متفاوت از هنگامِ آرامشِ روانی صورت می‌گیرد و نظایرِ آن.",
+      "en": "There is a great deal to be said about this. In the first place, Löwenfeld forces upon my theory an inference which it is not bound to accept. To suppose that in the storing up of somatic sexual excitation the same thing must be happening as in the accumulation of the stimulus which leads to an epileptic convulsion is to make a far too detailed hypothesis, and I have given no occasion for it; nor is it the only one that presents itself. I need only assume that the nervous system has the power to master a certain amount of somatic sexual excitation [Sexualerregung] even when the latter is deflected from its aim, and that disturbances only occur when that quantum of excitation receives a sudden increment, and Löwenfeld’s claim would be disposed of. I have not ventured to extend my theory in that direction, chiefly because I did not expect to find any solid points of support along that path. I should merely like to indicate that we ought not to think of the production of sexual tension independently of its distribution; that in normal sexual life this production, when it is stimulated by a sexual object, takes on a substantially different form from what it does in a state of psychical quiescence; and so on.",
+      "trilingual": [
+        {
+          "de": "Darüber",
+          "deOccurrence": 1,
+          "fa": "درباره‌ی این نکته",
+          "faOccurrence": 1,
+          "en": "about this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sehr viel",
+          "deOccurrence": 1,
+          "fa": "بسیار",
+          "faOccurrence": 1,
+          "en": "a great deal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zu sagen",
+          "deOccurrence": 1,
+          "fa": "گفت",
+          "faOccurrence": 1,
+          "en": "to be said",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Zunächst",
+          "deOccurrence": 1,
+          "fa": "نخست",
+          "faOccurrence": 1,
+          "en": "first place",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Löwenfeld",
+          "deOccurrence": 1,
+          "fa": "لوونفلد",
+          "faOccurrence": 1,
+          "en": "Löwenfeld",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 1,
+          "fa": "نظریه‌ام",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Folgerung",
+          "deOccurrence": 1,
+          "fa": "نتیجه‌گیری‌ای",
+          "faOccurrence": 1,
+          "en": "inference",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aufnötigt",
+          "deOccurrence": 1,
+          "fa": "تحمیل می‌کند",
+          "faOccurrence": 1,
+          "en": "forces",
+          "enOccurrence": 1
+        },
+        {
+          "de": "akzeptieren",
+          "deOccurrence": 1,
+          "fa": "پذیرشِ",
+          "faOccurrence": 1,
+          "en": "accept",
+          "enOccurrence": 1
+        },
+        {
+          "de": "braucht",
+          "deOccurrence": 1,
+          "fa": "ملزم",
+          "faOccurrence": 1,
+          "en": "bound",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Aufspeicherung",
+          "deOccurrence": 1,
+          "fa": "انباشتِ",
+          "faOccurrence": 1,
+          "en": "storing up",
+          "enOccurrence": 1
+        },
+        {
+          "de": "somatischen",
+          "deOccurrence": 1,
+          "fa": "جسمانی",
+          "faOccurrence": 1,
+          "en": "somatic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualerregung",
+          "deOccurrence": 1,
+          "fa": "برانگیختگیِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual excitation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anhäufung",
+          "deOccurrence": 1,
+          "fa": "تجمعِ",
+          "faOccurrence": 1,
+          "en": "accumulation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Reizes",
+          "deOccurrence": 1,
+          "fa": "محرکِ",
+          "faOccurrence": 1,
+          "en": "stimulus",
+          "enOccurrence": 1
+        },
+        {
+          "de": "epileptischen",
+          "deOccurrence": 1,
+          "fa": "صرعی",
+          "faOccurrence": 1,
+          "en": "epileptic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Krämpfe",
+          "deOccurrence": 1,
+          "fa": "تشنجِ",
+          "faOccurrence": 1,
+          "en": "convulsion",
+          "enOccurrence": 1
+        },
+        {
+          "de": "allzu",
+          "deOccurrence": 1,
+          "fa": "بیش از حد",
+          "faOccurrence": 1,
+          "en": "far too",
+          "enOccurrence": 1
+        },
+        {
+          "de": "detaillierte",
+          "deOccurrence": 1,
+          "fa": "جزئی‌ای",
+          "faOccurrence": 1,
+          "en": "detailed",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Aufstellung",
+          "deOccurrence": 1,
+          "fa": "فرضیه‌پردازیِ",
+          "faOccurrence": 1,
+          "en": "hypothesis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anlaß",
+          "deOccurrence": 1,
+          "fa": "موجبی",
+          "faOccurrence": 1,
+          "en": "occasion",
+          "enOccurrence": 1
+        },
+        {
+          "de": "keinen",
+          "deOccurrence": 1,
+          "fa": "هیچ",
+          "faOccurrence": 1,
+          "en": "no",
+          "enOccurrence": 1
+        },
+        {
+          "de": "einzige",
+          "deOccurrence": 1,
+          "fa": "تنها",
+          "faOccurrence": 1,
+          "en": "only",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anzunehmen",
+          "deOccurrence": 1,
+          "fa": "فرض کنم",
+          "faOccurrence": 1,
+          "en": "assume",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Nervensystem",
+          "deOccurrence": 1,
+          "fa": "دستگاهِ عصبی",
+          "faOccurrence": 1,
+          "en": "nervous system",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Maß",
+          "deOccurrence": 1,
+          "fa": "مقدارِ",
+          "faOccurrence": 1,
+          "en": "amount",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gewisses",
+          "deOccurrence": 1,
+          "fa": "معیّنی",
+          "faOccurrence": 1,
+          "en": "certain",
+          "enOccurrence": 1
+        },
+        {
+          "de": "somatischer",
+          "deOccurrence": 1,
+          "fa": "جسمانی",
+          "faOccurrence": 2,
+          "en": "somatic",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Sexualerregung",
+          "deOccurrence": 2,
+          "fa": "برانگیختگیِ جنسیِ",
+          "faOccurrence": 2,
+          "en": "sexual excitation",
+          "enOccurrence": 2
+        },
+        {
+          "de": "abgelenkt",
+          "deOccurrence": 1,
+          "fa": "منحرف",
+          "faOccurrence": 1,
+          "en": "deflected",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bewältigen",
+          "deOccurrence": 1,
+          "fa": "مهار کند",
+          "faOccurrence": 1,
+          "en": "master",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vermöge",
+          "deOccurrence": 1,
+          "fa": "قادر است",
+          "faOccurrence": 1,
+          "en": "has the power",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Störungen",
+          "deOccurrence": 1,
+          "fa": "اختلال‌ها",
+          "faOccurrence": 1,
+          "en": "disturbances",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nur",
+          "deOccurrence": 1,
+          "fa": "تنها",
+          "faOccurrence": 2,
+          "en": "only",
+          "enOccurrence": 2
+        },
+        {
+          "de": "entstehen",
+          "deOccurrence": 1,
+          "fa": "پدید می‌آیند",
+          "faOccurrence": 1,
+          "en": "occur",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Quantum",
+          "deOccurrence": 1,
+          "fa": "کمّیتِ",
+          "faOccurrence": 1,
+          "en": "quantum",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erregung",
+          "deOccurrence": 1,
+          "fa": "برانگیختگی",
+          "faOccurrence": 1,
+          "en": "excitation",
+          "enOccurrence": 3
+        },
+        {
+          "de": "plötzliche",
+          "deOccurrence": 1,
+          "fa": "ناگهانی",
+          "faOccurrence": 1,
+          "en": "sudden",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Steigerung",
+          "deOccurrence": 1,
+          "fa": "افزایشی",
+          "faOccurrence": 1,
+          "en": "increment",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erfährt",
+          "deOccurrence": 1,
+          "fa": "دستخوشِ",
+          "faOccurrence": 1,
+          "en": "receives",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anforderung",
+          "deOccurrence": 1,
+          "fa": "مطالبه‌ی",
+          "faOccurrence": 1,
+          "en": "claim",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Löwenfelds",
+          "deOccurrence": 1,
+          "fa": "لوونفلد",
+          "faOccurrence": 2,
+          "en": "Löwenfeld’s",
+          "enOccurrence": 1
+        },
+        {
+          "de": "beseitigt",
+          "deOccurrence": 1,
+          "fa": "برطرف",
+          "faOccurrence": 1,
+          "en": "disposed of",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht getraut",
+          "deOccurrence": 1,
+          "fa": "جرئت نکرده‌ام",
+          "faOccurrence": 1,
+          "en": "not ventured",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 2,
+          "fa": "نظریه‌ام",
+          "faOccurrence": 2,
+          "en": "theory",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Richtung",
+          "deOccurrence": 1,
+          "fa": "جهت",
+          "faOccurrence": 1,
+          "en": "direction",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auszubauen",
+          "deOccurrence": 1,
+          "fa": "بسط دهم",
+          "faOccurrence": 1,
+          "en": "extend",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hauptsächlich",
+          "deOccurrence": 1,
+          "fa": "عمدتاً",
+          "faOccurrence": 1,
+          "en": "chiefly",
+          "enOccurrence": 1
+        },
+        {
+          "de": "darum",
+          "deOccurrence": 1,
+          "fa": "از آن رو",
+          "faOccurrence": 1,
+          "en": "because",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sicheren",
+          "deOccurrence": 1,
+          "fa": "مطمئنی",
+          "faOccurrence": 1,
+          "en": "solid",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Stützpunkte",
+          "deOccurrence": 1,
+          "fa": "نقاطِ اتکای",
+          "faOccurrence": 1,
+          "en": "points of support",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Wege",
+          "deOccurrence": 1,
+          "fa": "مسیر",
+          "faOccurrence": 1,
+          "en": "path",
+          "enOccurrence": 1
+        },
+        {
+          "de": "finden",
+          "deOccurrence": 1,
+          "fa": "بیابم",
+          "faOccurrence": 1,
+          "en": "find",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erwartete",
+          "deOccurrence": 1,
+          "fa": "انتظار نداشتم",
+          "faOccurrence": 1,
+          "en": "expect",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bloß",
+          "deOccurrence": 1,
+          "fa": "فقط",
+          "faOccurrence": 1,
+          "en": "merely",
+          "enOccurrence": 1
+        },
+        {
+          "de": "andeuten",
+          "deOccurrence": 1,
+          "fa": "اشاره کنم",
+          "faOccurrence": 1,
+          "en": "indicate",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Produktion",
+          "deOccurrence": 1,
+          "fa": "تولیدِ",
+          "faOccurrence": 1,
+          "en": "production",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualspannung",
+          "deOccurrence": 1,
+          "fa": "تنشِ جنسی",
+          "faOccurrence": 1,
+          "en": "sexual tension",
+          "enOccurrence": 1
+        },
+        {
+          "de": "unabhängig",
+          "deOccurrence": 1,
+          "fa": "مستقل",
+          "faOccurrence": 1,
+          "en": "independently",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verausgabung",
+          "deOccurrence": 1,
+          "fa": "مصرفِ",
+          "faOccurrence": 1,
+          "en": "distribution",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vorstellen",
+          "deOccurrence": 1,
+          "fa": "تصور کنیم",
+          "faOccurrence": 1,
+          "en": "think",
+          "enOccurrence": 1
+        },
+        {
+          "de": "normalen",
+          "deOccurrence": 1,
+          "fa": "بهنجار",
+          "faOccurrence": 1,
+          "en": "normal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualleben",
+          "deOccurrence": 1,
+          "fa": "حیاتِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual life",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Produktion",
+          "deOccurrence": 2,
+          "fa": "تولید",
+          "faOccurrence": 1,
+          "en": "production",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Sexualobjekt",
+          "deOccurrence": 1,
+          "fa": "ابژه‌ی جنسی",
+          "faOccurrence": 1,
+          "en": "sexual object",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wesentlich",
+          "deOccurrence": 1,
+          "fa": "اساساً",
+          "faOccurrence": 1,
+          "en": "substantially",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anders",
+          "deOccurrence": 1,
+          "fa": "متفاوت",
+          "faOccurrence": 1,
+          "en": "different",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gestaltet",
+          "deOccurrence": 1,
+          "fa": "صورت می‌گیرد",
+          "faOccurrence": 1,
+          "en": "takes on",
+          "enOccurrence": 1
+        },
+        {
+          "de": "psychischer",
+          "deOccurrence": 1,
+          "fa": "روانی",
+          "faOccurrence": 1,
+          "en": "psychical",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ruhe",
+          "deOccurrence": 1,
+          "fa": "آرامشِ",
+          "faOccurrence": 1,
+          "en": "quiescence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wie",
+          "deOccurrence": 1,
+          "fa": "همان‌گونه",
+          "faOccurrence": 1,
+          "en": "as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ich brauche",
+          "deOccurrence": 1,
+          "fa": "کافی است",
+          "faOccurrence": 1,
+          "en": "I need",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auch wenn",
+          "deOccurrence": 1,
+          "fa": "حتی هنگامی که",
+          "faOccurrence": 1,
+          "en": "even when",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wäre",
+          "deOccurrence": 1,
+          "fa": "می‌شد",
+          "faOccurrence": 1,
+          "en": "would be",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ich will",
+          "deOccurrence": 1,
+          "fa": "می‌خواهم",
+          "faOccurrence": 1,
+          "en": "I should",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dürfen",
+          "deOccurrence": 1,
+          "fa": "نباید",
+          "faOccurrence": 1,
+          "en": "ought not",
+          "enOccurrence": 1
+        },
+        {
+          "de": "durch",
+          "deOccurrence": 1,
+          "fa": "از جانبِ",
+          "faOccurrence": 1,
+          "en": "by",
+          "enOccurrence": 1
+        },
+        {
+          "de": "u. dgl.",
+          "deOccurrence": 1,
+          "fa": "نظایرِ آن",
+          "faOccurrence": 1,
+          "en": "so on",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ziele",
+          "deOccurrence": 1,
+          "fa": "هدفش",
+          "faOccurrence": 1,
+          "en": "aim",
+          "enOccurrence": 1
+        },
+        {
+          "de": "von",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 2,
+          "en": "from",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die sich darbietet",
+          "deOccurrence": 1,
+          "fa": "ممکن",
+          "faOccurrence": 1,
+          "en": "that presents itself",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anregung",
+          "deOccurrence": 1,
+          "fa": "تحریک",
+          "faOccurrence": 1,
+          "en": "stimulated",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bei",
+          "deOccurrence": 1,
+          "fa": "بر اثرِ",
+          "faOccurrence": 1,
+          "en": "when",
+          "enOccurrence": 2
+        },
+        {
+          "de": "daß",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieser",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 2,
+          "en": "this",
+          "enOccurrence": 2
+        },
+        {
+          "de": "wenn",
+          "deOccurrence": 2,
+          "fa": "که",
+          "faOccurrence": 2,
+          "en": "when",
+          "enOccurrence": 3
+        },
+        {
+          "de": "nach dieser",
+          "deOccurrence": 1,
+          "fa": "در این",
+          "faOccurrence": 1,
+          "en": "in that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ich",
+          "deOccurrence": 1,
+          "fa": "من",
+          "faOccurrence": 1,
+          "en": "I",
+          "enOccurrence": 1
+        },
+        {
+          "de": "als",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 3,
+          "en": "from",
+          "enOccurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "de": "Zuzugeben ist, daß die Verhältnisse hier wohl anders liegen als bei epileptischer Krampfneigung, und daß sie aus der Theorie der Aufspeicherung somatischer Sexualerregung noch nicht im Zusammenhange abzuleiten sind.",
+      "fa": "باید پذیرفت که احتمالاً شرایط در اینجا به‌گونه‌ای متفاوت از گرایش به تشنجِ صرعی است و هنوز نمی‌توان آن‌ها را به‌نحوی منسجم از نظریه‌ی انباشتِ برانگیختگیِ جنسیِ جسمانی استنتاج کرد.",
+      "en": "It must be admitted that the condition of affairs here is in all probability different from what prevails in the tendency to epileptic convulsions, and that it cannot yet be consistently derived from the theory of the accumulation of somatic sexual excitation.",
+      "trilingual": [
+        {
+          "de": "Zuzugeben",
+          "deOccurrence": 1,
+          "fa": "پذیرفت",
+          "faOccurrence": 1,
+          "en": "admitted",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verhältnisse",
+          "deOccurrence": 1,
+          "fa": "شرایط",
+          "faOccurrence": 1,
+          "en": "condition of affairs",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hier",
+          "deOccurrence": 1,
+          "fa": "اینجا",
+          "faOccurrence": 1,
+          "en": "here",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wohl",
+          "deOccurrence": 1,
+          "fa": "احتمالاً",
+          "faOccurrence": 1,
+          "en": "in all probability",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anders",
+          "deOccurrence": 1,
+          "fa": "متفاوت",
+          "faOccurrence": 1,
+          "en": "different",
+          "enOccurrence": 1
+        },
+        {
+          "de": "epileptischer",
+          "deOccurrence": 1,
+          "fa": "صرعی",
+          "faOccurrence": 1,
+          "en": "epileptic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 1,
+          "fa": "نظریه‌ی",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Aufspeicherung",
+          "deOccurrence": 1,
+          "fa": "انباشتِ",
+          "faOccurrence": 1,
+          "en": "accumulation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "somatischer",
+          "deOccurrence": 1,
+          "fa": "جسمانی",
+          "faOccurrence": 1,
+          "en": "somatic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualerregung",
+          "deOccurrence": 1,
+          "fa": "برانگیختگیِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual excitation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "noch nicht",
+          "deOccurrence": 1,
+          "fa": "هنوز نمی‌توان",
+          "faOccurrence": 1,
+          "en": "cannot yet",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Zusammenhange",
+          "deOccurrence": 1,
+          "fa": "منسجم",
+          "faOccurrence": 1,
+          "en": "consistently",
+          "enOccurrence": 1
+        },
+        {
+          "de": "abzuleiten",
+          "deOccurrence": 1,
+          "fa": "استنتاج کرد",
+          "faOccurrence": 1,
+          "en": "derived",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "daß",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aus",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 1,
+          "en": "from",
+          "enOccurrence": 1
+        },
+        {
+          "de": "als",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 2,
+          "en": "from",
+          "enOccurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "de": "Der weiteren Behauptung Löwenfelds, daß die Angstzustände nur bei gewissen Anlässen auftreten, bei deren Vermeidung sie ausbleiben, gleichgültig, welches die vita sexualis des Betreffenden sein mag, ist entgegenzuhalten, daß Löwenfeld hiebei offenbar nur die Angst der Phobien im Auge hat, wie auch die an die zitierte Stelle geknüpften Beispiele zeigen. Von den spontanen Angstanfällen, deren Inhalt Schwindel, Herzklopfen, Atemnot, Zittern, Schweiß u. dgl. ist, spricht er gar nicht. Das Auftreten und Ausbleiben dieser Angstanfälle zu erklären, scheint meine Theorie aber keineswegs untüchtig. In einer ganzen Reihe solcher Fälle von Angstneurose ergibt sich nämlich wirklich der Anschein einer Periodizität des Auftretens von Angstzuständen ähnlich der bei Epilepsie beobachteten, nur daß hier der Mechanismus dieser Periodizität durchsichtiger wird. Bei näherer Erforschung findet man nämlich mit großer Regelmäßigkeit einen aufregenden sexuellen Vorgang auf (d. h. einen solchen, der imstande ist, somatische Sexualspannung zu entbinden), an welchen sich mit Einhaltung eines bestimmten, oft ganz konstanten Zeitintervalls der Angstanfall anschließt. Diese Rolle spielen bei abstinenten Frauen die menstruale Erregung, die gleichfalls periodisch wiederkehrenden nächtlichen Pollutionen, vor allem der (in seiner Unvollständigkeit schädliche) sexuelle Verkehr selbst, der diesen seinen Wirkungen, den Angstanfällen, die eigene Periodizität überträgt. Kommen Angstanfälle, welche die gewohnte Periodizität durchbrechen, so gelingt es zumeist, sie auf eine Gelegenheitsursache von seltenerem und unregelmäßigem Vorkommen zurückzuführen, ein vereinzeltes sexuelles Erlebnis, Lektüre, Schaustellung u. dgl. Das Intervall, das ich erwähnt habe, beträgt einige Stunden bis zu zwei Tagen; es ist dasselbe, mit welchem bei anderen Personen auf dieselben Veranlassungen hin die bekannte Sexualmigräne auftritt, die ihre sicheren Beziehungen zum Symptomenkomplex der Angstneurose hat.",
+      "fa": "در برابرِ ادعای دیگرِ لوونفلد مبنی بر اینکه حالت‌های دلهره تنها در مناسبت‌هایی معیّن پدید می‌آیند و با اجتناب از آن‌ها غایب می‌مانند، صرف‌نظر از اینکه حیاتِ جنسیِ شخصِ مربوطه چگونه باشد، باید خاطرنشان کرد که لوونفلد در اینجا آشکارا فقط دلهره‌ی فوبی‌ها را مدِ نظر دارد، چنان‌که نمونه‌های پیوسته به عبارتِ نقل‌شده نیز نشان می‌دهند. از حمله‌های خودانگیخته‌ی دلهره، که محتوای آن‌ها سرگیجه، تپشِ قلب، تنگیِ نفس، لرزش، تعریق و نظایرِ آن است، هیچ سخنی نمی‌گوید. اما نظریه‌ام به‌هیچ‌روی در توضیحِ وقوع و عدمِ وقوعِ این حمله‌های دلهره ناتوان به نظر نمی‌رسد. در سلسله‌ای از چنین مواردِ روان‌نژندیِ دلهره، واقعاً نمودِ تناوبی در وقوعِ حالت‌های دلهره پدیدار می‌شود، مشابهِ آنچه در صرع مشاهده می‌شود؛ جز اینکه سازوکارِ این تناوب در اینجا شفاف‌تر می‌گردد. در بررسیِ دقیق‌تر، با نظمِ بسیار، فرایندِ جنسیِ برانگیزاننده‌ای یافت می‌شود (یعنی فرایندی که قادر به آزاد کردنِ تنشِ جنسیِ جسمانی است) که پس از فاصله‌ی زمانیِ معیّن و غالباً کاملاً ثابتی، حمله‌ی دلهره در پیِ آن می‌آید. در زنانِ پرهیزکارِ جنسی، برانگیختگیِ قاعدگی این نقش را ایفا می‌کند؛ احتلام‌های شبانه که به همین ترتیب به‌طورِ متناوب تکرار می‌شوند نیز چنین‌اند؛ و پیش از همه خودِ آمیزشِ جنسی (که به‌سببِ ناکامل بودنش زیان‌بار است)، تناوبِ خود را به آثارش، یعنی حمله‌های دلهره، منتقل می‌کند. اگر حمله‌های دلهره‌ای پدید آیند که تناوبِ معمول را درهم شکنند، عمدتاً می‌توان آن‌ها را به علتی موقعیتی با وقوعِ نادرتر و نامنظم بازگرداند: یک تجربه‌ی جنسیِ منفرد، خواندن، نظاره کردن و نظایرِ آن. فاصله‌ی زمانی‌ای که ذکر کردم از چند ساعت تا دو روز است؛ این همان فاصله‌ای است که در اشخاصِ دیگر، در پیِ همان مناسبت‌ها، میگرنِ جنسیِ شناخته‌شده پدید می‌آید که ارتباط‌های مسلّمی با مجموعه‌ی نشانه‌های روان‌نژندیِ دلهره دارد.¹",
+      "en": "Against Löwenfeld’s further assertion – that anxiety states only appear under certain conditions and fail to appear when those conditions are avoided, regardless of what the subject’s vita sexualis may be – it must be pointed out that he clearly has in mind here only the anxiety of phobias, as, indeed, is shown by the examples attached to the passage I have quoted. He says nothing at all about the spontaneous anxiety attacks which take the form of vertigo, palpitation, dyspnoea, trembling, sweating, and so on. My theory, on the contrary, seems by no means unequal to explaining the emergence or non-emergence of these attacks of anxiety. For in a whole number of such cases of anxiety neurosis there does in fact appear to be a periodicity in the emergence of the states of anxiety, similar to what has been observed in epilepsy, except that in the latter the mechanism of the periodicity is more transparent. On closer examination we discover the presence, with great regularity, of an excitatory sexual process (that is, a process which is able to generate somatic sexual tension), and which, after the lapse of a definite and often constant interval of time, is followed by the anxiety attack. This [excitatory] role is played, in abstinent women, by menstrual excitation; it is played, too, by nocturnal pollutions, which also recur periodically. Above all, it is played by sexual intercourse itself (harmful from its being incomplete), which carries over its own periodicity to the effects it brings about, viz. to the anxiety attacks. If anxiety attacks occur which break through the usual periodicity, it is generally possible to trace them back to an incidental cause of rare and irregular occurrence – to a single sexual experience, something read or seen, and the like. The interval I have mentioned varies from a few hours to two days; it is the same as that which elapses in other people between the occurrence of the same causes and the onset of the well-known sexual migraine, which has well-established connections with the syndrome of anxiety neurosis.¹",
+      "trilingual": [
+        {
+          "de": "weiteren",
+          "deOccurrence": 1,
+          "fa": "دیگرِ",
+          "faOccurrence": 1,
+          "en": "further",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Behauptung",
+          "deOccurrence": 1,
+          "fa": "ادعای",
+          "faOccurrence": 1,
+          "en": "assertion",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Löwenfelds",
+          "deOccurrence": 1,
+          "fa": "لوونفلد",
+          "faOccurrence": 1,
+          "en": "Löwenfeld’s",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstzustände",
+          "deOccurrence": 1,
+          "fa": "حالت‌های دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety states",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nur",
+          "deOccurrence": 1,
+          "fa": "تنها",
+          "faOccurrence": 1,
+          "en": "only",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gewissen",
+          "deOccurrence": 1,
+          "fa": "معیّن",
+          "faOccurrence": 1,
+          "en": "certain",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anlässen",
+          "deOccurrence": 1,
+          "fa": "مناسبت‌هایی",
+          "faOccurrence": 1,
+          "en": "conditions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auftreten",
+          "deOccurrence": 1,
+          "fa": "پدید می‌آیند",
+          "faOccurrence": 1,
+          "en": "appear",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vermeidung",
+          "deOccurrence": 1,
+          "fa": "اجتناب",
+          "faOccurrence": 1,
+          "en": "avoided",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ausbleiben",
+          "deOccurrence": 1,
+          "fa": "غایب می‌مانند",
+          "faOccurrence": 1,
+          "en": "fail to appear",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gleichgültig",
+          "deOccurrence": 1,
+          "fa": "صرف‌نظر",
+          "faOccurrence": 1,
+          "en": "regardless",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vita sexualis",
+          "deOccurrence": 1,
+          "fa": "حیاتِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "vita sexualis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Betreffenden",
+          "deOccurrence": 1,
+          "fa": "شخصِ مربوطه",
+          "faOccurrence": 1,
+          "en": "subject",
+          "enOccurrence": 1
+        },
+        {
+          "de": "entgegenzuhalten",
+          "deOccurrence": 1,
+          "fa": "خاطرنشان کرد",
+          "faOccurrence": 1,
+          "en": "pointed out",
+          "enOccurrence": 1
+        },
+        {
+          "de": "offenbar",
+          "deOccurrence": 1,
+          "fa": "آشکارا",
+          "faOccurrence": 1,
+          "en": "clearly",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nur",
+          "deOccurrence": 2,
+          "fa": "فقط",
+          "faOccurrence": 1,
+          "en": "only",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Angst",
+          "deOccurrence": 1,
+          "fa": "دلهره‌ی",
+          "faOccurrence": 1,
+          "en": "anxiety",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 1,
+          "fa": "فوبی‌ها",
+          "faOccurrence": 1,
+          "en": "phobias",
+          "enOccurrence": 1
+        },
+        {
+          "de": "im Auge hat",
+          "deOccurrence": 1,
+          "fa": "مدِ نظر دارد",
+          "faOccurrence": 1,
+          "en": "has in mind",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zitierte",
+          "deOccurrence": 1,
+          "fa": "نقل‌شده",
+          "faOccurrence": 1,
+          "en": "quoted",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Stelle",
+          "deOccurrence": 1,
+          "fa": "عبارتِ",
+          "faOccurrence": 1,
+          "en": "passage",
+          "enOccurrence": 1
+        },
+        {
+          "de": "geknüpften",
+          "deOccurrence": 1,
+          "fa": "پیوسته",
+          "faOccurrence": 1,
+          "en": "attached",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Beispiele",
+          "deOccurrence": 1,
+          "fa": "نمونه‌های",
+          "faOccurrence": 1,
+          "en": "examples",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zeigen",
+          "deOccurrence": 1,
+          "fa": "نشان می‌دهند",
+          "faOccurrence": 1,
+          "en": "shown",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spontanen",
+          "deOccurrence": 1,
+          "fa": "خودانگیخته‌ی",
+          "faOccurrence": 1,
+          "en": "spontaneous",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfällen",
+          "deOccurrence": 1,
+          "fa": "حمله‌های",
+          "faOccurrence": 1,
+          "en": "anxiety attacks",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Inhalt",
+          "deOccurrence": 1,
+          "fa": "محتوای",
+          "faOccurrence": 1,
+          "en": "form",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Schwindel",
+          "deOccurrence": 1,
+          "fa": "سرگیجه",
+          "faOccurrence": 1,
+          "en": "vertigo",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Herzklopfen",
+          "deOccurrence": 1,
+          "fa": "تپشِ قلب",
+          "faOccurrence": 1,
+          "en": "palpitation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Atemnot",
+          "deOccurrence": 1,
+          "fa": "تنگیِ نفس",
+          "faOccurrence": 1,
+          "en": "dyspnoea",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Zittern",
+          "deOccurrence": 1,
+          "fa": "لرزش",
+          "faOccurrence": 1,
+          "en": "trembling",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Schweiß",
+          "deOccurrence": 1,
+          "fa": "تعریق",
+          "faOccurrence": 1,
+          "en": "sweating",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spricht",
+          "deOccurrence": 1,
+          "fa": "سخنی",
+          "faOccurrence": 1,
+          "en": "says",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gar nicht",
+          "deOccurrence": 1,
+          "fa": "هیچ",
+          "faOccurrence": 1,
+          "en": "nothing at all",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Auftreten",
+          "deOccurrence": 1,
+          "fa": "وقوع",
+          "faOccurrence": 1,
+          "en": "emergence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ausbleiben",
+          "deOccurrence": 1,
+          "fa": "عدمِ وقوعِ",
+          "faOccurrence": 1,
+          "en": "non-emergence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfälle",
+          "deOccurrence": 1,
+          "fa": "حمله‌های دلهره",
+          "faOccurrence": 1,
+          "en": "attacks of anxiety",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erklären",
+          "deOccurrence": 1,
+          "fa": "توضیحِ",
+          "faOccurrence": 1,
+          "en": "explaining",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 1,
+          "fa": "نظریه‌ام",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "keineswegs",
+          "deOccurrence": 1,
+          "fa": "به‌هیچ‌روی",
+          "faOccurrence": 1,
+          "en": "by no means",
+          "enOccurrence": 1
+        },
+        {
+          "de": "untüchtig",
+          "deOccurrence": 1,
+          "fa": "ناتوان",
+          "faOccurrence": 1,
+          "en": "unequal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Reihe",
+          "deOccurrence": 1,
+          "fa": "سلسله‌ای",
+          "faOccurrence": 1,
+          "en": "number",
+          "enOccurrence": 1
+        },
+        {
+          "de": "solcher",
+          "deOccurrence": 1,
+          "fa": "چنین",
+          "faOccurrence": 1,
+          "en": "such",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Fälle",
+          "deOccurrence": 1,
+          "fa": "مواردِ",
+          "faOccurrence": 1,
+          "en": "cases",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wirklich",
+          "deOccurrence": 1,
+          "fa": "واقعاً",
+          "faOccurrence": 1,
+          "en": "in fact",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anschein",
+          "deOccurrence": 1,
+          "fa": "نمودِ",
+          "faOccurrence": 1,
+          "en": "appear",
+          "enOccurrence": 3
+        },
+        {
+          "de": "Periodizität",
+          "deOccurrence": 1,
+          "fa": "تناوبی",
+          "faOccurrence": 1,
+          "en": "periodicity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Auftretens",
+          "deOccurrence": 1,
+          "fa": "وقوعِ",
+          "faOccurrence": 2,
+          "en": "emergence",
+          "enOccurrence": 3
+        },
+        {
+          "de": "Angstzuständen",
+          "deOccurrence": 1,
+          "fa": "حالت‌های دلهره",
+          "faOccurrence": 2,
+          "en": "states of anxiety",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ähnlich",
+          "deOccurrence": 1,
+          "fa": "مشابهِ",
+          "faOccurrence": 1,
+          "en": "similar",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Epilepsie",
+          "deOccurrence": 1,
+          "fa": "صرع",
+          "faOccurrence": 1,
+          "en": "epilepsy",
+          "enOccurrence": 1
+        },
+        {
+          "de": "beobachteten",
+          "deOccurrence": 1,
+          "fa": "مشاهده می‌شود",
+          "faOccurrence": 1,
+          "en": "observed",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Mechanismus",
+          "deOccurrence": 1,
+          "fa": "سازوکارِ",
+          "faOccurrence": 1,
+          "en": "mechanism",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Periodizität",
+          "deOccurrence": 2,
+          "fa": "تناوب",
+          "faOccurrence": 1,
+          "en": "periodicity",
+          "enOccurrence": 2
+        },
+        {
+          "de": "durchsichtiger",
+          "deOccurrence": 1,
+          "fa": "شفاف‌تر",
+          "faOccurrence": 1,
+          "en": "more transparent",
+          "enOccurrence": 1
+        },
+        {
+          "de": "näherer",
+          "deOccurrence": 1,
+          "fa": "دقیق‌تر",
+          "faOccurrence": 1,
+          "en": "closer",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erforschung",
+          "deOccurrence": 1,
+          "fa": "بررسیِ",
+          "faOccurrence": 1,
+          "en": "examination",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Regelmäßigkeit",
+          "deOccurrence": 1,
+          "fa": "نظمِ",
+          "faOccurrence": 1,
+          "en": "regularity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "großer",
+          "deOccurrence": 1,
+          "fa": "بسیار",
+          "faOccurrence": 1,
+          "en": "great",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aufregenden",
+          "deOccurrence": 1,
+          "fa": "برانگیزاننده‌ای",
+          "faOccurrence": 1,
+          "en": "excitatory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sexuellen",
+          "deOccurrence": 1,
+          "fa": "جنسیِ",
+          "faOccurrence": 2,
+          "en": "sexual",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vorgang",
+          "deOccurrence": 1,
+          "fa": "فرایندِ",
+          "faOccurrence": 1,
+          "en": "process",
+          "enOccurrence": 1
+        },
+        {
+          "de": "imstande",
+          "deOccurrence": 1,
+          "fa": "قادر",
+          "faOccurrence": 1,
+          "en": "able",
+          "enOccurrence": 1
+        },
+        {
+          "de": "somatische",
+          "deOccurrence": 1,
+          "fa": "جسمانی",
+          "faOccurrence": 1,
+          "en": "somatic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualspannung",
+          "deOccurrence": 1,
+          "fa": "تنشِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual tension",
+          "enOccurrence": 1
+        },
+        {
+          "de": "entbinden",
+          "deOccurrence": 1,
+          "fa": "آزاد کردنِ",
+          "faOccurrence": 1,
+          "en": "generate",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bestimmten",
+          "deOccurrence": 1,
+          "fa": "معیّن",
+          "faOccurrence": 2,
+          "en": "definite",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oft",
+          "deOccurrence": 1,
+          "fa": "غالباً",
+          "faOccurrence": 1,
+          "en": "often",
+          "enOccurrence": 1
+        },
+        {
+          "de": "konstanten",
+          "deOccurrence": 1,
+          "fa": "ثابتی",
+          "faOccurrence": 1,
+          "en": "constant",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Zeitintervalls",
+          "deOccurrence": 1,
+          "fa": "فاصله‌ی زمانیِ",
+          "faOccurrence": 1,
+          "en": "interval of time",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfall",
+          "deOccurrence": 1,
+          "fa": "حمله‌ی دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety attack",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anschließt",
+          "deOccurrence": 1,
+          "fa": "در پیِ آن می‌آید",
+          "faOccurrence": 1,
+          "en": "followed",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Rolle",
+          "deOccurrence": 1,
+          "fa": "نقش",
+          "faOccurrence": 1,
+          "en": "role",
+          "enOccurrence": 1
+        },
+        {
+          "de": "abstinenten",
+          "deOccurrence": 1,
+          "fa": "پرهیزکارِ جنسی",
+          "faOccurrence": 1,
+          "en": "abstinent",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Frauen",
+          "deOccurrence": 1,
+          "fa": "زنانِ",
+          "faOccurrence": 1,
+          "en": "women",
+          "enOccurrence": 1
+        },
+        {
+          "de": "menstruale",
+          "deOccurrence": 1,
+          "fa": "قاعدگی",
+          "faOccurrence": 1,
+          "en": "menstrual",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erregung",
+          "deOccurrence": 1,
+          "fa": "برانگیختگیِ",
+          "faOccurrence": 1,
+          "en": "excitation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gleichfalls",
+          "deOccurrence": 1,
+          "fa": "به همین ترتیب",
+          "faOccurrence": 1,
+          "en": "also",
+          "enOccurrence": 1
+        },
+        {
+          "de": "periodisch",
+          "deOccurrence": 1,
+          "fa": "به‌طورِ متناوب",
+          "faOccurrence": 1,
+          "en": "periodically",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wiederkehrenden",
+          "deOccurrence": 1,
+          "fa": "تکرار می‌شوند",
+          "faOccurrence": 1,
+          "en": "recur",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nächtlichen",
+          "deOccurrence": 1,
+          "fa": "شبانه",
+          "faOccurrence": 1,
+          "en": "nocturnal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Pollutionen",
+          "deOccurrence": 1,
+          "fa": "احتلام‌های",
+          "faOccurrence": 1,
+          "en": "pollutions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vor allem",
+          "deOccurrence": 1,
+          "fa": "پیش از همه",
+          "faOccurrence": 1,
+          "en": "Above all",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Unvollständigkeit",
+          "deOccurrence": 1,
+          "fa": "ناکامل بودنش",
+          "faOccurrence": 1,
+          "en": "incomplete",
+          "enOccurrence": 1
+        },
+        {
+          "de": "schädliche",
+          "deOccurrence": 1,
+          "fa": "زیان‌بار",
+          "faOccurrence": 1,
+          "en": "harmful",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sexuelle",
+          "deOccurrence": 1,
+          "fa": "جنسی",
+          "faOccurrence": 2,
+          "en": "sexual",
+          "enOccurrence": 3
+        },
+        {
+          "de": "Verkehr",
+          "deOccurrence": 1,
+          "fa": "آمیزشِ",
+          "faOccurrence": 1,
+          "en": "intercourse",
+          "enOccurrence": 1
+        },
+        {
+          "de": "selbst",
+          "deOccurrence": 1,
+          "fa": "خودِ",
+          "faOccurrence": 1,
+          "en": "itself",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Wirkungen",
+          "deOccurrence": 1,
+          "fa": "آثارش",
+          "faOccurrence": 1,
+          "en": "effects",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfällen",
+          "deOccurrence": 2,
+          "fa": "حمله‌های دلهره",
+          "faOccurrence": 2,
+          "en": "anxiety attacks",
+          "enOccurrence": 2
+        },
+        {
+          "de": "eigene",
+          "deOccurrence": 1,
+          "fa": "خود",
+          "faOccurrence": 1,
+          "en": "own",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Periodizität",
+          "deOccurrence": 3,
+          "fa": "تناوبِ",
+          "faOccurrence": 1,
+          "en": "periodicity",
+          "enOccurrence": 3
+        },
+        {
+          "de": "überträgt",
+          "deOccurrence": 1,
+          "fa": "منتقل می‌کند",
+          "faOccurrence": 1,
+          "en": "carries over",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Kommen",
+          "deOccurrence": 1,
+          "fa": "پدید آیند",
+          "faOccurrence": 1,
+          "en": "occur",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfälle",
+          "deOccurrence": 2,
+          "fa": "حمله‌های دلهره‌ای",
+          "faOccurrence": 1,
+          "en": "anxiety attacks",
+          "enOccurrence": 3
+        },
+        {
+          "de": "gewohnte",
+          "deOccurrence": 1,
+          "fa": "معمول",
+          "faOccurrence": 1,
+          "en": "usual",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Periodizität",
+          "deOccurrence": 4,
+          "fa": "تناوبِ",
+          "faOccurrence": 2,
+          "en": "periodicity",
+          "enOccurrence": 4
+        },
+        {
+          "de": "durchbrechen",
+          "deOccurrence": 1,
+          "fa": "درهم شکنند",
+          "faOccurrence": 1,
+          "en": "break through",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zumeist",
+          "deOccurrence": 1,
+          "fa": "عمدتاً",
+          "faOccurrence": 1,
+          "en": "generally",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gelegenheitsursache",
+          "deOccurrence": 1,
+          "fa": "علتی موقعیتی",
+          "faOccurrence": 1,
+          "en": "incidental cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "seltenerem",
+          "deOccurrence": 1,
+          "fa": "نادرتر",
+          "faOccurrence": 1,
+          "en": "rare",
+          "enOccurrence": 1
+        },
+        {
+          "de": "unregelmäßigem",
+          "deOccurrence": 1,
+          "fa": "نامنظم",
+          "faOccurrence": 1,
+          "en": "irregular",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vorkommen",
+          "deOccurrence": 1,
+          "fa": "وقوعِ",
+          "faOccurrence": 3,
+          "en": "occurrence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zurückzuführen",
+          "deOccurrence": 1,
+          "fa": "بازگرداند",
+          "faOccurrence": 1,
+          "en": "trace them back",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vereinzeltes",
+          "deOccurrence": 1,
+          "fa": "منفرد",
+          "faOccurrence": 1,
+          "en": "single",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sexuelles",
+          "deOccurrence": 1,
+          "fa": "جنسیِ",
+          "faOccurrence": 4,
+          "en": "sexual",
+          "enOccurrence": 4
+        },
+        {
+          "de": "Erlebnis",
+          "deOccurrence": 1,
+          "fa": "تجربه‌ی",
+          "faOccurrence": 1,
+          "en": "experience",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Lektüre",
+          "deOccurrence": 1,
+          "fa": "خواندن",
+          "faOccurrence": 1,
+          "en": "read",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Schaustellung",
+          "deOccurrence": 1,
+          "fa": "نظاره کردن",
+          "faOccurrence": 1,
+          "en": "seen",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Intervall",
+          "deOccurrence": 1,
+          "fa": "فاصله‌ی زمانی‌ای",
+          "faOccurrence": 1,
+          "en": "interval",
+          "enOccurrence": 2
+        },
+        {
+          "de": "erwähnt",
+          "deOccurrence": 1,
+          "fa": "ذکر کردم",
+          "faOccurrence": 1,
+          "en": "mentioned",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Stunden",
+          "deOccurrence": 1,
+          "fa": "ساعت",
+          "faOccurrence": 1,
+          "en": "hours",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zwei",
+          "deOccurrence": 1,
+          "fa": "دو",
+          "faOccurrence": 1,
+          "en": "two",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Tagen",
+          "deOccurrence": 1,
+          "fa": "روز",
+          "faOccurrence": 1,
+          "en": "days",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dasselbe",
+          "deOccurrence": 1,
+          "fa": "همان",
+          "faOccurrence": 1,
+          "en": "the same",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anderen",
+          "deOccurrence": 1,
+          "fa": "دیگر",
+          "faOccurrence": 1,
+          "en": "other",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Personen",
+          "deOccurrence": 1,
+          "fa": "اشخاصِ",
+          "faOccurrence": 1,
+          "en": "people",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Veranlassungen",
+          "deOccurrence": 1,
+          "fa": "مناسبت‌ها",
+          "faOccurrence": 1,
+          "en": "causes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bekannte",
+          "deOccurrence": 1,
+          "fa": "شناخته‌شده",
+          "faOccurrence": 1,
+          "en": "well-known",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualmigräne",
+          "deOccurrence": 1,
+          "fa": "میگرنِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "sexual migraine",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auftritt",
+          "deOccurrence": 1,
+          "fa": "پدید می‌آید",
+          "faOccurrence": 1,
+          "en": "onset",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sicheren",
+          "deOccurrence": 1,
+          "fa": "مسلّمی",
+          "faOccurrence": 1,
+          "en": "well-established",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Beziehungen",
+          "deOccurrence": 1,
+          "fa": "ارتباط‌های",
+          "faOccurrence": 1,
+          "en": "connections",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Symptomenkomplex",
+          "deOccurrence": 1,
+          "fa": "مجموعه‌ی نشانه‌های",
+          "faOccurrence": 1,
+          "en": "syndrome",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 2,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 2,
+          "en": "anxiety neurosis",
+          "enOccurrence": 2
+        },
+        {
+          "de": "wie auch",
+          "deOccurrence": 1,
+          "fa": "چنان‌که",
+          "faOccurrence": 1,
+          "en": "as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "u. dgl.",
+          "deOccurrence": 1,
+          "fa": "نظایرِ آن",
+          "faOccurrence": 1,
+          "en": "so on",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aber",
+          "deOccurrence": 1,
+          "fa": "اما",
+          "faOccurrence": 1,
+          "en": "on the contrary",
+          "enOccurrence": 1
+        },
+        {
+          "de": "scheint",
+          "deOccurrence": 1,
+          "fa": "به نظر نمی‌رسد",
+          "faOccurrence": 1,
+          "en": "seems",
+          "enOccurrence": 1
+        },
+        {
+          "de": "findet",
+          "deOccurrence": 1,
+          "fa": "یافت می‌شود",
+          "faOccurrence": 1,
+          "en": "discover",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Einhaltung",
+          "deOccurrence": 1,
+          "fa": "پس از",
+          "faOccurrence": 1,
+          "en": "after the lapse",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spielen",
+          "deOccurrence": 1,
+          "fa": "ایفا می‌کند",
+          "faOccurrence": 1,
+          "en": "played",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gelingt",
+          "deOccurrence": 1,
+          "fa": "می‌توان",
+          "faOccurrence": 1,
+          "en": "possible",
+          "enOccurrence": 1
+        },
+        {
+          "de": "u. dgl.",
+          "deOccurrence": 2,
+          "fa": "نظایرِ آن",
+          "faOccurrence": 2,
+          "en": "and the like",
+          "enOccurrence": 1
+        },
+        {
+          "de": "einige",
+          "deOccurrence": 1,
+          "fa": "چند",
+          "faOccurrence": 1,
+          "en": "a few",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieselben",
+          "deOccurrence": 1,
+          "fa": "همان",
+          "faOccurrence": 2,
+          "en": "same",
+          "enOccurrence": 2
+        },
+        {
+          "de": "daß",
+          "deOccurrence": 1,
+          "fa": "اینکه",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bei",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "under",
+          "enOccurrence": 1
+        },
+        {
+          "de": "deren",
+          "deOccurrence": 1,
+          "fa": "آن‌ها",
+          "faOccurrence": 1,
+          "en": "those conditions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "welches",
+          "deOccurrence": 1,
+          "fa": "چگونه",
+          "faOccurrence": 1,
+          "en": "what",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sein mag",
+          "deOccurrence": 1,
+          "fa": "باشد",
+          "faOccurrence": 1,
+          "en": "may be",
+          "enOccurrence": 1
+        },
+        {
+          "de": "deren",
+          "deOccurrence": 2,
+          "fa": "آن‌ها",
+          "faOccurrence": 2,
+          "en": "which",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hier",
+          "deOccurrence": 1,
+          "fa": "در اینجا",
+          "faOccurrence": 1,
+          "en": "here",
+          "enOccurrence": 1
+        },
+        {
+          "de": "d. h.",
+          "deOccurrence": 1,
+          "fa": "یعنی",
+          "faOccurrence": 1,
+          "en": "that is",
+          "enOccurrence": 1
+        },
+        {
+          "de": "welche",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "which",
+          "enOccurrence": 2
+        },
+        {
+          "de": "in seiner",
+          "deOccurrence": 1,
+          "fa": "به‌سببِ",
+          "faOccurrence": 1,
+          "en": "from its",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zu",
+          "deOccurrence": 1,
+          "fa": "تا",
+          "faOccurrence": 1,
+          "en": "to",
+          "enOccurrence": 2
+        },
+        {
+          "de": "hat",
+          "deOccurrence": 2,
+          "fa": "دارد",
+          "faOccurrence": 2,
+          "en": "has",
+          "enOccurrence": 2
+        },
+        {
+          "de": "von",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 1,
+          "en": "from",
+          "enOccurrence": 2
+        }
+      ],
+      "notes": [
+        "۱) پانویسِ ویراستارانِ انگلیسی: فروید مقاله‌ای درباره‌ی میگرن و این ارتباط‌ها، احتمالاً در همان زمان، برای فلیس فرستاده بود؛ بنگرید به پیش‌نویسِ I، RSE 1، ص. ۲۴۱ و نقدِ کتابِ میگرنِ موبیوس، RSE 3، ص. ۱۳۷ به بعد."
+      ]
+    },
+    {
+      "id": "p23",
+      "de": "Daneben gibt es reichlich Fälle, in denen der einzelne Angstzustand durch das Hinzutreten eines banalen Moments, durch Aufregung beliebiger Art, provoziert wird. Es gilt also für die Ätiologie des einzelnen Angstanfalles dieselbe Vertretung wie für die Verursachung der ganzen Neurose. Daß die Angst der Phobien anderen Bedingungen folgt, ist nicht sehr verwunderlich; die Phobien haben ein komplizierteres Gefüge als die einfach somatischen Angstanfälle. Bei ihnen ist die Angst mit einem bestimmten Vorstellungs- oder Wahrnehmungsinhalt verknüpft, und die Erweckung dieses psychischen Inhalts ist die Hauptbedingung für das Auftreten dieser Angst. Die Angst wird dann „entbunden\", ähnlich wie z. B. die Sexualspannung durch die Erweckung libidinöser Vorstellungen; aber dieser Vorgang ist allerdings in seinem Zusammenhange mit der Theorie der Angstneurose noch nicht aufgeklärt.",
+      "fa": "در کنارِ این‌ها، مواردِ فراوانی وجود دارند که در آن‌ها حالتِ منفردِ دلهره با افزوده شدنِ عاملی عام، یعنی با هیجانی از هر نوع، برانگیخته می‌شود. بنابراین در سبب‌شناسیِ حمله‌ی منفردِ دلهره همان جانشینی‌ای برقرار است که در ایجادِ کلِ روان‌نژندی. اینکه دلهره‌ی فوبی‌ها از شرایطِ دیگری پیروی می‌کند چندان شگفت‌آور نیست؛ فوبی‌ها ساختاری پیچیده‌تر از حمله‌های صرفاً جسمانیِ دلهره دارند. در آن‌ها دلهره به محتوای بازنمایانه یا ادراکیِ معیّنی پیوند خورده است و برانگیختنِ این محتوای روانی شرطِ اصلیِ وقوعِ این دلهره است. آنگاه دلهره «آزاد می‌شود»، همان‌گونه که مثلاً تنشِ جنسی با برانگیختنِ بازنمایی‌های لیبیدویی آزاد می‌شود؛ بااین‌حال این فرایند در پیوندش با نظریه‌ی روان‌نژندیِ دلهره هنوز روشن نشده است.",
+      "en": "Besides this, there are plenty of cases in which a single anxiety state is provoked by the extra addition of a stock factor, by an excitement of some kind or other. The same holds good, therefore, for the aetiology of the individual anxiety attack as for the causation of the whole neurosis. It is not very strange that the anxiety of the phobias should obey different conditions; they have a more complicated structure than purely somatic anxiety attacks. In phobias the anxiety is linked to a definite ideational [Vorstellungs-] or perceptual content, and the arousal of this psychical content is the chief condition for the emergence of the anxiety. When this happens, anxiety is ‘generated’, just as for instance sexual tension is generated by the arousal of libidinal ideas. The connection of this process, however, with the theory of anxiety neurosis has not yet been elucidated.",
+      "trilingual": [
+        {
+          "de": "Daneben",
+          "deOccurrence": 1,
+          "fa": "در کنارِ این‌ها",
+          "faOccurrence": 1,
+          "en": "Besides this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "reichlich",
+          "deOccurrence": 1,
+          "fa": "فراوانی",
+          "faOccurrence": 1,
+          "en": "plenty",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Fälle",
+          "deOccurrence": 1,
+          "fa": "مواردِ",
+          "faOccurrence": 1,
+          "en": "cases",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstzustand",
+          "deOccurrence": 1,
+          "fa": "حالتِ منفردِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety state",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Hinzutreten",
+          "deOccurrence": 1,
+          "fa": "افزوده شدنِ",
+          "faOccurrence": 1,
+          "en": "extra addition",
+          "enOccurrence": 1
+        },
+        {
+          "de": "banalen",
+          "deOccurrence": 1,
+          "fa": "عام",
+          "faOccurrence": 1,
+          "en": "stock",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Moments",
+          "deOccurrence": 1,
+          "fa": "عاملی",
+          "faOccurrence": 1,
+          "en": "factor",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Aufregung",
+          "deOccurrence": 1,
+          "fa": "هیجانی",
+          "faOccurrence": 1,
+          "en": "excitement",
+          "enOccurrence": 1
+        },
+        {
+          "de": "beliebiger Art",
+          "deOccurrence": 1,
+          "fa": "از هر نوع",
+          "faOccurrence": 1,
+          "en": "some kind or other",
+          "enOccurrence": 1
+        },
+        {
+          "de": "provoziert",
+          "deOccurrence": 1,
+          "fa": "برانگیخته می‌شود",
+          "faOccurrence": 1,
+          "en": "provoked",
+          "enOccurrence": 1
+        },
+        {
+          "de": "also",
+          "deOccurrence": 1,
+          "fa": "بنابراین",
+          "faOccurrence": 1,
+          "en": "therefore",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ätiologie",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناسیِ",
+          "faOccurrence": 1,
+          "en": "aetiology",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfalles",
+          "deOccurrence": 1,
+          "fa": "حمله‌ی منفردِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety attack",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieselbe",
+          "deOccurrence": 1,
+          "fa": "همان",
+          "faOccurrence": 1,
+          "en": "same",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verursachung",
+          "deOccurrence": 1,
+          "fa": "ایجادِ",
+          "faOccurrence": 1,
+          "en": "causation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ganzen",
+          "deOccurrence": 1,
+          "fa": "کلِ",
+          "faOccurrence": 1,
+          "en": "whole",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Neurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندی",
+          "faOccurrence": 1,
+          "en": "neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angst",
+          "deOccurrence": 1,
+          "fa": "دلهره‌ی",
+          "faOccurrence": 1,
+          "en": "anxiety",
+          "enOccurrence": 3
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 1,
+          "fa": "فوبی‌ها",
+          "faOccurrence": 1,
+          "en": "phobias",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anderen",
+          "deOccurrence": 1,
+          "fa": "دیگری",
+          "faOccurrence": 1,
+          "en": "different",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bedingungen",
+          "deOccurrence": 1,
+          "fa": "شرایطِ",
+          "faOccurrence": 1,
+          "en": "conditions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "folgt",
+          "deOccurrence": 1,
+          "fa": "پیروی می‌کند",
+          "faOccurrence": 1,
+          "en": "obey",
+          "enOccurrence": 1
+        },
+        {
+          "de": "verwunderlich",
+          "deOccurrence": 1,
+          "fa": "شگفت‌آور",
+          "faOccurrence": 1,
+          "en": "strange",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 2,
+          "fa": "فوبی‌ها",
+          "faOccurrence": 2,
+          "en": "they",
+          "enOccurrence": 1
+        },
+        {
+          "de": "komplizierteres",
+          "deOccurrence": 1,
+          "fa": "پیچیده‌تر",
+          "faOccurrence": 1,
+          "en": "more complicated",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gefüge",
+          "deOccurrence": 1,
+          "fa": "ساختاری",
+          "faOccurrence": 1,
+          "en": "structure",
+          "enOccurrence": 1
+        },
+        {
+          "de": "einfach",
+          "deOccurrence": 1,
+          "fa": "صرفاً",
+          "faOccurrence": 1,
+          "en": "purely",
+          "enOccurrence": 1
+        },
+        {
+          "de": "somatischen",
+          "deOccurrence": 1,
+          "fa": "جسمانیِ",
+          "faOccurrence": 1,
+          "en": "somatic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstanfälle",
+          "deOccurrence": 1,
+          "fa": "حمله‌های",
+          "faOccurrence": 1,
+          "en": "anxiety attacks",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angst",
+          "deOccurrence": 2,
+          "fa": "دلهره",
+          "faOccurrence": 3,
+          "en": "anxiety",
+          "enOccurrence": 5
+        },
+        {
+          "de": "bestimmten",
+          "deOccurrence": 1,
+          "fa": "معیّنی",
+          "faOccurrence": 1,
+          "en": "definite",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vorstellungs-",
+          "deOccurrence": 1,
+          "fa": "بازنمایانه",
+          "faOccurrence": 1,
+          "en": "ideational",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Wahrnehmungsinhalt",
+          "deOccurrence": 1,
+          "fa": "ادراکیِ",
+          "faOccurrence": 1,
+          "en": "perceptual",
+          "enOccurrence": 1
+        },
+        {
+          "de": "verknüpft",
+          "deOccurrence": 1,
+          "fa": "پیوند خورده است",
+          "faOccurrence": 1,
+          "en": "linked",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erweckung",
+          "deOccurrence": 1,
+          "fa": "برانگیختنِ",
+          "faOccurrence": 1,
+          "en": "arousal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "psychischen",
+          "deOccurrence": 1,
+          "fa": "روانی",
+          "faOccurrence": 1,
+          "en": "psychical",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Inhalts",
+          "deOccurrence": 1,
+          "fa": "محتوای",
+          "faOccurrence": 1,
+          "en": "content",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Hauptbedingung",
+          "deOccurrence": 1,
+          "fa": "شرطِ اصلیِ",
+          "faOccurrence": 1,
+          "en": "chief condition",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Auftreten",
+          "deOccurrence": 1,
+          "fa": "وقوعِ",
+          "faOccurrence": 1,
+          "en": "emergence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angst",
+          "deOccurrence": 3,
+          "fa": "دلهره",
+          "faOccurrence": 4,
+          "en": "anxiety",
+          "enOccurrence": 6
+        },
+        {
+          "de": "Angst",
+          "deOccurrence": 4,
+          "fa": "دلهره",
+          "faOccurrence": 5,
+          "en": "anxiety",
+          "enOccurrence": 7
+        },
+        {
+          "de": "entbunden",
+          "deOccurrence": 1,
+          "fa": "آزاد می‌شود",
+          "faOccurrence": 1,
+          "en": "generated",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ähnlich",
+          "deOccurrence": 1,
+          "fa": "همان‌گونه",
+          "faOccurrence": 1,
+          "en": "just as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualspannung",
+          "deOccurrence": 1,
+          "fa": "تنشِ جنسی",
+          "faOccurrence": 1,
+          "en": "sexual tension",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erweckung",
+          "deOccurrence": 2,
+          "fa": "برانگیختنِ",
+          "faOccurrence": 2,
+          "en": "arousal",
+          "enOccurrence": 2
+        },
+        {
+          "de": "libidinöser",
+          "deOccurrence": 1,
+          "fa": "لیبیدویی",
+          "faOccurrence": 1,
+          "en": "libidinal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vorstellungen",
+          "deOccurrence": 1,
+          "fa": "بازنمایی‌های",
+          "faOccurrence": 1,
+          "en": "ideas",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Vorgang",
+          "deOccurrence": 1,
+          "fa": "فرایند",
+          "faOccurrence": 1,
+          "en": "process",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Zusammenhange",
+          "deOccurrence": 1,
+          "fa": "پیوندش",
+          "faOccurrence": 1,
+          "en": "connection",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 1,
+          "fa": "نظریه‌ی",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "noch nicht",
+          "deOccurrence": 1,
+          "fa": "هنوز",
+          "faOccurrence": 1,
+          "en": "not yet",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aufgeklärt",
+          "deOccurrence": 1,
+          "fa": "روشن نشده است",
+          "faOccurrence": 1,
+          "en": "elucidated",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gibt es",
+          "deOccurrence": 1,
+          "fa": "وجود دارند",
+          "faOccurrence": 1,
+          "en": "there are",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in denen",
+          "deOccurrence": 1,
+          "fa": "در آن‌ها",
+          "faOccurrence": 1,
+          "en": "in which",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Es gilt",
+          "deOccurrence": 1,
+          "fa": "برقرار است",
+          "faOccurrence": 1,
+          "en": "holds good",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht sehr",
+          "deOccurrence": 1,
+          "fa": "چندان",
+          "faOccurrence": 1,
+          "en": "not very",
+          "enOccurrence": 1
+        },
+        {
+          "de": "haben",
+          "deOccurrence": 1,
+          "fa": "دارند",
+          "faOccurrence": 2,
+          "en": "have",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bei ihnen",
+          "deOccurrence": 1,
+          "fa": "در آن‌ها",
+          "faOccurrence": 2,
+          "en": "In phobias",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieses",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 2
+        },
+        {
+          "de": "dann",
+          "deOccurrence": 1,
+          "fa": "آنگاه",
+          "faOccurrence": 1,
+          "en": "When this happens",
+          "enOccurrence": 1
+        },
+        {
+          "de": "z. B.",
+          "deOccurrence": 1,
+          "fa": "مثلاً",
+          "faOccurrence": 1,
+          "en": "for instance",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aber",
+          "deOccurrence": 1,
+          "fa": "بااین‌حال",
+          "faOccurrence": 1,
+          "en": "however",
+          "enOccurrence": 1
+        },
+        {
+          "de": "durch",
+          "deOccurrence": 1,
+          "fa": "با",
+          "faOccurrence": 1,
+          "en": "by",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "als",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 2,
+          "en": "than",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "mit",
+          "deOccurrence": 1,
+          "fa": "به",
+          "faOccurrence": 1,
+          "en": "to",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieser",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 2,
+          "en": "this",
+          "enOccurrence": 4
+        },
+        {
+          "de": "durch",
+          "deOccurrence": 2,
+          "fa": "با",
+          "faOccurrence": 2,
+          "en": "by",
+          "enOccurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "de": "Ich sehe nicht ein, weshalb ich streben sollte, Lücken und Schwächen meiner Theorie zu verbergen. Die Hauptsache an dem Problem der Phobien scheint mir zu sein, daß Phobien bei normaler vita sexualis — d. i. bei Nichterfüllung der spezifischen Bedingung von Störung der vita sexualis im Sinne einer Ablenkung des Somatischen vom Psychischen — überhaupt nicht zustande kommen. Mag sonst am Mechanismus der Phobien noch so vieles dunkel sein, meine Lehre ist erst widerlegt, wenn man mir Phobien bei normaler vita sexualis oder selbst bei nicht spezifisch bestimmter Störung derselben nachweist.",
+      "fa": "نمی‌فهمم چرا باید بکوشم خلأها و ضعف‌های نظریه‌ام را پنهان سازم. به نظرم نکته‌ی اصلی در مسئله‌ی فوبی‌ها این است که فوبی‌ها در حیاتِ جنسیِ بهنجار ــ یعنی هنگامی که شرطِ اختصاصیِ اختلالِ حیاتِ جنسی به‌معنای انحرافِ امرِ جسمانی از امرِ روانی برآورده نشده باشد ــ اساساً پدید نمی‌آیند. هرقدر که جزئیاتِ دیگری از سازوکارِ فوبی‌ها مبهم باشند، آموزه‌ام تنها هنگامی رد می‌شود که فوبی‌هایی را در حیاتِ جنسیِ بهنجار، یا حتی در صورتِ اختلالِ غیرِ اختصاصیِ آن، به من نشان دهند.",
+      "en": "I see no reason why I should try to hide the gaps and weaknesses in my theory. The main thing about the problem of the phobias seems to me to be that when the vita sexualis is normal – when the specific condition, a disturbance of sexual life in the sense of a deflection of the somatic from the psychical, is not fulfilled – phobias do not appear at all. However much else may be obscure about the mechanism of phobias, my theory can only be refuted when I have been shown phobias where sexual life is normal or even where there is a disturbance of it of a non-specific sort.",
+      "trilingual": [
+        {
+          "de": "sehe nicht ein",
+          "deOccurrence": 1,
+          "fa": "نمی‌فهمم",
+          "faOccurrence": 1,
+          "en": "see no reason",
+          "enOccurrence": 1
+        },
+        {
+          "de": "weshalb",
+          "deOccurrence": 1,
+          "fa": "چرا",
+          "faOccurrence": 1,
+          "en": "why",
+          "enOccurrence": 1
+        },
+        {
+          "de": "streben",
+          "deOccurrence": 1,
+          "fa": "بکوشم",
+          "faOccurrence": 1,
+          "en": "try",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Lücken",
+          "deOccurrence": 1,
+          "fa": "خلأها",
+          "faOccurrence": 1,
+          "en": "gaps",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Schwächen",
+          "deOccurrence": 1,
+          "fa": "ضعف‌های",
+          "faOccurrence": 1,
+          "en": "weaknesses",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Theorie",
+          "deOccurrence": 1,
+          "fa": "نظریه‌ام",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 1
+        },
+        {
+          "de": "verbergen",
+          "deOccurrence": 1,
+          "fa": "پنهان سازم",
+          "faOccurrence": 1,
+          "en": "hide",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Hauptsache",
+          "deOccurrence": 1,
+          "fa": "نکته‌ی اصلی",
+          "faOccurrence": 1,
+          "en": "main thing",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Problem",
+          "deOccurrence": 1,
+          "fa": "مسئله‌ی",
+          "faOccurrence": 1,
+          "en": "problem",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 1,
+          "fa": "فوبی‌ها",
+          "faOccurrence": 1,
+          "en": "phobias",
+          "enOccurrence": 1
+        },
+        {
+          "de": "scheint mir",
+          "deOccurrence": 1,
+          "fa": "به نظرم",
+          "faOccurrence": 1,
+          "en": "seems to me",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 2,
+          "fa": "فوبی‌ها",
+          "faOccurrence": 2,
+          "en": "phobias",
+          "enOccurrence": 2
+        },
+        {
+          "de": "normaler",
+          "deOccurrence": 1,
+          "fa": "بهنجار",
+          "faOccurrence": 1,
+          "en": "normal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vita sexualis",
+          "deOccurrence": 1,
+          "fa": "حیاتِ جنسیِ",
+          "faOccurrence": 1,
+          "en": "vita sexualis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Nichterfüllung",
+          "deOccurrence": 1,
+          "fa": "برآورده نشده باشد",
+          "faOccurrence": 1,
+          "en": "not fulfilled",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spezifischen",
+          "deOccurrence": 1,
+          "fa": "اختصاصیِ",
+          "faOccurrence": 1,
+          "en": "specific",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bedingung",
+          "deOccurrence": 1,
+          "fa": "شرطِ",
+          "faOccurrence": 1,
+          "en": "condition",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Störung",
+          "deOccurrence": 1,
+          "fa": "اختلالِ",
+          "faOccurrence": 1,
+          "en": "disturbance",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vita sexualis",
+          "deOccurrence": 2,
+          "fa": "حیاتِ جنسی",
+          "faOccurrence": 1,
+          "en": "sexual life",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sinne",
+          "deOccurrence": 1,
+          "fa": "به‌معنای",
+          "faOccurrence": 1,
+          "en": "sense",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ablenkung",
+          "deOccurrence": 1,
+          "fa": "انحرافِ",
+          "faOccurrence": 1,
+          "en": "deflection",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Somatischen",
+          "deOccurrence": 1,
+          "fa": "امرِ جسمانی",
+          "faOccurrence": 1,
+          "en": "somatic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Psychischen",
+          "deOccurrence": 1,
+          "fa": "امرِ روانی",
+          "faOccurrence": 1,
+          "en": "psychical",
+          "enOccurrence": 1
+        },
+        {
+          "de": "überhaupt",
+          "deOccurrence": 1,
+          "fa": "اساساً",
+          "faOccurrence": 1,
+          "en": "at all",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht zustande kommen",
+          "deOccurrence": 1,
+          "fa": "پدید نمی‌آیند",
+          "faOccurrence": 1,
+          "en": "do not appear",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Mechanismus",
+          "deOccurrence": 1,
+          "fa": "سازوکارِ",
+          "faOccurrence": 1,
+          "en": "mechanism",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 3,
+          "fa": "فوبی‌ها",
+          "faOccurrence": 3,
+          "en": "phobias",
+          "enOccurrence": 3
+        },
+        {
+          "de": "dunkel",
+          "deOccurrence": 1,
+          "fa": "مبهم",
+          "faOccurrence": 1,
+          "en": "obscure",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Lehre",
+          "deOccurrence": 1,
+          "fa": "آموزه‌ام",
+          "faOccurrence": 1,
+          "en": "theory",
+          "enOccurrence": 2
+        },
+        {
+          "de": "erst",
+          "deOccurrence": 1,
+          "fa": "تنها",
+          "faOccurrence": 1,
+          "en": "only",
+          "enOccurrence": 1
+        },
+        {
+          "de": "widerlegt",
+          "deOccurrence": 1,
+          "fa": "رد می‌شود",
+          "faOccurrence": 1,
+          "en": "refuted",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Phobien",
+          "deOccurrence": 4,
+          "fa": "فوبی‌هایی",
+          "faOccurrence": 1,
+          "en": "phobias",
+          "enOccurrence": 4
+        },
+        {
+          "de": "normaler",
+          "deOccurrence": 2,
+          "fa": "بهنجار",
+          "faOccurrence": 2,
+          "en": "normal",
+          "enOccurrence": 2
+        },
+        {
+          "de": "vita sexualis",
+          "deOccurrence": 3,
+          "fa": "حیاتِ جنسیِ",
+          "faOccurrence": 2,
+          "en": "sexual life",
+          "enOccurrence": 2
+        },
+        {
+          "de": "selbst",
+          "deOccurrence": 1,
+          "fa": "حتی",
+          "faOccurrence": 1,
+          "en": "even",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht spezifisch",
+          "deOccurrence": 1,
+          "fa": "غیرِ اختصاصیِ",
+          "faOccurrence": 1,
+          "en": "non-specific",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Störung",
+          "deOccurrence": 2,
+          "fa": "اختلالِ",
+          "faOccurrence": 2,
+          "en": "disturbance",
+          "enOccurrence": 2
+        },
+        {
+          "de": "nachweist",
+          "deOccurrence": 1,
+          "fa": "نشان دهند",
+          "faOccurrence": 1,
+          "en": "shown",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zu sein",
+          "deOccurrence": 1,
+          "fa": "این است",
+          "faOccurrence": 1,
+          "en": "to be",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Mag",
+          "deOccurrence": 1,
+          "fa": "هرقدر",
+          "faOccurrence": 1,
+          "en": "However",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sonst",
+          "deOccurrence": 1,
+          "fa": "دیگری",
+          "faOccurrence": 1,
+          "en": "else",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vieles",
+          "deOccurrence": 1,
+          "fa": "جزئیاتِ",
+          "faOccurrence": 1,
+          "en": "much",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sollte",
+          "deOccurrence": 1,
+          "fa": "باید",
+          "faOccurrence": 1,
+          "en": "should",
+          "enOccurrence": 1
+        },
+        {
+          "de": "d. i.",
+          "deOccurrence": 1,
+          "fa": "یعنی",
+          "faOccurrence": 1,
+          "en": "when",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wenn",
+          "deOccurrence": 1,
+          "fa": "هنگامی",
+          "faOccurrence": 1,
+          "en": "when",
+          "enOccurrence": 2
+        },
+        {
+          "de": "mir",
+          "deOccurrence": 2,
+          "fa": "به من",
+          "faOccurrence": 1,
+          "en": "I have been",
+          "enOccurrence": 1
+        },
+        {
+          "de": "derselben",
+          "deOccurrence": 1,
+          "fa": "آن",
+          "faOccurrence": 1,
+          "en": "it",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bei",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "where",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vom",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 1,
+          "en": "from",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bei",
+          "deOccurrence": 2,
+          "fa": "در",
+          "faOccurrence": 2,
+          "en": "when",
+          "enOccurrence": 3
+        },
+        {
+          "de": "daß",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "de": "4) Ich übergehe nun zu einer Bemerkung, die ich meinem geehrten Herrn Kritiker nicht unwidersprochen lassen darf.",
+      "fa": "۴) اکنون به ملاحظه‌ای می‌پردازم که نمی‌توانم آن را از جانبِ منتقدِ محترمم بی‌پاسخ بگذارم.",
+      "en": "(4) I now pass on to a remark by my esteemed critic which I cannot leave uncontradicted.",
+      "trilingual": [
+        {
+          "de": "4",
+          "deOccurrence": 1,
+          "fa": "۴",
+          "faOccurrence": 1,
+          "en": "4",
+          "enOccurrence": 1
+        },
+        {
+          "de": "übergehe",
+          "deOccurrence": 1,
+          "fa": "می‌پردازم",
+          "faOccurrence": 1,
+          "en": "pass on",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nun",
+          "deOccurrence": 1,
+          "fa": "اکنون",
+          "faOccurrence": 1,
+          "en": "now",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bemerkung",
+          "deOccurrence": 1,
+          "fa": "ملاحظه‌ای",
+          "faOccurrence": 1,
+          "en": "remark",
+          "enOccurrence": 1
+        },
+        {
+          "de": "geehrten",
+          "deOccurrence": 1,
+          "fa": "محترمم",
+          "faOccurrence": 1,
+          "en": "esteemed",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Kritiker",
+          "deOccurrence": 1,
+          "fa": "منتقدِ",
+          "faOccurrence": 1,
+          "en": "critic",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht",
+          "deOccurrence": 1,
+          "fa": "نمی‌توانم",
+          "faOccurrence": 1,
+          "en": "cannot",
+          "enOccurrence": 1
+        },
+        {
+          "de": "unwidersprochen",
+          "deOccurrence": 1,
+          "fa": "بی‌پاسخ",
+          "faOccurrence": 1,
+          "en": "uncontradicted",
+          "enOccurrence": 1
+        },
+        {
+          "de": "lassen",
+          "deOccurrence": 1,
+          "fa": "بگذارم",
+          "faOccurrence": 1,
+          "en": "leave",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zu",
+          "deOccurrence": 1,
+          "fa": "به",
+          "faOccurrence": 1,
+          "en": "to",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "which",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "de": "Ich hatte in meiner Mitteilung über die Angstneurose (l. c. S. 325) geschrieben:",
+      "fa": "در گزارشِ خود درباره‌ی روان‌نژندیِ دلهره (همان مأخذ، ص. ۳۲۵) نوشته بودم:",
+      "en": "In my paper on anxiety neurosis I had written (p. 89):",
+      "trilingual": [
+        {
+          "de": "Mitteilung",
+          "deOccurrence": 1,
+          "fa": "گزارشِ",
+          "faOccurrence": 1,
+          "en": "paper",
+          "enOccurrence": 1
+        },
+        {
+          "de": "über",
+          "deOccurrence": 1,
+          "fa": "درباره‌ی",
+          "faOccurrence": 1,
+          "en": "on",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "geschrieben",
+          "deOccurrence": 1,
+          "fa": "نوشته بودم",
+          "faOccurrence": 1,
+          "en": "written",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "In",
+          "enOccurrence": 1
+        },
+        {
+          "de": "meiner",
+          "deOccurrence": 1,
+          "fa": "خود",
+          "faOccurrence": 1,
+          "en": "my",
+          "enOccurrence": 1
+        },
+        {
+          "de": "S. 325",
+          "deOccurrence": 1,
+          "fa": "ص. ۳۲۵",
+          "faOccurrence": 1,
+          "en": "p. 89",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "de": "„In manchen Fällen von Angstneurose läßt sich eine Ätiologie überhaupt nicht erkennen. Es ist bemerkenswert, daß in solchen Fällen der Nachweis einer schweren hereditären Belastung selten auf Schwierigkeiten stößt.\"",
+      "fa": "«در برخی مواردِ روان‌نژندیِ دلهره اساساً نمی‌توان سبب‌شناسی‌ای تشخیص داد. شایانِ توجه است که در چنین مواردی اثباتِ بارِ وراثتیِ سنگین به‌ندرت با دشواری مواجه می‌شود.»",
+      "en": "‘In some cases of anxiety neurosis no aetiology at all is to be discovered. It is worth noting that in such cases there is seldom any difficulty in establishing evidence of a grave hereditary taint.",
+      "trilingual": [
+        {
+          "de": "manchen",
+          "deOccurrence": 1,
+          "fa": "برخی",
+          "faOccurrence": 1,
+          "en": "some",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Fällen",
+          "deOccurrence": 1,
+          "fa": "مواردِ",
+          "faOccurrence": 1,
+          "en": "cases",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ätiologie",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناسی‌ای",
+          "faOccurrence": 1,
+          "en": "aetiology",
+          "enOccurrence": 1
+        },
+        {
+          "de": "überhaupt",
+          "deOccurrence": 1,
+          "fa": "اساساً",
+          "faOccurrence": 1,
+          "en": "at all",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht",
+          "deOccurrence": 1,
+          "fa": "نمی‌توان",
+          "faOccurrence": 1,
+          "en": "no",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erkennen",
+          "deOccurrence": 1,
+          "fa": "تشخیص داد",
+          "faOccurrence": 1,
+          "en": "discovered",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bemerkenswert",
+          "deOccurrence": 1,
+          "fa": "شایانِ توجه",
+          "faOccurrence": 1,
+          "en": "worth noting",
+          "enOccurrence": 1
+        },
+        {
+          "de": "solchen",
+          "deOccurrence": 1,
+          "fa": "چنین",
+          "faOccurrence": 1,
+          "en": "such",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Fällen",
+          "deOccurrence": 2,
+          "fa": "مواردی",
+          "faOccurrence": 1,
+          "en": "cases",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Nachweis",
+          "deOccurrence": 1,
+          "fa": "اثباتِ",
+          "faOccurrence": 1,
+          "en": "establishing evidence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "schweren",
+          "deOccurrence": 1,
+          "fa": "سنگین",
+          "faOccurrence": 1,
+          "en": "grave",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hereditären",
+          "deOccurrence": 1,
+          "fa": "وراثتیِ",
+          "faOccurrence": 1,
+          "en": "hereditary",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Belastung",
+          "deOccurrence": 1,
+          "fa": "بارِ",
+          "faOccurrence": 1,
+          "en": "taint",
+          "enOccurrence": 1
+        },
+        {
+          "de": "selten",
+          "deOccurrence": 1,
+          "fa": "به‌ندرت",
+          "faOccurrence": 1,
+          "en": "seldom",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Schwierigkeiten",
+          "deOccurrence": 1,
+          "fa": "دشواری",
+          "faOccurrence": 1,
+          "en": "difficulty",
+          "enOccurrence": 1
+        },
+        {
+          "de": "stößt",
+          "deOccurrence": 1,
+          "fa": "مواجه می‌شود",
+          "faOccurrence": 1,
+          "en": "there is",
+          "enOccurrence": 1
+        },
+        {
+          "de": "In",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "In",
+          "enOccurrence": 1
+        },
+        {
+          "de": "daß",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 2,
+          "en": "in",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Es ist",
+          "deOccurrence": 1,
+          "fa": "است",
+          "faOccurrence": 1,
+          "en": "It is",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "de": "„Wo man aber Grund hat, die Neurose für eine erworbene zu halten, da findet man bei sorgfältigem, dahin zielendem Examen als ätiologisch wirksame Momente eine Reihe von Schädlichkeiten und Einflüssen aus dem Sexualleben . . .\" Löwenfeld druckt diese Stelle ab und knüpft an sie folgende Glosse: „Als ‚erworben‘ scheint demnach F. die Neurose immer zu betrachten, wenn Gelegenheitsursachen derselben aufzufinden sind.\"",
+      "fa": "«اما آنجا که دلیلی داریم روان‌نژندی را اکتسابی بدانیم، در بررسیِ دقیق و معطوف به این هدف، سلسله‌ای از عواملِ زیان‌بار و تأثیراتِ برخاسته از حیاتِ جنسی را به‌مثابه‌ی عواملِ مؤثرِ سبب‌شناختی می‌یابیم...» لوونفلد این عبارت را نقل می‌کند و توضیحِ حاشیه‌ایِ زیر را بر آن می‌افزاید: «بنابراین به نظر می‌رسد ف. همواره روان‌نژندی را زمانی «اکتسابی» می‌داند که عللِ موقعیتیِ آن یافتنی باشند.»",
+      "en": "‘But where there are grounds for regarding the neurosis as an acquired one, careful enquiry directed to that end reveals that a set of noxae and influences from sexual life . . . [are the operative aetiological factors].’ Löwenfeld quotes this passage and adds the following gloss: ‘From this it appears that Freud always regards a neurosis as “acquired” whenever incidental causes are to be found for it.’",
+      "trilingual": [
+        {
+          "de": "Wo",
+          "deOccurrence": 1,
+          "fa": "آنجا که",
+          "faOccurrence": 1,
+          "en": "where",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aber",
+          "deOccurrence": 1,
+          "fa": "اما",
+          "faOccurrence": 1,
+          "en": "But",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Grund",
+          "deOccurrence": 1,
+          "fa": "دلیلی",
+          "faOccurrence": 1,
+          "en": "grounds",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Neurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندی",
+          "faOccurrence": 1,
+          "en": "neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erworbene",
+          "deOccurrence": 1,
+          "fa": "اکتسابی",
+          "faOccurrence": 1,
+          "en": "acquired",
+          "enOccurrence": 1
+        },
+        {
+          "de": "halten",
+          "deOccurrence": 1,
+          "fa": "بدانیم",
+          "faOccurrence": 1,
+          "en": "regarding",
+          "enOccurrence": 1
+        },
+        {
+          "de": "findet",
+          "deOccurrence": 1,
+          "fa": "می‌یابیم",
+          "faOccurrence": 1,
+          "en": "reveals",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sorgfältigem",
+          "deOccurrence": 1,
+          "fa": "دقیق",
+          "faOccurrence": 1,
+          "en": "careful",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dahin zielendem",
+          "deOccurrence": 1,
+          "fa": "معطوف به این هدف",
+          "faOccurrence": 1,
+          "en": "directed to that end",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Examen",
+          "deOccurrence": 1,
+          "fa": "بررسیِ",
+          "faOccurrence": 1,
+          "en": "enquiry",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ätiologisch",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناختی",
+          "faOccurrence": 1,
+          "en": "aetiological",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wirksame",
+          "deOccurrence": 1,
+          "fa": "مؤثرِ",
+          "faOccurrence": 1,
+          "en": "operative",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Momente",
+          "deOccurrence": 1,
+          "fa": "عواملِ",
+          "faOccurrence": 1,
+          "en": "factors",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Reihe",
+          "deOccurrence": 1,
+          "fa": "سلسله‌ای",
+          "faOccurrence": 1,
+          "en": "set",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Einflüssen",
+          "deOccurrence": 1,
+          "fa": "تأثیراتِ",
+          "faOccurrence": 1,
+          "en": "influences",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aus",
+          "deOccurrence": 1,
+          "fa": "برخاسته از",
+          "faOccurrence": 1,
+          "en": "from",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sexualleben",
+          "deOccurrence": 1,
+          "fa": "حیاتِ جنسی",
+          "faOccurrence": 1,
+          "en": "sexual life",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Löwenfeld",
+          "deOccurrence": 1,
+          "fa": "لوونفلد",
+          "faOccurrence": 1,
+          "en": "Löwenfeld",
+          "enOccurrence": 1
+        },
+        {
+          "de": "druckt",
+          "deOccurrence": 1,
+          "fa": "نقل می‌کند",
+          "faOccurrence": 1,
+          "en": "quotes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Stelle",
+          "deOccurrence": 1,
+          "fa": "عبارت",
+          "faOccurrence": 1,
+          "en": "passage",
+          "enOccurrence": 1
+        },
+        {
+          "de": "knüpft",
+          "deOccurrence": 1,
+          "fa": "می‌افزاید",
+          "faOccurrence": 1,
+          "en": "adds",
+          "enOccurrence": 1
+        },
+        {
+          "de": "folgende",
+          "deOccurrence": 1,
+          "fa": "زیر",
+          "faOccurrence": 1,
+          "en": "following",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Glosse",
+          "deOccurrence": 1,
+          "fa": "توضیحِ حاشیه‌ایِ",
+          "faOccurrence": 1,
+          "en": "gloss",
+          "enOccurrence": 1
+        },
+        {
+          "de": "demnach",
+          "deOccurrence": 1,
+          "fa": "بنابراین",
+          "faOccurrence": 1,
+          "en": "From this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erworben",
+          "deOccurrence": 1,
+          "fa": "اکتسابی",
+          "faOccurrence": 2,
+          "en": "acquired",
+          "enOccurrence": 2
+        },
+        {
+          "de": "scheint",
+          "deOccurrence": 1,
+          "fa": "به نظر می‌رسد",
+          "faOccurrence": 1,
+          "en": "appears",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Neurose",
+          "deOccurrence": 2,
+          "fa": "روان‌نژندی",
+          "faOccurrence": 2,
+          "en": "neurosis",
+          "enOccurrence": 2
+        },
+        {
+          "de": "immer",
+          "deOccurrence": 1,
+          "fa": "همواره",
+          "faOccurrence": 1,
+          "en": "always",
+          "enOccurrence": 1
+        },
+        {
+          "de": "betrachten",
+          "deOccurrence": 1,
+          "fa": "می‌داند",
+          "faOccurrence": 1,
+          "en": "regards",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wenn",
+          "deOccurrence": 1,
+          "fa": "زمانی",
+          "faOccurrence": 1,
+          "en": "whenever",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gelegenheitsursachen",
+          "deOccurrence": 1,
+          "fa": "عللِ موقعیتیِ",
+          "faOccurrence": 1,
+          "en": "incidental causes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aufzufinden",
+          "deOccurrence": 1,
+          "fa": "یافتنی",
+          "faOccurrence": 1,
+          "en": "to be found",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "diese",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 2,
+          "en": "this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "F.",
+          "deOccurrence": 1,
+          "fa": "ف.",
+          "faOccurrence": 1,
+          "en": "Freud",
+          "enOccurrence": 1
+        },
+        {
+          "de": "derselben",
+          "deOccurrence": 1,
+          "fa": "آن",
+          "faOccurrence": 1,
+          "en": "it",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "de": "Wenn sich dieser Sinn zwanglos aus meinem Texte ableiten läßt, so gibt letzterer meinem Gedanken sehr entstellten Ausdruck.",
+      "fa": "اگر بتوان این معنا را بی‌تکلف از متنِ من استنتاج کرد، پس متنِ اخیر اندیشه‌ام را به صورتی بسیار تحریف‌شده بیان می‌کند.",
+      "en": "If this meaning follows naturally from my text, then the latter gives a very distorted expression to my thoughts.",
+      "trilingual": [
+        {
+          "de": "Wenn",
+          "deOccurrence": 1,
+          "fa": "اگر",
+          "faOccurrence": 1,
+          "en": "If",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieser",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sinn",
+          "deOccurrence": 1,
+          "fa": "معنا",
+          "faOccurrence": 1,
+          "en": "meaning",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zwanglos",
+          "deOccurrence": 1,
+          "fa": "بی‌تکلف",
+          "faOccurrence": 1,
+          "en": "naturally",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Texte",
+          "deOccurrence": 1,
+          "fa": "متنِ",
+          "faOccurrence": 1,
+          "en": "text",
+          "enOccurrence": 1
+        },
+        {
+          "de": "meinem",
+          "deOccurrence": 1,
+          "fa": "من",
+          "faOccurrence": 1,
+          "en": "my",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ableiten",
+          "deOccurrence": 1,
+          "fa": "استنتاج کرد",
+          "faOccurrence": 1,
+          "en": "follows",
+          "enOccurrence": 1
+        },
+        {
+          "de": "letzterer",
+          "deOccurrence": 1,
+          "fa": "اخیر",
+          "faOccurrence": 1,
+          "en": "latter",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gedanken",
+          "deOccurrence": 1,
+          "fa": "اندیشه‌ام",
+          "faOccurrence": 1,
+          "en": "thoughts",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sehr",
+          "deOccurrence": 1,
+          "fa": "بسیار",
+          "faOccurrence": 1,
+          "en": "very",
+          "enOccurrence": 1
+        },
+        {
+          "de": "entstellten",
+          "deOccurrence": 1,
+          "fa": "تحریف‌شده",
+          "faOccurrence": 1,
+          "en": "distorted",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ausdruck",
+          "deOccurrence": 1,
+          "fa": "بیان می‌کند",
+          "faOccurrence": 1,
+          "en": "expression",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aus",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 1,
+          "en": "from",
+          "enOccurrence": 1
+        },
+        {
+          "de": "so",
+          "deOccurrence": 1,
+          "fa": "پس",
+          "faOccurrence": 1,
+          "en": "then",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "de": "Ich mache darauf aufmerksam, daß ich vorhin in der Wertschätzung der Gelegenheitsursachen mich weit strenger als Löwenfeld erwiesen habe. Sollte ich die Meinung meiner Sätze selbst erläutern, so würde ich es tun, indem ich nach der Bedingung: Wo man aber Grund hat, die Neurose für eine erworbene zu halten . . ., einschalte: weil der (im vorigen Satz erwähnte) Nachweis hereditärer Belastung nicht gelingt. Der Sinn ist: Ich halte den Fall für einen erworbenen, in dem sich Heredität nicht nachweisen läßt. Ich benehme mich dabei wie alle Welt, vielleicht mit dem kleinen Unterschiede, daß andere den Fall auch dann für hereditär bedingt erklären, wo Heredität nicht besteht, so daß sie die ganze Kategorie erworbener Neurosen übersehen. Dieser Unterschied aber läuft zu meinen Gunsten. Ich gestehe jedoch zu, daß ich solches Mißverständnis durch die Redewendung im ersten Satze: „es läßt sich eine Ätiologie überhaupt nicht erkennen\", selbst verschuldet habe. Ich werde sicherlich auch von anderer Seite zu hören bekommen, ich schaffe mir mit der Suche nach den spezifischen Ursachen der Neurosen überflüssige Mühe. Die wirkliche Ätiologie der Angstneurosen wie der Neurosen überhaupt sei ja bekannt, es sei die Heredität, und zwei wirkliche Ursachen könnten nebeneinander nicht bestehen. Die ätiologische Rolle der Heredität leugnete ich wohl nicht? Dann aber seien alle anderen Ätiologien — Gelegenheitsursachen und einander gleichwertig oder gleich minderwertig.",
+      "fa": "توجه را به این امر جلب می‌کنم که پیش‌تر در ارزیابیِ عللِ موقعیتی، بسیار سخت‌گیرتر از لوونفلد عمل کرده‌ام. اگر بخواهم معنای گزاره‌های خود را توضیح دهم، این کار را چنین انجام خواهم داد که پس از شرطِ «اما آنجا که دلیلی داریم روان‌نژندی را اکتسابی بدانیم...» اضافه کنم: «زیرا اثباتِ بارِ وراثتی (که در گزاره‌ی پیشین ذکر شد) میسر نمی‌شود.» معنا این است: موردی را که در آن وراثت اثبات‌پذیر نیست اکتسابی می‌دانم. در این امر همچون همه‌ی دیگران رفتار می‌کنم؛ شاید با این تفاوتِ کوچک که دیگران حتی آنجا که وراثت وجود ندارد، مورد را مشروط به وراثت اعلام می‌کنند و بدین‌سان کلِ طبقه‌ی روان‌نژندی‌های اکتسابی را نادیده می‌گیرند. اما این تفاوت به سودِ من است. بااین‌حال می‌پذیرم که خود با شیوه‌ی بیانم در گزاره‌ی نخست، «اساساً نمی‌توان سبب‌شناسی‌ای تشخیص داد»، مسببِ چنین سوءتفاهمی بوده‌ام. مسلماً از جانب‌های دیگری نیز خواهم شنید که با جستجوی عللِ اختصاصیِ روان‌نژندی‌ها رنجِ بیهوده‌ای برای خود فراهم می‌کنم. خواهند گفت که سبب‌شناسیِ واقعیِ روان‌نژندی‌های دلهره، همچون روان‌نژندی‌ها به‌طورِ کلی، شناخته‌شده است؛ آن وراثت است و دو علتِ واقعی نمی‌توانند در کنارِ هم وجود داشته باشند. آیا من نقشِ سبب‌شناختیِ وراثت را انکار کرده‌ام؟ پس همه‌ی سبب‌شناسی‌های دیگر چیزی جز عللِ موقعیتی نیستند و با یکدیگر به یک اندازه ارزشمند یا کم‌ارزش‌اند.",
+      "en": "Let me point out that in the preceding pages I have shown myself far stricter than Löwenfeld in my evaluation of incidental causes. If I were myself to elucidate the meaning of the passage I wrote I should add, after the subordinate clause ‘But where there are grounds for regarding the neurosis as an acquired one . . .’, the words ‘because evidence (referred to in the previous sentence) of a hereditary taint is not forthcoming . . .’ What this means is that I hold the case to be an acquired one, since no heredity is to be discovered in it. In doing so I am behaving like everyone else, perhaps with the slight difference that others may declare the case to be determined by heredity even when there is no heredity, so that they overlook the whole category of acquired neuroses. But this difference runs in my favour. I admit, however, that I am myself to blame for this misunderstanding, on account of the way in which I expressed myself in the first sentence: ‘no aetiology at all is to be discovered’. I shall certainly be taken to task from other directions as well and be told that I have created useless trouble for myself by searching for the specific causes of neuroses. Some will say that the true aetiology of anxiety neurosis, as of neuroses in general, is known: it is heredity. And two real causes cannot exist side by side. I have not, they will say, denied the aetiological role of heredity; but if so, all other aetiologies are merely incidental causes and equal to one another in value or want of value.",
+      "trilingual": [
+        {
+          "de": "aufmerksam",
+          "deOccurrence": 1,
+          "fa": "توجه",
+          "faOccurrence": 1,
+          "en": "point out",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vorhin",
+          "deOccurrence": 1,
+          "fa": "پیش‌تر",
+          "faOccurrence": 1,
+          "en": "preceding pages",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Wertschätzung",
+          "deOccurrence": 1,
+          "fa": "ارزیابیِ",
+          "faOccurrence": 1,
+          "en": "evaluation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gelegenheitsursachen",
+          "deOccurrence": 1,
+          "fa": "عللِ موقعیتی",
+          "faOccurrence": 1,
+          "en": "incidental causes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "weit",
+          "deOccurrence": 1,
+          "fa": "بسیار",
+          "faOccurrence": 1,
+          "en": "far",
+          "enOccurrence": 1
+        },
+        {
+          "de": "strenger",
+          "deOccurrence": 1,
+          "fa": "سخت‌گیرتر",
+          "faOccurrence": 1,
+          "en": "stricter",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Löwenfeld",
+          "deOccurrence": 1,
+          "fa": "لوونفلد",
+          "faOccurrence": 1,
+          "en": "Löwenfeld",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erwiesen",
+          "deOccurrence": 1,
+          "fa": "عمل کرده‌ام",
+          "faOccurrence": 1,
+          "en": "shown myself",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Meinung",
+          "deOccurrence": 1,
+          "fa": "معنای",
+          "faOccurrence": 1,
+          "en": "meaning",
+          "enOccurrence": 1
+        },
+        {
+          "de": "selbst",
+          "deOccurrence": 1,
+          "fa": "خود",
+          "faOccurrence": 1,
+          "en": "myself",
+          "enOccurrence": 2
+        },
+        {
+          "de": "erläutern",
+          "deOccurrence": 1,
+          "fa": "توضیح دهم",
+          "faOccurrence": 1,
+          "en": "elucidate",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bedingung",
+          "deOccurrence": 1,
+          "fa": "شرطِ",
+          "faOccurrence": 1,
+          "en": "subordinate clause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Wo",
+          "deOccurrence": 1,
+          "fa": "آنجا که",
+          "faOccurrence": 1,
+          "en": "where",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aber",
+          "deOccurrence": 1,
+          "fa": "اما",
+          "faOccurrence": 1,
+          "en": "But",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Grund hat",
+          "deOccurrence": 1,
+          "fa": "دلیلی داریم",
+          "faOccurrence": 1,
+          "en": "there are grounds",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Neurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندی",
+          "faOccurrence": 1,
+          "en": "neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erworbene",
+          "deOccurrence": 1,
+          "fa": "اکتسابی",
+          "faOccurrence": 1,
+          "en": "acquired",
+          "enOccurrence": 1
+        },
+        {
+          "de": "halten",
+          "deOccurrence": 1,
+          "fa": "بدانیم",
+          "faOccurrence": 1,
+          "en": "regarding",
+          "enOccurrence": 1
+        },
+        {
+          "de": "einschalte",
+          "deOccurrence": 1,
+          "fa": "اضافه کنم",
+          "faOccurrence": 1,
+          "en": "add",
+          "enOccurrence": 1
+        },
+        {
+          "de": "weil",
+          "deOccurrence": 1,
+          "fa": "زیرا",
+          "faOccurrence": 1,
+          "en": "because",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vorigen",
+          "deOccurrence": 1,
+          "fa": "پیشین",
+          "faOccurrence": 1,
+          "en": "previous",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Satz",
+          "deOccurrence": 1,
+          "fa": "گزاره‌ی",
+          "faOccurrence": 1,
+          "en": "sentence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erwähnte",
+          "deOccurrence": 1,
+          "fa": "ذکر شد",
+          "faOccurrence": 1,
+          "en": "referred to",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Nachweis",
+          "deOccurrence": 1,
+          "fa": "اثباتِ",
+          "faOccurrence": 1,
+          "en": "evidence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hereditärer",
+          "deOccurrence": 1,
+          "fa": "وراثتی",
+          "faOccurrence": 1,
+          "en": "hereditary",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Belastung",
+          "deOccurrence": 1,
+          "fa": "بارِ",
+          "faOccurrence": 1,
+          "en": "taint",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht gelingt",
+          "deOccurrence": 1,
+          "fa": "میسر نمی‌شود",
+          "faOccurrence": 1,
+          "en": "not forthcoming",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Sinn",
+          "deOccurrence": 1,
+          "fa": "معنا",
+          "faOccurrence": 1,
+          "en": "means",
+          "enOccurrence": 1
+        },
+        {
+          "de": "halte",
+          "deOccurrence": 1,
+          "fa": "می‌دانم",
+          "faOccurrence": 1,
+          "en": "hold",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Fall",
+          "deOccurrence": 1,
+          "fa": "موردی",
+          "faOccurrence": 1,
+          "en": "case",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erworbenen",
+          "deOccurrence": 1,
+          "fa": "اکتسابی",
+          "faOccurrence": 2,
+          "en": "acquired",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Heredität",
+          "deOccurrence": 1,
+          "fa": "وراثت",
+          "faOccurrence": 1,
+          "en": "heredity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "benehme",
+          "deOccurrence": 1,
+          "fa": "رفتار می‌کنم",
+          "faOccurrence": 1,
+          "en": "behaving",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dabei",
+          "deOccurrence": 1,
+          "fa": "در این امر",
+          "faOccurrence": 1,
+          "en": "In doing so",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wie",
+          "deOccurrence": 1,
+          "fa": "همچون",
+          "faOccurrence": 1,
+          "en": "like",
+          "enOccurrence": 1
+        },
+        {
+          "de": "alle Welt",
+          "deOccurrence": 1,
+          "fa": "همه‌ی دیگران",
+          "faOccurrence": 1,
+          "en": "everyone else",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vielleicht",
+          "deOccurrence": 1,
+          "fa": "شاید",
+          "faOccurrence": 1,
+          "en": "perhaps",
+          "enOccurrence": 1
+        },
+        {
+          "de": "kleinen",
+          "deOccurrence": 1,
+          "fa": "کوچک",
+          "faOccurrence": 1,
+          "en": "slight",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Unterschiede",
+          "deOccurrence": 1,
+          "fa": "تفاوتِ",
+          "faOccurrence": 1,
+          "en": "difference",
+          "enOccurrence": 1
+        },
+        {
+          "de": "andere",
+          "deOccurrence": 1,
+          "fa": "دیگران",
+          "faOccurrence": 2,
+          "en": "others",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Fall",
+          "deOccurrence": 2,
+          "fa": "مورد",
+          "faOccurrence": 1,
+          "en": "case",
+          "enOccurrence": 2
+        },
+        {
+          "de": "hereditär bedingt",
+          "deOccurrence": 1,
+          "fa": "مشروط به وراثت",
+          "faOccurrence": 1,
+          "en": "determined by heredity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erklären",
+          "deOccurrence": 1,
+          "fa": "اعلام می‌کنند",
+          "faOccurrence": 1,
+          "en": "declare",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auch dann",
+          "deOccurrence": 1,
+          "fa": "حتی",
+          "faOccurrence": 1,
+          "en": "even",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wo",
+          "deOccurrence": 1,
+          "fa": "آنجا که",
+          "faOccurrence": 2,
+          "en": "when",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Heredität",
+          "deOccurrence": 2,
+          "fa": "وراثت",
+          "faOccurrence": 2,
+          "en": "heredity",
+          "enOccurrence": 3
+        },
+        {
+          "de": "nicht besteht",
+          "deOccurrence": 1,
+          "fa": "وجود ندارد",
+          "faOccurrence": 1,
+          "en": "there is no",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ganze",
+          "deOccurrence": 1,
+          "fa": "کلِ",
+          "faOccurrence": 1,
+          "en": "whole",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Kategorie",
+          "deOccurrence": 1,
+          "fa": "طبقه‌ی",
+          "faOccurrence": 1,
+          "en": "category",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erworbener",
+          "deOccurrence": 1,
+          "fa": "اکتسابی",
+          "faOccurrence": 3,
+          "en": "acquired",
+          "enOccurrence": 3
+        },
+        {
+          "de": "Neurosen",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندی‌های",
+          "faOccurrence": 1,
+          "en": "neuroses",
+          "enOccurrence": 1
+        },
+        {
+          "de": "übersehen",
+          "deOccurrence": 1,
+          "fa": "نادیده می‌گیرند",
+          "faOccurrence": 1,
+          "en": "overlook",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Dieser",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Unterschied",
+          "deOccurrence": 1,
+          "fa": "تفاوت",
+          "faOccurrence": 1,
+          "en": "difference",
+          "enOccurrence": 2
+        },
+        {
+          "de": "zu meinen Gunsten",
+          "deOccurrence": 1,
+          "fa": "به سودِ من",
+          "faOccurrence": 1,
+          "en": "in my favour",
+          "enOccurrence": 1
+        },
+        {
+          "de": "jedoch",
+          "deOccurrence": 1,
+          "fa": "بااین‌حال",
+          "faOccurrence": 1,
+          "en": "however",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Mißverständnis",
+          "deOccurrence": 1,
+          "fa": "سوءتفاهمی",
+          "faOccurrence": 1,
+          "en": "misunderstanding",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Redewendung",
+          "deOccurrence": 1,
+          "fa": "شیوه‌ی بیانم",
+          "faOccurrence": 1,
+          "en": "the way in which I expressed myself",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ersten",
+          "deOccurrence": 1,
+          "fa": "نخست",
+          "faOccurrence": 1,
+          "en": "first",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Satze",
+          "deOccurrence": 1,
+          "fa": "گزاره‌ی",
+          "faOccurrence": 2,
+          "en": "sentence",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Ätiologie",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناسی‌ای",
+          "faOccurrence": 1,
+          "en": "aetiology",
+          "enOccurrence": 1
+        },
+        {
+          "de": "überhaupt",
+          "deOccurrence": 1,
+          "fa": "اساساً",
+          "faOccurrence": 1,
+          "en": "at all",
+          "enOccurrence": 1
+        },
+        {
+          "de": "es läßt sich",
+          "deOccurrence": 1,
+          "fa": "نمی‌توان",
+          "faOccurrence": 1,
+          "en": "is to be",
+          "enOccurrence": 1
+        },
+        {
+          "de": "selbst",
+          "deOccurrence": 2,
+          "fa": "خود",
+          "faOccurrence": 2,
+          "en": "myself",
+          "enOccurrence": 3
+        },
+        {
+          "de": "verschuldet",
+          "deOccurrence": 1,
+          "fa": "مسببِ",
+          "faOccurrence": 1,
+          "en": "to blame",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sicherlich",
+          "deOccurrence": 1,
+          "fa": "مسلماً",
+          "faOccurrence": 1,
+          "en": "certainly",
+          "enOccurrence": 1
+        },
+        {
+          "de": "anderer Seite",
+          "deOccurrence": 1,
+          "fa": "جانب‌های دیگری",
+          "faOccurrence": 1,
+          "en": "other directions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hören",
+          "deOccurrence": 1,
+          "fa": "خواهم شنید",
+          "faOccurrence": 1,
+          "en": "taken to task",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Suche",
+          "deOccurrence": 1,
+          "fa": "جستجوی",
+          "faOccurrence": 1,
+          "en": "searching",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spezifischen",
+          "deOccurrence": 1,
+          "fa": "اختصاصیِ",
+          "faOccurrence": 1,
+          "en": "specific",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ursachen",
+          "deOccurrence": 1,
+          "fa": "عللِ",
+          "faOccurrence": 2,
+          "en": "causes",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Neurosen",
+          "deOccurrence": 2,
+          "fa": "روان‌نژندی‌ها",
+          "faOccurrence": 1,
+          "en": "neuroses",
+          "enOccurrence": 2
+        },
+        {
+          "de": "überflüssige",
+          "deOccurrence": 1,
+          "fa": "بیهوده‌ای",
+          "faOccurrence": 1,
+          "en": "useless",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Mühe",
+          "deOccurrence": 1,
+          "fa": "رنجِ",
+          "faOccurrence": 1,
+          "en": "trouble",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wirkliche",
+          "deOccurrence": 1,
+          "fa": "واقعیِ",
+          "faOccurrence": 1,
+          "en": "true",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ätiologie",
+          "deOccurrence": 2,
+          "fa": "سبب‌شناسیِ",
+          "faOccurrence": 1,
+          "en": "aetiology",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Angstneurosen",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندی‌های دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Neurosen",
+          "deOccurrence": 3,
+          "fa": "روان‌نژندی‌ها",
+          "faOccurrence": 2,
+          "en": "neuroses",
+          "enOccurrence": 3
+        },
+        {
+          "de": "überhaupt",
+          "deOccurrence": 2,
+          "fa": "به‌طورِ کلی",
+          "faOccurrence": 1,
+          "en": "in general",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bekannt",
+          "deOccurrence": 1,
+          "fa": "شناخته‌شده",
+          "faOccurrence": 1,
+          "en": "known",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Heredität",
+          "deOccurrence": 3,
+          "fa": "وراثت",
+          "faOccurrence": 4,
+          "en": "heredity",
+          "enOccurrence": 4
+        },
+        {
+          "de": "zwei",
+          "deOccurrence": 1,
+          "fa": "دو",
+          "faOccurrence": 1,
+          "en": "two",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wirkliche",
+          "deOccurrence": 2,
+          "fa": "واقعی",
+          "faOccurrence": 1,
+          "en": "real",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ursachen",
+          "deOccurrence": 2,
+          "fa": "علتِ",
+          "faOccurrence": 1,
+          "en": "causes",
+          "enOccurrence": 3
+        },
+        {
+          "de": "nebeneinander",
+          "deOccurrence": 1,
+          "fa": "در کنارِ هم",
+          "faOccurrence": 1,
+          "en": "side by side",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht bestehen",
+          "deOccurrence": 1,
+          "fa": "نمی‌توانند",
+          "faOccurrence": 1,
+          "en": "cannot exist",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ätiologische",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناختیِ",
+          "faOccurrence": 1,
+          "en": "aetiological",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Rolle",
+          "deOccurrence": 1,
+          "fa": "نقشِ",
+          "faOccurrence": 1,
+          "en": "role",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Heredität",
+          "deOccurrence": 4,
+          "fa": "وراثت",
+          "faOccurrence": 5,
+          "en": "heredity",
+          "enOccurrence": 5
+        },
+        {
+          "de": "leugnete",
+          "deOccurrence": 1,
+          "fa": "انکار کرده‌ام",
+          "faOccurrence": 1,
+          "en": "denied",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Dann",
+          "deOccurrence": 1,
+          "fa": "پس",
+          "faOccurrence": 1,
+          "en": "if so",
+          "enOccurrence": 1
+        },
+        {
+          "de": "alle",
+          "deOccurrence": 2,
+          "fa": "همه‌ی",
+          "faOccurrence": 2,
+          "en": "all",
+          "enOccurrence": 2
+        },
+        {
+          "de": "anderen",
+          "deOccurrence": 1,
+          "fa": "دیگر",
+          "faOccurrence": 1,
+          "en": "other",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Ätiologien",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناسی‌های",
+          "faOccurrence": 1,
+          "en": "aetiologies",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gelegenheitsursachen",
+          "deOccurrence": 2,
+          "fa": "عللِ موقعیتی",
+          "faOccurrence": 2,
+          "en": "incidental causes",
+          "enOccurrence": 2
+        },
+        {
+          "de": "einander",
+          "deOccurrence": 1,
+          "fa": "با یکدیگر",
+          "faOccurrence": 1,
+          "en": "one another",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gleichwertig",
+          "deOccurrence": 1,
+          "fa": "به یک اندازه ارزشمند",
+          "faOccurrence": 1,
+          "en": "equal",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gleich minderwertig",
+          "deOccurrence": 1,
+          "fa": "کم‌ارزش‌اند",
+          "faOccurrence": 1,
+          "en": "want of value",
+          "enOccurrence": 1
+        },
+        {
+          "de": "daß",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in dem",
+          "deOccurrence": 1,
+          "fa": "در آن",
+          "faOccurrence": 1,
+          "en": "in it",
+          "enOccurrence": 1
+        },
+        {
+          "de": "mit",
+          "deOccurrence": 1,
+          "fa": "با",
+          "faOccurrence": 1,
+          "en": "with",
+          "enOccurrence": 1
+        },
+        {
+          "de": "so daß",
+          "deOccurrence": 1,
+          "fa": "و بدین‌سان",
+          "faOccurrence": 1,
+          "en": "so that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "aber",
+          "deOccurrence": 2,
+          "fa": "اما",
+          "faOccurrence": 2,
+          "en": "But",
+          "enOccurrence": 2
+        },
+        {
+          "de": "durch",
+          "deOccurrence": 1,
+          "fa": "با",
+          "faOccurrence": 2,
+          "en": "on account of",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erkennen",
+          "deOccurrence": 1,
+          "fa": "تشخیص داد",
+          "faOccurrence": 1,
+          "en": "discovered",
+          "enOccurrence": 2
+        },
+        {
+          "de": "auch",
+          "deOccurrence": 2,
+          "fa": "نیز",
+          "faOccurrence": 1,
+          "en": "as well",
+          "enOccurrence": 1
+        },
+        {
+          "de": "von",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 1,
+          "en": "from",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ich schaffe mir",
+          "deOccurrence": 1,
+          "fa": "برای خود فراهم می‌کنم",
+          "faOccurrence": 1,
+          "en": "I have created",
+          "enOccurrence": 1
+        },
+        {
+          "de": "mit der",
+          "deOccurrence": 1,
+          "fa": "با",
+          "faOccurrence": 3,
+          "en": "by",
+          "enOccurrence": 2
+        },
+        {
+          "de": "wie",
+          "deOccurrence": 2,
+          "fa": "همچون",
+          "faOccurrence": 2,
+          "en": "as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 2,
+          "en": "And",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sei",
+          "deOccurrence": 1,
+          "fa": "است",
+          "faOccurrence": 1,
+          "en": "is",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "de": "Ich teile diese Anschauung über die Rolle der Heredität nicht, und da ich gerade dieses Thema in meiner kurzen Mitteilung über die Angstneurose am wenigsten gewürdigt habe, will ich versuchen, hier etwas vom Unterlassenen nachzuholen und den Eindruck zu verwischen, als hätte ich mich bei der Abfassung meiner Arbeit nicht um alle zugehörigen Rätselfragen gemüht.",
+      "fa": "من این دیدگاه درباره‌ی نقشِ وراثت را نمی‌پذیرم، و چون درست به همین موضوع در گزارشِ کوتاهِ خود درباره‌ی روان‌نژندیِ دلهره کمترین توجه را مبذول داشته‌ام، خواهم کوشید در اینجا چیزی از آنچه از قلم افتاده جبران کنم و این تصور را بزدایم که در نگارشِ مقاله‌ام برای همه‌ی مسائلِ معماگونه‌ی مربوط به آن کوشش نکرده‌ام.",
+      "en": "I do not share this view of the role of heredity; and since in my short paper on anxiety neurosis it is precisely to this theme that I have paid least attention, I will now try to make good some of what I have omitted in it and to remove the impression that in writing my paper I had not attended to all the relevant problems.",
+      "trilingual": [
+        {
+          "de": "teile",
+          "deOccurrence": 1,
+          "fa": "نمی‌پذیرم",
+          "faOccurrence": 1,
+          "en": "do not share",
+          "enOccurrence": 1
+        },
+        {
+          "de": "diese",
+          "deOccurrence": 1,
+          "fa": "این",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Anschauung",
+          "deOccurrence": 1,
+          "fa": "دیدگاه",
+          "faOccurrence": 1,
+          "en": "view",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Rolle",
+          "deOccurrence": 1,
+          "fa": "نقشِ",
+          "faOccurrence": 1,
+          "en": "role",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Heredität",
+          "deOccurrence": 1,
+          "fa": "وراثت",
+          "faOccurrence": 1,
+          "en": "heredity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gerade",
+          "deOccurrence": 1,
+          "fa": "درست",
+          "faOccurrence": 1,
+          "en": "precisely",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieses",
+          "deOccurrence": 1,
+          "fa": "همین",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Thema",
+          "deOccurrence": 1,
+          "fa": "موضوع",
+          "faOccurrence": 1,
+          "en": "theme",
+          "enOccurrence": 1
+        },
+        {
+          "de": "kurzen",
+          "deOccurrence": 1,
+          "fa": "کوتاهِ",
+          "faOccurrence": 1,
+          "en": "short",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Mitteilung",
+          "deOccurrence": 1,
+          "fa": "گزارشِ",
+          "faOccurrence": 1,
+          "en": "paper",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Angstneurose",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندیِ دلهره",
+          "faOccurrence": 1,
+          "en": "anxiety neurosis",
+          "enOccurrence": 1
+        },
+        {
+          "de": "am wenigsten",
+          "deOccurrence": 1,
+          "fa": "کمترین",
+          "faOccurrence": 1,
+          "en": "least",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gewürdigt",
+          "deOccurrence": 1,
+          "fa": "توجه را مبذول داشته‌ام",
+          "faOccurrence": 1,
+          "en": "paid",
+          "enOccurrence": 1
+        },
+        {
+          "de": "versuchen",
+          "deOccurrence": 1,
+          "fa": "خواهم کوشید",
+          "faOccurrence": 1,
+          "en": "try",
+          "enOccurrence": 1
+        },
+        {
+          "de": "etwas",
+          "deOccurrence": 1,
+          "fa": "چیزی",
+          "faOccurrence": 1,
+          "en": "some",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Unterlassenen",
+          "deOccurrence": 1,
+          "fa": "آنچه از قلم افتاده",
+          "faOccurrence": 1,
+          "en": "what I have omitted",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nachzuholen",
+          "deOccurrence": 1,
+          "fa": "جبران کنم",
+          "faOccurrence": 1,
+          "en": "make good",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Eindruck",
+          "deOccurrence": 1,
+          "fa": "تصور",
+          "faOccurrence": 1,
+          "en": "impression",
+          "enOccurrence": 1
+        },
+        {
+          "de": "verwischen",
+          "deOccurrence": 1,
+          "fa": "بزدایم",
+          "faOccurrence": 1,
+          "en": "remove",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Abfassung",
+          "deOccurrence": 1,
+          "fa": "نگارشِ",
+          "faOccurrence": 1,
+          "en": "writing",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Arbeit",
+          "deOccurrence": 1,
+          "fa": "مقاله‌ام",
+          "faOccurrence": 1,
+          "en": "paper",
+          "enOccurrence": 2
+        },
+        {
+          "de": "alle",
+          "deOccurrence": 1,
+          "fa": "همه‌ی",
+          "faOccurrence": 1,
+          "en": "all",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zugehörigen",
+          "deOccurrence": 1,
+          "fa": "مربوط به آن",
+          "faOccurrence": 1,
+          "en": "relevant",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Rätselfragen",
+          "deOccurrence": 1,
+          "fa": "مسائلِ معماگونه‌ی",
+          "faOccurrence": 1,
+          "en": "problems",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gemüht",
+          "deOccurrence": 1,
+          "fa": "کوشش نکرده‌ام",
+          "faOccurrence": 1,
+          "en": "attended",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ich",
+          "deOccurrence": 1,
+          "fa": "من",
+          "faOccurrence": 1,
+          "en": "I",
+          "enOccurrence": 1
+        },
+        {
+          "de": "über",
+          "deOccurrence": 1,
+          "fa": "درباره‌ی",
+          "faOccurrence": 1,
+          "en": "of",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "da",
+          "deOccurrence": 1,
+          "fa": "چون",
+          "faOccurrence": 1,
+          "en": "since",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "in",
+          "enOccurrence": 1
+        },
+        {
+          "de": "meiner",
+          "deOccurrence": 1,
+          "fa": "خود",
+          "faOccurrence": 1,
+          "en": "my",
+          "enOccurrence": 1
+        },
+        {
+          "de": "über",
+          "deOccurrence": 2,
+          "fa": "درباره‌ی",
+          "faOccurrence": 2,
+          "en": "on",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 2,
+          "fa": "و",
+          "faOccurrence": 2,
+          "en": "and",
+          "enOccurrence": 2
+        },
+        {
+          "de": "bei der",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 2,
+          "en": "in",
+          "enOccurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "de": "Ich glaube, man ermöglicht sich eine Darstellung der wahrscheinlich sehr komplizierten ätiologischen Verhältnisse, die in der Pathologie der Neurosen obwalten, wenn man sich folgende ätiologische Begriffe festlegt:\na) Bedingung, b) spezifische Ursache, c) konkurrierende Ursache und, als den vorigen nicht gleichwertigen Terminus, d) Veranlassung oder auslösende Ursache.",
+      "fa": "گمان می‌کنم اگر مفاهیمِ سبب‌شناختیِ زیر را معیّن کنیم، امکانِ ارائه‌ی تصویری از مناسباتِ سبب‌شناختیِ احتمالاً بسیار پیچیده‌ای که در آسیب‌شناسیِ روان‌نژندی‌ها حکم‌فرمایند فراهم می‌شود:\nالف) شرط؛ ب) علتِ اختصاصی؛ ج) علتِ همکار؛ و، به‌مثابه‌ی اصطلاحی که هم‌ارزِ مواردِ پیشین نیست، د) مناسبت یا علتِ برانگیزاننده.",
+      "en": "I think we can arrive at a picture of the probably very complicated aetiological situation which prevails in the pathology of the neuroses if we postulate the following concepts:\n(a) Precondition, (b) Specific Cause, (c) Concurrent Causes, and, as a term which is not equivalent to the foregoing ones, (d) Precipitating or Releasing Cause.",
+      "trilingual": [
+        {
+          "de": "glaube",
+          "deOccurrence": 1,
+          "fa": "گمان می‌کنم",
+          "faOccurrence": 1,
+          "en": "think",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ermöglicht",
+          "deOccurrence": 1,
+          "fa": "امکانِ",
+          "faOccurrence": 1,
+          "en": "can arrive",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Darstellung",
+          "deOccurrence": 1,
+          "fa": "ارائه‌ی تصویری",
+          "faOccurrence": 1,
+          "en": "picture",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wahrscheinlich",
+          "deOccurrence": 1,
+          "fa": "احتمالاً",
+          "faOccurrence": 1,
+          "en": "probably",
+          "enOccurrence": 1
+        },
+        {
+          "de": "sehr",
+          "deOccurrence": 1,
+          "fa": "بسیار",
+          "faOccurrence": 1,
+          "en": "very",
+          "enOccurrence": 1
+        },
+        {
+          "de": "komplizierten",
+          "deOccurrence": 1,
+          "fa": "پیچیده‌ای",
+          "faOccurrence": 1,
+          "en": "complicated",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ätiologischen",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناختیِ",
+          "faOccurrence": 1,
+          "en": "aetiological",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verhältnisse",
+          "deOccurrence": 1,
+          "fa": "مناسباتِ",
+          "faOccurrence": 1,
+          "en": "situation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Pathologie",
+          "deOccurrence": 1,
+          "fa": "آسیب‌شناسیِ",
+          "faOccurrence": 1,
+          "en": "pathology",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Neurosen",
+          "deOccurrence": 1,
+          "fa": "روان‌نژندی‌ها",
+          "faOccurrence": 1,
+          "en": "neuroses",
+          "enOccurrence": 1
+        },
+        {
+          "de": "obwalten",
+          "deOccurrence": 1,
+          "fa": "حکم‌فرمایند",
+          "faOccurrence": 1,
+          "en": "prevails",
+          "enOccurrence": 1
+        },
+        {
+          "de": "folgende",
+          "deOccurrence": 1,
+          "fa": "زیر",
+          "faOccurrence": 1,
+          "en": "following",
+          "enOccurrence": 1
+        },
+        {
+          "de": "festlegt",
+          "deOccurrence": 1,
+          "fa": "معیّن کنیم",
+          "faOccurrence": 1,
+          "en": "postulate",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bedingung",
+          "deOccurrence": 1,
+          "fa": "شرط",
+          "faOccurrence": 1,
+          "en": "Precondition",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spezifische Ursache",
+          "deOccurrence": 1,
+          "fa": "علتِ اختصاصی",
+          "faOccurrence": 1,
+          "en": "Specific Cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "konkurrierende Ursache",
+          "deOccurrence": 1,
+          "fa": "علتِ همکار",
+          "faOccurrence": 1,
+          "en": "Concurrent Causes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Terminus",
+          "deOccurrence": 1,
+          "fa": "اصطلاحی",
+          "faOccurrence": 1,
+          "en": "term",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nicht gleichwertigen",
+          "deOccurrence": 1,
+          "fa": "هم‌ارزِ مواردِ پیشین نیست",
+          "faOccurrence": 1,
+          "en": "not equivalent to the foregoing ones",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Veranlassung",
+          "deOccurrence": 1,
+          "fa": "مناسبت",
+          "faOccurrence": 1,
+          "en": "Precipitating",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auslösende Ursache",
+          "deOccurrence": 1,
+          "fa": "علتِ برانگیزاننده",
+          "faOccurrence": 1,
+          "en": "Releasing Cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in der",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "in the",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wenn",
+          "deOccurrence": 1,
+          "fa": "اگر",
+          "faOccurrence": 1,
+          "en": "if",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "als",
+          "deOccurrence": 1,
+          "fa": "به‌مثابه‌ی",
+          "faOccurrence": 1,
+          "en": "as",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "which",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "de": "Um allen Möglichkeiten zu genügen, nehme man an, es handle sich um ätiologische Momente, die einer quantitativen Veränderung, also der Steigerung oder Verringerung fähig sind.",
+      "fa": "برای آنکه همه‌ی امکان‌ها لحاظ شوند، فرض کنیم با عواملی سبب‌شناختی سروکار داریم که قادر به تغییرِ کمّی، یعنی افزایش یا کاهش، هستند.",
+      "en": "In order to meet every possibility, let us assume that the aetiological factors we are concerned with are capable of a quantitative change – that is of increase or decrease.",
+      "trilingual": [
+        {
+          "de": "allen",
+          "deOccurrence": 1,
+          "fa": "همه‌ی",
+          "faOccurrence": 1,
+          "en": "every",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Möglichkeiten",
+          "deOccurrence": 1,
+          "fa": "امکان‌ها",
+          "faOccurrence": 1,
+          "en": "possibility",
+          "enOccurrence": 1
+        },
+        {
+          "de": "genügen",
+          "deOccurrence": 1,
+          "fa": "لحاظ شوند",
+          "faOccurrence": 1,
+          "en": "meet",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nehme man an",
+          "deOccurrence": 1,
+          "fa": "فرض کنیم",
+          "faOccurrence": 1,
+          "en": "assume",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ätiologische",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناختی",
+          "faOccurrence": 1,
+          "en": "aetiological",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Momente",
+          "deOccurrence": 1,
+          "fa": "عواملی",
+          "faOccurrence": 1,
+          "en": "factors",
+          "enOccurrence": 1
+        },
+        {
+          "de": "handle sich",
+          "deOccurrence": 1,
+          "fa": "سروکار داریم",
+          "faOccurrence": 1,
+          "en": "concerned with",
+          "enOccurrence": 1
+        },
+        {
+          "de": "quantitativen",
+          "deOccurrence": 1,
+          "fa": "کمّی",
+          "faOccurrence": 1,
+          "en": "quantitative",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Veränderung",
+          "deOccurrence": 1,
+          "fa": "تغییرِ",
+          "faOccurrence": 1,
+          "en": "change",
+          "enOccurrence": 1
+        },
+        {
+          "de": "also",
+          "deOccurrence": 1,
+          "fa": "یعنی",
+          "faOccurrence": 1,
+          "en": "that is",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Steigerung",
+          "deOccurrence": 1,
+          "fa": "افزایش",
+          "faOccurrence": 1,
+          "en": "increase",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verringerung",
+          "deOccurrence": 1,
+          "fa": "کاهش",
+          "faOccurrence": 1,
+          "en": "decrease",
+          "enOccurrence": 1
+        },
+        {
+          "de": "fähig",
+          "deOccurrence": 1,
+          "fa": "قادر",
+          "faOccurrence": 1,
+          "en": "capable",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Um",
+          "deOccurrence": 1,
+          "fa": "برای آنکه",
+          "faOccurrence": 1,
+          "en": "In order to",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "de": "Läßt man sich die Vorstellung einer mehrgliedrigen ätiologischen Gleichung gefallen, die erfüllt sein muß, wenn der Effekt zustande kommen soll, so charakterisiert sich als Veranlassung oder auslösende Ursache diejenige, welche zuletzt in die Gleichung eintritt, so daß sie dem Erscheinen des Effekts unmittelbar vorhergeht. Nur dieses zeitliche Moment macht das Wesen der Veranlassung aus, jede der andersartigen Ursachen kann im Einzelfalle auch die Rolle der Veranlassung spielen; in derselben ätiologischen Häufung kann diese Rolle wechseln.",
+      "fa": "اگر تصورِ معادله‌ای سبب‌شناختی و چندجزئی را بپذیریم که برای پدید آمدنِ اثر باید برقرار شود،¹ آنگاه مناسبت یا علتِ برانگیزاننده را می‌توان چنین مشخص کرد: علتی که آخر از همه به معادله وارد می‌شود و بدین‌سان بی‌واسطه بر ظهورِ اثر تقدم دارد. تنها همین عاملِ زمانی است که ماهیتِ مناسبت را تشکیل می‌دهد؛ هر یک از عللِ دیگر نیز می‌تواند در موردی منفرد نقشِ مناسبت را ایفا کند؛ در همان ترکیبِ سبب‌شناختی این نقش می‌تواند تغییر کند.",
+      "en": "If we accept the idea of an aetiological equation of several terms which must be satisfied if the effect is to take place,¹ then we may characterize as the precipitating or releasing cause the one which makes its appearance last in the equation, so that it immediately precedes the emergence of the effect. It is this chronological factor alone which constitutes the essential nature of a precipitating cause. Any of the other causes, too, can in a particular case play the role of precipitating cause; and [the factor playing] this role can change within the same aetiological combination.",
+      "trilingual": [
+        {
+          "de": "Vorstellung",
+          "deOccurrence": 1,
+          "fa": "تصورِ",
+          "faOccurrence": 1,
+          "en": "idea",
+          "enOccurrence": 1
+        },
+        {
+          "de": "gefallen",
+          "deOccurrence": 1,
+          "fa": "بپذیریم",
+          "faOccurrence": 1,
+          "en": "accept",
+          "enOccurrence": 1
+        },
+        {
+          "de": "mehrgliedrigen",
+          "deOccurrence": 1,
+          "fa": "چندجزئی",
+          "faOccurrence": 1,
+          "en": "several terms",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ätiologischen",
+          "deOccurrence": 1,
+          "fa": "سبب‌شناختی",
+          "faOccurrence": 1,
+          "en": "aetiological",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gleichung",
+          "deOccurrence": 1,
+          "fa": "معادله‌ای",
+          "faOccurrence": 1,
+          "en": "equation",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erfüllt",
+          "deOccurrence": 1,
+          "fa": "برقرار شود",
+          "faOccurrence": 1,
+          "en": "satisfied",
+          "enOccurrence": 1
+        },
+        {
+          "de": "muß",
+          "deOccurrence": 1,
+          "fa": "باید",
+          "faOccurrence": 1,
+          "en": "must",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Effekt",
+          "deOccurrence": 1,
+          "fa": "اثر",
+          "faOccurrence": 1,
+          "en": "effect",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zustande kommen",
+          "deOccurrence": 1,
+          "fa": "پدید آمدنِ",
+          "faOccurrence": 1,
+          "en": "take place",
+          "enOccurrence": 1
+        },
+        {
+          "de": "charakterisiert",
+          "deOccurrence": 1,
+          "fa": "مشخص کرد",
+          "faOccurrence": 1,
+          "en": "characterize",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Veranlassung",
+          "deOccurrence": 1,
+          "fa": "مناسبت",
+          "faOccurrence": 1,
+          "en": "precipitating",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auslösende Ursache",
+          "deOccurrence": 1,
+          "fa": "علتِ برانگیزاننده",
+          "faOccurrence": 1,
+          "en": "releasing cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "diejenige",
+          "deOccurrence": 1,
+          "fa": "علتی",
+          "faOccurrence": 1,
+          "en": "one",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zuletzt",
+          "deOccurrence": 1,
+          "fa": "آخر از همه",
+          "faOccurrence": 1,
+          "en": "last",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Gleichung",
+          "deOccurrence": 2,
+          "fa": "معادله",
+          "faOccurrence": 1,
+          "en": "equation",
+          "enOccurrence": 2
+        },
+        {
+          "de": "eintritt",
+          "deOccurrence": 1,
+          "fa": "وارد می‌شود",
+          "faOccurrence": 1,
+          "en": "makes its appearance",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Erscheinen",
+          "deOccurrence": 1,
+          "fa": "ظهورِ",
+          "faOccurrence": 1,
+          "en": "emergence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Effekts",
+          "deOccurrence": 1,
+          "fa": "اثر",
+          "faOccurrence": 2,
+          "en": "effect",
+          "enOccurrence": 2
+        },
+        {
+          "de": "unmittelbar",
+          "deOccurrence": 1,
+          "fa": "بی‌واسطه",
+          "faOccurrence": 1,
+          "en": "immediately",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vorhergeht",
+          "deOccurrence": 1,
+          "fa": "تقدم دارد",
+          "faOccurrence": 1,
+          "en": "precedes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Nur",
+          "deOccurrence": 1,
+          "fa": "تنها",
+          "faOccurrence": 1,
+          "en": "alone",
+          "enOccurrence": 1
+        },
+        {
+          "de": "dieses",
+          "deOccurrence": 1,
+          "fa": "همین",
+          "faOccurrence": 1,
+          "en": "this",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zeitliche",
+          "deOccurrence": 1,
+          "fa": "زمانی",
+          "faOccurrence": 1,
+          "en": "chronological",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Moment",
+          "deOccurrence": 1,
+          "fa": "عاملِ",
+          "faOccurrence": 1,
+          "en": "factor",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Wesen",
+          "deOccurrence": 1,
+          "fa": "ماهیتِ",
+          "faOccurrence": 1,
+          "en": "essential nature",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Veranlassung",
+          "deOccurrence": 2,
+          "fa": "مناسبت",
+          "faOccurrence": 2,
+          "en": "precipitating cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "jede",
+          "deOccurrence": 1,
+          "fa": "هر یک",
+          "faOccurrence": 1,
+          "en": "Any",
+          "enOccurrence": 1
+        },
+        {
+          "de": "andersartigen",
+          "deOccurrence": 1,
+          "fa": "دیگر",
+          "faOccurrence": 1,
+          "en": "other",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Ursachen",
+          "deOccurrence": 1,
+          "fa": "عللِ",
+          "faOccurrence": 1,
+          "en": "causes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Einzelfalle",
+          "deOccurrence": 1,
+          "fa": "موردی منفرد",
+          "faOccurrence": 1,
+          "en": "particular case",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auch",
+          "deOccurrence": 1,
+          "fa": "نیز",
+          "faOccurrence": 1,
+          "en": "too",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Rolle",
+          "deOccurrence": 1,
+          "fa": "نقشِ",
+          "faOccurrence": 1,
+          "en": "role",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Veranlassung",
+          "deOccurrence": 3,
+          "fa": "مناسبت",
+          "faOccurrence": 3,
+          "en": "precipitating cause",
+          "enOccurrence": 2
+        },
+        {
+          "de": "spielen",
+          "deOccurrence": 1,
+          "fa": "ایفا کند",
+          "faOccurrence": 1,
+          "en": "play",
+          "enOccurrence": 1
+        },
+        {
+          "de": "derselben",
+          "deOccurrence": 1,
+          "fa": "همان",
+          "faOccurrence": 1,
+          "en": "same",
+          "enOccurrence": 1
+        },
+        {
+          "de": "ätiologischen",
+          "deOccurrence": 2,
+          "fa": "سبب‌شناختی",
+          "faOccurrence": 2,
+          "en": "aetiological",
+          "enOccurrence": 2
+        },
+        {
+          "de": "Häufung",
+          "deOccurrence": 1,
+          "fa": "ترکیبِ",
+          "faOccurrence": 1,
+          "en": "combination",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Rolle",
+          "deOccurrence": 2,
+          "fa": "نقش",
+          "faOccurrence": 1,
+          "en": "role",
+          "enOccurrence": 2
+        },
+        {
+          "de": "wechseln",
+          "deOccurrence": 1,
+          "fa": "تغییر کند",
+          "faOccurrence": 1,
+          "en": "change",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "which",
+          "enOccurrence": 1
+        },
+        {
+          "de": "so",
+          "deOccurrence": 1,
+          "fa": "آنگاه",
+          "faOccurrence": 1,
+          "en": "then",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in die",
+          "deOccurrence": 1,
+          "fa": "به",
+          "faOccurrence": 1,
+          "en": "in the",
+          "enOccurrence": 1
+        },
+        {
+          "de": "so daß",
+          "deOccurrence": 1,
+          "fa": "و بدین‌سان",
+          "faOccurrence": 1,
+          "en": "so that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "macht",
+          "deOccurrence": 1,
+          "fa": "تشکیل می‌دهد",
+          "faOccurrence": 1,
+          "en": "constitutes",
+          "enOccurrence": 1
+        },
+        {
+          "de": "im",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "in",
+          "enOccurrence": 2
+        },
+        {
+          "de": "der",
+          "deOccurrence": 1,
+          "fa": "از",
+          "faOccurrence": 2,
+          "en": "of",
+          "enOccurrence": 1
+        },
+        {
+          "de": "kann",
+          "deOccurrence": 1,
+          "fa": "می‌تواند",
+          "faOccurrence": 1,
+          "en": "can",
+          "enOccurrence": 1
+        }
+      ],
+      "notes": [
+        "۱) پانویسِ ویراستارانِ انگلیسی: بنگرید به یادداشتِ ویراستاران، RSE 3، ص. ۱۰۷ به بعد."
+      ]
+    },
+    {
+      "id": "p35",
+      "de": "Als Bedingungen sind solche Momente zu bezeichnen, bei deren Abwesenheit der Effekt nie zustande käme, die aber für sich allein auch unfähig sind, den Effekt zu erzeugen, sie mögen in noch so großem Ausmaße vorhanden sein. Es fehlt dazu noch die spezifische Ursache.",
+      "fa": "به عواملی باید شرط گفت که در غیابِ آن‌ها اثر هرگز پدید نمی‌آید، اما خود به‌تنهایی قادر به پدید آوردنِ اثر نیستند، حتی اگر در مقیاسی هرقدر بزرگ وجود داشته باشند. زیرا هنوز علتِ اختصاصی کم است.",
+      "en": "The factors which may be described as preconditions are those in whose absence the effect would never come about, but which are incapable of producing the effect by themselves alone, no matter in what amount they may be present. For the specific cause is still lacking.",
+      "trilingual": [
+        {
+          "de": "Bedingungen",
+          "deOccurrence": 1,
+          "fa": "شرط",
+          "faOccurrence": 1,
+          "en": "preconditions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Momente",
+          "deOccurrence": 1,
+          "fa": "عواملی",
+          "faOccurrence": 1,
+          "en": "factors",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bezeichnen",
+          "deOccurrence": 1,
+          "fa": "گفت",
+          "faOccurrence": 1,
+          "en": "described",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Abwesenheit",
+          "deOccurrence": 1,
+          "fa": "غیابِ",
+          "faOccurrence": 1,
+          "en": "absence",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Effekt",
+          "deOccurrence": 1,
+          "fa": "اثر",
+          "faOccurrence": 1,
+          "en": "effect",
+          "enOccurrence": 1
+        },
+        {
+          "de": "nie",
+          "deOccurrence": 1,
+          "fa": "هرگز",
+          "faOccurrence": 1,
+          "en": "never",
+          "enOccurrence": 1
+        },
+        {
+          "de": "zustande käme",
+          "deOccurrence": 1,
+          "fa": "پدید نمی‌آید",
+          "faOccurrence": 1,
+          "en": "come about",
+          "enOccurrence": 1
+        },
+        {
+          "de": "für sich allein",
+          "deOccurrence": 1,
+          "fa": "خود به‌تنهایی",
+          "faOccurrence": 1,
+          "en": "by themselves alone",
+          "enOccurrence": 1
+        },
+        {
+          "de": "unfähig",
+          "deOccurrence": 1,
+          "fa": "قادر به پدید آوردنِ اثر نیستند",
+          "faOccurrence": 1,
+          "en": "incapable of producing the effect",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vorhanden",
+          "deOccurrence": 1,
+          "fa": "وجود داشته باشند",
+          "faOccurrence": 1,
+          "en": "present",
+          "enOccurrence": 1
+        },
+        {
+          "de": "fehlt",
+          "deOccurrence": 1,
+          "fa": "کم است",
+          "faOccurrence": 1,
+          "en": "lacking",
+          "enOccurrence": 1
+        },
+        {
+          "de": "noch",
+          "deOccurrence": 1,
+          "fa": "هنوز",
+          "faOccurrence": 1,
+          "en": "still",
+          "enOccurrence": 1
+        },
+        {
+          "de": "spezifische Ursache",
+          "deOccurrence": 1,
+          "fa": "علتِ اختصاصی",
+          "faOccurrence": 1,
+          "en": "specific cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "bei deren",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "in whose",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die aber",
+          "deOccurrence": 1,
+          "fa": "اما",
+          "faOccurrence": 1,
+          "en": "but which",
+          "enOccurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "de": "Als spezifische Ursache gilt diejenige, die in keinem Falle von Verwirklichung des Effekts vermißt wird, und die in entsprechender Quantität oder Intensität auch hinreicht, den Effekt zu erzielen, wenn nur noch die Bedingungen erfüllt sind.",
+      "fa": "علتِ اختصاصی آن علتی است که در هیچ موردی از تحققِ اثر غایب نیست و در کمّیت یا شدتِ متناسب برای پدید آوردنِ اثر نیز کفایت می‌کند، مشروط بر اینکه شرایط نیز برآورده شده باشند.",
+      "en": "The specific cause is the one which is never missing in any case in which the effect takes place, and which moreover suffices, if present in the required quantity or intensity, to achieve the effect, provided only that the preconditions are also fulfilled.",
+      "trilingual": [
+        {
+          "de": "spezifische Ursache",
+          "deOccurrence": 1,
+          "fa": "علتِ اختصاصی",
+          "faOccurrence": 1,
+          "en": "specific cause",
+          "enOccurrence": 1
+        },
+        {
+          "de": "diejenige",
+          "deOccurrence": 1,
+          "fa": "آن علتی",
+          "faOccurrence": 1,
+          "en": "one",
+          "enOccurrence": 1
+        },
+        {
+          "de": "keinem Falle",
+          "deOccurrence": 1,
+          "fa": "هیچ موردی",
+          "faOccurrence": 1,
+          "en": "any case",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Verwirklichung",
+          "deOccurrence": 1,
+          "fa": "تحققِ",
+          "faOccurrence": 1,
+          "en": "takes place",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Effekts",
+          "deOccurrence": 1,
+          "fa": "اثر",
+          "faOccurrence": 1,
+          "en": "effect",
+          "enOccurrence": 1
+        },
+        {
+          "de": "vermißt",
+          "deOccurrence": 1,
+          "fa": "غایب",
+          "faOccurrence": 1,
+          "en": "missing",
+          "enOccurrence": 1
+        },
+        {
+          "de": "entsprechender",
+          "deOccurrence": 1,
+          "fa": "متناسب",
+          "faOccurrence": 1,
+          "en": "required",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Quantität",
+          "deOccurrence": 1,
+          "fa": "کمّیت",
+          "faOccurrence": 1,
+          "en": "quantity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "oder",
+          "deOccurrence": 1,
+          "fa": "یا",
+          "faOccurrence": 1,
+          "en": "or",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Intensität",
+          "deOccurrence": 1,
+          "fa": "شدتِ",
+          "faOccurrence": 1,
+          "en": "intensity",
+          "enOccurrence": 1
+        },
+        {
+          "de": "hinreicht",
+          "deOccurrence": 1,
+          "fa": "کفایت می‌کند",
+          "faOccurrence": 1,
+          "en": "suffices",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Effekt",
+          "deOccurrence": 1,
+          "fa": "اثر",
+          "faOccurrence": 2,
+          "en": "effect",
+          "enOccurrence": 2
+        },
+        {
+          "de": "erzielen",
+          "deOccurrence": 1,
+          "fa": "پدید آوردنِ",
+          "faOccurrence": 1,
+          "en": "achieve",
+          "enOccurrence": 1
+        },
+        {
+          "de": "Bedingungen",
+          "deOccurrence": 1,
+          "fa": "شرایط",
+          "faOccurrence": 1,
+          "en": "preconditions",
+          "enOccurrence": 1
+        },
+        {
+          "de": "erfüllt",
+          "deOccurrence": 1,
+          "fa": "برآورده شده باشند",
+          "faOccurrence": 1,
+          "en": "fulfilled",
+          "enOccurrence": 1
+        },
+        {
+          "de": "auch",
+          "deOccurrence": 1,
+          "fa": "نیز",
+          "faOccurrence": 1,
+          "en": "also",
+          "enOccurrence": 1
+        },
+        {
+          "de": "die",
+          "deOccurrence": 1,
+          "fa": "که",
+          "faOccurrence": 1,
+          "en": "which",
+          "enOccurrence": 1
+        },
+        {
+          "de": "und",
+          "deOccurrence": 1,
+          "fa": "و",
+          "faOccurrence": 1,
+          "en": "and",
+          "enOccurrence": 1
+        },
+        {
+          "de": "wenn nur noch",
+          "deOccurrence": 1,
+          "fa": "مشروط بر اینکه",
+          "faOccurrence": 1,
+          "en": "provided only that",
+          "enOccurrence": 1
+        },
+        {
+          "de": "in",
+          "deOccurrence": 1,
+          "fa": "در",
+          "faOccurrence": 1,
+          "en": "in",
+          "enOccurrence": 1
         }
       ]
     }
