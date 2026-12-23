@@ -3,9 +3,9 @@
   "title": "Studien über Hysterie",
   "title_en": "Studies on Hysteria",
   "year": "1895",
-  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۱۹۵ (صفحاتِ PDF: ۸۳–۲۰۱؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
-  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–93; Case 3 pp. 94–109; Case 4 pp. 110–118",
-  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۳۵؛ گزارشِ مقدماتی و شرح‌حال‌های خانم اِمی فون ن. و دوشیزه لوسی ر. کامل شدند؛ شرح‌حالِ کاتارینا در دستِ تکمیل",
+  "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۷۷–۲۰۱ (صفحاتِ PDF: ۸۳–۲۰۷؛ یادداشتِ آغازینِ ویراستاران: صفحه‌ی ۸۲ PDF)",
+  "english_reference": "Revised Standard Edition, Vol. 2, Prefaces pp. xxvii–xxix; Preliminary Communication pp. 3–16; Case 2 pp. 44–93; Case 3 pp. 94–109; Case 4 pp. 110–119; Case 5 pp. 120–124",
+  "status": "در دستِ تکمیل؛ بندهای ۱ تا ۲۴۹؛ گزارشِ مقدماتی و شرح‌حال‌های خانم اِمی فون ن.، دوشیزه لوسی ر. و کاتارینا کامل شدند؛ شرح‌حالِ دوشیزه الیزابت فون ر. در دستِ تکمیل",
   "chapters": [
     {
       "id": "prefaces",
@@ -57356,7 +57356,7 @@
       "id": "case-katharina",
       "title_fa": "شرح‌حال‌ها — کاتارینا",
       "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۱۸۴–۱۹۵ (صفحاتِ PDF: ۱۹۰–۲۰۱)",
-      "english_reference": "Revised Standard Edition, Vol. 2, Case 4, pp. 110–118",
+      "english_reference": "Revised Standard Edition, Vol. 2, Case 4, pp. 110–119",
       "paragraphs": [
         {
           "id": "p206",
@@ -65355,6 +65355,4074 @@
           ],
           "notes": [
             "۱ (RSE، ص. ۱۱۸). این همان پدیده‌ی «پس‌اثری» (Nachträglichkeit) است (نک. RSE، جلد ۲۴، ص. ۷۷–۷۹). فروید در بخش‌های پایانیِ بخشِ دومِ «طرح» ۱۸۹۵ (۱۹۵۰a)، همان، جلد ۱، آن را به‌تفصیل بررسی کرد و در بخشِ اولِ دومین مقاله‌ی «روان‌نژندی‌ـ‌روان‌پریشی‌های دفاعی» (۱۸۹۶b)، همان، جلد ۳، ص. ۱۷۷، پانویسِ ۱، همین دیدگاه را بیان کرد. تنها چند سال بعد بود که دریافت تکانه‌های جنسیِ حاضر از اوایلِ کودکی چه نقشی در تولیدِ روان‌نژندی‌ها دارند. نک. یادداشتِ ویراستاران بر سه رساله (۱۹۰۵d)، همان، جلد ۷، ص. ۱۱۳–۱۱۴."
+          ]
+        },
+        {
+          "id": "p236",
+          "originalNumber": 236,
+          "de": "Eine weitere Abweichung im psychischen Mechanismus dieses Falles liegt darin, daß die Szene der Entdeckung, welche wir als „auxiliäre“ bezeichnet haben, gleichzeitig auch den Namen einer „traumatischen“ verdient. Sie wirkt durch ihren eigenen Inhalt, nicht bloß durch die Erweckung der vorhergehenden traumatischen Erlebnisse, sie vereinigt die Charaktere eines „auxiliären“ und eines traumatischen Moments. Ich sehe in diesem Zusammenfallen aber keinen Grund, eine begriffliche Scheidung aufzugeben, welcher bei anderen Fällen auch eine zeitliche Scheidung entspricht. Eine andere Eigentümlichkeit des Falles Katharina, die übrigens seit langem bekannt ist, zeigt sich darin, daß die Konversion, die Erzeugung der hysterischen Phänomene nicht unmittelbar nach dem Trauma, sondern nach einem Intervalle von Inkubation vor sich geht. Charcot nannte dieses Intervall mit Vorliebe die „Zeit der psychischen Ausarbeitung“.",
+          "fa": "تفاوتِ دیگری در سازوکارِ روانیِ این مورد در آن است که صحنه‌ی کشف، که آن را «کمکی» نامیده‌ایم، هم‌زمان سزاوارِ نامِ «تروماتیک» نیز هست. این صحنه از طریقِ محتوای خود اثر می‌گذارد، نه صرفاً از طریقِ بیدارکردنِ تجربه‌های تروماتیکِ پیشین؛ ویژگی‌های یک لحظه‌ی «کمکی» و یک لحظه‌ی تروماتیک را در خود جمع می‌کند. اما در این تقارن دلیلی نمی‌بینم که از تمایزِ مفهومی‌ای صرف‌نظر کنیم که در مواردِ دیگر تمایزی زمانی نیز با آن متناظر است. ویژگیِ دیگری از موردِ کاتارینا که به‌هرحال از دیرباز شناخته شده است، در آن آشکار می‌شود که تبدیل، یعنی تولیدِ پدیده‌های هیستریک، نه بی‌درنگ پس از تروما، بلکه پس از فاصله‌ای از نهفتگی رخ می‌دهد. شارکو دوست داشت این فاصله را «دوره‌ی پردازشِ روانی» بنامد.²",
+          "en": "A further distinction in the psychical mechanism of this case lies in the fact that the scene of discovery, which we have described as ‘auxiliary’, deserves equally to be called ‘traumatic’. It was operative on account of its own content and not merely as something that revived previous traumatic experiences. It combined the characteristics of an ‘auxiliary’ and a ‘traumatic’ moment. There seems no reason, however, why this coincidence should lead us to abandon a conceptual separation which in other cases corresponds also to a separation in time. Another peculiarity of Katharina’s case, which, incidentally, has long been familiar to us, is seen in the circumstance that the conversion, the production of the hysterical phenomena, did not occur immediately after the trauma but after an interval of incubation. Charcot liked to describe this interval as the ‘period of psychical working out’ [élaboration].²",
+          "trilingual": [
+            {
+              "de": "weitere",
+              "fa": "دیگری",
+              "faOccurrence": 1,
+              "en": "further"
+            },
+            {
+              "de": "Abweichung",
+              "fa": "تفاوتِ",
+              "en": "distinction"
+            },
+            {
+              "de": "psychischen",
+              "deOccurrence": 1,
+              "fa": "روانیِ",
+              "en": "psychical",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Mechanismus",
+              "fa": "سازوکارِ",
+              "en": "mechanism"
+            },
+            {
+              "de": "Falles",
+              "deOccurrence": 1,
+              "fa": "مورد",
+              "en": "case",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Szene",
+              "fa": "صحنه‌ی",
+              "en": "scene"
+            },
+            {
+              "de": "Entdeckung",
+              "fa": "کشف",
+              "en": "discovery"
+            },
+            {
+              "de": "auxiliäre",
+              "fa": "کمکی",
+              "faOccurrence": 1,
+              "en": "auxiliary",
+              "enOccurrence": 1
+            },
+            {
+              "de": "bezeichnet",
+              "fa": "نامیده‌ایم",
+              "en": "described"
+            },
+            {
+              "de": "gleichzeitig",
+              "fa": "هم‌زمان",
+              "en": "equally"
+            },
+            {
+              "de": "verdient",
+              "fa": "سزاوارِ",
+              "en": "deserves"
+            },
+            {
+              "de": "traumatischen",
+              "deOccurrence": 1,
+              "fa": "تروماتیک",
+              "faOccurrence": 1,
+              "en": "traumatic",
+              "enOccurrence": 1
+            },
+            {
+              "de": "eigenen",
+              "fa": "خود",
+              "faOccurrence": 1,
+              "en": "own"
+            },
+            {
+              "de": "Inhalt",
+              "fa": "محتوای",
+              "en": "content"
+            },
+            {
+              "de": "bloß",
+              "fa": "صرفاً",
+              "en": "merely"
+            },
+            {
+              "de": "Erweckung",
+              "fa": "بیدارکردنِ",
+              "en": "revived"
+            },
+            {
+              "de": "vorhergehenden",
+              "fa": "پیشین",
+              "en": "previous"
+            },
+            {
+              "de": "traumatischen",
+              "deOccurrence": 2,
+              "fa": "تروماتیکِ",
+              "en": "traumatic",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌های",
+              "en": "experiences"
+            },
+            {
+              "de": "vereinigt",
+              "fa": "جمع",
+              "en": "combined"
+            },
+            {
+              "de": "Charaktere",
+              "fa": "ویژگی‌های",
+              "en": "characteristics"
+            },
+            {
+              "de": "auxiliären",
+              "fa": "کمکی",
+              "faOccurrence": 2,
+              "en": "auxiliary",
+              "enOccurrence": 2
+            },
+            {
+              "de": "traumatischen",
+              "deOccurrence": 3,
+              "fa": "تروماتیک",
+              "faOccurrence": 2,
+              "en": "traumatic",
+              "enOccurrence": 3
+            },
+            {
+              "de": "Moments",
+              "fa": "لحظه‌ی",
+              "faOccurrence": 1,
+              "en": "moment"
+            },
+            {
+              "de": "Zusammenfallen",
+              "fa": "تقارن",
+              "en": "coincidence"
+            },
+            {
+              "de": "Grund",
+              "fa": "دلیلی",
+              "en": "reason"
+            },
+            {
+              "de": "begriffliche",
+              "fa": "مفهومی‌ای",
+              "en": "conceptual"
+            },
+            {
+              "de": "Scheidung",
+              "deOccurrence": 1,
+              "fa": "تمایزِ",
+              "en": "separation",
+              "enOccurrence": 1
+            },
+            {
+              "de": "aufzugeben",
+              "fa": "صرف‌نظر کنیم",
+              "en": "abandon"
+            },
+            {
+              "de": "anderen",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "Fällen",
+              "fa": "مواردِ",
+              "en": "cases"
+            },
+            {
+              "de": "zeitliche",
+              "fa": "زمانی",
+              "en": "time"
+            },
+            {
+              "de": "Scheidung",
+              "deOccurrence": 2,
+              "fa": "تمایزی",
+              "en": "separation",
+              "enOccurrence": 2
+            },
+            {
+              "de": "entspricht",
+              "fa": "متناظر",
+              "en": "corresponds"
+            },
+            {
+              "de": "andere",
+              "fa": "دیگری",
+              "faOccurrence": 2,
+              "en": "Another"
+            },
+            {
+              "de": "Eigentümlichkeit",
+              "fa": "ویژگیِ",
+              "en": "peculiarity"
+            },
+            {
+              "de": "Katharina",
+              "fa": "کاتارینا",
+              "en": "Katharina’s"
+            },
+            {
+              "de": "langem",
+              "fa": "دیرباز",
+              "en": "long"
+            },
+            {
+              "de": "bekannt",
+              "fa": "شناخته شده",
+              "en": "familiar"
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیل",
+              "en": "conversion"
+            },
+            {
+              "de": "Erzeugung",
+              "fa": "تولیدِ",
+              "en": "production"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Phänomene",
+              "fa": "پدیده‌های",
+              "en": "phenomena"
+            },
+            {
+              "de": "unmittelbar",
+              "fa": "بی‌درنگ",
+              "en": "immediately"
+            },
+            {
+              "de": "Trauma",
+              "fa": "تروما",
+              "en": "trauma"
+            },
+            {
+              "de": "Intervalle",
+              "fa": "فاصله‌ای",
+              "en": "interval",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Inkubation",
+              "fa": "نهفتگی",
+              "en": "incubation"
+            },
+            {
+              "de": "Charcot",
+              "fa": "شارکو",
+              "en": "Charcot"
+            },
+            {
+              "de": "Intervall",
+              "fa": "فاصله",
+              "en": "interval",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Zeit",
+              "fa": "دوره‌ی",
+              "en": "period"
+            },
+            {
+              "de": "psychischen",
+              "deOccurrence": 2,
+              "fa": "روانی",
+              "en": "psychical",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Ausarbeitung",
+              "fa": "پردازشِ",
+              "en": "working out"
+            }
+          ],
+          "notes": [
+            "۲ (RSE، ص. ۱۱۸). نک. شارکو (۱۸۸۸)، جلد ۱، ص. ۹۹؛ همچنین سخنانِ برویر در این باره، ص. ۱۹۰ در ادامه."
+          ]
+        },
+        {
+          "id": "p237",
+          "originalNumber": 237,
+          "de": "Die Angst, an der Katharina in ihren Anfällen leidet, ist eine hysterische, d. h. eine Reproduktion jener Angst, die bei jedem der sexuellen Traumen auftrat. Ich unterlasse es hier, den Vorgang auch zu erläutern, den ich in einer ungemein großen Anzahl von Fällen als regelmäßig zutreffend erkannt habe, daß die Ahnung sexueller Beziehungen bei virginalen Personen einen Angstaffekt hervorruft.¹",
+          "fa": "دلهره‌ای که کاتارینا در حمله‌هایش از آن رنج می‌برد هیستریک است، یعنی بازتولیدِ همان دلهره‌ای است که در هر یک از تروماهای جنسی پدیدار شده بود. در اینجا از توضیحِ فرآیندی صرف‌نظر می‌کنم که در شمارِ بسیار بزرگی از موارد دریافته‌ام به‌طورِ منظم روی می‌دهد: اینکه گمانی از روابطِ جنسی در اشخاصِ دوشیزه‌وار عاطفه‌ی دلهره برمی‌انگیزد.¹",
+          "en": "The anxiety from which Katharina suffered in her attacks was a hysterical one; that is, it was a reproduction of the anxiety which had appeared in connection with each of the sexual traumas. I shall not here comment on the fact which I have found regularly present in a very large ( 4 ) KATHARINA (FREUD) 119 number of cases – namely that a mere suspicion of sexual relations calls up the affect of anxiety in virginal individuals.¹ [Cf. p. 112 n. 1 above.]",
+          "trilingual": [
+            {
+              "de": "Angst",
+              "deOccurrence": 1,
+              "fa": "دلهره‌ای",
+              "faOccurrence": 1,
+              "en": "anxiety",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Katharina",
+              "fa": "کاتارینا",
+              "en": "Katharina"
+            },
+            {
+              "de": "Anfällen",
+              "fa": "حمله‌هایش",
+              "en": "attacks"
+            },
+            {
+              "de": "leidet",
+              "fa": "رنج می‌برد",
+              "en": "suffered"
+            },
+            {
+              "de": "hysterische",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Reproduktion",
+              "fa": "بازتولیدِ",
+              "en": "reproduction"
+            },
+            {
+              "de": "Angst",
+              "deOccurrence": 2,
+              "fa": "دلهره‌ای",
+              "faOccurrence": 2,
+              "en": "anxiety",
+              "enOccurrence": 2
+            },
+            {
+              "de": "jedem",
+              "fa": "هر یک",
+              "en": "each"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "faOccurrence": 1,
+              "en": "sexual",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماهای",
+              "en": "traumas"
+            },
+            {
+              "de": "auftrat",
+              "fa": "پدیدار",
+              "en": "appeared"
+            },
+            {
+              "de": "hier",
+              "fa": "اینجا",
+              "en": "here"
+            },
+            {
+              "de": "erläutern",
+              "fa": "توضیحِ",
+              "en": "comment"
+            },
+            {
+              "de": "großen",
+              "fa": "بزرگی",
+              "en": "large"
+            },
+            {
+              "de": "Anzahl",
+              "fa": "شمارِ",
+              "en": "number"
+            },
+            {
+              "de": "Fällen",
+              "fa": "موارد",
+              "en": "cases"
+            },
+            {
+              "de": "regelmäßig",
+              "fa": "منظم",
+              "en": "regularly"
+            },
+            {
+              "de": "erkannt",
+              "fa": "دریافته‌ام",
+              "en": "found"
+            },
+            {
+              "de": "Ahnung",
+              "fa": "گمانی",
+              "en": "suspicion"
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "faOccurrence": 2,
+              "en": "sexual",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Beziehungen",
+              "fa": "روابطِ",
+              "en": "relations"
+            },
+            {
+              "de": "virginalen",
+              "fa": "دوشیزه‌وار",
+              "en": "virginal"
+            },
+            {
+              "de": "Personen",
+              "fa": "اشخاصِ",
+              "en": "individuals"
+            },
+            {
+              "de": "Angstaffekt",
+              "fa": "عاطفه‌ی دلهره",
+              "en": "affect of anxiety"
+            },
+            {
+              "de": "hervorruft",
+              "fa": "برمی‌انگیزد",
+              "en": "calls up"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۹۵؛ RSE، ص. ۱۱۹، یادداشتِ افزوده‌شده در ۱۹۲۴). پس از این همه سال جرئت می‌کنم پرده‌ی رازداری‌ای را که آن زمان رعایت کرده بودم کنار بزنم و بگویم که کاتارینا نه خواهرزاده‌ی زنِ صاحبخانه، بلکه دخترِ او بود. بنابراین دخترْ در اثرِ وسوسه‌های جنسیِ برخاسته از پدرِ خودش بیمار شده بود. در شرح‌حالِ بیماری باید به‌کلی از تحریف‌هایی مانندِ آنچه من در این مورد انجام دادم پرهیز کرد. چنین تحریفی البته از حیثِ فهمِ مورد به اندازه‌ی جابه‌جاییِ صحنه از کوهی به کوهِ دیگر بی‌اهمیت نیست. [استراچی ظاهراً Versuchungen (وسوسه‌ها) را به‌اشتباه Versuchen (تلاش‌ها) خوانده و در SE به «تلاش‌ها» ترجمه کرده بود.] نیز نک. ص. ۱۱۲، پانویسِ ۱."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-elisabeth-von-r",
+      "title_fa": "شرح‌حال‌ها — دوشیزه الیزابت فون ر.",
+      "source": "Freuds GW Bd 1 - Sigmund Freud.pdf، جلد ۱، ص. ۱۹۶–۲۰۱ (صفحاتِ PDF: ۲۰۲–۲۰۷)",
+      "english_reference": "Revised Standard Edition, Vol. 2, Case 5, pp. 120–124",
+      "paragraphs": [
+        {
+          "id": "p238",
+          "originalNumber": 238,
+          "de": "Im Herbst 1892 forderte ein befreundeter Kollege mich auf, eine junge Dame zu untersuchen, die seit länger als zwei Jahren an Schmerzen in den Beinen leide und schlecht gehe. Er fügte der Einladung bei, daß er den Fall für eine Hysterie halte, wenngleich von den gewöhnlichen Zeichen der Neurose nichts zu finden sei. Er kenne die Familie ein wenig und wisse, daß die letzten Jahre derselben viel Unglück und wenig Erfreuliches gebracht hätten. Zuerst sei der Vater der Patientin gestorben, dann habe die Mutter sich einer ernsten Operation an den Augen unterziehen müssen und bald darauf sei eine verheiratete Schwester der Kranken nach einer Entbindung einem alten Herzleiden erlegen. An allem Kummer und aller Krankenpflege habe unsere Patientin den größten Anteil gehabt.",
+          "fa": "¹ در پاییزِ ۱۸۹۲ همکارِ دوستِ من² از من خواست بانوی جوانی را معاینه کنم که بیش از دو سال بود از درد در پاهایش رنج می‌برد و به‌سختی راه می‌رفت. به درخواستش افزود که این مورد را هیستری می‌داند، هرچند از نشانه‌های معمولِ این روان‌نژندی چیزی یافت نمی‌شود. خانواده را اندکی می‌شناخت و می‌دانست که سال‌های اخیر برایشان مصیبتِ بسیار و شادمانیِ اندکی آورده است. ابتدا پدرِ بیمار درگذشته بود، سپس مادر ناگزیر شده بود تحتِ عملِ جراحیِ جدّیِ چشم‌ها قرار گیرد و اندکی بعد یکی از خواهرانِ متأهلِ بیمار پس از زایمان در اثرِ بیماریِ دیرینِ قلبی جان سپرده بود. در همه‌ی این اندوه و تمامِ پرستاری از بیماران، بیشترین سهم از آنِ بیمارِ ما بود.",
+          "en": "¹ In the autumn of 1892 I was asked by a doctor I knew² to examine a young lady who had been suffering for more than two years from pains in her legs and who had difficulties in walking. When making this request he added that he thought the case was one of hysteria, though there was no trace of the usual indications of that neurosis. He told me that he knew the family slightly and that during the last few years it had met with many misfortunes and not much happiness. First the patient’s father had died, then her mother had had to undergo a serious eye operation and soon afterwards a married sister had succumbed to a heart affection of long standing after a confinement. In all these troubles and in all the sick-nursing involved, the largest share had fallen to our patient.",
+          "trilingual": [
+            {
+              "de": "Herbst",
+              "fa": "پاییزِ",
+              "en": "autumn"
+            },
+            {
+              "de": "1892",
+              "fa": "۱۸۹۲",
+              "en": "1892"
+            },
+            {
+              "de": "Kollege",
+              "fa": "همکارِ",
+              "en": "doctor"
+            },
+            {
+              "de": "untersuchen",
+              "fa": "معاینه",
+              "en": "examine"
+            },
+            {
+              "de": "junge",
+              "fa": "جوانی",
+              "en": "young"
+            },
+            {
+              "de": "Dame",
+              "fa": "بانوی",
+              "en": "lady"
+            },
+            {
+              "de": "länger",
+              "fa": "بیش",
+              "en": "more"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "Jahren",
+              "fa": "سال",
+              "en": "years",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "درد",
+              "en": "pains"
+            },
+            {
+              "de": "Beinen",
+              "fa": "پاهایش",
+              "en": "legs"
+            },
+            {
+              "de": "leide",
+              "fa": "رنج می‌برد",
+              "en": "suffering"
+            },
+            {
+              "de": "gehe",
+              "fa": "راه می‌رفت",
+              "en": "walking"
+            },
+            {
+              "de": "Einladung",
+              "fa": "درخواستش",
+              "en": "request"
+            },
+            {
+              "de": "fügte",
+              "fa": "افزود",
+              "en": "added"
+            },
+            {
+              "de": "Fall",
+              "fa": "مورد",
+              "en": "case"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "gewöhnlichen",
+              "fa": "معمولِ",
+              "en": "usual"
+            },
+            {
+              "de": "Zeichen",
+              "fa": "نشانه‌های",
+              "en": "indications"
+            },
+            {
+              "de": "Neurose",
+              "fa": "روان‌نژندی",
+              "en": "neurosis"
+            },
+            {
+              "de": "kenne",
+              "fa": "می‌شناخت",
+              "en": "knew",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Familie",
+              "fa": "خانواده",
+              "en": "family"
+            },
+            {
+              "de": "wenig",
+              "deOccurrence": 1,
+              "fa": "اندکی",
+              "faOccurrence": 1,
+              "en": "slightly"
+            },
+            {
+              "de": "letzten",
+              "fa": "اخیر",
+              "en": "last"
+            },
+            {
+              "de": "Jahre",
+              "fa": "سال‌های",
+              "en": "years",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Unglück",
+              "fa": "مصیبتِ",
+              "en": "misfortunes"
+            },
+            {
+              "de": "Erfreuliches",
+              "fa": "شادمانیِ",
+              "en": "happiness"
+            },
+            {
+              "de": "Zuerst",
+              "fa": "ابتدا",
+              "en": "First"
+            },
+            {
+              "de": "Vater",
+              "fa": "پدرِ",
+              "en": "father"
+            },
+            {
+              "de": "Patientin",
+              "deOccurrence": 1,
+              "fa": "بیمار",
+              "faOccurrence": 1,
+              "en": "patient’s"
+            },
+            {
+              "de": "gestorben",
+              "fa": "درگذشته",
+              "en": "died"
+            },
+            {
+              "de": "Mutter",
+              "fa": "مادر",
+              "en": "mother"
+            },
+            {
+              "de": "ernsten",
+              "fa": "جدّیِ",
+              "en": "serious"
+            },
+            {
+              "de": "Operation",
+              "fa": "عملِ جراحیِ",
+              "en": "operation"
+            },
+            {
+              "de": "Augen",
+              "fa": "چشم‌ها",
+              "en": "eye"
+            },
+            {
+              "de": "unterziehen",
+              "fa": "قرار گیرد",
+              "en": "undergo"
+            },
+            {
+              "de": "bald",
+              "fa": "اندکی",
+              "faOccurrence": 2,
+              "en": "soon"
+            },
+            {
+              "de": "verheiratete",
+              "fa": "متأهلِ",
+              "en": "married"
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهرانِ",
+              "en": "sister"
+            },
+            {
+              "de": "Entbindung",
+              "fa": "زایمان",
+              "en": "confinement"
+            },
+            {
+              "de": "alten",
+              "fa": "دیرینِ",
+              "en": "long standing"
+            },
+            {
+              "de": "erlegen",
+              "fa": "جان سپرده",
+              "en": "succumbed"
+            },
+            {
+              "de": "Kummer",
+              "fa": "اندوه",
+              "en": "troubles"
+            },
+            {
+              "de": "Krankenpflege",
+              "fa": "پرستاری",
+              "en": "sick-nursing"
+            },
+            {
+              "de": "größten",
+              "fa": "بیشترین",
+              "en": "largest"
+            },
+            {
+              "de": "Anteil",
+              "fa": "سهم",
+              "en": "share"
+            },
+            {
+              "de": "Patientin",
+              "deOccurrence": 2,
+              "fa": "بیمارِ",
+              "en": "patient",
+              "enOccurrence": 2
+            },
+            {
+              "de": "forderte",
+              "fa": "خواست",
+              "en": "asked"
+            },
+            {
+              "de": "seit",
+              "fa": "بود",
+              "faOccurrence": 1,
+              "en": "for"
+            },
+            {
+              "de": "wenngleich",
+              "fa": "هرچند",
+              "en": "though"
+            },
+            {
+              "de": "viel",
+              "fa": "بسیار",
+              "en": "many"
+            },
+            {
+              "de": "dann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "müssen",
+              "fa": "ناگزیر",
+              "en": "had to"
+            },
+            {
+              "de": "darauf",
+              "fa": "بعد",
+              "en": "afterwards"
+            },
+            {
+              "de": "allem",
+              "fa": "همه‌ی",
+              "en": "all",
+              "enOccurrence": 1
+            },
+            {
+              "de": "aller",
+              "fa": "تمامِ",
+              "en": "all",
+              "enOccurrence": 2
+            },
+            {
+              "de": "unsere",
+              "fa": "ما",
+              "en": "our"
+            },
+            {
+              "de": "befreundeter",
+              "fa": "دوستِ",
+              "en": "knew",
+              "enOccurrence": 2
+            }
+          ],
+          "notes": [
+            "۱ (RSE، ص. ۱۲۰، پانویسِ عنوان). این بیمارْ مجارستانی و از خانواده‌ای اصیل بود.",
+            "۲ (RSE، ص. ۱۲۰). احتمالاً برویر."
+          ]
+        },
+        {
+          "id": "p239",
+          "originalNumber": 239,
+          "de": "Ich gelangte nicht viel weiter im Verständnisse des Falles, nachdem ich das vierundzwanzigjährige Fräulein zum ersten Male gesehen hatte. Sie schien intelligent und psychisch normal und trug das Leiden, welches ihr Verkehr und Genuß verkümmerte, mit heiterer Miene, mit der „belle indifférence“ der Hysterischen, mußte ich denken. Sie ging mit vorgebeugtem Oberkörper, doch ohne Stütze, ihr Gang entsprach keiner als pathologisch bekannten Gangart, war übrigens keineswegs auffällig schlecht. Es lag eben nur vor, daß sie über große Schmerzen beim Gehen, über rasch auftretende Ermüdung dabei und im Stehen klagte und nach kurzer Zeit die Ruhe aufsuchte, in der die Schmerzen geringer waren, aber keineswegs fehlten. Der Schmerz war unbestimmter Natur, man konnte etwa entnehmen: eine schmerzhafte Müdigkeit. Eine ziemlich große, schlecht abgegrenzte Stelle an der Vorderfläche des rechten Oberschenkels wurde als der Herd der Schmerzen angegeben, von dem dieselben am häufigsten ausgingen und wo sie ihre größte Intensität erreichten. Dort war auch Haut und Muskulatur ganz besonders empfindlich gegen Drücken und Kneipen, Nadelstiche wurden eher etwas gleichgültig hingenommen. Nicht bloß an dieser Stelle, sondern so ziemlich im ganzen Umfange beider Beine war dieselbe Hyperalgesie der Haut und der Muskeln nachweisbar. Die Muskeln waren vielleicht noch schmerzhafter als die Haut, unverkennbar waren beide Arten von Schmerzhaftigkeit an den Oberschenkeln am stärksten ausgebildet. Die motorische Kraft der Beine war nicht gering zu nennen, die Reflexe von mittlerer Intensität, alle anderen Symptome fehlten, so daß sich kein Anhaltspunkt für die Annahme ernsterer organischer Affektion ergab. Das Leiden war seit zwei Jahren allmählich entwickelt, wechselte sehr in seiner Intensität.",
+          "fa": "پس از آنکه نخستین بار دوشیزه‌ی بیست‌وچهارساله را دیدم، در فهمِ مورد چندان پیش‌تر نرفتم. هوشمند و از نظرِ روانی بهنجار می‌نمود و رنجی را که معاشرت و لذت را برایش محدود می‌کرد، با چهره‌ای شادمان تحمل می‌کرد؛ ناگزیر به یادِ «بی‌اعتناییِ زیبا»ی بیمارِ هیستریک افتادم.³ با بالاتنه‌ای خمیده به جلو، اما بدونِ تکیه‌گاه راه می‌رفت؛ راه‌رفتنش با هیچ‌یک از انواعِ شناخته‌شده‌ی راه‌رفتنِ مرضی مطابق نبود و به‌علاوه به‌طرزِ چشمگیری بد نبود. صرفاً از دردِ زیاد هنگامِ راه‌رفتن و از خستگی‌ای که به‌سرعت هنگامِ راه‌رفتن و ایستادن پدید می‌آمد شکایت داشت و پس از مدتی کوتاه به استراحت پناه می‌برد که در آن دردها کمتر می‌شدند، اما به‌هیچ‌وجه ناپدید نمی‌شدند. دردْ ماهیتی نامشخص داشت؛ می‌شد آن را چیزی در حکمِ خستگیِ دردناک دانست. ناحیه‌ای نسبتاً بزرگ و با مرزهای نامشخص در سطحِ پیشینِ رانِ راست کانونِ دردها معرفی شد؛ درد بیشتر از آنجا منشأ می‌گرفت و در آنجا به بیشترین شدتِ خود می‌رسید. پوست و ماهیچه‌های آنجا نیز به فشار و نیشگون بسیار حساس بودند؛ فرورفتنِ سوزن را کمابیش با بی‌اعتنایی تحمل می‌کرد. همین بیش‌دردیِ پوست و ماهیچه‌ها نه‌تنها در این ناحیه، بلکه کمابیش در سراسرِ هر دو پا قابلِ اثبات بود. ماهیچه‌ها شاید از پوست هم دردناک‌تر بودند؛ هر دو نوعِ دردناکی به‌وضوح در ران‌ها به بیشترین حد رسیده بود. نیروی حرکتیِ پاها را نمی‌شد اندک خواند؛ بازتاب‌ها شدتی متوسط داشتند و همه‌ی نشانه‌های دیگر غایب بودند، به‌طوری‌که مبنایی برای فرضِ ابتلای عضویِ جدّی‌تری به دست نمی‌آمد. عارضه در طولِ دو سال به‌تدریج پدید آمده بود و شدتِ آن بسیار تغییر می‌کرد.",
+          "en": "My first interview with this young woman of twenty-four years of age did not help me to make much further progress in understanding the case. She seemed intelligent and mentally normal and bore her troubles, which interfered with her social life and pleasures, with a cheerful air – the belle indifférence of a hysteric,³ I could not help thinking. She walked with the upper part of her body bent forward, but without making use of any support. Her gait was not of any recognized pathological type, and moreover was by no means strikingly bad. All that was apparent was that she complained of great pain in walking and of being quickly overcome by fatigue both in walking and in standing, and that after a short time she had to rest, which lessened the pains but did not do away with them altogether. The pain was of an indefinite character; I gathered that it was something in the nature of a painful fatigue. A fairly large, ill-defined area of the anterior surface of the right thigh was indicated as the focus of the pains, from which they most often radiated and where they reached their greatest intensity. In this area the skin and muscles were also particularly sensitive to pressure and pinching (though the prick of a needle was, if anything, met with a certain amount of unconcern). This hyperalgesia of the skin and muscles was not restricted to this area but could be observed more or less over the whole of both legs. The muscles were perhaps even more sensitive to pain than the skin; but there could be no question that the thighs were the parts most sensitive to both these kinds of pain. The motor power of the legs could not be described as small, and the reflexes were of medium strength. There were no other symptoms, so that there was no ground for suspecting the presence of any serious organic affection. The disorder had developed gradually during the previous two years and varied greatly in intensity.",
+          "trilingual": [
+            {
+              "de": "weiter",
+              "fa": "پیش‌تر",
+              "en": "further"
+            },
+            {
+              "de": "Verständnisse",
+              "fa": "فهمِ",
+              "en": "understanding"
+            },
+            {
+              "de": "Falles",
+              "fa": "مورد",
+              "en": "case"
+            },
+            {
+              "de": "vierundzwanzigjährige",
+              "fa": "بیست‌وچهارساله",
+              "en": "twenty-four"
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first"
+            },
+            {
+              "de": "intelligent",
+              "fa": "هوشمند",
+              "en": "intelligent"
+            },
+            {
+              "de": "psychisch",
+              "fa": "روانی",
+              "en": "mentally"
+            },
+            {
+              "de": "normal",
+              "fa": "بهنجار",
+              "en": "normal"
+            },
+            {
+              "de": "Leiden",
+              "deOccurrence": 1,
+              "fa": "رنجی",
+              "en": "troubles"
+            },
+            {
+              "de": "Verkehr",
+              "fa": "معاشرت",
+              "en": "social life"
+            },
+            {
+              "de": "Genuß",
+              "fa": "لذت",
+              "en": "pleasures"
+            },
+            {
+              "de": "verkümmerte",
+              "fa": "محدود",
+              "en": "interfered"
+            },
+            {
+              "de": "heiterer",
+              "fa": "شادمان",
+              "en": "cheerful"
+            },
+            {
+              "de": "Miene",
+              "fa": "چهره‌ای",
+              "en": "air"
+            },
+            {
+              "de": "belle indifférence",
+              "fa": "بی‌اعتناییِ زیبا",
+              "en": "belle indifférence"
+            },
+            {
+              "de": "Hysterischen",
+              "fa": "هیستریک",
+              "en": "hysteric"
+            },
+            {
+              "de": "ging",
+              "fa": "راه می‌رفت",
+              "en": "walked"
+            },
+            {
+              "de": "vorgebeugtem",
+              "fa": "خمیده",
+              "en": "bent forward"
+            },
+            {
+              "de": "Oberkörper",
+              "fa": "بالاتنه‌ای",
+              "en": "upper part"
+            },
+            {
+              "de": "Stütze",
+              "fa": "تکیه‌گاه",
+              "en": "support"
+            },
+            {
+              "de": "Gang",
+              "fa": "راه‌رفتنش",
+              "en": "gait"
+            },
+            {
+              "de": "pathologisch",
+              "fa": "مرضی",
+              "en": "pathological"
+            },
+            {
+              "de": "bekannten",
+              "fa": "شناخته‌شده‌ی",
+              "en": "recognized"
+            },
+            {
+              "de": "auffällig",
+              "fa": "چشمگیری",
+              "en": "strikingly"
+            },
+            {
+              "de": "schlecht",
+              "deOccurrence": 1,
+              "fa": "بد",
+              "en": "bad"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 1,
+              "fa": "دردِ",
+              "en": "pain",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Gehen",
+              "fa": "راه‌رفتن",
+              "faOccurrence": 1,
+              "en": "walking",
+              "enOccurrence": 1
+            },
+            {
+              "de": "rasch",
+              "fa": "به‌سرعت",
+              "en": "quickly"
+            },
+            {
+              "de": "Ermüdung",
+              "fa": "خستگی‌ای",
+              "en": "fatigue",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Stehen",
+              "fa": "ایستادن",
+              "en": "standing"
+            },
+            {
+              "de": "klagte",
+              "fa": "شکایت",
+              "en": "complained"
+            },
+            {
+              "de": "kurzer",
+              "fa": "کوتاه",
+              "en": "short"
+            },
+            {
+              "de": "Zeit",
+              "fa": "مدتی",
+              "en": "time"
+            },
+            {
+              "de": "Ruhe",
+              "fa": "استراحت",
+              "en": "rest"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 2,
+              "fa": "دردها",
+              "faOccurrence": 1,
+              "en": "pains",
+              "enOccurrence": 1
+            },
+            {
+              "de": "geringer",
+              "fa": "کمتر",
+              "en": "lessened"
+            },
+            {
+              "de": "Schmerz",
+              "fa": "دردْ",
+              "en": "pain",
+              "enOccurrence": 2
+            },
+            {
+              "de": "unbestimmter",
+              "fa": "نامشخص",
+              "faOccurrence": 1,
+              "en": "indefinite"
+            },
+            {
+              "de": "Natur",
+              "fa": "ماهیتی",
+              "en": "character"
+            },
+            {
+              "de": "schmerzhafte",
+              "fa": "دردناک",
+              "en": "painful"
+            },
+            {
+              "de": "Müdigkeit",
+              "fa": "خستگیِ",
+              "en": "fatigue",
+              "enOccurrence": 2
+            },
+            {
+              "de": "ziemlich",
+              "deOccurrence": 1,
+              "fa": "نسبتاً",
+              "en": "fairly"
+            },
+            {
+              "de": "große",
+              "deOccurrence": 1,
+              "fa": "بزرگ",
+              "en": "large"
+            },
+            {
+              "de": "abgegrenzte",
+              "fa": "مرزهای نامشخص",
+              "en": "ill-defined"
+            },
+            {
+              "de": "Stelle",
+              "deOccurrence": 1,
+              "fa": "ناحیه‌ای",
+              "en": "area",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vorderfläche",
+              "fa": "سطحِ پیشینِ",
+              "en": "anterior surface"
+            },
+            {
+              "de": "rechten",
+              "fa": "راست",
+              "en": "right"
+            },
+            {
+              "de": "Oberschenkels",
+              "fa": "رانِ",
+              "en": "thigh"
+            },
+            {
+              "de": "Herd",
+              "fa": "کانونِ",
+              "en": "focus"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 3,
+              "fa": "دردها",
+              "faOccurrence": 2,
+              "en": "pains",
+              "enOccurrence": 2
+            },
+            {
+              "de": "häufigsten",
+              "fa": "بیشتر",
+              "en": "most often"
+            },
+            {
+              "de": "ausgingen",
+              "fa": "منشأ",
+              "en": "radiated"
+            },
+            {
+              "de": "größte",
+              "fa": "بیشترین",
+              "faOccurrence": 1,
+              "en": "greatest"
+            },
+            {
+              "de": "Intensität",
+              "deOccurrence": 1,
+              "fa": "شدتِ",
+              "faOccurrence": 1,
+              "en": "intensity",
+              "enOccurrence": 1
+            },
+            {
+              "de": "erreichten",
+              "fa": "می‌رسید",
+              "en": "reached"
+            },
+            {
+              "de": "Haut",
+              "deOccurrence": 1,
+              "fa": "پوست",
+              "faOccurrence": 1,
+              "en": "skin",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Muskulatur",
+              "fa": "ماهیچه‌های",
+              "en": "muscles",
+              "enOccurrence": 1
+            },
+            {
+              "de": "empfindlich",
+              "fa": "حساس",
+              "en": "sensitive",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Drücken",
+              "fa": "فشار",
+              "en": "pressure"
+            },
+            {
+              "de": "Kneipen",
+              "fa": "نیشگون",
+              "en": "pinching"
+            },
+            {
+              "de": "Nadelstiche",
+              "fa": "فرورفتنِ سوزن",
+              "en": "prick"
+            },
+            {
+              "de": "gleichgültig",
+              "fa": "بی‌اعتنایی",
+              "en": "unconcern"
+            },
+            {
+              "de": "Hyperalgesie",
+              "fa": "بیش‌دردیِ",
+              "en": "hyperalgesia"
+            },
+            {
+              "de": "Haut",
+              "deOccurrence": 2,
+              "fa": "پوست",
+              "faOccurrence": 2,
+              "en": "skin",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Muskeln",
+              "deOccurrence": 1,
+              "fa": "ماهیچه‌ها",
+              "faOccurrence": 1,
+              "en": "muscles",
+              "enOccurrence": 2
+            },
+            {
+              "de": "beider",
+              "fa": "هر دو",
+              "faOccurrence": 1,
+              "en": "both",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Beine",
+              "deOccurrence": 1,
+              "fa": "پا",
+              "en": "legs",
+              "enOccurrence": 1
+            },
+            {
+              "de": "nachweisbar",
+              "fa": "قابلِ اثبات",
+              "en": "observed"
+            },
+            {
+              "de": "Muskeln",
+              "deOccurrence": 2,
+              "fa": "ماهیچه‌ها",
+              "faOccurrence": 2,
+              "en": "muscles",
+              "enOccurrence": 3
+            },
+            {
+              "de": "vielleicht",
+              "fa": "شاید",
+              "en": "perhaps"
+            },
+            {
+              "de": "Haut",
+              "deOccurrence": 3,
+              "fa": "پوست",
+              "faOccurrence": 3,
+              "en": "skin",
+              "enOccurrence": 3
+            },
+            {
+              "de": "Arten",
+              "fa": "نوعِ",
+              "en": "kinds"
+            },
+            {
+              "de": "Schmerzhaftigkeit",
+              "fa": "دردناکی",
+              "en": "pain",
+              "enOccurrence": 3
+            },
+            {
+              "de": "Oberschenkeln",
+              "fa": "ران‌ها",
+              "en": "thighs"
+            },
+            {
+              "de": "motorische",
+              "fa": "حرکتیِ",
+              "en": "motor"
+            },
+            {
+              "de": "Kraft",
+              "fa": "نیروی",
+              "en": "power"
+            },
+            {
+              "de": "Beine",
+              "deOccurrence": 2,
+              "fa": "پاها",
+              "en": "legs",
+              "enOccurrence": 2
+            },
+            {
+              "de": "gering",
+              "fa": "اندک",
+              "en": "small"
+            },
+            {
+              "de": "Reflexe",
+              "fa": "بازتاب‌ها",
+              "en": "reflexes"
+            },
+            {
+              "de": "mittlerer",
+              "fa": "متوسط",
+              "en": "medium"
+            },
+            {
+              "de": "Intensität",
+              "deOccurrence": 2,
+              "fa": "شدتی",
+              "en": "strength"
+            },
+            {
+              "de": "anderen",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌های",
+              "en": "symptoms"
+            },
+            {
+              "de": "Anhaltspunkt",
+              "fa": "مبنایی",
+              "en": "ground"
+            },
+            {
+              "de": "organischer",
+              "fa": "عضویِ",
+              "en": "organic"
+            },
+            {
+              "de": "Affektion",
+              "fa": "ابتلای",
+              "en": "affection"
+            },
+            {
+              "de": "Leiden",
+              "deOccurrence": 2,
+              "fa": "عارضه",
+              "en": "disorder"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "faOccurrence": 2,
+              "en": "two"
+            },
+            {
+              "de": "Jahren",
+              "fa": "سال",
+              "en": "years",
+              "enOccurrence": 1
+            },
+            {
+              "de": "allmählich",
+              "fa": "به‌تدریج",
+              "en": "gradually"
+            },
+            {
+              "de": "entwickelt",
+              "fa": "پدید آمده",
+              "en": "developed"
+            },
+            {
+              "de": "wechselte",
+              "fa": "تغییر",
+              "en": "varied"
+            },
+            {
+              "de": "Intensität",
+              "deOccurrence": 3,
+              "fa": "شدتِ",
+              "faOccurrence": 2,
+              "en": "intensity",
+              "enOccurrence": 2
+            },
+            {
+              "de": "viel",
+              "fa": "چندان",
+              "en": "much"
+            },
+            {
+              "de": "schien",
+              "fa": "می‌نمود",
+              "en": "seemed"
+            },
+            {
+              "de": "trug",
+              "fa": "تحمل می‌کرد",
+              "faOccurrence": 1,
+              "en": "bore"
+            },
+            {
+              "de": "ohne",
+              "fa": "بدونِ",
+              "en": "without"
+            },
+            {
+              "de": "übrigens",
+              "fa": "به‌علاوه",
+              "en": "moreover"
+            },
+            {
+              "de": "dabei",
+              "fa": "هنگامِ راه‌رفتن",
+              "faOccurrence": 2,
+              "en": "walking",
+              "enOccurrence": 2
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "faOccurrence": 1,
+              "en": "after"
+            },
+            {
+              "de": "entnehmen",
+              "fa": "دانست",
+              "en": "gathered"
+            },
+            {
+              "de": "angegeben",
+              "fa": "معرفی",
+              "en": "indicated"
+            },
+            {
+              "de": "besonders",
+              "fa": "بسیار",
+              "faOccurrence": 1,
+              "en": "particularly"
+            },
+            {
+              "de": "Stelle",
+              "deOccurrence": 2,
+              "fa": "ناحیه",
+              "en": "area",
+              "enOccurrence": 2
+            },
+            {
+              "de": "ganzen",
+              "fa": "سراسرِ",
+              "en": "whole"
+            },
+            {
+              "de": "stärksten",
+              "fa": "بیشترین",
+              "faOccurrence": 2,
+              "en": "most",
+              "enOccurrence": 2
+            },
+            {
+              "de": "ernsterer",
+              "fa": "جدّی‌تری",
+              "en": "serious"
+            },
+            {
+              "de": "sehr",
+              "fa": "بسیار",
+              "faOccurrence": 2,
+              "en": "greatly"
+            }
+          ],
+          "notes": [
+            "۳ (RSE، ص. ۱۲۰). فروید این عبارت را دوباره در مقاله‌ی «واپس‌رانی» (۱۹۱۵d) نقل می‌کند و آن را به شارکو نسبت می‌دهد: RSE، جلد ۱۴، ص. ۱۳۸."
+          ]
+        },
+        {
+          "id": "p240",
+          "originalNumber": 240,
+          "de": "Ich hatte es nicht leicht, zu einer Diagnose zu gelangen, entschloß mich aber aus zwei Gründen, der meines Kollegen beizupflichten. Fürs erste war es auffällig, wie unbestimmt alle Angaben der doch hochintelligenten Kranken über die Charaktere ihrer Schmerzen lauteten. Ein Kranker, der an organischen Schmerzen leidet, wird, wenn er nicht etwa nebenbei nervös ist, diese bestimmt und ruhig beschreiben, sie seien etwa lanzinierend, kämen in gewissen Intervallen, erstreckten sich von dieser bis zu dieser Stelle und würden nach seiner Meinung durch diese und jene Einflüsse hervorgerufen. Der Neurastheniker,¹ der seine Schmerzen beschreibt, macht dabei den Eindruck, als sei er mit einer schwierigen geistigen Arbeit beschäftigt, die weit über seine Kräfte geht. Seine Gesichtszüge sind gespannt und wie unter der Herrschaft eines peinlichen Affektes verzerrt, seine Stimme wird schriller, er ringt nach Ausdruck, weist jede Bezeichnung, die ihm der Arzt für seine Schmerzen vorschlägt, zurück, auch wenn sie sich später als unzweifelhaft passend herausstellt; er ist offenbar der Meinung, die Sprache sei zu arm, um seinen Empfindungen Worte zu leihen, diese Empfindungen selbst seien etwas Einziges, noch nicht Dagewesenes, das man gar nicht erschöpfend beschreiben könne, und darum wird er auch nicht müde, immer neue Details hinzuzufügen, und wenn er abbrechen muß, beherrscht ihn sicherlich der Eindruck, es sei ihm nicht gelungen, sich dem Arzte verständlich zu machen. Das kommt daher, daß seine Schmerzen seine ganze Aufmerksamkeit auf sich gezogen haben. Bei Frl. v. R. war das entgegengesetzte Verhalten, und man mußte daraus schließen, da sie doch den Schmerzen Bedeutung genug beilegte, daß ihre Aufmerksamkeit bei etwas anderem verweilte, wovon die Schmerzen nur ein Begleitphänomen seien, wahrscheinlich also bei Gedanken und Empfindungen, die mit den Schmerzen zusammenhingen.",
+          "fa": "رسیدن به تشخیص برایم آسان نبود، اما به دو دلیل تصمیم گرفتم با تشخیصِ همکارم موافقت کنم. نخست چشمگیر بود که همه‌ی اطلاعاتِ بیماری که با این حال بسیار هوشمند بود درباره‌ی ویژگی‌های دردهایش تا چه اندازه نامعین بودند. بیماری که از دردهای عضوی رنج می‌برد، اگر در کنارِ آن مبتلا به روان‌نژندی نباشد، دردهایش را مشخص و آرام وصف خواهد کرد: مثلاً تیرکشنده‌اند، در فواصلِ معینی می‌آیند، از این نقطه تا آن نقطه امتداد می‌یابند و به گمانش در اثرِ این یا آن تأثیر برانگیخته می‌شوند. مبتلا به نوراستنی¹ هنگامِ توصیفِ دردهایش چنین تأثری به جا می‌گذارد که گویی مشغولِ کارِ ذهنیِ دشواری است که بسیار فراتر از توانش می‌رود. خطوطِ چهره‌اش کشیده و چنان‌که گویی تحتِ سیطره‌ی عاطفه‌ای آزارنده‌اند کژ شده‌اند؛ صدایش زیرتر می‌شود، برای بیانِ آن تقلا می‌کند و هر نام‌گذاری‌ای را که پزشک برای دردهایش پیشنهاد می‌کند رد می‌کند، حتی اگر بعداً معلوم شود بی‌تردید مناسب بوده است. آشکارا بر این باور است که زبان فقیرتر از آن است که به احساس‌هایش کلماتی ببخشد؛ خودِ این احساس‌ها اموری یگانه و بی‌سابقه‌اند که به‌هیچ‌وجه نمی‌توان آن‌ها را به‌تمامی توصیف کرد. از این رو از افزودنِ مداومِ جزئیاتِ تازه خسته نمی‌شود و وقتی ناگزیر به قطعِ سخن می‌شود یقیناً این تأثر بر او چیره است که نتوانسته است خود را برای پزشک فهم‌پذیر سازد. این از آنجا ناشی می‌شود که دردهایش تمامِ توجهِ او را به خود جلب کرده‌اند. نزدِ دوشیزه فون ر. رفتارْ معکوس بود؛ و چون با وجودِ این، به دردها اهمیتِ کافی می‌داد، ناگزیر باید نتیجه می‌گرفتیم که توجهش معطوف به چیزِ دیگری مانده بود که دردها صرفاً پدیده‌ی همراهِ آن بودند، یعنی احتمالاً به افکار و احساس‌هایی که با دردها پیوند داشتند.",
+          "en": "I did not find it easy to arrive at a diagnosis, but I decided for two reasons to assent to the one proposed by my colleague [viz. that it was a case of hysteria]. In the first place I was struck by the indefiniteness of all the descriptions of the character of her pains given me by the patient, who was nevertheless a highly intelligent person. A patient suffering from organic pains will, unless he is neurotic in addition, describe them definitely and calmly. He will say, for instance, that they are shooting pains, that they occur at certain intervals, that they extend from this place to that and that they seem to him to be brought on by one thing or another. Again, when a neurasthenic¹ describes his pains, he gives an impression of being engaged on a difficult intellectual task to which his strength is quite unequal. His features are strained and distorted as though under the influence of a distressing affect. His voice grows more shrill and he struggles to find a means of expression. He rejects any description of his pains proposed by the physician, even though it may turn out afterwards to have been unquestionably apt. He is clearly of the opinion that language is too poor to find words for his sensations and that those sensations are something unique and previously unknown, of which it would be quite impossible to give an exhaustive description. For this reason he never tires of constantly adding fresh details, and when he is obliged to break off he is sure to be left with the conviction that he has not succeeded in making himself understood by the physician. All this is because his pains have attracted his whole attention to themselves. Fräulein von R. behaved in quite an opposite way; and we are driven to conclude that, since she nevertheless attached sufficient importance to her symptoms, her attention must be dwelling on something else, of which the pains were only an accessory phenomenon – probably on thoughts and feelings, therefore, which were connected with them.",
+          "trilingual": [
+            {
+              "de": "Diagnose",
+              "fa": "تشخیص",
+              "en": "diagnosis"
+            },
+            {
+              "de": "leicht",
+              "fa": "آسان",
+              "en": "easy"
+            },
+            {
+              "de": "gelangen",
+              "fa": "رسیدن",
+              "en": "arrive"
+            },
+            {
+              "de": "entschloß",
+              "fa": "تصمیم",
+              "en": "decided"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "Gründen",
+              "fa": "دلیل",
+              "en": "reasons"
+            },
+            {
+              "de": "Kollegen",
+              "fa": "همکارم",
+              "en": "colleague"
+            },
+            {
+              "de": "beizupflichten",
+              "fa": "موافقت",
+              "en": "assent"
+            },
+            {
+              "de": "erste",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "auffällig",
+              "fa": "چشمگیر",
+              "en": "struck"
+            },
+            {
+              "de": "unbestimmt",
+              "fa": "نامعین",
+              "en": "indefiniteness"
+            },
+            {
+              "de": "Angaben",
+              "fa": "اطلاعاتِ",
+              "en": "descriptions"
+            },
+            {
+              "de": "hochintelligenten",
+              "fa": "بسیار هوشمند",
+              "en": "highly intelligent"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماری",
+              "faOccurrence": 1,
+              "en": "patient",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Charaktere",
+              "fa": "ویژگی‌های",
+              "en": "character"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 1,
+              "fa": "دردهایش",
+              "faOccurrence": 1,
+              "en": "pains",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Kranker",
+              "fa": "بیماری",
+              "faOccurrence": 2,
+              "en": "patient",
+              "enOccurrence": 2
+            },
+            {
+              "de": "organischen",
+              "fa": "عضوی",
+              "en": "organic"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 2,
+              "fa": "دردهای",
+              "en": "pains",
+              "enOccurrence": 2
+            },
+            {
+              "de": "leidet",
+              "fa": "رنج می‌برد",
+              "en": "suffering"
+            },
+            {
+              "de": "bestimmt",
+              "fa": "مشخص",
+              "en": "definitely"
+            },
+            {
+              "de": "ruhig",
+              "fa": "آرام",
+              "en": "calmly"
+            },
+            {
+              "de": "beschreiben",
+              "deOccurrence": 1,
+              "fa": "وصف",
+              "en": "describe"
+            },
+            {
+              "de": "lanzinierend",
+              "fa": "تیرکشنده‌اند",
+              "en": "shooting"
+            },
+            {
+              "de": "gewissen",
+              "fa": "معینی",
+              "en": "certain"
+            },
+            {
+              "de": "Intervallen",
+              "fa": "فواصلِ",
+              "en": "intervals"
+            },
+            {
+              "de": "Stelle",
+              "fa": "نقطه",
+              "faOccurrence": 1,
+              "en": "place",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Meinung",
+              "deOccurrence": 1,
+              "fa": "گمانش",
+              "en": "seem"
+            },
+            {
+              "de": "hervorgerufen",
+              "fa": "برانگیخته",
+              "en": "brought on"
+            },
+            {
+              "de": "Neurastheniker",
+              "fa": "مبتلا به نوراستنی",
+              "en": "neurasthenic"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 3,
+              "fa": "دردهایش",
+              "faOccurrence": 2,
+              "en": "pains",
+              "enOccurrence": 3
+            },
+            {
+              "de": "beschreibt",
+              "fa": "توصیفِ",
+              "en": "describes"
+            },
+            {
+              "de": "Eindruck",
+              "deOccurrence": 1,
+              "fa": "تأثری",
+              "en": "impression"
+            },
+            {
+              "de": "schwierigen",
+              "fa": "دشواری",
+              "en": "difficult"
+            },
+            {
+              "de": "geistigen",
+              "fa": "ذهنیِ",
+              "en": "intellectual"
+            },
+            {
+              "de": "Arbeit",
+              "fa": "کارِ",
+              "en": "task"
+            },
+            {
+              "de": "Kräfte",
+              "fa": "توانش",
+              "en": "strength"
+            },
+            {
+              "de": "Gesichtszüge",
+              "fa": "خطوطِ چهره‌اش",
+              "en": "features"
+            },
+            {
+              "de": "gespannt",
+              "fa": "کشیده",
+              "en": "strained"
+            },
+            {
+              "de": "verzerrt",
+              "fa": "کژ",
+              "en": "distorted"
+            },
+            {
+              "de": "Herrschaft",
+              "fa": "سیطره‌ی",
+              "en": "influence"
+            },
+            {
+              "de": "peinlichen",
+              "fa": "آزارنده‌اند",
+              "en": "distressing"
+            },
+            {
+              "de": "Affektes",
+              "fa": "عاطفه‌ای",
+              "en": "affect"
+            },
+            {
+              "de": "Stimme",
+              "fa": "صدایش",
+              "en": "voice"
+            },
+            {
+              "de": "schriller",
+              "fa": "زیرتر",
+              "en": "shrill"
+            },
+            {
+              "de": "ringt",
+              "fa": "تقلا",
+              "en": "struggles"
+            },
+            {
+              "de": "Ausdruck",
+              "fa": "بیانِ",
+              "en": "expression"
+            },
+            {
+              "de": "Bezeichnung",
+              "fa": "نام‌گذاری‌ای",
+              "en": "description",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Arzt",
+              "fa": "پزشک",
+              "faOccurrence": 1,
+              "en": "physician",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 4,
+              "fa": "دردهایش",
+              "faOccurrence": 3,
+              "en": "pains",
+              "enOccurrence": 4
+            },
+            {
+              "de": "vorschlägt",
+              "fa": "پیشنهاد",
+              "en": "proposed",
+              "enOccurrence": 1
+            },
+            {
+              "de": "zurück",
+              "fa": "رد",
+              "en": "rejects"
+            },
+            {
+              "de": "später",
+              "fa": "بعداً",
+              "en": "afterwards"
+            },
+            {
+              "de": "unzweifelhaft",
+              "fa": "بی‌تردید",
+              "en": "unquestionably"
+            },
+            {
+              "de": "passend",
+              "fa": "مناسب",
+              "en": "apt"
+            },
+            {
+              "de": "offenbar",
+              "fa": "آشکارا",
+              "en": "clearly"
+            },
+            {
+              "de": "Meinung",
+              "deOccurrence": 2,
+              "fa": "باور",
+              "en": "opinion"
+            },
+            {
+              "de": "Sprache",
+              "fa": "زبان",
+              "en": "language"
+            },
+            {
+              "de": "arm",
+              "fa": "فقیرتر",
+              "en": "poor"
+            },
+            {
+              "de": "Empfindungen",
+              "deOccurrence": 1,
+              "fa": "احساس‌هایش",
+              "en": "sensations",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Worte",
+              "fa": "کلماتی",
+              "en": "words"
+            },
+            {
+              "de": "Empfindungen",
+              "deOccurrence": 2,
+              "fa": "احساس‌ها",
+              "en": "sensations",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Einziges",
+              "fa": "یگانه",
+              "en": "unique"
+            },
+            {
+              "de": "Dagewesenes",
+              "fa": "بی‌سابقه‌اند",
+              "en": "previously unknown"
+            },
+            {
+              "de": "erschöpfend",
+              "fa": "به‌تمامی",
+              "en": "exhaustive"
+            },
+            {
+              "de": "beschreiben",
+              "deOccurrence": 2,
+              "fa": "توصیف",
+              "en": "description",
+              "enOccurrence": 2
+            },
+            {
+              "de": "müde",
+              "fa": "خسته",
+              "en": "tires"
+            },
+            {
+              "de": "neue",
+              "fa": "تازه",
+              "en": "fresh"
+            },
+            {
+              "de": "Details",
+              "fa": "جزئیاتِ",
+              "en": "details"
+            },
+            {
+              "de": "hinzuzufügen",
+              "fa": "افزودنِ",
+              "en": "adding"
+            },
+            {
+              "de": "abbrechen",
+              "fa": "قطعِ",
+              "en": "break off"
+            },
+            {
+              "de": "muß",
+              "fa": "ناگزیر",
+              "faOccurrence": 1,
+              "en": "obliged"
+            },
+            {
+              "de": "sicherlich",
+              "fa": "یقیناً",
+              "en": "sure"
+            },
+            {
+              "de": "Eindruck",
+              "deOccurrence": 2,
+              "fa": "تأثر",
+              "en": "conviction"
+            },
+            {
+              "de": "Arzte",
+              "fa": "پزشک",
+              "faOccurrence": 2,
+              "en": "physician",
+              "enOccurrence": 2
+            },
+            {
+              "de": "verständlich",
+              "fa": "فهم‌پذیر",
+              "en": "understood"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 5,
+              "fa": "دردهایش",
+              "faOccurrence": 4,
+              "en": "pains",
+              "enOccurrence": 5
+            },
+            {
+              "de": "ganze",
+              "fa": "تمامِ",
+              "en": "whole"
+            },
+            {
+              "de": "Aufmerksamkeit",
+              "deOccurrence": 1,
+              "fa": "توجهِ",
+              "en": "attention",
+              "enOccurrence": 1
+            },
+            {
+              "de": "gezogen",
+              "fa": "جلب",
+              "en": "attracted"
+            },
+            {
+              "de": "entgegengesetzte",
+              "fa": "معکوس",
+              "en": "opposite"
+            },
+            {
+              "de": "Verhalten",
+              "fa": "رفتارْ",
+              "en": "behaved"
+            },
+            {
+              "de": "schließen",
+              "fa": "نتیجه",
+              "en": "conclude"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 6,
+              "fa": "دردها",
+              "faOccurrence": 1,
+              "en": "symptoms"
+            },
+            {
+              "de": "Bedeutung",
+              "fa": "اهمیتِ",
+              "en": "importance"
+            },
+            {
+              "de": "genug",
+              "fa": "کافی",
+              "en": "sufficient"
+            },
+            {
+              "de": "Aufmerksamkeit",
+              "deOccurrence": 2,
+              "fa": "توجهش",
+              "en": "attention",
+              "enOccurrence": 2
+            },
+            {
+              "de": "verweilte",
+              "fa": "مانده",
+              "en": "dwelling"
+            },
+            {
+              "de": "anderem",
+              "fa": "دیگری",
+              "en": "else"
+            },
+            {
+              "de": "Schmerzen",
+              "deOccurrence": 7,
+              "fa": "دردها",
+              "faOccurrence": 2,
+              "en": "pains",
+              "enOccurrence": 6
+            },
+            {
+              "de": "Begleitphänomen",
+              "fa": "پدیده‌ی همراهِ",
+              "en": "accessory phenomenon"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "احتمالاً",
+              "en": "probably"
+            },
+            {
+              "de": "Gedanken",
+              "fa": "افکار",
+              "en": "thoughts"
+            },
+            {
+              "de": "Empfindungen",
+              "deOccurrence": 3,
+              "fa": "احساس‌هایی",
+              "en": "feelings"
+            },
+            {
+              "de": "zusammenhingen",
+              "fa": "پیوند",
+              "en": "connected"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but"
+            },
+            {
+              "de": "lauteten",
+              "fa": "بودند",
+              "faOccurrence": 1,
+              "en": "given"
+            },
+            {
+              "de": "nebenbei",
+              "fa": "در کنارِ آن",
+              "en": "in addition"
+            },
+            {
+              "de": "kämen",
+              "fa": "می‌آیند",
+              "en": "occur"
+            },
+            {
+              "de": "erstreckten",
+              "fa": "امتداد می‌یابند",
+              "en": "extend"
+            },
+            {
+              "de": "dabei",
+              "fa": "هنگامِ",
+              "en": "when",
+              "enOccurrence": 1
+            },
+            {
+              "de": "beschäftigt",
+              "fa": "مشغولِ",
+              "en": "engaged"
+            },
+            {
+              "de": "jede",
+              "fa": "هر",
+              "en": "any"
+            },
+            {
+              "de": "auch wenn",
+              "fa": "حتی اگر",
+              "en": "even though"
+            },
+            {
+              "de": "herausstellt",
+              "fa": "معلوم شود",
+              "en": "turn out"
+            },
+            {
+              "de": "immer",
+              "fa": "مداومِ",
+              "en": "constantly"
+            },
+            {
+              "de": "etwas",
+              "deOccurrence": 1,
+              "fa": "چیزِ",
+              "en": "something",
+              "enOccurrence": 1
+            },
+            {
+              "de": "nur",
+              "fa": "صرفاً",
+              "en": "only"
+            },
+            {
+              "de": "beilegte",
+              "fa": "می‌داد",
+              "en": "attached"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۱۹۷؛ RSE، ص. ۱۲۱). (خودبیمارانگار، فردِ مبتلا به روان‌نژندیِ دلهره.) [پرانتز از خودِ مؤلف است.]"
+          ]
+        },
+        {
+          "id": "p241",
+          "originalNumber": 241,
+          "de": "Noch mehr bestimmend für die Auffassung der Schmerzen mußte aber ein zweites Moment sein. Wenn man eine schmerzhafte Stelle bei einem organisch Kranken oder einem Neurastheniker reizt, so zeigt dessen Physiognomie den unvermischten Ausdruck des Unbehagens oder des physischen Schmerzes; der Kranke zuckt ferner zusammen, entzieht sich der Untersuchung, wehrt ab. Wenn man aber bei Frl. v. R. die hyperalgische Haut und Muskulatur der Beine kneipte oder drückte, so nahm ihr Gesicht einen eigentümlichen Ausdruck an, eher den der Lust als des Schmerzes, sie schrie auf — ich mußte denken, etwa wie bei einem wollüstigen Kitzel, — ihr Gesicht rötete sich, sie warf den Kopf zurück, schloß die Augen, der Rumpf bog sich nach rückwärts, das alles war nicht sehr grob, aber doch deutlich ausgeprägt und ließ sich nur mit der Auffassung vereinigen, das Leiden sei eine Hysterie, und die Reizung habe eine hysterische Zone betroffen.",
+          "fa": "اما عاملِ دومی می‌بایست در برداشتِ ما از دردها تعیین‌کننده‌تر باشد. اگر موضعِ دردناکی را در بیمارِ مبتلا به عارضه‌ی عضوی یا مبتلا به نوراستنی تحریک کنیم، سیمای او بیانِ خالصِ ناراحتی یا دردِ جسمانی را نشان می‌دهد؛ بیمار همچنین از جا می‌پرد، خود را از معاینه کنار می‌کشد و دفاع می‌کند. اما هنگامی که پوست و ماهیچه‌های بیش‌دردِ پاهای دوشیزه فون ر. را نیشگون می‌گرفتیم یا می‌فشردیم، چهره‌اش بیانِ ویژه‌ای به خود می‌گرفت که بیشتر بیانِ لذت بود تا درد؛ فریاد می‌زد ـ ناگزیر به قلقلکی شهوانی می‌اندیشیدم ـ چهره‌اش سرخ می‌شد، سرش را به عقب می‌انداخت، چشم‌ها را می‌بست و تنه‌اش به عقب خم می‌شد. همه‌ی این‌ها بسیار اغراق‌آمیز نبود، اما آشکارا نمود داشت و تنها با این برداشت سازگار بود که عارضه‌اش هیستری است و تحریک به ناحیه‌ای هیستریک برخورد کرده است.¹",
+          "en": "But there is a second factor which is even more decisively in favour of this view [Auffassung] of the pains. If one stimulates an area sensitive to pain in someone with an organic illness or in a neurasthenic, the patient’s face takes on an expression of discomfort or physical pain. Moreover, he flinches and draws back from the examination and resists it. In the case of Fräulein von R., however, if one pressed or pinched the hyperalgesic skin and muscles of her legs, her face assumed a peculiar expression, which was one of pleasure [Lust] rather than pain. She cried out – and I could not help thinking that it was as though she was having a voluptuous tickling sensation – her face flushed, she threw back her head and shut her eyes and her body bent backwards. None of this was very exaggerated but it was distinctly noticeable, and it could only be reconciled with the view that her disorder was hysterical, and that the stimulation had touched upon a hysterogenic¹ zone.",
+          "trilingual": [
+            {
+              "de": "bestimmend",
+              "fa": "تعیین‌کننده‌تر",
+              "en": "decisively"
+            },
+            {
+              "de": "Auffassung",
+              "deOccurrence": 1,
+              "fa": "برداشتِ",
+              "en": "view",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردها",
+              "en": "pains"
+            },
+            {
+              "de": "zweites",
+              "fa": "دومی",
+              "en": "second"
+            },
+            {
+              "de": "Moment",
+              "fa": "عاملِ",
+              "en": "factor"
+            },
+            {
+              "de": "schmerzhafte",
+              "fa": "دردناکی",
+              "en": "sensitive to pain"
+            },
+            {
+              "de": "Stelle",
+              "fa": "موضعِ",
+              "en": "area"
+            },
+            {
+              "de": "organisch",
+              "fa": "عضوی",
+              "en": "organic"
+            },
+            {
+              "de": "Neurastheniker",
+              "fa": "مبتلا به نوراستنی",
+              "en": "neurasthenic"
+            },
+            {
+              "de": "reizt",
+              "fa": "تحریک کنیم",
+              "en": "stimulates"
+            },
+            {
+              "de": "Physiognomie",
+              "fa": "سیمای",
+              "en": "face",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ausdruck",
+              "deOccurrence": 1,
+              "fa": "بیانِ",
+              "faOccurrence": 1,
+              "en": "expression",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Unbehagens",
+              "fa": "ناراحتی",
+              "en": "discomfort"
+            },
+            {
+              "de": "physischen",
+              "fa": "جسمانی",
+              "en": "physical"
+            },
+            {
+              "de": "Schmerzes",
+              "deOccurrence": 1,
+              "fa": "دردِ",
+              "en": "pain",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Untersuchung",
+              "fa": "معاینه",
+              "en": "examination"
+            },
+            {
+              "de": "wehrt ab",
+              "fa": "دفاع می‌کند",
+              "en": "resists"
+            },
+            {
+              "de": "hyperalgische",
+              "fa": "بیش‌دردِ",
+              "en": "hyperalgesic"
+            },
+            {
+              "de": "Haut",
+              "fa": "پوست",
+              "en": "skin"
+            },
+            {
+              "de": "Muskulatur",
+              "fa": "ماهیچه‌های",
+              "en": "muscles"
+            },
+            {
+              "de": "Beine",
+              "fa": "پاهای",
+              "en": "legs"
+            },
+            {
+              "de": "kneipte",
+              "fa": "نیشگون",
+              "en": "pinched"
+            },
+            {
+              "de": "drückte",
+              "fa": "می‌فشردیم",
+              "en": "pressed"
+            },
+            {
+              "de": "Gesicht",
+              "deOccurrence": 1,
+              "fa": "چهره‌اش",
+              "faOccurrence": 1,
+              "en": "face",
+              "enOccurrence": 2
+            },
+            {
+              "de": "eigentümlichen",
+              "fa": "ویژه‌ای",
+              "en": "peculiar"
+            },
+            {
+              "de": "Ausdruck",
+              "deOccurrence": 2,
+              "fa": "بیانِ",
+              "faOccurrence": 2,
+              "en": "expression",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Lust",
+              "fa": "لذت",
+              "en": "pleasure"
+            },
+            {
+              "de": "Schmerzes",
+              "deOccurrence": 2,
+              "fa": "درد",
+              "en": "pain",
+              "enOccurrence": 3
+            },
+            {
+              "de": "schrie",
+              "fa": "فریاد",
+              "en": "cried out"
+            },
+            {
+              "de": "wollüstigen",
+              "fa": "شهوانی",
+              "en": "voluptuous"
+            },
+            {
+              "de": "Kitzel",
+              "fa": "قلقلکی",
+              "en": "tickling"
+            },
+            {
+              "de": "Gesicht",
+              "deOccurrence": 2,
+              "fa": "چهره‌اش",
+              "faOccurrence": 2,
+              "en": "face",
+              "enOccurrence": 3
+            },
+            {
+              "de": "rötete",
+              "fa": "سرخ",
+              "en": "flushed"
+            },
+            {
+              "de": "Kopf",
+              "fa": "سرش",
+              "en": "head"
+            },
+            {
+              "de": "zurück",
+              "fa": "عقب",
+              "faOccurrence": 1,
+              "en": "back",
+              "enOccurrence": 1
+            },
+            {
+              "de": "schloß",
+              "fa": "می‌بست",
+              "en": "shut"
+            },
+            {
+              "de": "Augen",
+              "fa": "چشم‌ها",
+              "en": "eyes"
+            },
+            {
+              "de": "Rumpf",
+              "fa": "تنه‌اش",
+              "en": "body"
+            },
+            {
+              "de": "bog",
+              "fa": "خم",
+              "en": "bent"
+            },
+            {
+              "de": "rückwärts",
+              "fa": "عقب",
+              "faOccurrence": 2,
+              "en": "backwards"
+            },
+            {
+              "de": "grob",
+              "fa": "اغراق‌آمیز",
+              "en": "exaggerated"
+            },
+            {
+              "de": "deutlich",
+              "fa": "آشکارا",
+              "en": "distinctly"
+            },
+            {
+              "de": "ausgeprägt",
+              "fa": "نمود",
+              "en": "noticeable"
+            },
+            {
+              "de": "Auffassung",
+              "deOccurrence": 2,
+              "fa": "برداشت",
+              "en": "view",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Leiden",
+              "fa": "عارضه‌اش",
+              "en": "disorder"
+            },
+            {
+              "de": "Reizung",
+              "fa": "تحریک",
+              "faOccurrence": 2,
+              "en": "stimulation"
+            },
+            {
+              "de": "Zone",
+              "fa": "ناحیه‌ای",
+              "en": "zone"
+            },
+            {
+              "de": "betroffen",
+              "fa": "برخورد",
+              "en": "touched upon"
+            },
+            {
+              "de": "Wenn",
+              "deOccurrence": 1,
+              "fa": "اگر",
+              "en": "If"
+            },
+            {
+              "de": "ferner",
+              "fa": "همچنین",
+              "en": "Moreover"
+            },
+            {
+              "de": "eher",
+              "fa": "بیشتر",
+              "en": "rather"
+            },
+            {
+              "de": "nicht sehr",
+              "fa": "بسیار",
+              "en": "very"
+            },
+            {
+              "de": "vereinigen",
+              "fa": "سازگار",
+              "en": "reconciled"
+            },
+            {
+              "de": "nur",
+              "fa": "تنها",
+              "en": "only"
+            }
+          ],
+          "notes": [
+            "۱ (RSE، ص. ۱۲۲). در چاپِ نخست «هیستری‌زا» آمده است. همه‌ی چاپ‌های بعدی، بی‌تردید به‌اشتباه، «هیستریک» آورده‌اند."
+          ]
+        },
+        {
+          "id": "p242",
+          "originalNumber": 242,
+          "de": "Die Miene paßte nicht zum Schmerze, den das Kneipen der Muskeln und Haut angeblich erregte, wahrscheinlich stimmte sie besser zum Inhalte der Gedanken, die hinter diesem Schmerze steckten und die man in der Kranken durch Reizung der ihnen assoziierten Körperstellen weckte. Ich hatte ähnlich bedeutungsvolle Mienen bei Reizung hyperalgischer Zonen wiederholt in sicheren Fällen von Hysterie beobachtet; die anderen Gebärden entsprachen offenbar der leichtesten Andeutung eines hysterischen Anfalles.",
+          "fa": "بیانِ چهره با دردی که ظاهراً نیشگونِ ماهیچه‌ها و پوست برمی‌انگیخت سازگار نبود؛ احتمالاً بیشتر با محتوای افکاری سازگار بود که پشتِ این درد نهفته بودند و با تحریکِ مواضعِ بدنیِ تداعی‌شده با آن افکار در بیمار بیدار می‌شدند. بارها در مواردِ قطعیِ هیستری، هنگامِ تحریکِ نواحیِ بیش‌درد، بیان‌های چهره‌ی به‌همین‌اندازه معنادار را مشاهده کرده بودم؛ حرکاتِ دیگر آشکارا با خفیف‌ترین نمودِ یک حمله‌ی هیستریک متناظر بودند.",
+          "en": "Her expression of face did not fit in with the pain which was ostensibly set up by the pinching of her muscles and skin; it was probably more in harmony with the subject matter of the thoughts which lay concealed behind the pain and which had been aroused in her by the stimulation of the parts of the body associated with those thoughts. I had repeatedly observed expressions of similar significance in undoubted cases of hysteria, when a stimulus was applied to their hyperalgesic zones. Her other gestures were evidently very slight hints of a hysterical attack.",
+          "trilingual": [
+            {
+              "de": "Miene",
+              "fa": "بیانِ چهره",
+              "en": "expression of face"
+            },
+            {
+              "de": "paßte",
+              "fa": "سازگار",
+              "faOccurrence": 1,
+              "en": "fit"
+            },
+            {
+              "de": "Schmerze",
+              "deOccurrence": 1,
+              "fa": "دردی",
+              "en": "pain",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Kneipen",
+              "fa": "نیشگونِ",
+              "en": "pinching"
+            },
+            {
+              "de": "Muskeln",
+              "fa": "ماهیچه‌ها",
+              "en": "muscles"
+            },
+            {
+              "de": "Haut",
+              "fa": "پوست",
+              "en": "skin"
+            },
+            {
+              "de": "angeblich",
+              "fa": "ظاهراً",
+              "en": "ostensibly"
+            },
+            {
+              "de": "erregte",
+              "fa": "برمی‌انگیخت",
+              "en": "set up"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "احتمالاً",
+              "en": "probably"
+            },
+            {
+              "de": "besser",
+              "fa": "بیشتر",
+              "en": "more"
+            },
+            {
+              "de": "Inhalte",
+              "fa": "محتوای",
+              "en": "subject matter"
+            },
+            {
+              "de": "Gedanken",
+              "fa": "افکاری",
+              "en": "thoughts",
+              "enOccurrence": 1
+            },
+            {
+              "de": "hinter",
+              "fa": "پشتِ",
+              "en": "behind"
+            },
+            {
+              "de": "Schmerze",
+              "deOccurrence": 2,
+              "fa": "درد",
+              "en": "pain",
+              "enOccurrence": 2
+            },
+            {
+              "de": "steckten",
+              "fa": "نهفته",
+              "en": "concealed"
+            },
+            {
+              "de": "Reizung",
+              "deOccurrence": 1,
+              "fa": "تحریکِ",
+              "faOccurrence": 1,
+              "en": "stimulation"
+            },
+            {
+              "de": "assoziierten",
+              "fa": "تداعی‌شده",
+              "en": "associated"
+            },
+            {
+              "de": "Körperstellen",
+              "fa": "مواضعِ بدنیِ",
+              "en": "parts of the body"
+            },
+            {
+              "de": "weckte",
+              "fa": "بیدار",
+              "en": "aroused"
+            },
+            {
+              "de": "ähnlich",
+              "fa": "به‌همین‌اندازه",
+              "en": "similar"
+            },
+            {
+              "de": "bedeutungsvolle",
+              "fa": "معنادار",
+              "en": "significance"
+            },
+            {
+              "de": "Mienen",
+              "fa": "بیان‌های چهره‌ی",
+              "en": "expressions"
+            },
+            {
+              "de": "Reizung",
+              "deOccurrence": 2,
+              "fa": "تحریکِ",
+              "faOccurrence": 2,
+              "en": "stimulus"
+            },
+            {
+              "de": "hyperalgischer",
+              "fa": "بیش‌درد",
+              "en": "hyperalgesic"
+            },
+            {
+              "de": "Zonen",
+              "fa": "نواحیِ",
+              "en": "zones"
+            },
+            {
+              "de": "wiederholt",
+              "fa": "بارها",
+              "en": "repeatedly"
+            },
+            {
+              "de": "sicheren",
+              "fa": "قطعیِ",
+              "en": "undoubted"
+            },
+            {
+              "de": "Fällen",
+              "fa": "مواردِ",
+              "en": "cases"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "beobachtet",
+              "fa": "مشاهده",
+              "en": "observed"
+            },
+            {
+              "de": "anderen",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "Gebärden",
+              "fa": "حرکاتِ",
+              "en": "gestures"
+            },
+            {
+              "de": "offenbar",
+              "fa": "آشکارا",
+              "en": "evidently"
+            },
+            {
+              "de": "leichtesten",
+              "fa": "خفیف‌ترین",
+              "en": "slight"
+            },
+            {
+              "de": "Andeutung",
+              "fa": "نمودِ",
+              "en": "hints"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Anfalles",
+              "fa": "حمله‌ی",
+              "en": "attack"
+            },
+            {
+              "de": "in der Kranken",
+              "fa": "در بیمار",
+              "en": "in her"
+            },
+            {
+              "de": "stimmte",
+              "fa": "سازگار",
+              "faOccurrence": 2,
+              "en": "harmony"
+            }
+          ]
+        },
+        {
+          "id": "p243",
+          "originalNumber": 243,
+          "de": "Für die ungewöhnliche Lokalisation der hysterogenen Zone ergab sich zunächst keine Aufklärung. Daß die Hyperalgesie hauptsächlich die Muskulatur betraf, gab auch zu denken. Das häufigste Leiden, welches die diffuse und lokale Druckempfindlichkeit der Muskeln verschuldet, ist die rheumatische Infiltration derselben, der gemeine chronische Muskelrheumatismus, von dessen Eignung, nervöse Affektionen vorzutäuschen, ich bereits gesprochen habe. Die Konsistenz der schmerzhaften Muskeln bei Frl. v. R. widersprach dieser Annahme nicht, es fanden sich vielfältig harte Stränge in den Muskelmassen, die auch besonders empfindlich schienen. Wahrscheinlich lag also eine im angegebenen Sinne organische Veränderung der Muskeln vor, an welche sich die Neurose anlehnte, und deren Bedeutung die Neurose übertrieben groß erscheinen ließ.",
+          "fa": "برای مکان‌یابیِ نامعمولِ ناحیه‌ی هیستری‌زا در آغاز توضیحی به دست نیامد. اینکه بیش‌دردی عمدتاً ماهیچه‌ها را درگیر کرده بود نیز تأمل‌برانگیز بود. شایع‌ترین عارضه‌ای که موجبِ حساسیتِ منتشر و موضعیِ ماهیچه‌ها به فشار می‌شود، ارتشاحِ روماتیسمیِ آن‌هاست، یعنی روماتیسمِ مزمنِ معمولِ ماهیچه‌ای که پیش‌تر درباره‌ی استعدادش برای وانمودکردنِ ابتلاهای عصبی سخن گفتم. قوامِ ماهیچه‌های دردناکِ دوشیزه فون ر. با این فرض ناسازگار نبود؛ در توده‌های ماهیچه‌ای رشته‌های سختِ متعددی یافت می‌شدند که به‌ویژه حساس نیز می‌نمودند. بنابراین احتمالاً تغییری عضوی در ماهیچه‌ها، به معنایی که ذکر شد، وجود داشت که روان‌نژندی بر آن تکیه می‌کرد و اهمیتِ آن را بیش‌ازاندازه بزرگ جلوه می‌داد.",
+          "en": "To begin with there was no explanation of the unusual localization of her hysterogenic zone. The fact that the hyperalgesia mainly affected the muscles also gave food for thought. The disorder which is most usually responsible for diffuse and local sensitivity to pressure in the muscles is a rheumatic infiltration of those muscles – common chronic muscular rheumatism. I have already [p. 63 n.¹ above] spoken of its tendency to simulate nervous affections. This possibility was not contradicted by the consistency of the patient’s hyperalgesic muscles. There were numerous hard fibres in the muscular substance, and these seemed to be especially sensitive. Thus it was probable that an organic change in the muscles of the kind indicated was present and that the neurosis attached itself to this and made it seem of exaggerated importance.",
+          "trilingual": [
+            {
+              "de": "ungewöhnliche",
+              "fa": "نامعمولِ",
+              "en": "unusual"
+            },
+            {
+              "de": "Lokalisation",
+              "fa": "مکان‌یابیِ",
+              "en": "localization"
+            },
+            {
+              "de": "hysterogenen",
+              "fa": "هیستری‌زا",
+              "en": "hysterogenic"
+            },
+            {
+              "de": "Zone",
+              "fa": "ناحیه‌ی",
+              "en": "zone"
+            },
+            {
+              "de": "zunächst",
+              "fa": "در آغاز",
+              "en": "To begin with"
+            },
+            {
+              "de": "Aufklärung",
+              "fa": "توضیحی",
+              "en": "explanation"
+            },
+            {
+              "de": "Hyperalgesie",
+              "fa": "بیش‌دردی",
+              "en": "hyperalgesia"
+            },
+            {
+              "de": "hauptsächlich",
+              "fa": "عمدتاً",
+              "en": "mainly"
+            },
+            {
+              "de": "Muskulatur",
+              "fa": "ماهیچه‌ها",
+              "faOccurrence": 1,
+              "en": "muscles",
+              "enOccurrence": 1
+            },
+            {
+              "de": "betraf",
+              "fa": "درگیر",
+              "en": "affected"
+            },
+            {
+              "de": "denken",
+              "fa": "تأمل‌برانگیز",
+              "en": "thought"
+            },
+            {
+              "de": "häufigste",
+              "fa": "شایع‌ترین",
+              "en": "most usually"
+            },
+            {
+              "de": "Leiden",
+              "fa": "عارضه‌ای",
+              "en": "disorder"
+            },
+            {
+              "de": "diffuse",
+              "fa": "منتشر",
+              "en": "diffuse"
+            },
+            {
+              "de": "lokale",
+              "fa": "موضعیِ",
+              "en": "local"
+            },
+            {
+              "de": "Druckempfindlichkeit",
+              "fa": "حساسیتِ",
+              "en": "sensitivity"
+            },
+            {
+              "de": "Muskeln",
+              "deOccurrence": 1,
+              "fa": "ماهیچه‌ها",
+              "faOccurrence": 2,
+              "en": "muscles",
+              "enOccurrence": 2
+            },
+            {
+              "de": "rheumatische",
+              "fa": "روماتیسمیِ",
+              "en": "rheumatic"
+            },
+            {
+              "de": "Infiltration",
+              "fa": "ارتشاحِ",
+              "en": "infiltration"
+            },
+            {
+              "de": "gemeine",
+              "fa": "معمولِ",
+              "en": "common"
+            },
+            {
+              "de": "chronische",
+              "fa": "مزمنِ",
+              "en": "chronic"
+            },
+            {
+              "de": "Muskelrheumatismus",
+              "fa": "روماتیسمِ",
+              "en": "rheumatism"
+            },
+            {
+              "de": "Eignung",
+              "fa": "استعدادش",
+              "en": "tendency"
+            },
+            {
+              "de": "nervöse",
+              "fa": "عصبی",
+              "en": "nervous"
+            },
+            {
+              "de": "Affektionen",
+              "fa": "ابتلاهای",
+              "en": "affections"
+            },
+            {
+              "de": "vorzutäuschen",
+              "fa": "وانمودکردنِ",
+              "en": "simulate"
+            },
+            {
+              "de": "bereits",
+              "fa": "پیش‌تر",
+              "en": "already"
+            },
+            {
+              "de": "gesprochen",
+              "fa": "سخن گفتم",
+              "en": "spoken"
+            },
+            {
+              "de": "Konsistenz",
+              "fa": "قوامِ",
+              "en": "consistency"
+            },
+            {
+              "de": "Muskeln",
+              "deOccurrence": 2,
+              "fa": "ماهیچه‌های",
+              "en": "muscles",
+              "enOccurrence": 3
+            },
+            {
+              "de": "Annahme",
+              "fa": "فرض",
+              "en": "possibility"
+            },
+            {
+              "de": "harte",
+              "fa": "سختِ",
+              "en": "hard"
+            },
+            {
+              "de": "Stränge",
+              "fa": "رشته‌های",
+              "en": "fibres"
+            },
+            {
+              "de": "Muskelmassen",
+              "fa": "توده‌های ماهیچه‌ای",
+              "en": "muscular substance"
+            },
+            {
+              "de": "besonders",
+              "fa": "به‌ویژه",
+              "en": "especially"
+            },
+            {
+              "de": "empfindlich",
+              "fa": "حساس",
+              "en": "sensitive"
+            },
+            {
+              "de": "schienen",
+              "fa": "می‌نمودند",
+              "en": "seemed"
+            },
+            {
+              "de": "Wahrscheinlich",
+              "fa": "احتمالاً",
+              "en": "probable"
+            },
+            {
+              "de": "organische",
+              "fa": "عضوی",
+              "en": "organic"
+            },
+            {
+              "de": "Veränderung",
+              "fa": "تغییری",
+              "en": "change"
+            },
+            {
+              "de": "Muskeln",
+              "deOccurrence": 3,
+              "fa": "ماهیچه‌ها",
+              "faOccurrence": 3,
+              "en": "muscles",
+              "enOccurrence": 4
+            },
+            {
+              "de": "Neurose",
+              "deOccurrence": 1,
+              "fa": "روان‌نژندی",
+              "en": "neurosis"
+            },
+            {
+              "de": "anlehnte",
+              "fa": "تکیه",
+              "en": "attached"
+            },
+            {
+              "de": "Bedeutung",
+              "fa": "اهمیتِ",
+              "en": "importance"
+            },
+            {
+              "de": "übertrieben",
+              "fa": "بیش‌ازاندازه",
+              "en": "exaggerated"
+            },
+            {
+              "de": "auch",
+              "deOccurrence": 1,
+              "fa": "نیز",
+              "faOccurrence": 1,
+              "en": "also"
+            },
+            {
+              "de": "widersprach",
+              "fa": "ناسازگار",
+              "en": "contradicted"
+            },
+            {
+              "de": "vielfältig",
+              "fa": "متعددی",
+              "en": "numerous"
+            },
+            {
+              "de": "also",
+              "fa": "بنابراین",
+              "en": "Thus"
+            },
+            {
+              "de": "vor",
+              "fa": "وجود داشت",
+              "en": "present"
+            }
+          ]
+        },
+        {
+          "id": "p244",
+          "originalNumber": 244,
+          "de": "Die Therapie ging auch von einer derartigen Voraussetzung eines gemischten Leidens aus. Wir empfahlen Fortsetzung einer systematischen Knetung und Faradisierung der empfindlichen Muskeln ohne Rücksicht auf den dadurch entstehenden Schmerz, und ich behielt mir die Behandlung der Beine mit starken Franklinschen Funkenentladungen vor, um mit der Kranken in Verkehr bleiben zu können. Ihre Frage, ob sie sich zum Gehen zwingen solle, beantworteten wir mit entschiedenem Ja.",
+          "fa": "درمان نیز از همین پیش‌فرضِ عارضه‌ای مختلط آغاز شد. توصیه کردیم مالشِ منظم و فارادی‌سازیِ ماهیچه‌های حساس، بدونِ ملاحظه‌ی دردِ ناشی از آن، ادامه یابد؛ و درمانِ پاها با تخلیه‌های شدیدِ جرقه‌ایِ فرانکلین را برای خود حفظ کردم تا بتوانم با بیمار در تماس بمانم. به پرسشِ او که آیا باید خود را به راه‌رفتن وادارد، با قاطعیت پاسخِ مثبت دادیم.",
+          "en": "Treatment proceeded on the assumption that the disorder was of this mixed kind. We recommended the continuation of systematic kneading and faradization of the sensitive muscles, regardless of the resulting pain, and I reserved to myself treatment of her legs with high-tension electric currents, in order to be able to keep in touch with her. Her question whether she should force herself to walk was answered with a decided ‘yes’.",
+          "trilingual": [
+            {
+              "de": "Therapie",
+              "fa": "درمان",
+              "en": "Treatment"
+            },
+            {
+              "de": "Voraussetzung",
+              "fa": "پیش‌فرضِ",
+              "en": "assumption"
+            },
+            {
+              "de": "gemischten",
+              "fa": "مختلط",
+              "en": "mixed"
+            },
+            {
+              "de": "Leidens",
+              "fa": "عارضه‌ای",
+              "en": "disorder"
+            },
+            {
+              "de": "empfahlen",
+              "fa": "توصیه",
+              "en": "recommended"
+            },
+            {
+              "de": "Fortsetzung",
+              "fa": "ادامه",
+              "en": "continuation"
+            },
+            {
+              "de": "systematischen",
+              "fa": "منظم",
+              "en": "systematic"
+            },
+            {
+              "de": "Knetung",
+              "fa": "مالشِ",
+              "en": "kneading"
+            },
+            {
+              "de": "Faradisierung",
+              "fa": "فارادی‌سازیِ",
+              "en": "faradization"
+            },
+            {
+              "de": "empfindlichen",
+              "fa": "حساس",
+              "en": "sensitive"
+            },
+            {
+              "de": "Muskeln",
+              "fa": "ماهیچه‌های",
+              "en": "muscles"
+            },
+            {
+              "de": "entstehenden",
+              "fa": "ناشی",
+              "en": "resulting"
+            },
+            {
+              "de": "Schmerz",
+              "fa": "دردِ",
+              "en": "pain"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمانِ",
+              "en": "treatment"
+            },
+            {
+              "de": "Beine",
+              "fa": "پاها",
+              "en": "legs"
+            },
+            {
+              "de": "Verkehr",
+              "fa": "تماس",
+              "en": "touch"
+            },
+            {
+              "de": "Frage",
+              "fa": "پرسشِ",
+              "en": "question"
+            },
+            {
+              "de": "Gehen",
+              "fa": "راه‌رفتن",
+              "en": "walk"
+            },
+            {
+              "de": "zwingen",
+              "fa": "وادارد",
+              "en": "force"
+            },
+            {
+              "de": "beantworteten",
+              "fa": "پاسخِ",
+              "en": "answered"
+            },
+            {
+              "de": "entschiedenem",
+              "fa": "قاطعیت",
+              "en": "decided"
+            },
+            {
+              "de": "Ja",
+              "fa": "مثبت",
+              "en": "yes"
+            },
+            {
+              "de": "ohne Rücksicht",
+              "fa": "بدونِ ملاحظه‌ی",
+              "en": "regardless"
+            },
+            {
+              "de": "starken",
+              "fa": "شدیدِ",
+              "en": "high-tension"
+            },
+            {
+              "de": "bleiben",
+              "fa": "بمانم",
+              "en": "keep"
+            },
+            {
+              "de": "ob",
+              "fa": "آیا",
+              "en": "whether"
+            }
+          ]
+        },
+        {
+          "id": "p245",
+          "originalNumber": 245,
+          "de": "Wir erzielten so eine leichte Besserung. Ganz besonders schien sie sich für die schmerzhaften Schläge der Influenzmaschine zu erwärmen, und je stärker diese waren, desto mehr schienen sie die eigenen Schmerzen der Kranken zurückzudrängen. Mein Kollege bereitete unterdes den Boden für eine psychische Behandlung vor, und als ich nach vierwöchentlicher Scheinbehandlung eine solche vorschlug und der Kranken einige Aufschlüsse über das Verfahren und seine Wirkungsweise gab, fand ich rasches Verständnis und nur geringen Widerstand.",
+          "fa": "بدین‌سان به بهبودیِ اندکی دست یافتیم. به‌ویژه به نظر می‌رسید به ضربه‌های دردناکِ دستگاهِ القای الکتریکی علاقه‌مند شده است و هرچه آن ضربه‌ها شدیدتر بودند به نظر می‌رسید دردهای خودِ بیمار را بیشتر به عقب می‌رانند. همکارم در این اثنا زمینه را برای درمانی روانی مهیا می‌کرد؛ و هنگامی که پس از چهار هفته درمانِ ظاهری چنین درمانی پیشنهاد کردم و درباره‌ی روش و شیوه‌ی اثرگذاریِ آن توضیحاتی به بیمار دادم، با فهمِ سریع و مقاومتِ اندکی روبه‌رو شدم.",
+          "en": "In this way we brought about a slight improvement. In particular, she seemed to take quite a liking to the painful shocks produced by the high-tension apparatus, and the stronger these were the more they seemed to push her own pains into the background. In the meantime my colleague was preparing the ground for psychical treatment, and when, after four weeks of my pretence treatment, I proposed the other method and gave her some account of its procedure and mode of operation, I met with quick understanding and little resistance.",
+          "trilingual": [
+            {
+              "de": "erzielten",
+              "fa": "دست یافتیم",
+              "en": "brought about"
+            },
+            {
+              "de": "leichte",
+              "fa": "اندکی",
+              "faOccurrence": 1,
+              "en": "slight"
+            },
+            {
+              "de": "Besserung",
+              "fa": "بهبودیِ",
+              "en": "improvement"
+            },
+            {
+              "de": "besonders",
+              "fa": "به‌ویژه",
+              "en": "particular"
+            },
+            {
+              "de": "Schläge",
+              "fa": "ضربه‌های",
+              "en": "shocks"
+            },
+            {
+              "de": "Influenzmaschine",
+              "fa": "دستگاهِ القای الکتریکی",
+              "en": "high-tension apparatus"
+            },
+            {
+              "de": "erwärmen",
+              "fa": "علاقه‌مند",
+              "en": "liking"
+            },
+            {
+              "de": "stärker",
+              "fa": "شدیدتر",
+              "en": "stronger"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردهای",
+              "en": "pains"
+            },
+            {
+              "de": "eigenen",
+              "fa": "خودِ",
+              "en": "own"
+            },
+            {
+              "de": "zurückzudrängen",
+              "fa": "به عقب می‌رانند",
+              "en": "push"
+            },
+            {
+              "de": "Kollege",
+              "fa": "همکارم",
+              "en": "colleague"
+            },
+            {
+              "de": "Boden",
+              "fa": "زمینه",
+              "en": "ground"
+            },
+            {
+              "de": "bereitete",
+              "fa": "مهیا",
+              "en": "preparing"
+            },
+            {
+              "de": "psychische",
+              "fa": "روانی",
+              "en": "psychical"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمانی",
+              "faOccurrence": 1,
+              "en": "treatment",
+              "enOccurrence": 1
+            },
+            {
+              "de": "vierwöchentlicher",
+              "fa": "چهار هفته",
+              "en": "four weeks"
+            },
+            {
+              "de": "Scheinbehandlung",
+              "fa": "درمانِ ظاهری",
+              "en": "pretence treatment"
+            },
+            {
+              "de": "vorschlug",
+              "fa": "پیشنهاد",
+              "en": "proposed"
+            },
+            {
+              "de": "Aufschlüsse",
+              "fa": "توضیحاتی",
+              "en": "account"
+            },
+            {
+              "de": "Verfahren",
+              "fa": "روش",
+              "en": "procedure"
+            },
+            {
+              "de": "Wirkungsweise",
+              "fa": "شیوه‌ی اثرگذاریِ",
+              "en": "mode of operation"
+            },
+            {
+              "de": "rasches",
+              "fa": "سریع",
+              "en": "quick"
+            },
+            {
+              "de": "Verständnis",
+              "fa": "فهمِ",
+              "en": "understanding"
+            },
+            {
+              "de": "geringen",
+              "fa": "اندکی",
+              "faOccurrence": 2,
+              "en": "little"
+            },
+            {
+              "de": "Widerstand",
+              "fa": "مقاومتِ",
+              "en": "resistance"
+            },
+            {
+              "de": "so",
+              "fa": "بدین‌سان",
+              "en": "In this way"
+            },
+            {
+              "de": "schien",
+              "fa": "به نظر می‌رسید",
+              "faOccurrence": 1,
+              "en": "seemed",
+              "enOccurrence": 1
+            },
+            {
+              "de": "schmerzhaften",
+              "fa": "دردناکِ",
+              "en": "painful"
+            },
+            {
+              "de": "mehr",
+              "fa": "بیشتر",
+              "en": "more"
+            },
+            {
+              "de": "schienen",
+              "fa": "به نظر می‌رسید",
+              "faOccurrence": 2,
+              "en": "seemed",
+              "enOccurrence": 2
+            },
+            {
+              "de": "unterdes",
+              "fa": "در این اثنا",
+              "en": "In the meantime"
+            }
+          ]
+        },
+        {
+          "id": "p246",
+          "originalNumber": 246,
+          "de": "Die Arbeit, die ich aber von da an begann, stellte sich als eine der schwersten heraus, die mir je zugefallen waren, und die Schwierigkeit, von dieser Arbeit einen Bericht zu geben, reiht sich den damals überwundenen Schwierigkeiten würdig an. Ich verstand auch lange Zeit nicht, den Zusammenhang zwischen der Leidensgeschichte und dem Leiden zu finden, welches doch durch diese Reihe von Erlebnissen verursacht und determiniert sein sollte.",
+          "fa": "اما کاری که از آن پس آغاز کردم معلوم شد یکی از دشوارترین کارهایی است که تا آن زمان برعهده‌ام افتاده بود؛ و دشواریِ ارائه‌ی گزارشی از این کار چیزی از دشواری‌هایی که آن زمان بر آن‌ها چیره شدم کم ندارد. مدتِ زیادی نیز نمی‌توانستم پیوندِ میانِ سرگذشتِ رنج و خودِ عارضه را دریابم، عارضه‌ای که قرار بود معلول و متعینِ این سلسله از تجربه‌ها باشد.",
+          "en": "The task on which I now embarked turned out, however, to be one of the hardest that I had ever undertaken, and the difficulty of giving a report upon it is comparable, moreover, with the difficulties that I had then to overcome. For a long time, too, I was unable to grasp the connection between the events in her illness and her actual symptoms, which must nevertheless have been caused and determined by that set of experiences.",
+          "trilingual": [
+            {
+              "de": "Arbeit",
+              "deOccurrence": 1,
+              "fa": "کاری",
+              "en": "task"
+            },
+            {
+              "de": "begann",
+              "fa": "آغاز",
+              "en": "embarked"
+            },
+            {
+              "de": "schwersten",
+              "fa": "دشوارترین",
+              "en": "hardest"
+            },
+            {
+              "de": "zugefallen",
+              "fa": "برعهده‌ام افتاده",
+              "en": "undertaken"
+            },
+            {
+              "de": "Schwierigkeit",
+              "fa": "دشواریِ",
+              "en": "difficulty"
+            },
+            {
+              "de": "Bericht",
+              "fa": "گزارشی",
+              "en": "report"
+            },
+            {
+              "de": "überwundenen",
+              "fa": "چیره",
+              "en": "overcome"
+            },
+            {
+              "de": "Schwierigkeiten",
+              "fa": "دشواری‌هایی",
+              "en": "difficulties"
+            },
+            {
+              "de": "lange",
+              "fa": "زیادی",
+              "en": "long"
+            },
+            {
+              "de": "Zeit",
+              "fa": "مدتِ",
+              "en": "time"
+            },
+            {
+              "de": "Zusammenhang",
+              "fa": "پیوندِ",
+              "en": "connection"
+            },
+            {
+              "de": "zwischen",
+              "fa": "میانِ",
+              "en": "between"
+            },
+            {
+              "de": "Leiden",
+              "fa": "عارضه",
+              "en": "symptoms"
+            },
+            {
+              "de": "Reihe",
+              "fa": "سلسله",
+              "en": "set"
+            },
+            {
+              "de": "Erlebnissen",
+              "fa": "تجربه‌ها",
+              "en": "experiences"
+            },
+            {
+              "de": "verursacht",
+              "fa": "معلول",
+              "en": "caused"
+            },
+            {
+              "de": "determiniert",
+              "fa": "متعینِ",
+              "en": "determined"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "heraus",
+              "fa": "معلوم شد",
+              "en": "turned out"
+            },
+            {
+              "de": "damals",
+              "fa": "آن زمان",
+              "faOccurrence": 1,
+              "en": "then"
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "too"
+            },
+            {
+              "de": "verstand",
+              "fa": "دریابم",
+              "en": "grasp"
+            }
+          ]
+        },
+        {
+          "id": "p247",
+          "originalNumber": 247,
+          "de": "Wenn man eine derartige kathartische Behandlung unternimmt, wird man sich zuerst die Frage vorlegen: Ist der Kranken Herkunft und Anlaß ihres Leidens bekannt? Dann bedarf es wohl keiner besonderen Technik, sie zur Reproduktion ihrer Leidensgeschichte zu vermögen; das Interesse, das man ihr bezeugt, das Verständnis, das man sie ahnen läßt, die Hoffnung auf Genesung, die man ihr macht, werden die Kranke bestimmen, ihr Geheimnis aufzugeben. Bei Fräulein Elisabeth war mir von Anfang an wahrscheinlich, daß sie sich der Gründe ihres Leidens bewußt sei, daß sie also nur ein Geheimnis, keinen Fremdkörper im Bewußtsein habe. Man mußte, wenn man sie ansah, an die Worte des Dichters denken: „Das Mäskchen da weissagt verborgnen Sinn.“¹",
+          "fa": "هنگامی که کسی درمانی پالایشگرانه از این نوع را بر عهده می‌گیرد، نخست این پرسش را پیشِ روی خود می‌نهد: آیا منشأ و سببِ آغازگرِ عارضه برای بیمار شناخته شده است؟ در آن صورت احتمالاً به فنِّ ویژه‌ای نیاز نیست تا او را به بازتولیدِ سرگذشتِ رنجش وادارد؛ علاقه‌ای که به او نشان داده می‌شود، فهمی که گذاشته می‌شود حسش کند و امیدِ بهبودی که به او داده می‌شود، بیمار را بر آن خواهند داشت که از رازش دست بردارد. درباره‌ی دوشیزه الیزابت، از آغاز برایم محتمل بود که او از دلایلِ عارضه‌اش آگاه است، و ازاین‌رو در آگاهی‌اش فقط رازی دارد، نه جسمی بیگانه. با نگریستن به او ناگزیر به یادِ کلامِ شاعر می‌افتادیم: «آن نقابکْ از معنایی نهفته خبر می‌دهد.»¹",
+          "en": "When one starts upon a cathartic treatment of this kind, the first question one asks oneself is whether the patient herself is aware of the origin and the precipitating cause of her illness. If so, no special technique is required to enable her to reproduce the story of her illness. The interest shown in her by the physician, the understanding of her which he allows her to feel and the hopes of recovery he holds out to her – all these will decide the patient to yield up her secret. From the beginning it seemed to me probable that Fräulein Elisabeth was conscious of the basis of her illness, that what she had in her consciousness was only a secret and not a foreign body. Looking at her, one could not help thinking of the poet’s words: Das Mäskchen da weissagt verborgnen Sinn.¹",
+          "trilingual": [
+            {
+              "de": "kathartische",
+              "fa": "پالایشگرانه",
+              "en": "cathartic"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمانی",
+              "en": "treatment"
+            },
+            {
+              "de": "unternimmt",
+              "fa": "بر عهده می‌گیرد",
+              "en": "starts"
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "Frage",
+              "fa": "پرسش",
+              "en": "question"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "faOccurrence": 1,
+              "en": "patient",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Herkunft",
+              "fa": "منشأ",
+              "en": "origin"
+            },
+            {
+              "de": "Anlaß",
+              "fa": "سببِ آغازگرِ",
+              "en": "precipitating cause"
+            },
+            {
+              "de": "Leidens",
+              "deOccurrence": 1,
+              "fa": "عارضه",
+              "en": "illness",
+              "enOccurrence": 1
+            },
+            {
+              "de": "bekannt",
+              "fa": "شناخته شده",
+              "en": "aware"
+            },
+            {
+              "de": "besonderen",
+              "fa": "ویژه‌ای",
+              "en": "special"
+            },
+            {
+              "de": "Technik",
+              "fa": "فنِّ",
+              "en": "technique"
+            },
+            {
+              "de": "Reproduktion",
+              "fa": "بازتولیدِ",
+              "en": "reproduce"
+            },
+            {
+              "de": "Interesse",
+              "fa": "علاقه‌ای",
+              "en": "interest"
+            },
+            {
+              "de": "bezeugt",
+              "fa": "نشان داده",
+              "en": "shown"
+            },
+            {
+              "de": "Verständnis",
+              "fa": "فهمی",
+              "en": "understanding"
+            },
+            {
+              "de": "ahnen",
+              "fa": "حسش",
+              "en": "feel"
+            },
+            {
+              "de": "Hoffnung",
+              "fa": "امیدِ",
+              "en": "hopes"
+            },
+            {
+              "de": "Genesung",
+              "fa": "بهبودی",
+              "en": "recovery"
+            },
+            {
+              "de": "Kranke",
+              "fa": "بیمار",
+              "faOccurrence": 2,
+              "en": "patient",
+              "enOccurrence": 2
+            },
+            {
+              "de": "bestimmen",
+              "fa": "بر آن خواهند داشت",
+              "en": "decide"
+            },
+            {
+              "de": "Geheimnis",
+              "deOccurrence": 1,
+              "fa": "رازش",
+              "en": "secret",
+              "enOccurrence": 1
+            },
+            {
+              "de": "aufzugeben",
+              "fa": "دست بردارد",
+              "en": "yield up"
+            },
+            {
+              "de": "Fräulein",
+              "fa": "دوشیزه",
+              "en": "Fräulein"
+            },
+            {
+              "de": "Elisabeth",
+              "fa": "الیزابت",
+              "en": "Elisabeth"
+            },
+            {
+              "de": "Anfang",
+              "fa": "آغاز",
+              "en": "beginning"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "محتمل",
+              "en": "probable"
+            },
+            {
+              "de": "Gründe",
+              "fa": "دلایلِ",
+              "en": "basis"
+            },
+            {
+              "de": "Leidens",
+              "deOccurrence": 2,
+              "fa": "عارضه‌اش",
+              "en": "illness",
+              "enOccurrence": 2
+            },
+            {
+              "de": "bewußt",
+              "fa": "آگاه",
+              "en": "conscious"
+            },
+            {
+              "de": "Geheimnis",
+              "deOccurrence": 2,
+              "fa": "رازی",
+              "en": "secret",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Fremdkörper",
+              "fa": "جسمی بیگانه",
+              "en": "foreign body"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهی‌اش",
+              "en": "consciousness"
+            },
+            {
+              "de": "ansah",
+              "fa": "نگریستن",
+              "en": "Looking"
+            },
+            {
+              "de": "Worte",
+              "fa": "کلامِ",
+              "en": "words"
+            },
+            {
+              "de": "Dichters",
+              "fa": "شاعر",
+              "en": "poet’s"
+            },
+            {
+              "de": "Mäskchen",
+              "fa": "نقابکْ",
+              "en": "Mäskchen"
+            },
+            {
+              "de": "verborgnen",
+              "fa": "نهفته",
+              "en": "verborgnen"
+            },
+            {
+              "de": "Sinn",
+              "fa": "معنایی",
+              "en": "Sinn"
+            },
+            {
+              "de": "derartige",
+              "fa": "از این نوع",
+              "en": "of this kind"
+            },
+            {
+              "de": "Dann",
+              "fa": "در آن صورت",
+              "en": "If so"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "keinen",
+              "fa": "نه",
+              "en": "not",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Man mußte",
+              "fa": "ناگزیر",
+              "en": "could not help"
+            }
+          ],
+          "notes": [
+            "۱ (GW، ص. ۲۰۰؛ RSE، ص. ۱۲۳). [«نقابش معنایی پنهان را آشکار می‌کند.» اقتباسی از «فاوست» گوته، بخشِ اول (صحنه‌ی ۱۶).] ـ معلوم خواهد شد که با این حال در این باره اشتباه کرده بودم."
+          ]
+        },
+        {
+          "id": "p248",
+          "originalNumber": 248,
+          "de": "Ich konnte also zunächst auf die Hypnose verzichten, mit dem Vorbehalte allerdings, mich später der Hypnose zu bedienen, wenn sich im Verlaufe der Beichte Zusammenhänge ergeben sollten, zu deren Klärung ihre Erinnerung etwa nicht ausreichte. So gelangte ich bei dieser ersten vollständigen Analyse einer Hysterie, die ich unternahm, zu einem Verfahren, das ich später zu einer Methode erhob und zielbewußt einleitete, zu einem Verfahren der schichtweisen Ausräumung des pathogenen psychischen Materials, welches wir gerne mit der Technik der Ausgrabung einer verschütteten Stadt zu vergleichen pflegten. Ich ließ mir zunächst erzählen, was der Kranken bekannt war, achtete sorgfältig darauf, wo ein Zusammenhang rätselhaft blieb, wo ein Glied in der Kette der Verursachungen zu fehlen schien, und drang dann später in tiefere Schichten der Erinnerung ein, indem ich an jenen Stellen die hypnotische Erforschung oder eine ihr ähnliche Technik wirken ließ. Die Voraussetzung der ganzen Arbeit war natürlich die Erwartung, daß eine vollkommen zureichende Determinierung zu erweisen sei; von den Mitteln zur Tieferforschung wird bald die Rede sein.",
+          "fa": "پس در آغاز می‌توانستم از هیپنوز صرف‌نظر کنم، البته با این قید که بعداً، اگر در جریانِ اعترافْ پیوندهایی پدیدار می‌شدند که خاطره‌ی او برای روشن‌کردنشان کفایت نمی‌کرد، از هیپنوز بهره بگیرم. بدین‌سان در این نخستین تحلیلِ کاملِ هیستری که به عهده گرفتم، به رویه‌ای دست یافتم که بعدتر آن را به روش ارتقا دادم و هدفمند به راه انداختم؛ رویه‌ای برای تخلیه‌ی لایه‌به‌لایه‌ی ماده‌ی روانیِ بیماری‌زا که دوست داشتیم با فنِّ حفاریِ شهری مدفون مقایسه‌اش کنیم. در آغاز می‌خواستم هرچه برای بیمار شناخته‌شده بود برایم روایت کند، با دقت توجه می‌کردم که کجا پیوندی معماوار باقی می‌ماند و کجا به نظر می‌رسید حلقه‌ای در زنجیره‌ی علیّت مفقود است؛ سپس در لایه‌های ژرف‌ترِ خاطره نفوذ می‌کردم، بدین‌ترتیب که در آن نقاط کاوشِ هیپنوتیک یا فنّی همانندِ آن را به کار می‌گرفتم. پیش‌فرضِ تمامِ کار طبیعتاً این انتظار بود که بتوان تعیّن‌بخشیِ کاملاً کافی‌ای را اثبات کرد؛ به‌زودی از ابزارهای کاوشِ ژرف‌تر سخن خواهم گفت.",
+          "en": "In the first instance, therefore, I was able to do without hypnosis, with the reservation, however, that I could make use of it later if in the course of her confession material arose to the elucidation of which her memory was unequal. Thus it came about that in this, the first full-length analysis of a hysteria undertaken by me, I arrived at a procedure which I later developed into a regular method and employed deliberately. This procedure was one of clearing away the pathogenic psychical material layer by layer, and we liked to compare it with the technique of excavating a buried city. I would begin by getting the patient to tell me what was known to her and I would carefully note the points at which some train of thought remained obscure or some link in the causal chain seemed to be missing. And afterwards I would penetrate into deeper layers of her memories at these points by carrying out an investigation under hypnosis or by the use of some similar technique. The whole work was, of course, based on the expectation that it would be possible to establish a completely adequate set of determinants for the events concerned. I shall discuss presently the methods used for the deep investigation.",
+          "trilingual": [
+            {
+              "de": "zunächst",
+              "deOccurrence": 1,
+              "fa": "در آغاز",
+              "faOccurrence": 1,
+              "en": "first instance"
+            },
+            {
+              "de": "Hypnose",
+              "deOccurrence": 1,
+              "fa": "هیپنوز",
+              "faOccurrence": 1,
+              "en": "hypnosis",
+              "enOccurrence": 1
+            },
+            {
+              "de": "verzichten",
+              "fa": "صرف‌نظر کنم",
+              "en": "do without"
+            },
+            {
+              "de": "Vorbehalte",
+              "fa": "قید",
+              "en": "reservation"
+            },
+            {
+              "de": "später",
+              "deOccurrence": 1,
+              "fa": "بعداً",
+              "en": "later",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Hypnose",
+              "deOccurrence": 2,
+              "fa": "هیپنوز",
+              "faOccurrence": 2,
+              "en": "hypnosis",
+              "enOccurrence": 2
+            },
+            {
+              "de": "bedienen",
+              "fa": "بهره بگیرم",
+              "en": "make use"
+            },
+            {
+              "de": "Verlaufe",
+              "fa": "جریانِ",
+              "en": "course",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Beichte",
+              "fa": "اعترافْ",
+              "en": "confession"
+            },
+            {
+              "de": "Klärung",
+              "fa": "روشن‌کردنشان",
+              "en": "elucidation"
+            },
+            {
+              "de": "Erinnerung",
+              "deOccurrence": 1,
+              "fa": "خاطره‌ی",
+              "en": "memory"
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first",
+              "enOccurrence": 2
+            },
+            {
+              "de": "vollständigen",
+              "fa": "کاملِ",
+              "en": "full-length"
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیلِ",
+              "en": "analysis"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "unternahm",
+              "fa": "به عهده گرفتم",
+              "en": "undertaken"
+            },
+            {
+              "de": "Verfahren",
+              "deOccurrence": 1,
+              "fa": "رویه‌ای",
+              "faOccurrence": 1,
+              "en": "procedure",
+              "enOccurrence": 1
+            },
+            {
+              "de": "später",
+              "deOccurrence": 2,
+              "fa": "بعدتر",
+              "en": "later",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Methode",
+              "fa": "روش",
+              "en": "method"
+            },
+            {
+              "de": "zielbewußt",
+              "fa": "هدفمند",
+              "en": "deliberately"
+            },
+            {
+              "de": "Verfahren",
+              "deOccurrence": 2,
+              "fa": "رویه‌ای",
+              "faOccurrence": 2,
+              "en": "procedure",
+              "enOccurrence": 2
+            },
+            {
+              "de": "schichtweisen",
+              "fa": "لایه‌به‌لایه‌ی",
+              "en": "layer by layer"
+            },
+            {
+              "de": "Ausräumung",
+              "fa": "تخلیه‌ی",
+              "en": "clearing away"
+            },
+            {
+              "de": "pathogenen",
+              "fa": "بیماری‌زا",
+              "en": "pathogenic"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Materials",
+              "fa": "ماده‌ی",
+              "en": "material",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Technik",
+              "deOccurrence": 1,
+              "fa": "فنِّ",
+              "en": "technique",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ausgrabung",
+              "fa": "حفاریِ",
+              "en": "excavating"
+            },
+            {
+              "de": "verschütteten",
+              "fa": "مدفون",
+              "en": "buried"
+            },
+            {
+              "de": "Stadt",
+              "fa": "شهری",
+              "en": "city"
+            },
+            {
+              "de": "vergleichen",
+              "fa": "مقایسه‌اش",
+              "en": "compare"
+            },
+            {
+              "de": "zunächst",
+              "deOccurrence": 2,
+              "fa": "در آغاز",
+              "faOccurrence": 2,
+              "en": "begin"
+            },
+            {
+              "de": "erzählen",
+              "fa": "روایت",
+              "en": "tell"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "en": "patient"
+            },
+            {
+              "de": "bekannt",
+              "fa": "شناخته‌شده",
+              "en": "known"
+            },
+            {
+              "de": "sorgfältig",
+              "fa": "با دقت",
+              "en": "carefully"
+            },
+            {
+              "de": "rätselhaft",
+              "fa": "معماوار",
+              "en": "obscure"
+            },
+            {
+              "de": "blieb",
+              "fa": "باقی",
+              "en": "remained"
+            },
+            {
+              "de": "Glied",
+              "fa": "حلقه‌ای",
+              "en": "link"
+            },
+            {
+              "de": "Kette",
+              "fa": "زنجیره‌ی",
+              "en": "chain"
+            },
+            {
+              "de": "Verursachungen",
+              "fa": "علیّت",
+              "en": "causal"
+            },
+            {
+              "de": "fehlen",
+              "fa": "مفقود",
+              "en": "missing"
+            },
+            {
+              "de": "später",
+              "deOccurrence": 3,
+              "fa": "سپس",
+              "en": "afterwards"
+            },
+            {
+              "de": "drang",
+              "fa": "نفوذ",
+              "en": "penetrate"
+            },
+            {
+              "de": "tiefere",
+              "fa": "ژرف‌ترِ",
+              "en": "deeper"
+            },
+            {
+              "de": "Schichten",
+              "fa": "لایه‌های",
+              "en": "layers"
+            },
+            {
+              "de": "Erinnerung",
+              "deOccurrence": 2,
+              "fa": "خاطره",
+              "en": "memories"
+            },
+            {
+              "de": "Stellen",
+              "fa": "نقاط",
+              "en": "points",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Erforschung",
+              "fa": "کاوشِ",
+              "faOccurrence": 1,
+              "en": "investigation",
+              "enOccurrence": 1
+            },
+            {
+              "de": "ähnliche",
+              "fa": "همانندِ",
+              "en": "similar"
+            },
+            {
+              "de": "Technik",
+              "deOccurrence": 2,
+              "fa": "فنّی",
+              "en": "technique",
+              "enOccurrence": 2
+            },
+            {
+              "de": "ganzen",
+              "fa": "تمامِ",
+              "en": "whole"
+            },
+            {
+              "de": "Arbeit",
+              "fa": "کار",
+              "faOccurrence": 1,
+              "en": "work"
+            },
+            {
+              "de": "natürlich",
+              "fa": "طبیعتاً",
+              "en": "of course"
+            },
+            {
+              "de": "Erwartung",
+              "fa": "انتظار",
+              "en": "expectation"
+            },
+            {
+              "de": "vollkommen",
+              "fa": "کاملاً",
+              "en": "completely"
+            },
+            {
+              "de": "zureichende",
+              "fa": "کافی‌ای",
+              "en": "adequate"
+            },
+            {
+              "de": "Determinierung",
+              "fa": "تعیّن‌بخشیِ",
+              "en": "determinants"
+            },
+            {
+              "de": "erweisen",
+              "fa": "اثبات",
+              "en": "establish"
+            },
+            {
+              "de": "Mitteln",
+              "fa": "ابزارهای",
+              "en": "methods"
+            },
+            {
+              "de": "Tieferforschung",
+              "fa": "کاوشِ ژرف‌تر",
+              "en": "deep investigation"
+            },
+            {
+              "de": "bald",
+              "fa": "به‌زودی",
+              "en": "presently"
+            },
+            {
+              "de": "also",
+              "fa": "پس",
+              "en": "therefore"
+            },
+            {
+              "de": "allerdings",
+              "fa": "البته",
+              "en": "however"
+            },
+            {
+              "de": "wenn",
+              "fa": "اگر",
+              "en": "if"
+            },
+            {
+              "de": "gelangte",
+              "fa": "دست یافتم",
+              "en": "arrived"
+            },
+            {
+              "de": "erhob",
+              "fa": "ارتقا دادم",
+              "en": "developed"
+            },
+            {
+              "de": "gerne",
+              "fa": "دوست داشتیم",
+              "en": "liked"
+            },
+            {
+              "de": "achtete",
+              "fa": "توجه می‌کردم",
+              "en": "note"
+            },
+            {
+              "de": "schien",
+              "fa": "به نظر می‌رسید",
+              "en": "seemed"
+            }
+          ]
+        },
+        {
+          "id": "p249",
+          "originalNumber": 249,
+          "de": "Die Leidensgeschichte, welche Fräulein Elisabeth erzählte, war eine langwierige, aus mannigfachen schmerzlichen Erlebnissen gewebte. Sie befand sich während der Erzählung nicht in Hypnose, ich ließ sie aber liegen und hielt ihre Augen geschlossen, ohne daß ich mich dagegen gewehrt hätte, wenn sie zeitweilig die Augen öffnete, ihre Lage veränderte, sich aufsetzte u. dgl. Wenn sie ein Stück der Erzählung tiefer ergriff, so schien sie mir dabei spontan in einen der Hypnose ähnlicheren Zustand zu geraten. Sie blieb dann regungslos liegen und hielt ihre Augen fest geschlossen.",
+          "fa": "سرگذشتِ رنجی که دوشیزه الیزابت روایت کرد طولانی بود، بافته‌شده از تجربه‌های دردناکِ گوناگون. در طیِ روایت در حالتِ هیپنوز نبود، اما می‌گذاشتم دراز بکشد و چشم‌هایش را بسته نگاه دارد، بی‌آنکه اگر گاه چشم‌هایش را می‌گشود، وضعیتش را تغییر می‌داد، می‌نشست و مانندِ آن، مخالفت کنم. هنگامی که پاره‌ای از روایت ژرف‌تر متأثرش می‌کرد، به نظرم می‌رسید خودبه‌خود به حالتی همانندتر به هیپنوز درمی‌افتد. آنگاه بی‌حرکت درازکش می‌ماند و چشم‌هایش را محکم بسته نگاه می‌داشت.",
+          "en": "The story which Fräulein Elisabeth told of her illness was a wearisome one, made up of many different painful experiences. While she told it she was not under hypnosis; but I made her lie down and keep her eyes shut, though I made no objection to her occasionally opening them, changing her position, sitting up, and so on. When she was more deeply moved than usual by a part of her story she seemed to fall into a state more or less resembling hypnosis. She would then lie motionless and keep her eyes tightly shut.",
+          "trilingual": [
+            {
+              "de": "Leidensgeschichte",
+              "fa": "سرگذشتِ رنجی",
+              "en": "story",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Fräulein",
+              "fa": "دوشیزه",
+              "en": "Fräulein"
+            },
+            {
+              "de": "Elisabeth",
+              "fa": "الیزابت",
+              "en": "Elisabeth"
+            },
+            {
+              "de": "erzählte",
+              "fa": "روایت",
+              "faOccurrence": 1,
+              "en": "told",
+              "enOccurrence": 1
+            },
+            {
+              "de": "mannigfachen",
+              "fa": "گوناگون",
+              "en": "different"
+            },
+            {
+              "de": "schmerzlichen",
+              "fa": "دردناکِ",
+              "en": "painful"
+            },
+            {
+              "de": "Erlebnissen",
+              "fa": "تجربه‌های",
+              "en": "experiences"
+            },
+            {
+              "de": "während",
+              "fa": "در طیِ",
+              "en": "While"
+            },
+            {
+              "de": "Hypnose",
+              "deOccurrence": 1,
+              "fa": "هیپنوز",
+              "faOccurrence": 1,
+              "en": "hypnosis",
+              "enOccurrence": 1
+            },
+            {
+              "de": "liegen",
+              "deOccurrence": 1,
+              "fa": "دراز بکشد",
+              "en": "lie down"
+            },
+            {
+              "de": "Augen",
+              "deOccurrence": 1,
+              "fa": "چشم‌هایش",
+              "faOccurrence": 1,
+              "en": "eyes",
+              "enOccurrence": 1
+            },
+            {
+              "de": "geschlossen",
+              "deOccurrence": 1,
+              "fa": "بسته",
+              "faOccurrence": 1,
+              "en": "shut",
+              "enOccurrence": 1
+            },
+            {
+              "de": "zeitweilig",
+              "fa": "گاه",
+              "en": "occasionally"
+            },
+            {
+              "de": "Augen",
+              "deOccurrence": 2,
+              "fa": "چشم‌هایش",
+              "faOccurrence": 2,
+              "en": "eyes",
+              "enOccurrence": 2
+            },
+            {
+              "de": "öffnete",
+              "fa": "می‌گشود",
+              "en": "opening"
+            },
+            {
+              "de": "Lage",
+              "fa": "وضعیتش",
+              "en": "position"
+            },
+            {
+              "de": "veränderte",
+              "fa": "تغییر",
+              "en": "changing"
+            },
+            {
+              "de": "aufsetzte",
+              "fa": "می‌نشست",
+              "en": "sitting up"
+            },
+            {
+              "de": "Stück",
+              "fa": "پاره‌ای",
+              "en": "part"
+            },
+            {
+              "de": "tiefer",
+              "fa": "ژرف‌تر",
+              "en": "deeply"
+            },
+            {
+              "de": "ergriff",
+              "fa": "متأثرش",
+              "en": "moved"
+            },
+            {
+              "de": "schien",
+              "fa": "به نظرم می‌رسید",
+              "en": "seemed"
+            },
+            {
+              "de": "Hypnose",
+              "deOccurrence": 2,
+              "fa": "هیپنوز",
+              "faOccurrence": 2,
+              "en": "hypnosis",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Zustand",
+              "fa": "حالتی",
+              "en": "state"
+            },
+            {
+              "de": "ähnlicheren",
+              "fa": "همانندتر",
+              "en": "resembling"
+            },
+            {
+              "de": "regungslos",
+              "fa": "بی‌حرکت",
+              "en": "motionless"
+            },
+            {
+              "de": "fest",
+              "fa": "محکم",
+              "en": "tightly"
+            },
+            {
+              "de": "geschlossen",
+              "deOccurrence": 2,
+              "fa": "بسته",
+              "faOccurrence": 2,
+              "en": "shut",
+              "enOccurrence": 2
+            },
+            {
+              "de": "befand",
+              "fa": "بود",
+              "en": "was",
+              "enOccurrence": 1
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but"
+            },
+            {
+              "de": "dann",
+              "fa": "آنگاه",
+              "en": "then"
+            },
+            {
+              "de": "blieb",
+              "fa": "می‌ماند",
+              "en": "lie",
+              "enOccurrence": 2
+            },
+            {
+              "de": "hielt",
+              "deOccurrence": 1,
+              "fa": "نگاه می‌داشت",
+              "en": "keep",
+              "enOccurrence": 1
+            }
           ]
         }
       ]
