@@ -4,9 +4,9 @@
   "title_en": "Further Remarks on the Neuropsychoses of Defence",
   "year": 1896,
   "source_lang": "de",
-  "source": "Gesammelte Werke, Bd. 1, S. 379–380; RSE, vol. 3, p. 173",
-  "english_reference": "Revised Standard Edition, vol. 3, p. 173",
-  "status": "در حال تکمیل — مقدمه، بندهای ۱ تا ۲",
+  "source": "Gesammelte Werke, Bd. 1, S. 379–387; RSE, vol. 3, pp. 173–179",
+  "english_reference": "Revised Standard Edition, vol. 3, pp. 173–179",
+  "status": "در حال تکمیل — ۱۸ بند، ۴ صفحه",
   "chapters": [
     {
       "id": "intro",
@@ -678,6 +678,5582 @@
               "de": "Arbeitsjahren",
               "fa": "سالِ کاریِ",
               "en": "years of work"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "title_fa": "I. سبب‌شناسیِ «اختصاصیِ» هیستری",
+      "title": "Die „spezifische“ Ätiologie der Hysterie",
+      "paragraphs": [
+        {
+          "id": "p3",
+          "originalNumber": 3,
+          "de": "Daß die Symptome der Hysterie erst durch Zurückführung auf „traumatisch“ wirksame Erlebnisse verständlich werden, und daß diese psychischen Traumen sich auf das Sexualleben beziehen, ist von Breuer und mir bereits in früheren Veröffentlichungen ausgesprochen worden. Was ich heute als einförmiges Ergebnis meiner an 13 Fällen von Hysterie durchgeführten Analysen hinzuzufügen habe, betrifft einerseits die Natur dieser sexuellen Traumen, anderseits die Lebensperiode, in der sie vorfallen. Es reicht für die Verursachung der Hysterie nicht hin, daß zu irgend einer Zeit des Lebens ein Erlebnis auftrete, welches das Sexualleben irgendwie streift und durch die Entbindung und Unterdrückung eines peinlichen Affekts pathogen wird. Es müssen vielmehr diese sexuellen Traumen der frühen Kindheit (der Lebenszeit vor der Pubertät) angehören, und ihr Inhalt muß in wirklicher Irritation der Genitalien (koitusähnlichen Vorgängen) bestehen.",
+          "fa": "اینکه نشانه‌های هیستری تنها از طریقِ بازگرداندنِ آن‌ها به تجربه‌هایی با اثرِ «آسیب‌زا» فهمیدنی می‌شوند و اینکه این آسیب‌های روانی به زندگیِ جنسی مربوط‌اند، پیش‌تر در انتشاراتِ پیشین از سویِ بروئر و من بیان شده است.² آنچه امروز به‌عنوانِ نتیجه‌ی یکسانِ تحلیل‌هایی که بر ۱۳ موردِ هیستری انجام داده‌ام باید بیفزایم، از یک سو به ماهیتِ این آسیب‌های جنسی و از سویِ دیگر به دوره‌ی زندگی‌ای مربوط می‌شود که در آن روی می‌دهند. برای سبب‌شدنِ هیستری کافی نیست که در زمانی از زندگی تجربه‌ای رخ دهد که به‌نحوی با زندگیِ جنسی تماس یابد و از طریقِ آزادسازی و سرکوبِ عاطفه‌ای دردناک بیماری‌زا شود. بلکه این آسیب‌های جنسی باید به اوایلِ کودکی (دوره‌ی زندگیِ پیش از بلوغ) تعلق داشته باشند و محتوای آن‌ها باید شاملِ تحریکِ واقعیِ اندام‌های تناسلی (فرایندهای شبیه به آمیزش) باشد.",
+          "en": "In earlier publications, Breuer and I have already expressed the opinion that the symptoms of hysteria can only be understood if they are traced back to experiences which have a ‘traumatic’ effect, and that these psychical traumas refer to the patient’s sexual life.² What I have to add here, as a uniform outcome of the analyses carried out by me on thirteen cases of hysteria, concerns on the one hand the nature of those sexual traumas, and, on the other, the period of life in which they occur. In order to cause hysteria, it is not enough that there should occur at some period of the subject’s life an event which touches his sexual existence and becomes pathogenic through the release and suppression of a distressing affect. On the contrary, these sexual traumas must have occurred in early childhood (before puberty), and their content must consist of an actual irritation of the genitals (of processes resembling copulation).",
+          "notes": [
+            "[پانویسِ ویراستارانِ RSE بر عنوانِ بخشِ اول:] ۱. بخشِ عمده‌ی مطالبِ این بخش در مقاله‌ی بعدی (۱۸۹۶c)، ص. ۲۰۹ به بعد، تکرار یا بسط داده شده است. • RSE: 1 [Much of the material in this section is repeated or expanded in the following paper (1896c), p. 209 ff. below.]",
+            "[پانویسِ ویراستارانِ RSE:] ۲. بنگرید به «اطلاع‌رسانیِ مقدماتی» بروئر و فروید (۱۸۹۳a) و نخستین مقاله‌ی فروید درباره‌ی روان‌نژندی‌های دفاعی (۱۸۹۴a). • RSE: 2 [Cf. the Breuer & Freud ‘Preliminary Communication’ (1893a) and Freud’s first paper on the neuropsychoses of defence (1894a).]"
+          ],
+          "trilingual": [
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌های",
+              "en": "symptoms"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "erst",
+              "fa": "تنها",
+              "en": "only"
+            },
+            {
+              "de": "Zurückführung",
+              "fa": "بازگرداندنِ",
+              "en": "traced back"
+            },
+            {
+              "de": "traumatisch",
+              "fa": "آسیب‌زا",
+              "en": "traumatic"
+            },
+            {
+              "de": "wirksame",
+              "fa": "اثرِ",
+              "en": "effect"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌هایی",
+              "en": "experiences"
+            },
+            {
+              "de": "verständlich",
+              "fa": "فهمیدنی",
+              "en": "understood"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانی",
+              "en": "psychical"
+            },
+            {
+              "de": "Traumen",
+              "fa": "آسیب‌های",
+              "en": "traumas",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Traumen",
+              "fa": "آسیب‌های",
+              "en": "traumas",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Traumen",
+              "fa": "آسیب‌های",
+              "en": "traumas",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Sexualleben",
+              "fa": "زندگیِ جنسی",
+              "en": "sexual life",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "beziehen",
+              "fa": "مربوط‌اند",
+              "en": "refer"
+            },
+            {
+              "de": "Breuer",
+              "fa": "بروئر",
+              "en": "Breuer"
+            },
+            {
+              "de": "mir",
+              "fa": "من",
+              "en": "I",
+              "enOccurrence": 1
+            },
+            {
+              "de": "bereits",
+              "fa": "پیش‌تر",
+              "en": "already"
+            },
+            {
+              "de": "früheren",
+              "fa": "پیشین",
+              "en": "earlier"
+            },
+            {
+              "de": "Veröffentlichungen",
+              "fa": "انتشاراتِ",
+              "en": "publications"
+            },
+            {
+              "de": "ausgesprochen",
+              "fa": "بیان شده",
+              "en": "expressed"
+            },
+            {
+              "de": "einförmiges",
+              "fa": "یکسانِ",
+              "en": "uniform"
+            },
+            {
+              "de": "Ergebnis",
+              "fa": "نتیجه‌ی",
+              "en": "outcome"
+            },
+            {
+              "de": "Analysen",
+              "fa": "تحلیل‌هایی",
+              "en": "analyses"
+            },
+            {
+              "de": "13",
+              "fa": "۱۳",
+              "en": "thirteen"
+            },
+            {
+              "de": "Fällen",
+              "fa": "موردِ",
+              "en": "cases"
+            },
+            {
+              "de": "durchgeführten",
+              "fa": "انجام داده‌ام",
+              "en": "carried out"
+            },
+            {
+              "de": "hinzuzufügen",
+              "fa": "بیفزایم",
+              "en": "add"
+            },
+            {
+              "de": "betrifft",
+              "fa": "مربوط می‌شود",
+              "en": "concerns"
+            },
+            {
+              "de": "einerseits",
+              "fa": "از یک سو",
+              "en": "on the one hand"
+            },
+            {
+              "de": "Natur",
+              "fa": "ماهیتِ",
+              "en": "nature"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "anderseits",
+              "fa": "از سویِ دیگر",
+              "en": "on the other"
+            },
+            {
+              "de": "Lebensperiode",
+              "fa": "دوره‌ی زندگی‌ای",
+              "en": "period of life"
+            },
+            {
+              "de": "vorfallen",
+              "fa": "روی می‌دهند",
+              "en": "occur",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Verursachung",
+              "fa": "سبب‌شدنِ",
+              "en": "cause"
+            },
+            {
+              "de": "nicht hin",
+              "fa": "کافی نیست",
+              "en": "not enough"
+            },
+            {
+              "de": "Zeit",
+              "fa": "زمانی",
+              "en": "period",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Lebens",
+              "fa": "زندگی",
+              "en": "life",
+              "enOccurrence": 3
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ای",
+              "en": "event"
+            },
+            {
+              "de": "auftrete",
+              "fa": "رخ دهد",
+              "en": "occur",
+              "enOccurrence": 2
+            },
+            {
+              "de": "streift",
+              "fa": "تماس یابد",
+              "en": "touches"
+            },
+            {
+              "de": "Entbindung",
+              "fa": "آزادسازی",
+              "en": "release"
+            },
+            {
+              "de": "Unterdrückung",
+              "fa": "سرکوبِ",
+              "en": "suppression"
+            },
+            {
+              "de": "peinlichen",
+              "fa": "دردناک",
+              "en": "distressing"
+            },
+            {
+              "de": "Affekts",
+              "fa": "عاطفه‌ای",
+              "en": "affect"
+            },
+            {
+              "de": "pathogen",
+              "fa": "بیماری‌زا",
+              "en": "pathogenic"
+            },
+            {
+              "de": "vielmehr",
+              "fa": "بلکه",
+              "en": "On the contrary"
+            },
+            {
+              "de": "müssen",
+              "fa": "باید",
+              "en": "must",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "these",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "these",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "frühen",
+              "fa": "اوایلِ",
+              "en": "early"
+            },
+            {
+              "de": "Kindheit",
+              "fa": "کودکی",
+              "en": "childhood"
+            },
+            {
+              "de": "vor",
+              "fa": "پیش از",
+              "en": "before"
+            },
+            {
+              "de": "Pubertät",
+              "fa": "بلوغ",
+              "en": "puberty"
+            },
+            {
+              "de": "angehören",
+              "fa": "تعلق داشته باشند",
+              "en": "occurred"
+            },
+            {
+              "de": "Inhalt",
+              "fa": "محتوای",
+              "en": "content"
+            },
+            {
+              "de": "wirklicher",
+              "fa": "واقعیِ",
+              "en": "actual"
+            },
+            {
+              "de": "Irritation",
+              "fa": "تحریکِ",
+              "en": "irritation"
+            },
+            {
+              "de": "Genitalien",
+              "fa": "اندام‌های تناسلی",
+              "en": "genitals"
+            },
+            {
+              "de": "koitusähnlichen",
+              "fa": "شبیه به آمیزش",
+              "en": "resembling copulation"
+            },
+            {
+              "de": "Vorgängen",
+              "fa": "فرایندهای",
+              "en": "processes"
+            },
+            {
+              "de": "bestehen",
+              "fa": "شاملِ",
+              "en": "consist"
+            },
+            {
+              "de": "Daß",
+              "fa": "اینکه",
+              "en": "that",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "werden",
+              "fa": "می‌شوند",
+              "en": "be"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 4,
+              "faOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 5,
+              "faOccurrence": 5,
+              "enOccurrence": 5
+            },
+            {
+              "de": "Was",
+              "fa": "آنچه",
+              "en": "What"
+            },
+            {
+              "de": "als",
+              "fa": "به‌عنوانِ",
+              "en": "as"
+            },
+            {
+              "de": "welches",
+              "fa": "که",
+              "en": "which",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "ihr",
+              "fa": "آن‌ها",
+              "en": "their",
+              "faOccurrence": 1
+            },
+            {
+              "de": "muß",
+              "fa": "باید",
+              "en": "must",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "originalNumber": 4,
+          "de": "Diese spezifische Bedingung der Hysterie — sexuelle Passivität in vorsexuellen Zeiten — fand ich in allen analysierten Fällen von Hysterie (darunter zwei Männer) erfüllt. Wie sehr die Anforderung an hereditäre Disposition durch solche Bedingtheit der akzidentellen ätiologischen Momente verringert wird, bedarf nur der Andeutung; ferner eröffnet sich ein Verständnis für die ungleich größere Häufigkeit der Hysterie beim weiblichen Geschlecht, da dieses auch im Kindesalter eher zu sexuellen Angriffen reizt.",
+          "fa": "این شرطِ اختصاصیِ هیستری ــ انفعالِ جنسی در دوره‌ی پیشاجنسی ــ را در همه‌ی مواردِ تحلیل‌شده‌ی هیستری (از جمله دو مرد) تحقق‌یافته یافتم. اینکه الزامِ وجودِ آمادگیِ ارثی تا چه اندازه از طریقِ چنین مشروطیتی به عواملِ تصادفیِ سبب‌شناختی کاهش می‌یابد، تنها به اشاره‌ای نیاز دارد؛ افزون بر آن، راهی برای فهمِ فراوانیِ به‌مراتب بیشترِ هیستری در جنسِ مؤنث گشوده می‌شود، زیرا این جنس حتی در کودکی بیشتر موجبِ برانگیختنِ تعرض‌های جنسی می‌شود.",
+          "en": "I have found this specific determinant of hysteria – sexual passivity during the presexual period – in every case of hysteria (including two male cases) which I have analysed. How greatly the claims of hereditary disposition are diminished by the establishment in this way of accidental aetiological factors as a determinant needs no more than a mention. Furthermore, a path is laid open to an understanding of why hysteria is far and away more frequent in members of the female sex; for even in childhood they are more liable to provoke sexual attacks.",
+          "notes": [
+            "یادداشتِ خوانش: این گزاره بازتابِ نظریه‌ی تاریخیِ فروید در ۱۸۹۶ است؛ مسئولیتِ تعرض همواره بر عهده‌ی متعرض است. فروید بعدها در پانویسِ افزوده‌شده در ۱۹۲۴ (پایانِ بخشِ اول) نظریه‌ی اولیه‌ی خود را اصلاح کرد."
+          ],
+          "trilingual": [
+            {
+              "de": "Diese",
+              "fa": "این",
+              "en": "this",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "spezifische",
+              "fa": "اختصاصیِ",
+              "en": "specific"
+            },
+            {
+              "de": "Bedingung",
+              "fa": "شرطِ",
+              "en": "determinant",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Passivität",
+              "fa": "انفعالِ",
+              "en": "passivity"
+            },
+            {
+              "de": "vorsexuellen Zeiten",
+              "fa": "دوره‌ی پیشاجنسی",
+              "en": "presexual period"
+            },
+            {
+              "de": "fand",
+              "fa": "یافتم",
+              "en": "found"
+            },
+            {
+              "de": "allen",
+              "fa": "همه‌ی",
+              "en": "every"
+            },
+            {
+              "de": "analysierten",
+              "fa": "تحلیل‌شده‌ی",
+              "en": "analysed"
+            },
+            {
+              "de": "Fällen",
+              "fa": "مواردِ",
+              "en": "case"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "Männer",
+              "fa": "مرد",
+              "en": "male"
+            },
+            {
+              "de": "Wie sehr",
+              "fa": "تا چه اندازه",
+              "en": "How greatly"
+            },
+            {
+              "de": "Anforderung",
+              "fa": "الزامِ",
+              "en": "claims"
+            },
+            {
+              "de": "hereditäre",
+              "fa": "ارثی",
+              "en": "hereditary"
+            },
+            {
+              "de": "Disposition",
+              "fa": "آمادگیِ",
+              "en": "disposition"
+            },
+            {
+              "de": "Bedingtheit",
+              "fa": "مشروطیتی",
+              "en": "determinant",
+              "enOccurrence": 2
+            },
+            {
+              "de": "akzidentellen",
+              "fa": "تصادفیِ",
+              "en": "accidental"
+            },
+            {
+              "de": "ätiologischen",
+              "fa": "سبب‌شناختی",
+              "en": "aetiological"
+            },
+            {
+              "de": "Momente",
+              "fa": "عواملِ",
+              "en": "factors"
+            },
+            {
+              "de": "verringert",
+              "fa": "کاهش می‌یابد",
+              "en": "diminished"
+            },
+            {
+              "de": "nur",
+              "fa": "تنها",
+              "en": "no more"
+            },
+            {
+              "de": "Andeutung",
+              "fa": "اشاره‌ای",
+              "en": "mention"
+            },
+            {
+              "de": "ferner",
+              "fa": "افزون بر آن",
+              "en": "Furthermore"
+            },
+            {
+              "de": "eröffnet",
+              "fa": "گشوده می‌شود",
+              "en": "laid open"
+            },
+            {
+              "de": "Verständnis",
+              "fa": "فهمِ",
+              "en": "understanding"
+            },
+            {
+              "de": "ungleich",
+              "fa": "به‌مراتب",
+              "en": "far and away"
+            },
+            {
+              "de": "Häufigkeit",
+              "fa": "فراوانیِ",
+              "en": "frequent"
+            },
+            {
+              "de": "weiblichen",
+              "fa": "مؤنث",
+              "en": "female"
+            },
+            {
+              "de": "Geschlecht",
+              "fa": "جنسِ",
+              "en": "sex"
+            },
+            {
+              "de": "Kindesalter",
+              "fa": "کودکی",
+              "en": "childhood"
+            },
+            {
+              "de": "eher",
+              "fa": "بیشتر",
+              "en": "more liable"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "en": "sexual",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Angriffen",
+              "fa": "تعرض‌های",
+              "en": "attacks"
+            },
+            {
+              "de": "reizt",
+              "fa": "برانگیختنِ",
+              "en": "provoke"
+            },
+            {
+              "de": "darunter",
+              "fa": "از جمله",
+              "en": "including"
+            },
+            {
+              "de": "solche",
+              "fa": "چنین",
+              "en": "this",
+              "enOccurrence": 2
+            },
+            {
+              "de": "bedarf",
+              "fa": "نیاز دارد",
+              "en": "needs"
+            },
+            {
+              "de": "größere",
+              "fa": "بیشترِ",
+              "en": "more",
+              "enOccurrence": 2
+            },
+            {
+              "de": "auch",
+              "fa": "حتی",
+              "en": "even"
+            },
+            {
+              "de": "da",
+              "fa": "زیرا",
+              "en": "for"
+            },
+            {
+              "de": "durch",
+              "fa": "از طریقِ",
+              "en": "by"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "originalNumber": 5,
+          "de": "Die nächstliegendsten Einwendungen gegen dieses Resultat dürften lauten, daß sexuelle Angriffe gegen kleine Kinder zu häufig vorfallen, als daß ihrer Konstatierung ein ätiologischer Wert zukäme, oder daß solche Erlebnisse gerade darum wirkungslos bleiben müssen, weil sie ein sexuell unentwickeltes Wesen betreffen; ferner daß man sich hüten müsse, derlei angebliche Reminiszenzen den Kranken durchs Examen aufzudrängen, oder an die Romane, die sie selbst erdichten, zu glauben. Den letzteren Einwendungen ist die Bitte entgegenzuhalten, daß doch niemand allzu sicher auf diesem dunkeln Gebiete urteilen möge, der sich noch nicht der einzigen Methode bedient hat, welche es zu erhellen vermag (der Psychoanalyse zur Bewußtmachung des bisher Unbewußten).¹ Das Wesentliche an den ersteren Zweifeln erledigt sich durch die Bemerkung, daß ja nicht die Erlebnisse selbst traumatisch wirken, sondern deren Wiederbelebung als Erinnerung, nachdem das Individuum in die sexuelle Reife eingetreten ist.",
+          "fa": "نزدیک‌ترین ایرادها به این نتیجه احتمالاً چنین‌اند که تعرض‌های جنسی به کودکانِ خردسال بیش از آن فراوان رخ می‌دهند که احرازِ آن‌ها ارزشی سبب‌شناختی داشته باشد، یا اینکه چنین تجربه‌هایی درست از آن‌رو باید بی‌اثر بمانند که به موجودی از لحاظِ جنسی رشدنیافته مربوط‌اند؛ افزون بر این، باید حذر کرد از اینکه چنین یادآوری‌های ادعایی‌ای از طریقِ پرسش‌گری به بیماران تحمیل شوند یا داستان‌هایی که خود می‌پردازند باور شوند. در پاسخ به ایرادهای اخیر باید درخواست کرد که هیچ‌کس که هنوز از یگانه روشِ قادر به روشن‌کردنِ این حوزه‌ی تاریک استفاده نکرده، در آن با اطمینانِ بیش از اندازه داوری نکند (روان‌کاوی برای آگاه‌سازیِ آنچه تاکنون ناخودآگاه بوده است).¹ نکته‌ی اساسیِ تردیدهای نخست با این ملاحظه برطرف می‌شود که نه خودِ تجربه‌ها بلکه باززنده‌شدنِ آن‌ها به‌صورتِ خاطره، پس از آنکه فرد به پختگیِ جنسی وارد شد، اثرِ آسیب‌زا دارند.",
+          "en": "The most immediate objections to this conclusion will probably be that sexual assaults on small children happen too often for them to have any aetiological importance, or that these sorts of experiences are bound to be without effect precisely because they happen to a person who is sexually undeveloped; and further, that one must beware of forcing on patients supposed reminiscences of this kind by questioning them, or of believing in the romances which they themselves invent. In reply to the latter objections we may ask that no-one should form too certain judgements in this obscure field until he has made use of the only method which can throw light on it – of psychoanalysis for the purpose of making conscious what has so far been unconscious.³ What is essential in the first objections can be disposed of by pointing out that it is not the experiences themselves which act traumatically but their revival [Wiederbelebung] as a memory after the subject has entered on sexual maturity.",
+          "notes": [
+            "۱. خود گمان می‌کنم که داستان‌پردازی‌های بسیار رایجِ تعرض در هیستریک‌ها، داستان‌پردازی‌هایی وسواسی‌اند که از ردِّ خاطره‌ی آسیبِ کودکی سرچشمه می‌گیرند. (GW، ص. ۳۸۱؛ RSE، ص. ۱۷۴، پانویسِ ۳.) • GW: Ich vermute selbst, daß die so häufigen Attentatsdichtungen der Hysterischen Zwangsdichtungen sind, die von der Erinnerungsspur des Kindertraumas ausgehen. • RSE: 3 I myself am inclined to think that the stories of being assaulted which hysterics so frequently invent may be obsessional fictions [Zwangsdichtungen] which arise from the memory trace of a childhood trauma."
+          ],
+          "trilingual": [
+            {
+              "de": "nächstliegendsten",
+              "fa": "نزدیک‌ترین",
+              "en": "most immediate"
+            },
+            {
+              "de": "Einwendungen",
+              "fa": "ایرادها",
+              "en": "objections",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Resultat",
+              "fa": "نتیجه",
+              "en": "conclusion"
+            },
+            {
+              "de": "dürften",
+              "fa": "احتمالاً",
+              "en": "probably"
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Angriffe",
+              "fa": "تعرض‌های",
+              "en": "assaults"
+            },
+            {
+              "de": "kleine",
+              "fa": "خردسال",
+              "en": "small"
+            },
+            {
+              "de": "Kinder",
+              "fa": "کودکانِ",
+              "en": "children"
+            },
+            {
+              "de": "häufig",
+              "fa": "فراوان",
+              "en": "often"
+            },
+            {
+              "de": "vorfallen",
+              "fa": "رخ می‌دهند",
+              "en": "happen",
+              "enOccurrence": 1
+            },
+            {
+              "de": "ätiologischer",
+              "fa": "سبب‌شناختی",
+              "en": "aetiological"
+            },
+            {
+              "de": "Wert",
+              "fa": "ارزشی",
+              "en": "importance"
+            },
+            {
+              "de": "solche",
+              "fa": "چنین",
+              "en": "these sorts",
+              "faOccurrence": 1
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌هایی",
+              "en": "experiences",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "gerade darum",
+              "fa": "درست از آن‌رو",
+              "en": "precisely because"
+            },
+            {
+              "de": "wirkungslos",
+              "fa": "بی‌اثر",
+              "en": "without effect"
+            },
+            {
+              "de": "bleiben",
+              "fa": "بمانند",
+              "en": "be",
+              "enOccurrence": 1
+            },
+            {
+              "de": "müssen",
+              "fa": "باید",
+              "en": "bound",
+              "faOccurrence": 1
+            },
+            {
+              "de": "sexuell",
+              "fa": "جنسی",
+              "en": "sexually",
+              "faOccurrence": 3
+            },
+            {
+              "de": "unentwickeltes",
+              "fa": "رشدنیافته",
+              "en": "undeveloped"
+            },
+            {
+              "de": "Wesen",
+              "fa": "موجودی",
+              "en": "person"
+            },
+            {
+              "de": "betreffen",
+              "fa": "مربوط‌اند",
+              "en": "happen to"
+            },
+            {
+              "de": "ferner",
+              "fa": "افزون بر این",
+              "en": "further"
+            },
+            {
+              "de": "hüten",
+              "fa": "حذر کرد",
+              "en": "beware"
+            },
+            {
+              "de": "angebliche",
+              "fa": "ادعایی‌ای",
+              "en": "supposed"
+            },
+            {
+              "de": "Reminiszenzen",
+              "fa": "یادآوری‌های",
+              "en": "reminiscences"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماران",
+              "en": "patients"
+            },
+            {
+              "de": "Examen",
+              "fa": "پرسش‌گری",
+              "en": "questioning"
+            },
+            {
+              "de": "aufzudrängen",
+              "fa": "تحمیل شوند",
+              "en": "forcing"
+            },
+            {
+              "de": "Romane",
+              "fa": "داستان‌هایی",
+              "en": "romances"
+            },
+            {
+              "de": "selbst",
+              "fa": "خود",
+              "en": "themselves",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "erdichten",
+              "fa": "می‌پردازند",
+              "en": "invent"
+            },
+            {
+              "de": "glauben",
+              "fa": "باور شوند",
+              "en": "believing"
+            },
+            {
+              "de": "letzteren",
+              "fa": "اخیر",
+              "en": "latter"
+            },
+            {
+              "de": "Einwendungen",
+              "fa": "ایرادهای",
+              "en": "objections",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Bitte",
+              "fa": "درخواست",
+              "en": "ask"
+            },
+            {
+              "de": "niemand",
+              "fa": "هیچ‌کس",
+              "en": "no-one"
+            },
+            {
+              "de": "allzu",
+              "fa": "بیش از اندازه",
+              "en": "too",
+              "enOccurrence": 1
+            },
+            {
+              "de": "sicher",
+              "fa": "اطمینانِ",
+              "en": "certain"
+            },
+            {
+              "de": "dunkeln",
+              "fa": "تاریک",
+              "en": "obscure"
+            },
+            {
+              "de": "Gebiete",
+              "fa": "حوزه‌ی",
+              "en": "field"
+            },
+            {
+              "de": "urteilen",
+              "fa": "داوری",
+              "en": "judgements"
+            },
+            {
+              "de": "einzigen",
+              "fa": "یگانه",
+              "en": "only"
+            },
+            {
+              "de": "Methode",
+              "fa": "روشِ",
+              "en": "method"
+            },
+            {
+              "de": "bedient",
+              "fa": "استفاده نکرده",
+              "en": "made use"
+            },
+            {
+              "de": "erhellen",
+              "fa": "روشن‌کردنِ",
+              "en": "throw light"
+            },
+            {
+              "de": "Psychoanalyse",
+              "fa": "روان‌کاوی",
+              "en": "psychoanalysis"
+            },
+            {
+              "de": "Bewußtmachung",
+              "fa": "آگاه‌سازیِ",
+              "en": "making conscious"
+            },
+            {
+              "de": "bisher",
+              "fa": "تاکنون",
+              "en": "so far"
+            },
+            {
+              "de": "Unbewußten",
+              "fa": "ناخودآگاه",
+              "en": "unconscious"
+            },
+            {
+              "de": "Wesentliche",
+              "fa": "اساسیِ",
+              "en": "essential"
+            },
+            {
+              "de": "ersteren",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "Zweifeln",
+              "fa": "تردیدهای",
+              "en": "objections",
+              "enOccurrence": 3
+            },
+            {
+              "de": "erledigt",
+              "fa": "برطرف می‌شود",
+              "en": "disposed of"
+            },
+            {
+              "de": "Bemerkung",
+              "fa": "ملاحظه",
+              "en": "pointing out"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌ها",
+              "en": "experiences",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "selbst",
+              "fa": "خودِ",
+              "en": "themselves",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "traumatisch",
+              "fa": "آسیب‌زا",
+              "en": "traumatically"
+            },
+            {
+              "de": "wirken",
+              "fa": "اثرِ",
+              "en": "act"
+            },
+            {
+              "de": "Wiederbelebung",
+              "fa": "باززنده‌شدنِ",
+              "en": "revival"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره",
+              "en": "memory"
+            },
+            {
+              "de": "nachdem",
+              "fa": "پس از آنکه",
+              "en": "after"
+            },
+            {
+              "de": "Individuum",
+              "fa": "فرد",
+              "en": "subject"
+            },
+            {
+              "de": "Reife",
+              "fa": "پختگیِ",
+              "en": "maturity"
+            },
+            {
+              "de": "eingetreten",
+              "fa": "وارد شد",
+              "en": "entered"
+            },
+            {
+              "de": "gegen",
+              "fa": "به",
+              "en": "to",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "gegen",
+              "fa": "به",
+              "en": "to",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "dieses",
+              "fa": "این",
+              "en": "this",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "lauten",
+              "fa": "چنین‌اند",
+              "en": "be",
+              "enOccurrence": 2
+            },
+            {
+              "de": "derlei",
+              "fa": "چنین",
+              "en": "this kind",
+              "faOccurrence": 2
+            },
+            {
+              "de": "durchs",
+              "fa": "از طریقِ",
+              "en": "by",
+              "enOccurrence": 1
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "müsse",
+              "fa": "باید",
+              "en": "must",
+              "faOccurrence": 2
+            },
+            {
+              "de": "noch nicht",
+              "fa": "هنوز",
+              "en": "until"
+            },
+            {
+              "de": "welche",
+              "fa": "که",
+              "en": "which",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "vermag",
+              "fa": "قادر",
+              "en": "can",
+              "enOccurrence": 1
+            },
+            {
+              "de": "nicht",
+              "fa": "نه",
+              "en": "not",
+              "deOccurrence": 2
+            },
+            {
+              "de": "deren",
+              "fa": "آن‌ها",
+              "en": "their",
+              "faOccurrence": 1
+            },
+            {
+              "de": "als",
+              "fa": "به‌صورتِ",
+              "en": "as",
+              "deOccurrence": 1
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "originalNumber": 6,
+          "de": "Meine dreizehn Fälle von Hysterie waren durchwegs von schwerer Art, alle mit vieljähriger Krankheitsdauer, einige nach längerer und erfolgloser Anstaltsbehandlung. Die Kindertraumen, welche die Analyse für diese schweren Fälle aufdeckte, mußten sämtlich als schwere sexuelle Schädigungen bezeichnet werden; gelegentlich waren es geradezu abscheuliche Dinge. Unter den Personen, welche sich eines solchen folgenschweren Abusus schuldig machten, stehen obenan Kinderfrauen, Gouvernanten und andere Dienstboten, denen man allzu sorglos die Kinder überläßt, ferner sind in bedauerlicher Häufigkeit lehrende Personen vertreten; in sieben von jenen dreizehn Fällen handelte es sich aber auch um schuldlose kindliche Attentäter, meist Brüder, die mit ihren um wenig jüngeren Schwestern Jahre hindurch sexuelle Beziehungen unterhalten hatten. Der Hergang war wohl jedesmal ähnlich, wie man ihn in einzelnen Fällen mit Sicherheit verfolgen konnte, daß nämlich der Knabe von einer Person weiblichen Geschlechts mißbraucht worden war, daß dadurch in ihm vorzeitig die Libido geweckt wurde, und daß er dann einige Jahre später in sexueller Aggression gegen seine Schwester genau die nämlichen Prozeduren wiederholte, denen man ihn selbst unterzogen hatte.",
+          "fa": "سیزده موردِ هیستریِ من همگی از نوعِ شدید بودند، همه با طولِ مدتِ بیماریِ چندساله و برخی پس از درمانِ مؤسسه‌ایِ طولانی‌تر و بی‌نتیجه. آسیب‌های کودکی‌ای که تحلیل در این مواردِ شدید آشکار کرد، همگی باید آسیب‌های جنسیِ شدید نامیده می‌شدند؛ گاه اموری به‌راستی نفرت‌انگیز بودند. در میانِ اشخاصی که مرتکبِ چنین سوءاستفاده‌ی پرپیامدی شده بودند، پرستارانِ کودک، معلمانِ سرخانه و دیگر خدمتکارانی که کودکان را با بی‌مبالاتیِ بسیار به آنان می‌سپارند در صدرند؛ اشخاصِ آموزش‌دهنده نیز با فراوانیِ تأسف‌باری حضور دارند¹؛ اما در هفت مورد از آن سیزده مورد، پای متعرضانِ کودکِ بی‌تقصیر نیز در میان بود، بیشتر برادرانی که با خواهرانِ اندکی کوچک‌ترِ خود سال‌ها روابطِ جنسی داشتند. سیرِ رویداد احتمالاً هر بار مشابه بود، چنان‌که در مواردِ منفرد می‌شد با اطمینان ردِّ آن را گرفت: پسر از سویِ شخصی از جنسِ مؤنث موردِ سوءاستفاده قرار گرفته بود، بدین‌ترتیب لیبیدو در او زودهنگام بیدار شده بود و سپس چند سال بعد در پرخاشگریِ جنسی نسبت به خواهرش دقیقاً همان رفتارهایی را تکرار می‌کرد که خود در معرضِ آن‌ها قرار گرفته بود.",
+          "en": "My thirteen cases were without exception of a severe kind; in all of them the illness was of many years’ duration, and a few came to me after lengthy and unsuccessful institutional treatment. The childhood traumas which analysis uncovered in these severe cases had all to be classed as grave sexual injuries; some of them were positively revolting. Foremost among those guilty of abuses like these, with their momentous consequences, are nursemaids, governesses and domestic servants, to whose care children are only too thoughtlessly entrusted; teachers, moreover, figure with regrettable frequency.¹ In seven out of these thirteen cases, however, it turned out that blameless children were the assailants; these were mostly brothers who for years on end had carried on sexual relations with sisters a little younger than themselves. No doubt the course of events was in every instance similar to what it was possible to trace with certainty in a few individual cases: the boy, that is to say, had been abused by someone of the female sex, so that his libido was prematurely aroused, and then, a few years later, he had committed an act of sexual aggression against his sister, in which he repeated precisely the same procedures to which he himself had been subjected.",
+          "notes": [
+            "[یادداشتِ ویراستارانِ RSE:] در این مقاله‌ی منتشرشده، فروید اشاره نمی‌کند که در بیمارانِ زن، شخصِ اغواگر اغلب پدرِ آنان معرفی شده بود؛ این موضوع در نامه به فلیس (بنگرید به یادداشتِ ویراستاران، ص. ۱۷۰) ذکر می‌شود. در چاپِ ۱۹۲۵ مطالعاتی درباره‌ی هیستری فروید پنهان‌کردنِ این امر در دو شرح‌حال را پذیرفت (RSE، جلدِ ۲، ص. ۱۱۹ و ۱۵۱). • RSE: 1 [It may be remarked that in this published paper Freud does not mention the fact that with female patients the apparent seducer was so often their father, as he pointed out in the letter to Fliess quoted in the Editors’ Note on p. 170 above. In the 1925 edition of Studies on Hysteria (1895d) Freud admitted to having suppressed this fact in two of the cases reported there (RSE, 2, 119 n. and 151 n. 2).]"
+          ],
+          "trilingual": [
+            {
+              "de": "Meine",
+              "fa": "من",
+              "en": "My"
+            },
+            {
+              "de": "dreizehn",
+              "fa": "سیزده",
+              "en": "thirteen",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "dreizehn",
+              "fa": "سیزده",
+              "en": "thirteen",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Fälle",
+              "fa": "موردِ",
+              "en": "cases",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Fälle",
+              "fa": "موردِ",
+              "en": "cases",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "durchwegs",
+              "fa": "همگی",
+              "en": "without exception",
+              "faOccurrence": 1
+            },
+            {
+              "de": "schwerer",
+              "fa": "شدید",
+              "en": "severe",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Art",
+              "fa": "نوعِ",
+              "en": "kind"
+            },
+            {
+              "de": "alle",
+              "fa": "همه",
+              "en": "all",
+              "enOccurrence": 1
+            },
+            {
+              "de": "vieljähriger",
+              "fa": "چندساله",
+              "en": "many years’"
+            },
+            {
+              "de": "Krankheitsdauer",
+              "fa": "مدتِ بیماریِ",
+              "en": "duration"
+            },
+            {
+              "de": "einige",
+              "fa": "برخی",
+              "en": "a few",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "längerer",
+              "fa": "طولانی‌تر",
+              "en": "lengthy"
+            },
+            {
+              "de": "erfolgloser",
+              "fa": "بی‌نتیجه",
+              "en": "unsuccessful"
+            },
+            {
+              "de": "Kindertraumen",
+              "fa": "آسیب‌های کودکی‌ای",
+              "en": "childhood traumas"
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیل",
+              "en": "analysis"
+            },
+            {
+              "de": "schweren",
+              "fa": "شدید",
+              "en": "severe",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "aufdeckte",
+              "fa": "آشکار کرد",
+              "en": "uncovered"
+            },
+            {
+              "de": "sämtlich",
+              "fa": "همگی",
+              "en": "all",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "schwere",
+              "fa": "شدید",
+              "en": "grave",
+              "faOccurrence": 3
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسیِ",
+              "en": "sexual",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schädigungen",
+              "fa": "آسیب‌های",
+              "en": "injuries",
+              "faOccurrence": 2
+            },
+            {
+              "de": "bezeichnet",
+              "fa": "نامیده",
+              "en": "classed"
+            },
+            {
+              "de": "gelegentlich",
+              "fa": "گاه",
+              "en": "some"
+            },
+            {
+              "de": "geradezu",
+              "fa": "به‌راستی",
+              "en": "positively"
+            },
+            {
+              "de": "abscheuliche",
+              "fa": "نفرت‌انگیز",
+              "en": "revolting"
+            },
+            {
+              "de": "Personen",
+              "fa": "اشخاصی",
+              "en": "those",
+              "deOccurrence": 1
+            },
+            {
+              "de": "folgenschweren",
+              "fa": "پرپیامدی",
+              "en": "momentous consequences"
+            },
+            {
+              "de": "Abusus",
+              "fa": "سوءاستفاده‌ی",
+              "en": "abuses"
+            },
+            {
+              "de": "schuldig",
+              "fa": "مرتکبِ",
+              "en": "guilty"
+            },
+            {
+              "de": "obenan",
+              "fa": "در صدرند",
+              "en": "Foremost"
+            },
+            {
+              "de": "Kinderfrauen",
+              "fa": "پرستارانِ کودک",
+              "en": "nursemaids"
+            },
+            {
+              "de": "Gouvernanten",
+              "fa": "معلمانِ سرخانه",
+              "en": "governesses"
+            },
+            {
+              "de": "Dienstboten",
+              "fa": "خدمتکارانی",
+              "en": "servants"
+            },
+            {
+              "de": "sorglos",
+              "fa": "بی‌مبالاتیِ",
+              "en": "thoughtlessly"
+            },
+            {
+              "de": "Kinder",
+              "fa": "کودکان",
+              "en": "children",
+              "enOccurrence": 1
+            },
+            {
+              "de": "überläßt",
+              "fa": "می‌سپارند",
+              "en": "entrusted"
+            },
+            {
+              "de": "ferner",
+              "fa": "نیز",
+              "en": "moreover",
+              "faOccurrence": 1
+            },
+            {
+              "de": "bedauerlicher",
+              "fa": "تأسف‌باری",
+              "en": "regrettable"
+            },
+            {
+              "de": "Häufigkeit",
+              "fa": "فراوانیِ",
+              "en": "frequency"
+            },
+            {
+              "de": "lehrende Personen",
+              "fa": "اشخاصِ آموزش‌دهنده",
+              "en": "teachers"
+            },
+            {
+              "de": "vertreten",
+              "fa": "حضور دارند",
+              "en": "figure"
+            },
+            {
+              "de": "sieben",
+              "fa": "هفت",
+              "en": "seven"
+            },
+            {
+              "de": "Fällen",
+              "fa": "مورد",
+              "en": "cases",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Fällen",
+              "fa": "مورد",
+              "en": "cases",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 4
+            },
+            {
+              "de": "schuldlose",
+              "fa": "بی‌تقصیر",
+              "en": "blameless"
+            },
+            {
+              "de": "kindliche",
+              "fa": "کودکِ",
+              "en": "children",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Attentäter",
+              "fa": "متعرضانِ",
+              "en": "assailants"
+            },
+            {
+              "de": "meist",
+              "fa": "بیشتر",
+              "en": "mostly"
+            },
+            {
+              "de": "Brüder",
+              "fa": "برادرانی",
+              "en": "brothers"
+            },
+            {
+              "de": "jüngeren",
+              "fa": "کوچک‌ترِ",
+              "en": "younger"
+            },
+            {
+              "de": "Schwestern",
+              "fa": "خواهرانِ",
+              "en": "sisters"
+            },
+            {
+              "de": "Jahre",
+              "fa": "سال‌ها",
+              "en": "years",
+              "deOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Beziehungen",
+              "fa": "روابطِ",
+              "en": "relations"
+            },
+            {
+              "de": "unterhalten",
+              "fa": "داشتند",
+              "en": "carried on"
+            },
+            {
+              "de": "Hergang",
+              "fa": "سیرِ رویداد",
+              "en": "course of events"
+            },
+            {
+              "de": "wohl",
+              "fa": "احتمالاً",
+              "en": "No doubt"
+            },
+            {
+              "de": "jedesmal",
+              "fa": "هر بار",
+              "en": "every instance"
+            },
+            {
+              "de": "ähnlich",
+              "fa": "مشابه",
+              "en": "similar"
+            },
+            {
+              "de": "einzelnen",
+              "fa": "منفرد",
+              "en": "individual"
+            },
+            {
+              "de": "Sicherheit",
+              "fa": "اطمینان",
+              "en": "certainty"
+            },
+            {
+              "de": "verfolgen",
+              "fa": "ردِّ آن را گرفت",
+              "en": "trace"
+            },
+            {
+              "de": "Knabe",
+              "fa": "پسر",
+              "en": "boy"
+            },
+            {
+              "de": "weiblichen",
+              "fa": "مؤنث",
+              "en": "female"
+            },
+            {
+              "de": "Geschlechts",
+              "fa": "جنسِ",
+              "en": "sex"
+            },
+            {
+              "de": "dadurch",
+              "fa": "بدین‌ترتیب",
+              "en": "so that"
+            },
+            {
+              "de": "ihm",
+              "fa": "او",
+              "en": "his",
+              "enOccurrence": 1
+            },
+            {
+              "de": "vorzeitig",
+              "fa": "زودهنگام",
+              "en": "prematurely"
+            },
+            {
+              "de": "Libido",
+              "fa": "لیبیدو",
+              "en": "libido"
+            },
+            {
+              "de": "geweckt",
+              "fa": "بیدار",
+              "en": "aroused"
+            },
+            {
+              "de": "einige",
+              "fa": "چند",
+              "en": "a few",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Jahre",
+              "fa": "سال",
+              "en": "years",
+              "deOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "später",
+              "fa": "بعد",
+              "en": "later"
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "en": "sexual",
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Aggression",
+              "fa": "پرخاشگریِ",
+              "en": "aggression"
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهرش",
+              "en": "sister"
+            },
+            {
+              "de": "genau",
+              "fa": "دقیقاً",
+              "en": "precisely"
+            },
+            {
+              "de": "nämlichen",
+              "fa": "همان",
+              "en": "same"
+            },
+            {
+              "de": "Prozeduren",
+              "fa": "رفتارهایی",
+              "en": "procedures"
+            },
+            {
+              "de": "wiederholte",
+              "fa": "تکرار می‌کرد",
+              "en": "repeated"
+            },
+            {
+              "de": "selbst",
+              "fa": "خود",
+              "en": "himself",
+              "faOccurrence": 1
+            },
+            {
+              "de": "unterzogen",
+              "fa": "در معرضِ آن‌ها قرار گرفته",
+              "en": "subjected"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "welche",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "welche",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "these",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Unter",
+              "fa": "در میانِ",
+              "en": "among"
+            },
+            {
+              "de": "allzu",
+              "fa": "بسیار",
+              "en": "too"
+            },
+            {
+              "de": "jenen",
+              "fa": "آن",
+              "en": "these",
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "wenig",
+              "fa": "اندکی",
+              "en": "little"
+            },
+            {
+              "de": "ihren",
+              "fa": "خود",
+              "en": "themselves",
+              "faOccurrence": 2
+            },
+            {
+              "de": "Person",
+              "fa": "شخصی",
+              "en": "someone"
+            },
+            {
+              "de": "mißbraucht",
+              "fa": "سوءاستفاده",
+              "en": "abused"
+            },
+            {
+              "de": "dann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "gegen",
+              "fa": "نسبت به",
+              "en": "against"
+            },
+            {
+              "de": "Anstaltsbehandlung",
+              "fa": "درمانِ مؤسسه‌ایِ",
+              "en": "institutional treatment"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "wie",
+              "fa": "چنان‌که",
+              "en": "as"
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "originalNumber": 7,
+          "de": "Aktive Masturbation muß ich aus der Liste der für Hysterie pathogenen sexuellen Schädlichkeiten des frühen Kindesalters ausschließen. Wenn diese doch so häufig neben der Hysterie gefunden wird, so rührt dies von dem Umstände her, daß die Masturbation selbst weit häufiger, als man meint, die Folge des Mißbrauches oder der Verführung ist. Gar nicht selten erkranken beide Teile des kindlichen Paares später an Abwehrneurosen, der Bruder an Zwangsvorstellungen, die Schwester an Hysterie, was natürlich den Anschein einer familiären neurotischen Disposition ergibt. Diese Pseudoheredität löst sich aber mitunter auf überraschende Weise; in einer meiner Beobachtungen waren Bruder, Schwester und ein etwas älterer Vetter krank. Aus der Analyse, die ich mit dem Bruder vornahm, erfuhr ich, daß er an Vorwürfen darüber litt, daß er die Krankheit der Schwester verschuldet; ihn selbst hatte der Vetter verführt, und von diesem war in der Familie bekannt, daß er das Opfer seiner Kinderfrau geworden war.",
+          "fa": "خودارضاییِ فعال را باید از فهرستِ عواملِ زیان‌بارِ جنسیِ اوایلِ کودکی که برای هیستری بیماری‌زا هستند کنار بگذارم. اگر با این همه در کنارِ هیستری به‌وفور یافت می‌شود، این امر از آن‌روست که خودِ خودارضایی بسیار بیشتر از آنچه تصور می‌شود پیامدِ سوءاستفاده یا اغواست. به‌هیچ‌روی نادر نیست که هر دو عضوِ زوجِ کودک بعدتر به روان‌نژندی‌های دفاعی مبتلا شوند، برادر به بازنمایی‌های وسواسی و خواهر به هیستری، که طبعاً نمودِ آمادگیِ روان‌نژندانه‌ی خانوادگی را پدید می‌آورد. اما این شبه‌وراثت گاه به شیوه‌ای شگفت‌آور گشوده می‌شود؛ در یکی از مشاهداتم برادر، خواهر و پسرخویشاوندی کمی بزرگ‌تر بیمار بودند. از تحلیلی که با برادر انجام دادم دریافتم که از سرزنش‌های خود بابتِ اینکه مسببِ بیماریِ خواهر شده بود رنج می‌برد؛ خودِ او را پسرخویشاوند اغوا کرده بود و در خانواده معلوم بود که وی قربانیِ پرستارِ کودکش شده بود.",
+          "en": "Active masturbation must be excluded from my list of the sexual noxae in early childhood which are pathogenic for hysteria. Although it is found so very often side by side with hysteria, this is due to the circumstance that masturbation itself is a much more frequent consequence of abuse or seduction than is supposed. It is not at all rare for both of the two children to fall ill later on of a defence neurosis – the brother with obsessions and the sister with hysteria. This naturally gives the appearance of a familial neurotic disposition. Occasionally, however, this pseudoheredity is resolved in a surprising fashion. In one of my cases a brother, a sister and a somewhat older male cousin were all of them ill. From the analysis which I carried out on the brother, I learnt that he was suffering from self-reproaches for being the cause of his sister’s illness. He himself had been seduced by his cousin, and the latter, it was known in the family, had been the victim of his nursemaid.",
+          "notes": [],
+          "trilingual": [
+            {
+              "de": "Aktive",
+              "fa": "فعال",
+              "en": "Active"
+            },
+            {
+              "de": "Masturbation",
+              "fa": "خودارضاییِ",
+              "en": "masturbation",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Liste",
+              "fa": "فهرستِ",
+              "en": "list"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "pathogenen",
+              "fa": "بیماری‌زا",
+              "en": "pathogenic"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسیِ",
+              "en": "sexual"
+            },
+            {
+              "de": "Schädlichkeiten",
+              "fa": "عواملِ زیان‌بارِ",
+              "en": "noxae"
+            },
+            {
+              "de": "frühen",
+              "fa": "اوایلِ",
+              "en": "early"
+            },
+            {
+              "de": "Kindesalters",
+              "fa": "کودکی",
+              "en": "childhood"
+            },
+            {
+              "de": "ausschließen",
+              "fa": "کنار بگذارم",
+              "en": "excluded"
+            },
+            {
+              "de": "häufig",
+              "fa": "به‌وفور",
+              "en": "often"
+            },
+            {
+              "de": "neben",
+              "fa": "در کنارِ",
+              "en": "side by side"
+            },
+            {
+              "de": "gefunden",
+              "fa": "یافت می‌شود",
+              "en": "found"
+            },
+            {
+              "de": "Umstände",
+              "fa": "آن‌روست",
+              "en": "circumstance"
+            },
+            {
+              "de": "Masturbation",
+              "fa": "خودارضایی",
+              "en": "masturbation",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "selbst",
+              "fa": "خودِ",
+              "en": "itself",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "häufiger",
+              "fa": "بیشتر",
+              "en": "more frequent"
+            },
+            {
+              "de": "meint",
+              "fa": "تصور می‌شود",
+              "en": "supposed"
+            },
+            {
+              "de": "Folge",
+              "fa": "پیامدِ",
+              "en": "consequence"
+            },
+            {
+              "de": "Mißbrauches",
+              "fa": "سوءاستفاده",
+              "en": "abuse"
+            },
+            {
+              "de": "Verführung",
+              "fa": "اغواست",
+              "en": "seduction"
+            },
+            {
+              "de": "Gar nicht",
+              "fa": "به‌هیچ‌روی",
+              "en": "not at all"
+            },
+            {
+              "de": "selten",
+              "fa": "نادر",
+              "en": "rare"
+            },
+            {
+              "de": "erkranken",
+              "fa": "مبتلا شوند",
+              "en": "fall ill"
+            },
+            {
+              "de": "beide",
+              "fa": "هر دو",
+              "en": "both"
+            },
+            {
+              "de": "kindlichen",
+              "fa": "کودک",
+              "en": "children"
+            },
+            {
+              "de": "später",
+              "fa": "بعدتر",
+              "en": "later"
+            },
+            {
+              "de": "Abwehrneurosen",
+              "fa": "روان‌نژندی‌های دفاعی",
+              "en": "defence neurosis"
+            },
+            {
+              "de": "Bruder",
+              "fa": "برادر",
+              "en": "brother",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Bruder",
+              "fa": "برادر",
+              "en": "brother",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Bruder",
+              "fa": "برادر",
+              "en": "brother",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Zwangsvorstellungen",
+              "fa": "بازنمایی‌های وسواسی",
+              "en": "obsessions"
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهر",
+              "en": "sister",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهر",
+              "en": "sister",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهر",
+              "en": "sister",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "natürlich",
+              "fa": "طبعاً",
+              "en": "naturally"
+            },
+            {
+              "de": "Anschein",
+              "fa": "نمودِ",
+              "en": "appearance"
+            },
+            {
+              "de": "familiären",
+              "fa": "خانوادگی",
+              "en": "familial"
+            },
+            {
+              "de": "neurotischen",
+              "fa": "روان‌نژندانه‌ی",
+              "en": "neurotic"
+            },
+            {
+              "de": "Disposition",
+              "fa": "آمادگیِ",
+              "en": "disposition"
+            },
+            {
+              "de": "ergibt",
+              "fa": "پدید می‌آورد",
+              "en": "gives"
+            },
+            {
+              "de": "Pseudoheredität",
+              "fa": "شبه‌وراثت",
+              "en": "pseudoheredity"
+            },
+            {
+              "de": "mitunter",
+              "fa": "گاه",
+              "en": "Occasionally"
+            },
+            {
+              "de": "überraschende",
+              "fa": "شگفت‌آور",
+              "en": "surprising"
+            },
+            {
+              "de": "Weise",
+              "fa": "شیوه‌ای",
+              "en": "fashion"
+            },
+            {
+              "de": "Beobachtungen",
+              "fa": "مشاهداتم",
+              "en": "cases"
+            },
+            {
+              "de": "etwas",
+              "fa": "کمی",
+              "en": "somewhat"
+            },
+            {
+              "de": "älterer",
+              "fa": "بزرگ‌تر",
+              "en": "older"
+            },
+            {
+              "de": "Vetter",
+              "fa": "پسرخویشاوندی",
+              "en": "male cousin",
+              "deOccurrence": 1
+            },
+            {
+              "de": "krank",
+              "fa": "بیمار",
+              "en": "ill",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیلی",
+              "en": "analysis"
+            },
+            {
+              "de": "vornahm",
+              "fa": "انجام دادم",
+              "en": "carried out"
+            },
+            {
+              "de": "erfuhr",
+              "fa": "دریافتم",
+              "en": "learnt"
+            },
+            {
+              "de": "litt",
+              "fa": "رنج می‌برد",
+              "en": "suffering"
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماریِ",
+              "en": "illness"
+            },
+            {
+              "de": "verschuldet",
+              "fa": "مسببِ",
+              "en": "cause"
+            },
+            {
+              "de": "selbst",
+              "fa": "خودِ",
+              "en": "himself",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            },
+            {
+              "de": "Vetter",
+              "fa": "پسرخویشاوند",
+              "en": "cousin",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "verführt",
+              "fa": "اغوا کرده",
+              "en": "seduced"
+            },
+            {
+              "de": "Familie",
+              "fa": "خانواده",
+              "en": "family"
+            },
+            {
+              "de": "bekannt",
+              "fa": "معلوم",
+              "en": "known"
+            },
+            {
+              "de": "Opfer",
+              "fa": "قربانیِ",
+              "en": "victim"
+            },
+            {
+              "de": "Kinderfrau",
+              "fa": "پرستارِ کودکش",
+              "en": "nursemaid"
+            },
+            {
+              "de": "muß",
+              "fa": "باید",
+              "en": "must"
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "from",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "für",
+              "fa": "برای",
+              "en": "for",
+              "enOccurrence": 1
+            },
+            {
+              "de": "so",
+              "fa": "این امر",
+              "en": "this",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "weit",
+              "fa": "بسیار",
+              "en": "much"
+            },
+            {
+              "de": "als",
+              "fa": "از آنچه",
+              "en": "than"
+            },
+            {
+              "de": "löst sich",
+              "fa": "گشوده می‌شود",
+              "en": "resolved"
+            },
+            {
+              "de": "einer",
+              "fa": "یکی",
+              "en": "one",
+              "deOccurrence": 1
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "on",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "darüber",
+              "fa": "بابتِ",
+              "en": "for",
+              "enOccurrence": 2
+            },
+            {
+              "de": "ihn",
+              "fa": "او",
+              "en": "He"
+            },
+            {
+              "de": "geworden",
+              "fa": "شده بود",
+              "en": "had been",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vorwürfen",
+              "fa": "سرزنش‌های خود",
+              "en": "self-reproaches"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "originalNumber": 8,
+          "de": "Die obere Altersgrenze, bis zu welcher sexuelle Schädigung in die Ätiologie der Hysterie fällt, kann ich nicht sicher angeben; ich zweifle aber, ob sexuelle Passivität nach dem achten bis zehnten Jahre Verdrängung ermöglichen kann, wenn sie nicht durch vorherige Erlebnisse dazu befähigt wird. Die untere Grenze reicht so weit als das Erinnern überhaupt, also bis ins zarte Alter von eineinhalb oder zwei Jahren! (Zwei Fälle.) In einer Anzahl meiner Fälle ist das sexuelle Trauma (oder die Reihe von Traumen) im dritten und vierten Lebensjahre enthalten. Ich würde diesen sonderbaren Funden selbst nicht Glauben schenken, wenn sie sich nicht durch die Ausbildung der späteren Neurose volle Vertrauenswürdigkeit verschaffen würden. In jedem Falle ist eine Summe von krankhaften Symptomen, Gewohnheiten und Phobien nur durch das Zurückgehen auf jene Kindererlebnisse erklärlich, und das logische Gefüge der neurotischen Äußerungen macht eine Ablehnung jener aus dem Kinderleben auftauchenden, getreu bewahrten Erinnerungen unmöglich. Es wäre freilich vergebens, diese Kindertraumen einem Hysterischen außerhalb der Psychoanalyse abfragen zu wollen; ihre Spur ist niemals im bewußten Erinnern, nur in den Krankheitssymptomen aufzufinden.",
+          "fa": "نمی‌توانم حدِّ بالای سنّی‌ای را که تا آن آسیبِ جنسی در سبب‌شناسیِ هیستری جای می‌گیرد با اطمینان تعیین کنم؛ اما تردید دارم که انفعالِ جنسی پس از هشت تا ده‌سالگی¹ بتواند واپس‌رانی را ممکن سازد، اگر از طریقِ تجربه‌های پیشین توانِ آن را نیافته باشد. حدِّ پایین تا هرجا که اساساً یادآوری می‌رسد امتداد دارد، یعنی تا سنِّ لطیفِ یک‌ونیم یا دوسالگی! (دو مورد.) در شماری از مواردِ من آسیبِ جنسی (یا سلسله‌ای از آسیب‌ها) در سومین و چهارمین سالِ زندگی جای دارد. خودْ این یافته‌های شگفت را باور نمی‌کردم، اگر از طریقِ شکل‌گیریِ روان‌نژندیِ بعدی اعتبارِ کامل نمی‌یافتند. در هر مورد، مجموعه‌ای از نشانه‌های بیمارگونه، عادت‌ها و فوبی‌ها فقط با بازگشت به آن تجربه‌های کودکی توضیح‌پذیرند و ساختارِ منطقیِ نمودهای روان‌نژندانه ردِّ آن خاطراتِ سربرآورده از زندگیِ کودکی را که با امانت حفظ شده‌اند ناممکن می‌سازد. البته بیهوده است که بخواهیم آن آسیب‌های کودکی را از هیستریکی خارج از روان‌کاوی با پرسش‌گری استخراج کنیم؛ ردِّ آن‌ها هرگز در یادآوریِ آگاهانه یافت نمی‌شود، بلکه فقط در نشانه‌های بیماری یافتنی است.",
+          "en": "I cannot say for certain what the upper age limit is below which sexual injury plays a part in the aetiology of hysteria; but I doubt whether sexual passivity can bring on repression later than between the eighth and tenth years,¹ unless it is enabled to do so by previous experiences. The lower limit extends as far back as memory itself – that is, therefore, to the tender age of one and a half or two years! (I have had two cases of this.) In a number of my cases the sexual trauma (or series of traumas) occurred in the third and fourth years of life. I should not lend credence to these extraordinary findings myself if their complete reliability were not proved by the development of the subsequent neurosis. In every case a number of pathological symptoms, habits and phobias are only to be accounted for by going back to these experiences in childhood, and the logical structure of the neurotic manifestations makes it impossible to reject these faithfully preserved memories which emerge from childhood life. True, it would be useless to try to elicit these childhood traumas from a hysteric by questioning him outside psychoanalysis; their traces are never present in conscious memory, only in the symptoms of the illness.",
+          "notes": [
+            "[پانویسِ RSE:] ۱. بنگرید به افزوده‌ی ویراستاران بر پانویسِ ۱ در ص. ۱۷۷. • RSE: 1 [See Editors’ addition to footnote 1, p. 177 below.]"
+          ],
+          "trilingual": [
+            {
+              "de": "obere",
+              "fa": "بالای",
+              "en": "upper"
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Schädigung",
+              "fa": "آسیبِ",
+              "en": "injury",
+              "faOccurrence": 1
+            },
+            {
+              "de": "Ätiologie",
+              "fa": "سبب‌شناسیِ",
+              "en": "aetiology"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "sicher",
+              "fa": "اطمینان",
+              "en": "certain"
+            },
+            {
+              "de": "angeben",
+              "fa": "تعیین کنم",
+              "en": "say"
+            },
+            {
+              "de": "zweifle",
+              "fa": "تردید دارم",
+              "en": "doubt"
+            },
+            {
+              "de": "Passivität",
+              "fa": "انفعالِ",
+              "en": "passivity"
+            },
+            {
+              "de": "achten",
+              "fa": "هشت",
+              "en": "eighth"
+            },
+            {
+              "de": "zehnten",
+              "fa": "ده‌سالگی",
+              "en": "tenth"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانی",
+              "en": "repression"
+            },
+            {
+              "de": "ermöglichen",
+              "fa": "ممکن سازد",
+              "en": "bring on"
+            },
+            {
+              "de": "vorherige",
+              "fa": "پیشین",
+              "en": "previous"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌های",
+              "en": "experiences",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "untere",
+              "fa": "پایین",
+              "en": "lower"
+            },
+            {
+              "de": "Grenze",
+              "fa": "حدِّ",
+              "en": "limit",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "reicht",
+              "fa": "امتداد دارد",
+              "en": "extends"
+            },
+            {
+              "de": "Erinnern",
+              "fa": "یادآوری",
+              "en": "memory",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "überhaupt",
+              "fa": "اساساً",
+              "en": "itself"
+            },
+            {
+              "de": "zarte",
+              "fa": "لطیفِ",
+              "en": "tender"
+            },
+            {
+              "de": "Alter",
+              "fa": "سنِّ",
+              "en": "age",
+              "enOccurrence": 1
+            },
+            {
+              "de": "eineinhalb",
+              "fa": "یک‌ونیم",
+              "en": "one and a half"
+            },
+            {
+              "de": "zwei",
+              "fa": "دو",
+              "en": "two",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Fälle",
+              "fa": "مورد",
+              "en": "cases",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Fälle",
+              "fa": "مورد",
+              "en": "cases",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Anzahl",
+              "fa": "شماری",
+              "en": "number",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Trauma",
+              "fa": "آسیبِ",
+              "en": "trauma",
+              "faOccurrence": 2
+            },
+            {
+              "de": "Reihe",
+              "fa": "سلسله‌ای",
+              "en": "series"
+            },
+            {
+              "de": "Traumen",
+              "fa": "آسیب‌ها",
+              "en": "traumas",
+              "enOccurrence": 1
+            },
+            {
+              "de": "dritten",
+              "fa": "سومین",
+              "en": "third"
+            },
+            {
+              "de": "vierten",
+              "fa": "چهارمین",
+              "en": "fourth"
+            },
+            {
+              "de": "Lebensjahre",
+              "fa": "سالِ زندگی",
+              "en": "years of life"
+            },
+            {
+              "de": "enthalten",
+              "fa": "جای دارد",
+              "en": "occurred"
+            },
+            {
+              "de": "sonderbaren",
+              "fa": "شگفت",
+              "en": "extraordinary"
+            },
+            {
+              "de": "Funden",
+              "fa": "یافته‌های",
+              "en": "findings"
+            },
+            {
+              "de": "selbst",
+              "fa": "خودْ",
+              "en": "myself"
+            },
+            {
+              "de": "Glauben",
+              "fa": "باور",
+              "en": "credence"
+            },
+            {
+              "de": "Ausbildung",
+              "fa": "شکل‌گیریِ",
+              "en": "development"
+            },
+            {
+              "de": "späteren",
+              "fa": "بعدی",
+              "en": "subsequent"
+            },
+            {
+              "de": "Neurose",
+              "fa": "روان‌نژندیِ",
+              "en": "neurosis"
+            },
+            {
+              "de": "volle",
+              "fa": "کامل",
+              "en": "complete"
+            },
+            {
+              "de": "Vertrauenswürdigkeit",
+              "fa": "اعتبارِ",
+              "en": "reliability"
+            },
+            {
+              "de": "jedem",
+              "fa": "هر",
+              "en": "every"
+            },
+            {
+              "de": "Summe",
+              "fa": "مجموعه‌ای",
+              "en": "number",
+              "enOccurrence": 2
+            },
+            {
+              "de": "krankhaften",
+              "fa": "بیمارگونه",
+              "en": "pathological"
+            },
+            {
+              "de": "Symptomen",
+              "fa": "نشانه‌های",
+              "en": "symptoms",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Gewohnheiten",
+              "fa": "عادت‌ها",
+              "en": "habits"
+            },
+            {
+              "de": "Phobien",
+              "fa": "فوبی‌ها",
+              "en": "phobias"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Zurückgehen",
+              "fa": "بازگشت",
+              "en": "going back"
+            },
+            {
+              "de": "Kindererlebnisse",
+              "fa": "تجربه‌های کودکی",
+              "en": "experiences in childhood"
+            },
+            {
+              "de": "erklärlich",
+              "fa": "توضیح‌پذیرند",
+              "en": "accounted for"
+            },
+            {
+              "de": "logische",
+              "fa": "منطقیِ",
+              "en": "logical"
+            },
+            {
+              "de": "Gefüge",
+              "fa": "ساختارِ",
+              "en": "structure"
+            },
+            {
+              "de": "neurotischen",
+              "fa": "روان‌نژندانه",
+              "en": "neurotic"
+            },
+            {
+              "de": "Äußerungen",
+              "fa": "نمودهای",
+              "en": "manifestations"
+            },
+            {
+              "de": "Ablehnung",
+              "fa": "ردِّ",
+              "en": "reject",
+              "faOccurrence": 1
+            },
+            {
+              "de": "Kinderleben",
+              "fa": "زندگیِ کودکی",
+              "en": "childhood life"
+            },
+            {
+              "de": "auftauchenden",
+              "fa": "سربرآورده",
+              "en": "emerge"
+            },
+            {
+              "de": "getreu",
+              "fa": "با امانت",
+              "en": "faithfully"
+            },
+            {
+              "de": "bewahrten",
+              "fa": "حفظ شده‌اند",
+              "en": "preserved"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطراتِ",
+              "en": "memories"
+            },
+            {
+              "de": "unmöglich",
+              "fa": "ناممکن",
+              "en": "impossible"
+            },
+            {
+              "de": "freilich",
+              "fa": "البته",
+              "en": "True"
+            },
+            {
+              "de": "vergebens",
+              "fa": "بیهوده",
+              "en": "useless"
+            },
+            {
+              "de": "Kindertraumen",
+              "fa": "آسیب‌های کودکی",
+              "en": "childhood traumas"
+            },
+            {
+              "de": "Hysterischen",
+              "fa": "هیستریکی",
+              "en": "hysteric"
+            },
+            {
+              "de": "außerhalb",
+              "fa": "خارج از",
+              "en": "outside"
+            },
+            {
+              "de": "Psychoanalyse",
+              "fa": "روان‌کاوی",
+              "en": "psychoanalysis"
+            },
+            {
+              "de": "abfragen",
+              "fa": "با پرسش‌گری استخراج کنیم",
+              "en": "questioning"
+            },
+            {
+              "de": "Spur",
+              "fa": "ردِّ",
+              "en": "traces",
+              "faOccurrence": 2
+            },
+            {
+              "de": "niemals",
+              "fa": "هرگز",
+              "en": "never"
+            },
+            {
+              "de": "bewußten",
+              "fa": "آگاهانه",
+              "en": "conscious"
+            },
+            {
+              "de": "Erinnern",
+              "fa": "یادآوریِ",
+              "en": "memory",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Krankheitssymptomen",
+              "fa": "نشانه‌های بیماری",
+              "en": "symptoms of the illness"
+            },
+            {
+              "de": "aufzufinden",
+              "fa": "یافتنی",
+              "en": "present"
+            },
+            {
+              "de": "bis zu",
+              "fa": "تا آن",
+              "en": "below which"
+            },
+            {
+              "de": "fällt",
+              "fa": "جای می‌گیرد",
+              "en": "plays a part"
+            },
+            {
+              "de": "ob",
+              "fa": "که",
+              "en": "whether",
+              "faOccurrence": 1
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "later than"
+            },
+            {
+              "de": "kann",
+              "fa": "بتواند",
+              "en": "can",
+              "deOccurrence": 1
+            },
+            {
+              "de": "wenn",
+              "fa": "اگر",
+              "en": "unless",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "durch",
+              "fa": "از طریقِ",
+              "en": "by",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "durch",
+              "fa": "از طریقِ",
+              "en": "by",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "also",
+              "fa": "یعنی",
+              "en": "therefore"
+            },
+            {
+              "de": "bis",
+              "fa": "تا",
+              "en": "to",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "bis",
+              "fa": "تا",
+              "en": "to",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 2
+            },
+            {
+              "de": "meiner",
+              "fa": "من",
+              "en": "my"
+            },
+            {
+              "de": "wenn",
+              "fa": "اگر",
+              "en": "if",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            },
+            {
+              "de": "macht",
+              "fa": "می‌سازد",
+              "en": "makes"
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "from",
+              "faOccurrence": 3,
+              "enOccurrence": 1
+            },
+            {
+              "de": "wollen",
+              "fa": "بخواهیم",
+              "en": "try"
+            },
+            {
+              "de": "ihre",
+              "fa": "آن‌ها",
+              "en": "their",
+              "enOccurrence": 1
+            },
+            {
+              "de": "diesen",
+              "fa": "این",
+              "en": "this"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "originalNumber": 9,
+          "de": "Alle die Erlebnisse und Erregungen, welche in der Lebensperiode nach der Pubertät den Ausbruch der Hysterie vorbereiten oder veranlassen, wirken nachweisbar nur dadurch, daß sie die Erinnerungsspur jener Kindheitstraumen erwecken, welche dann nicht bewußt wird, sondern zur Affektentbindung und Verdrängung führt. Es steht mit dieser Rolle der späteren Traumen in gutem Einklänge, daß sie nicht der strengen Bedingtheit der Kindertraumen unterliegen, sondern nach Intensität und Beschaffenheit variieren können, von wirklicher sexueller Überwältigung bis zu bloßen sexuellen Annäherungen und zur Sinneswahrnehmung sexueller Akte bei anderen oder Aufnahme von Mitteilungen über geschlechtliche Vorgänge.¹",
+          "fa": "همه‌ی تجربه‌ها و برانگیختگی‌هایی که در دوره‌ی زندگیِ پس از بلوغ بروزِ هیستری را آماده می‌کنند یا موجبِ آن می‌شوند، به‌طورِ اثبات‌پذیر تنها از آن‌رو اثر می‌کنند که ردِّ خاطره‌ی آن آسیب‌های کودکی را بیدار می‌کنند؛ ردّی که سپس آگاهانه نمی‌شود، بلکه به آزادسازیِ عاطفه و واپس‌رانی می‌انجامد. با این نقشِ آسیب‌های بعدی کاملاً سازگار است که آن‌ها تابعِ شروطِ سخت‌گیرانه‌ی آسیب‌های کودکی نیستند، بلکه می‌توانند از حیثِ شدت و ماهیتْ متفاوت باشند، از تعرضِ واقعیِ جنسی تا صرفِ تقرب‌های جنسی و ادراکِ حسیِ اعمالِ جنسیِ دیگران یا دریافتِ اطلاع‌هایی درباره‌ی فرایندهای جنسی.¹",
+          "en": "All the experiences and excitations [Erregungen] which, in the period of life after puberty, prepare the way for, or precipitate, the outbreak of hysteria demonstrably have their effect only because they arouse [erwecken] the memory trace of these traumas in childhood, which do not thereupon become conscious but lead to a release of affect and to repression. This role of the later traumas tallies well with the fact that they are not subject to the strict conditions which govern the traumas in childhood but that they can vary in their intensity and nature, from actual sexual violation to mere sexual overtures or the witnessing of sexual acts in other people, or receiving information about sexual processes.²",
+          "notes": [
+            "۱. در مقاله‌ای درباره‌ی روان‌نژندیِ دلهره (Neurologisches Zentralblatt، ۱۸۹۵، شماره‌ی ۲) یادآور شدم که «نخستین مواجهه با مسئله‌ی جنسی در دخترانِ رو به بلوغ می‌تواند روان‌نژندیِ دلهره‌ای ایجاد کند که به شیوه‌ای تقریباً تیپیک با هیستری ترکیب شده است.» امروز می‌دانم موقعیتی که چنین دلهره‌ی دوشیزگانه‌ای در آن بروز می‌یابد دقیقاً با نخستین مواجهه با جنسیت متناظر نیست؛ بلکه در این اشخاص تجربه‌ای از انفعالِ جنسی در سال‌های کودکی پیش‌تر رخ داده که خاطره‌ی آن در «نخستین مواجهه» بیدار می‌شود. (GW، ص. ۳۸۳–۳۸۴؛ RSE، ص. ۱۷۶، پانویسِ ۲.) • GW: In einem Aufsatze über die Angstneurose (Neurologisches Zentralblatt, 1895, Nr. 2) [S. 315 dieses Bandes] erwähnte ich, daß „ein erstes Zusammentreffen mit dem sexuellen Problem bei heranreifenden Mädchen eine Angstneurose hervorrufen kann, die in fast typischer Weise mit Hysterie kombiniert ist“. Ich weiß heute, daß die Gelegenheit, bei welcher solche virginale Angst ausbricht, eben nicht dem ersten Zusammentreffen mit der Sexualität entspricht, sondern daß bei diesen Personen ein Erlebnis sexueller Passivität in den Kinderjahren vorhergegangen ist, dessen Erinnerung bei dem „ersten Zusammentreffen“ geweckt wird. • RSE: 2 In a paper on the anxiety neurosis [1895b, p. 89 above], I remarked that ‘anxiety neurosis can be produced in girls who are approaching maturity by their first encounter with the problem of sex. . . . Such an anxiety neurosis is combined with hysteria in an almost typical fashion.’ I know now that the occasion on which this ‘virginal anxiety’ breaks out in young girls does not actually represent their first encounter with sexuality, but that an experience of sexual passivity had previously occurred in their childhood, the memory of which is aroused by this ‘first encounter’."
+          ],
+          "trilingual": [
+            {
+              "de": "Alle",
+              "fa": "همه‌ی",
+              "en": "All"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌ها",
+              "en": "experiences"
+            },
+            {
+              "de": "Erregungen",
+              "fa": "برانگیختگی‌هایی",
+              "en": "excitations"
+            },
+            {
+              "de": "Lebensperiode",
+              "fa": "دوره‌ی زندگیِ",
+              "en": "period of life"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after",
+              "deOccurrence": 1
+            },
+            {
+              "de": "Pubertät",
+              "fa": "بلوغ",
+              "en": "puberty"
+            },
+            {
+              "de": "Ausbruch",
+              "fa": "بروزِ",
+              "en": "outbreak"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "vorbereiten",
+              "fa": "آماده می‌کنند",
+              "en": "prepare the way"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "veranlassen",
+              "fa": "موجبِ آن می‌شوند",
+              "en": "precipitate"
+            },
+            {
+              "de": "wirken",
+              "fa": "اثر می‌کنند",
+              "en": "effect"
+            },
+            {
+              "de": "nachweisbar",
+              "fa": "اثبات‌پذیر",
+              "en": "demonstrably"
+            },
+            {
+              "de": "nur",
+              "fa": "تنها",
+              "en": "only"
+            },
+            {
+              "de": "dadurch",
+              "fa": "از آن‌رو",
+              "en": "because"
+            },
+            {
+              "de": "Erinnerungsspur",
+              "fa": "ردِّ خاطره‌ی",
+              "en": "memory trace"
+            },
+            {
+              "de": "Kindheitstraumen",
+              "fa": "آسیب‌های کودکی",
+              "en": "traumas in childhood",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "erwecken",
+              "fa": "بیدار می‌کنند",
+              "en": "arouse"
+            },
+            {
+              "de": "dann",
+              "fa": "سپس",
+              "en": "thereupon"
+            },
+            {
+              "de": "bewußt",
+              "fa": "آگاهانه",
+              "en": "conscious"
+            },
+            {
+              "de": "Affektentbindung",
+              "fa": "آزادسازیِ عاطفه",
+              "en": "release of affect"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانی",
+              "en": "repression"
+            },
+            {
+              "de": "führt",
+              "fa": "می‌انجامد",
+              "en": "lead"
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "This"
+            },
+            {
+              "de": "Rolle",
+              "fa": "نقشِ",
+              "en": "role"
+            },
+            {
+              "de": "späteren",
+              "fa": "بعدی",
+              "en": "later"
+            },
+            {
+              "de": "Traumen",
+              "fa": "آسیب‌های",
+              "en": "traumas",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Einklänge",
+              "fa": "سازگار",
+              "en": "tallies"
+            },
+            {
+              "de": "strengen",
+              "fa": "سخت‌گیرانه‌ی",
+              "en": "strict"
+            },
+            {
+              "de": "Bedingtheit",
+              "fa": "شروطِ",
+              "en": "conditions"
+            },
+            {
+              "de": "Kindertraumen",
+              "fa": "آسیب‌های کودکی",
+              "en": "traumas in childhood",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "unterliegen",
+              "fa": "تابعِ",
+              "en": "subject"
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Intensität",
+              "fa": "شدت",
+              "en": "intensity"
+            },
+            {
+              "de": "Beschaffenheit",
+              "fa": "ماهیتْ",
+              "en": "nature"
+            },
+            {
+              "de": "variieren",
+              "fa": "متفاوت باشند",
+              "en": "vary"
+            },
+            {
+              "de": "wirklicher",
+              "fa": "واقعیِ",
+              "en": "actual"
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Überwältigung",
+              "fa": "تعرضِ",
+              "en": "violation"
+            },
+            {
+              "de": "bloßen",
+              "fa": "صرفِ",
+              "en": "mere"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "en": "sexual",
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Annäherungen",
+              "fa": "تقرب‌های",
+              "en": "overtures"
+            },
+            {
+              "de": "Sinneswahrnehmung",
+              "fa": "ادراکِ حسیِ",
+              "en": "witnessing"
+            },
+            {
+              "de": "Akte",
+              "fa": "اعمالِ",
+              "en": "acts"
+            },
+            {
+              "de": "anderen",
+              "fa": "دیگران",
+              "en": "other people"
+            },
+            {
+              "de": "Aufnahme",
+              "fa": "دریافتِ",
+              "en": "receiving"
+            },
+            {
+              "de": "Mitteilungen",
+              "fa": "اطلاع‌هایی",
+              "en": "information"
+            },
+            {
+              "de": "Vorgänge",
+              "fa": "فرایندهای",
+              "en": "processes"
+            },
+            {
+              "de": "welche",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "welche",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "können",
+              "fa": "می‌توانند",
+              "en": "can"
+            },
+            {
+              "de": "bis",
+              "fa": "تا",
+              "en": "to",
+              "enOccurrence": 1
+            },
+            {
+              "de": "in der",
+              "fa": "در",
+              "en": "in the"
+            },
+            {
+              "de": "die",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 1,
+              "faOccurrence": 3,
+              "enOccurrence": 1
+            },
+            {
+              "de": "die",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 2,
+              "faOccurrence": 4,
+              "enOccurrence": 2
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "with"
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "originalNumber": 10,
+          "de": "In meiner ersten Mitteilung über die Abwehrneurosen blieb es unaufgeklärt, wieso das Bestreben der bis dahin Gesunden, ein solches traumatisches Erlebnis zu vergessen, den Erfolg haben könne, die beabsichtigte Verdrängung wirklich zu erzielen und damit der Abwehrneurose das Tor zu öffnen. An der Natur des Erlebnisses konnte es nicht liegen, da andere Personen trotz der gleichen Anlässe gesund blieben. Es konnte also die Hysterie nicht aus der Wirkung des Traumas voll erklärt werden; man mußte zugestehen, daß die Fähigkeit zur hysterischen Reaktion schon vor dem Trauma bestanden hatte.",
+          "fa": "در نخستین اطلاع‌رسانی‌ام درباره‌ی روان‌نژندی‌های دفاعی روشن نشده بود که چگونه تلاشِ اشخاصی که تا آن هنگام سالم بودند برای فراموش‌کردنِ چنین تجربه‌ی آسیب‌زایی می‌توانست این موفقیت را در پی داشته باشد که واپس‌رانیِ موردِ قصد را واقعاً محقق سازد و بدین‌ترتیب دروازه را بر روان‌نژندیِ دفاعی بگشاید. علت نمی‌توانست در ماهیتِ تجربه نهفته باشد، زیرا اشخاصِ دیگر با وجودِ موقعیت‌های مشابه سالم می‌ماندند. پس هیستری را نمی‌شد به‌طورِ کامل از اثرِ آسیب توضیح داد؛ باید اذعان می‌شد که ظرفیتِ واکنشِ هیستریک از پیش از آسیب وجود داشته بود.",
+          "en": "In my first paper on the neuroses of defence [1894a] there was no explanation of how the efforts of the subject, who had hitherto been healthy, to forget a traumatic experience of this sort could have the result of actually effecting the intended repression and thus opening the door to the defence neurosis. It could not lie in the nature of the experiences, since other people remained healthy in spite of being exposed to the same precipitating causes. Hysteria, therefore, could not be fully explained from the effect of the trauma: it had to be acknowledged that the susceptibility to a hysterical reaction had already existed before the trauma.",
+          "notes": [],
+          "trilingual": [
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first"
+            },
+            {
+              "de": "Mitteilung",
+              "fa": "اطلاع‌رسانی‌ام",
+              "en": "paper"
+            },
+            {
+              "de": "Abwehrneurosen",
+              "fa": "روان‌نژندی‌های دفاعی",
+              "en": "neuroses of defence"
+            },
+            {
+              "de": "unaufgeklärt",
+              "fa": "روشن نشده",
+              "en": "no explanation"
+            },
+            {
+              "de": "wieso",
+              "fa": "چگونه",
+              "en": "how"
+            },
+            {
+              "de": "Bestreben",
+              "fa": "تلاشِ",
+              "en": "efforts"
+            },
+            {
+              "de": "bis dahin",
+              "fa": "تا آن هنگام",
+              "en": "hitherto"
+            },
+            {
+              "de": "Gesunden",
+              "fa": "سالم بودند",
+              "en": "healthy",
+              "enOccurrence": 1
+            },
+            {
+              "de": "solches",
+              "fa": "چنین",
+              "en": "of this sort"
+            },
+            {
+              "de": "traumatisches",
+              "fa": "آسیب‌زایی",
+              "en": "traumatic"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ی",
+              "en": "experience"
+            },
+            {
+              "de": "vergessen",
+              "fa": "فراموش‌کردنِ",
+              "en": "forget"
+            },
+            {
+              "de": "Erfolg",
+              "fa": "موفقیت",
+              "en": "result"
+            },
+            {
+              "de": "beabsichtigte",
+              "fa": "موردِ قصد",
+              "en": "intended"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانیِ",
+              "en": "repression"
+            },
+            {
+              "de": "wirklich",
+              "fa": "واقعاً",
+              "en": "actually"
+            },
+            {
+              "de": "erzielen",
+              "fa": "محقق سازد",
+              "en": "effecting"
+            },
+            {
+              "de": "damit",
+              "fa": "بدین‌ترتیب",
+              "en": "thus"
+            },
+            {
+              "de": "Abwehrneurose",
+              "fa": "روان‌نژندیِ دفاعی",
+              "en": "defence neurosis"
+            },
+            {
+              "de": "Tor",
+              "fa": "دروازه",
+              "en": "door"
+            },
+            {
+              "de": "öffnen",
+              "fa": "بگشاید",
+              "en": "opening"
+            },
+            {
+              "de": "Natur",
+              "fa": "ماهیتِ",
+              "en": "nature"
+            },
+            {
+              "de": "Erlebnisses",
+              "fa": "تجربه",
+              "en": "experiences"
+            },
+            {
+              "de": "andere",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "Personen",
+              "fa": "اشخاصِ",
+              "en": "people"
+            },
+            {
+              "de": "trotz",
+              "fa": "با وجودِ",
+              "en": "in spite of"
+            },
+            {
+              "de": "gleichen",
+              "fa": "مشابه",
+              "en": "same"
+            },
+            {
+              "de": "Anlässe",
+              "fa": "موقعیت‌های",
+              "en": "precipitating causes"
+            },
+            {
+              "de": "gesund",
+              "fa": "سالم",
+              "en": "healthy",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "blieben",
+              "fa": "می‌ماندند",
+              "en": "remained"
+            },
+            {
+              "de": "also",
+              "fa": "پس",
+              "en": "therefore"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "Hysteria"
+            },
+            {
+              "de": "Wirkung",
+              "fa": "اثرِ",
+              "en": "effect"
+            },
+            {
+              "de": "Traumas",
+              "fa": "آسیب",
+              "en": "trauma",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "voll",
+              "fa": "به‌طورِ کامل",
+              "en": "fully"
+            },
+            {
+              "de": "erklärt",
+              "fa": "توضیح داد",
+              "en": "explained"
+            },
+            {
+              "de": "zugestehen",
+              "fa": "اذعان",
+              "en": "acknowledged"
+            },
+            {
+              "de": "Fähigkeit",
+              "fa": "ظرفیتِ",
+              "en": "susceptibility"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Reaktion",
+              "fa": "واکنشِ",
+              "en": "reaction"
+            },
+            {
+              "de": "schon",
+              "fa": "از پیش",
+              "en": "already"
+            },
+            {
+              "de": "Trauma",
+              "fa": "آسیب",
+              "en": "trauma",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "bestanden",
+              "fa": "وجود داشته",
+              "en": "existed"
+            },
+            {
+              "de": "könne",
+              "fa": "می‌توانست",
+              "en": "could",
+              "enOccurrence": 1
+            },
+            {
+              "de": "nicht",
+              "fa": "نمی‌توانست",
+              "en": "not",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "da",
+              "fa": "زیرا",
+              "en": "since"
+            },
+            {
+              "de": "mußte",
+              "fa": "باید",
+              "en": "had to"
+            },
+            {
+              "de": "hatte",
+              "fa": "بود",
+              "en": "had",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "haben",
+              "fa": "داشته باشد",
+              "en": "have"
+            },
+            {
+              "de": "über",
+              "fa": "درباره‌ی",
+              "en": "on"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and"
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "originalNumber": 11,
+          "de": "An Stelle dieser unbestimmten hysterischen Disposition kann nun ganz oder teilweise die posthume Wirkung des sexuellen Kindertraumas treten. Die „Verdrängung“ der Erinnerung an ein peinliches sexuelles Erlebnis reiferer Jahre gelingt nur solchen Personen, bei denen dies Erlebnis die Erinnerungsspur eines Kindertraumas zur Wirkung bringen kann.¹",
+          "fa": "اکنون اثرِ پسامرگِ آسیبِ جنسیِ کودکی می‌تواند به‌طورِ کامل یا جزئی جای آن آمادگیِ نامعیّنِ هیستریک را بگیرد. «واپس‌رانیِ» خاطره‌ی تجربه‌ی جنسیِ دردناکی در سال‌های پخته‌تر تنها برای اشخاصی موفق می‌شود که در آنان این تجربه بتواند ردِّ خاطره‌ی آسیبِ کودکی را به تأثیر وادارد.¹",
+          "en": "The place of this indefinite hysterical disposition can now be taken, wholly or in part, by the posthumous operation of a sexual trauma in childhood. ‘Repression’ of the memory of a distressing sexual experience which occurs in maturer years is only possible for those in whom that experience can activate [zu Wirkung bringen] the memory trace of a trauma in childhood.¹",
+          "notes": [
+            "۱. نظریه‌ای روان‌شناختی درباره‌ی واپس‌رانی باید نیز روشن کند که چرا فقط بازنمایی‌های دارایِ محتوای جنسی قابلِ واپس‌رانی‌اند. می‌توان از این اشاره‌ها آغاز کرد: بازنماییِ محتوای جنسی، چنان‌که معلوم است، در اندام‌های تناسلی فرایندهای برانگیختگیِ مشابه با خودِ تجربه‌ی جنسی پدید می‌آورد. می‌توان فرض کرد که این برانگیختگیِ جسمانی به برانگیختگیِ روانی تبدیل می‌شود. به‌قاعده، اثرِ مربوط هنگامِ تجربه بسیار شدیدتر از هنگامِ یادآوریِ آن است. اما اگر تجربه‌ی جنسی در دوره‌ی ناپختگیِ جنسی رخ دهد و خاطره‌ی آن هنگامِ پختگی یا پس از آن بیدار شود، آنگاه خاطره به‌مراتب بیش از تجربه در زمانِ خود برانگیزاننده عمل می‌کند، زیرا در این میان بلوغ واکنش‌پذیریِ دستگاهِ جنسی را به اندازه‌ای قیاس‌ناپذیر افزایش داده است. چنین رابطه‌ی معکوسی میانِ تجربه‌ی واقعی و خاطره ظاهراً شرطِ روان‌شناختیِ واپس‌رانی را دربردارد. زندگیِ جنسی، به‌واسطه‌ی دیرکردِ پختگیِ بلوغ در مقایسه با کارکردهای روانی، یگانه امکانِ رخ‌دادنِ آن معکوس‌شدنِ اثرگذاریِ نسبی را فراهم می‌کند. آسیب‌های کودکی بعداً همچون تجربه‌های تازه اثر می‌کنند، اما در آن هنگام ناخودآگاه. بحث‌های روان‌شناختیِ گسترده‌تر را باید به موقعیتی دیگر موکول کنم. نیز یادآور می‌شوم که زمانِ «پختگیِ جنسی» موردِ نظرِ اینجا با بلوغ مصادف نیست، بلکه مقدم بر آن است (هشت تا ده‌سالگی). [افزوده‌ی ویراستارانِ RSE:] فروید مسئله‌ی اثرگذاریِ پسینیِ آسیب‌های نخستین را به‌تفصیل در بخش‌های ۴، ۵ و ۶ از قسمتِ دومِ «طرح» ۱۸۹۵ (۱۹۵۰a) بررسی کرده است. این موضوع در مقاله‌ی فرانسوی درباره‌ی وراثت (۱۸۹۶a، ص. ۱۶۲ به بعد)، مقاله‌ی بعدی درباره‌ی سبب‌شناسیِ هیستری (۱۸۹۶c، ص. ۲۱۷ به بعد)، و نامه‌های فلیسِ ۱ مارس، ۳۰ مه و ۶ دسامبر ۱۸۹۶ (نامه‌های ۴۲، ۴۶ و ۵۲) نیز آمده است. سنِّ هشت تا ده که در این پانویس و جاهای دیگر (ص. ۱۷۶) آمده، بنا بر متنِ بعدی (ص. ۲۱۷ به بعد) به دوره‌ی دومِ رویشِ دندان‌ها اشاره دارد. در آن زمان فروید به نقشِ این دوره در رشدِ جنسی اهمیتِ ویژه می‌داد. در نامه‌های یادشده جدول‌های زمانیِ مفصلی درباره‌ی سنِّ وقوعِ آسیب‌ها و واپس‌رانی و مسئله‌ی مرتبطِ «انتخابِ روان‌نژندی» آمده است (ص. ۱۷۰ به بعد). نمونه‌ای از اثرگذاریِ پسینیِ آسیب‌های نخستین در تحلیلِ «کاتارینا» در مطالعاتی درباره‌ی هیستری (۱۸۹۵d)، RSE، جلدِ ۲، ص. ۱۱۷ به بعد، آمده است. • GW: Eine psychologische Theorie der Verdrängung müßte auch Auskunft darüber geben, warum nur Vorstellungen sexuellen Inhaltes verdrängt werden können. Sie darf von folgenden Andeutungen ausgehen: Das Vorstellen sexuellen Inhaltes erzeugt bekanntlich ähnliche Erregungsvorgänge in den Genitalien wie das sexuelle Erleben selbst. Man darf annehmen, daß diese somatische Erregung sich in psychische umsetzt. In der Regel ist die diesbezügliche Wirkung beim Erlebnisse viel stärker als bei der Erinnerung daran. Wenn aber das sexuelle Erlebnis in die Zeit sexueller Unreife fällt, die Erinnerung daran während oder nach der Reife erweckt wird, dann wirkt die Erinnerung ungleich stärker erregend als seinerzeit das Erlebnis, denn inzwischen hat die Pubertät die Reaktionsfähigkeit des Sexualapparats in unvergleichbarem Maße gesteigert. Ein solches umgekehrtes Verhältnis zwischen realem Erlebnis und Erinnerung scheint aber die psychologische Bedingung einer Verdrängung zu enthalten. Das Sexualleben bietet — durch die Verspätung der Pubertätsreife gegen die psychischen Funktionen — die einzig vorkommende Möglichkeit für jene Umkehrung der relativen Wirksamkeit. Die Kindertraumen wirken nachträglich wie frische Erlebnisse, dann aber unbewußt. Weitergehende psychologische Erörterungen müßte ich auf ein anderes Mal verschieben. — Ich bemerke noch, daß die hier in Betracht kommende Zeit der „sexuellen Reifung“ nicht mit der Pubertät zusammenfällt, sondern vor dieselbe (achtes bis zehntes Jahr). • RSE: 1 A psychological theory of repression ought also to throw light on the question of why it is only ideas with a sexual content that can be repressed. Such an explanation might start out from the following indications. It is known that having ideas with a sexual content produces excitatory processes in the genitals which are similar to those produced by sexual experience itself. We may assume that this somatic excitation becomes transposed into the psychical sphere. As a rule the effect in question is much stronger in the case of the experience than in the case of the memory. But if the sexual experience occurs during the period of sexual immaturity and the memory of it is aroused during or after maturity, then the memory will have a far stronger excitatory effect than the experience did at the time it happened; and this is because in the meantime puberty has immensely increased the capacity of the sexual apparatus for reaction. An inverted relation of this sort between real experience and memory seems to contain the psychological precondition for the occurrence of a repression. Sexual life affords – through the retardation of pubertal maturity as compared with the psychical functions – the only possibility that occurs for this inversion of relative effectiveness. The traumas of childhood operate in a deferred fashion [nachträglich] as though they were fresh experiences; but they do so unconsciously. I must postpone entering into any more far-reaching psychological discussion till another occasion. Let me add, however, that the period of ‘sexual maturity’ which is in question here does not coincide with puberty but falls earlier (from the eighth to the tenth year). [This whole question of the deferred operation of early traumas had been discussed by Freud at great length in Sections 4, 5 and 6 of Part II of his ‘Project’ of 1895 (Freud, 1950a). It is also mentioned above in the French paper on heredity (1896a), p. 162 f., and further discussed at greater length in the paper which follows the present one, on the aetiology of hysteria (1896c), p. 217 f. below, as well as in several letters in the Fliess correspondence of this period, e.g. on March 1, May 30 and December 6, 1896 (Letters 42, 46 and 52). The age of eight to ten, mentioned in this footnote and elsewhere (e.g. p. 176 above), is shown by the later passage below (p. 217 f.) to refer to the period of the second dentition. At about this time Freud attached some particular importance to the part it played in sexual development, and it is repeatedly mentioned in the course of these discussions. Some elaborate chronological tables dealing with the age at which traumas and repression occurred and with the related problem of the ‘choice of neurosis’ can be found in the letters to Fliess referred to above. Cf. p. 170 f. An example of the deferred operation of early traumas is given in the analysis of ‘Katharina’ in Studies on Hysteria (1895d), RSE, 2, 117 f.]"
+          ],
+          "trilingual": [
+            {
+              "de": "An Stelle",
+              "fa": "جای",
+              "en": "place"
+            },
+            {
+              "de": "dieser",
+              "fa": "آن",
+              "en": "this"
+            },
+            {
+              "de": "unbestimmten",
+              "fa": "نامعیّنِ",
+              "en": "indefinite"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Disposition",
+              "fa": "آمادگیِ",
+              "en": "disposition"
+            },
+            {
+              "de": "nun",
+              "fa": "اکنون",
+              "en": "now"
+            },
+            {
+              "de": "ganz",
+              "fa": "به‌طورِ کامل",
+              "en": "wholly"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "teilweise",
+              "fa": "جزئی",
+              "en": "in part"
+            },
+            {
+              "de": "posthume",
+              "fa": "پسامرگِ",
+              "en": "posthumous"
+            },
+            {
+              "de": "Wirkung",
+              "fa": "اثرِ",
+              "en": "operation",
+              "deOccurrence": 1
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسیِ",
+              "en": "sexual",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Kindertraumas",
+              "fa": "آسیبِ کودکی",
+              "en": "trauma in childhood",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "treten",
+              "fa": "بگیرد",
+              "en": "taken"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانیِ",
+              "en": "Repression"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memory",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "peinliches",
+              "fa": "دردناکی",
+              "en": "distressing"
+            },
+            {
+              "de": "sexuelles",
+              "fa": "جنسیِ",
+              "en": "sexual",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ی",
+              "en": "experience",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "reiferer",
+              "fa": "پخته‌تر",
+              "en": "maturer"
+            },
+            {
+              "de": "Jahre",
+              "fa": "سال‌های",
+              "en": "years"
+            },
+            {
+              "de": "gelingt",
+              "fa": "موفق می‌شود",
+              "en": "possible"
+            },
+            {
+              "de": "nur",
+              "fa": "تنها",
+              "en": "only"
+            },
+            {
+              "de": "solchen Personen",
+              "fa": "اشخاصی",
+              "en": "those"
+            },
+            {
+              "de": "bei denen",
+              "fa": "در آنان",
+              "en": "in whom"
+            },
+            {
+              "de": "dies",
+              "fa": "این",
+              "en": "that"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه",
+              "en": "experience",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Erinnerungsspur",
+              "fa": "ردِّ خاطره‌ی",
+              "en": "memory trace"
+            },
+            {
+              "de": "zur Wirkung bringen",
+              "fa": "به تأثیر وادارد",
+              "en": "activate"
+            },
+            {
+              "de": "kann",
+              "fa": "بتواند",
+              "en": "can",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "kann",
+              "fa": "می‌تواند",
+              "en": "can",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "der",
+              "fa": "که",
+              "en": "which"
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "originalNumber": 12,
+          "de": "Zwangsvorstellungen haben gleichfalls ein sexuelles Kindererlebnis (anderer Natur als bei Hysterie) zur Voraussetzung. Die Ätiologie der beiden Abwehr-Neuropsychosen bietet nun folgende Beziehung zur Ätiologie der beiden einfachen Neurosen, Neurasthenie und Angstneurose. Die beiden letzteren Affektionen sind unmittelbare Wirkungen der sexuellen Noxen selbst, wie ich es in einem Aufsatze über die Angstneurose 1895 dargelegt habe; die beiden Abwehrneurosen sind mittelbare Folgen sexueller Schädlichkeiten, die vor Eintritt der Geschlechtsreife eingewirkt haben, nämlich Folgen der psychischen Erinnerungsspuren an diese Noxen. Die aktuellen Ursachen, welche Neurasthenie und Angstneurose erzeugen, spielen häufig gleichzeitig die Rolle von erweckenden Ursachen für die Abwehrneurosen; anderseits können die spezifischen Ursachen der Abwehrneurose, die Kindertraumen, gleichzeitig den Grund für die später sich entwickelnde Neurasthenie legen. Endlich ist auch der Fall nicht selten, daß eine Neurasthenie oder Angstneurose anstatt durch aktuelle sexuelle Schädlichkeiten nur durch fortwirkende Erinnerung an Kindertraumen in ihrem Bestände erhalten wird.¹",
+          "fa": "بازنمایی‌های وسواسی نیز تجربه‌ای جنسی در کودکی (با ماهیتی متفاوت از هیستری) را پیش‌فرض دارند. اکنون سبب‌شناسیِ هر دو روان‌نژندیِ دفاعی رابطه‌ی زیر را با سبب‌شناسیِ دو روان‌نژندیِ ساده،² نوراستنی و روان‌نژندیِ دلهره، نشان می‌دهد. دو عارضه‌ی اخیر اثرهای بی‌واسطه‌ی خودِ عواملِ زیان‌بارِ جنسی‌اند، چنان‌که در مقاله‌ای درباره‌ی روان‌نژندیِ دلهره در ۱۸۹۵ نشان داده‌ام؛ دو روان‌نژندیِ دفاعی پیامدهای باواسطه‌ی عواملِ زیان‌بارِ جنسی‌ای هستند که پیش از ورود به پختگیِ جنسی اثر کرده‌اند، یعنی پیامدهای ردهای روانیِ خاطره‌ی این عواملِ زیان‌بار. عللِ کنونی‌ای که نوراستنی و روان‌نژندیِ دلهره ایجاد می‌کنند غالباً هم‌زمان نقشِ عللِ بیدارکننده‌ی روان‌نژندی‌های دفاعی را ایفا می‌کنند؛ از سویِ دیگر عللِ اختصاصیِ روان‌نژندیِ دفاعی، یعنی آسیب‌های کودکی، می‌توانند هم‌زمان شالوده‌ی نوراستنی‌ای را بگذارند که بعدتر رشد خواهد کرد. سرانجام، این مورد نیز نادر نیست که نوراستنی یا روان‌نژندیِ دلهره به‌جای عواملِ زیان‌بارِ جنسیِ کنونی، صرفاً از طریقِ خاطره‌ی مداوم‌الاثرِ آسیب‌های کودکی پابرجا بماند.¹",
+          "en": "Obsessions [Zwangsvorstellungen] similarly presuppose a sexual experience in childhood (though one of a different nature from that found in hysteria). The aetiology of these two neuropsychoses of defence is related as follows to the aetiology of the two simple neuroses,² neurasthenia and anxiety neurosis. Both the latter disorders are direct effects of the sexual noxae themselves, as I have shown in my paper on anxiety neurosis (1895b); both the defence neuroses are indirect consequences of sexual noxae which have occurred before the advent of sexual maturity – are consequences, that is, of the psychical memory traces of those noxae. The current [aktuellen] causes which produce neurasthenia and anxiety neurosis often at the same time play the part of exciting causes of the neuroses of defence; on the other hand, the specific causes of a defence neurosis – the traumas of childhood – can at the same time lay the foundations for a later development of neurasthenia. Finally, it not infrequently happens, too, that neurasthenia or anxiety neurosis is maintained, not by current [aktuelle] sexual noxae, but, instead, solely by the persisting effect of a memory of childhood traumas.¹",
+          "notes": [
+            "۱. [افزوده‌ی ۱۹۲۴:] این بخش تحتِ حاکمیتِ خطایی قرار دارد که از آن زمان بارها به آن اعتراف کرده‌ام و تصحیحش کرده‌ام. آن زمان هنوز نمی‌توانستم فانتزی‌های تحلیل‌شوندگان درباره‌ی سال‌های کودکی‌شان را از خاطراتِ واقعی متمایز کنم. در نتیجه به عاملِ سبب‌شناختیِ اغوا اهمیت و اعتبارِ عامی نسبت می‌دادم که بدان تعلق ندارد. پس از غلبه بر این خطا، راهی برای شناختِ نمودهای خودانگیخته‌ی جنسیتِ کودکانه گشوده شد که در «سه رساله درباره‌ی نظریه‌ی جنسی» (۱۹۰۵) توصیف کرده‌ام. با این حال نباید همه‌ی آنچه در متنِ بالا آمده دور ریخته شود؛ اغوا همچنان اهمیتی معیّن برای سبب‌شناسی دارد و برخی توضیحاتِ روان‌شناختی را امروز نیز درست می‌دانم. • GW: [Zusatz 1924:] Dieser Abschnitt steht unter der Herrschaft eines Irrtums, den ich seither wiederholt bekannt und korrigiert habe. Ich verstand es damals noch nicht, die Phantasien der Analysierten über ihre Kinderjahre von realen Erinnerungen zu unterscheiden. Infolgedessen schrieb ich dem ätiologischen Moment der Verführung eine Bedeutsamkeit und Allgemeingültigkeit zu, die ihm nicht zukommen. Nach der Überwindung dieses Irrtums eröffnete sich der Einblick in die spontanen Äußerungen der kindlichen Sexualität, die ich in den „Drei Abhandlungen zur Sexualtheorie“, 1905, beschrieben habe. Doch ist nicht alles im obigen Text Enthaltene zu verwerfen; der Verführung bleibt eine gewisse Bedeutung für die Ätiologie gewahrt und manche psychologische Ausführungen halte ich auch heute noch für zutreffend. • RSE: 1 [Footnote added 1924:] This section is dominated by an error which I have since repeatedly acknowledged and corrected. At that time I was not yet able to distinguish between my patients’ phantasies about their childhood years and their real recollections. As a result, I attributed to the aetiological factor of seduction [Verführung] a significance and universality which it does not possess. When this error had been overcome, it became possible to obtain an insight into the spontaneous manifestations of the sexuality of children which I described in my Three Essays on the Theory of Sexuality (1905d). Nevertheless, we need not reject everything written in the text above. Seduction retains a certain aetiological importance, and even today I think some of these psychological comments are to the point.",
+            "[پانویسِ ویراستارانِ RSE، شماره‌ی ۲:] یعنی «روان‌نژندی‌های کنونی». بنگرید به ص. ۲۷۳، پانویسِ ۱. • RSE: 2 [I.e. the ‘actual neuroses’. See p. 273 n. 1 below.]"
+          ],
+          "trilingual": [
+            {
+              "de": "Zwangsvorstellungen",
+              "fa": "بازنمایی‌های وسواسی",
+              "en": "Obsessions"
+            },
+            {
+              "de": "gleichfalls",
+              "fa": "نیز",
+              "en": "similarly",
+              "faOccurrence": 1
+            },
+            {
+              "de": "sexuelles",
+              "fa": "جنسی",
+              "en": "sexual",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Voraussetzung",
+              "fa": "پیش‌فرض",
+              "en": "presuppose"
+            },
+            {
+              "de": "anderer",
+              "fa": "متفاوت",
+              "en": "different"
+            },
+            {
+              "de": "Natur",
+              "fa": "ماهیتی",
+              "en": "nature"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "Ätiologie",
+              "fa": "سبب‌شناسیِ",
+              "en": "aetiology",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ätiologie",
+              "fa": "سبب‌شناسیِ",
+              "en": "aetiology",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "beiden",
+              "fa": "هر دو",
+              "en": "two",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Abwehr-Neuropsychosen",
+              "fa": "روان‌نژندیِ دفاعی",
+              "en": "neuropsychoses of defence",
+              "faOccurrence": 1
+            },
+            {
+              "de": "folgende",
+              "fa": "زیر",
+              "en": "as follows"
+            },
+            {
+              "de": "Beziehung",
+              "fa": "رابطه‌ی",
+              "en": "related"
+            },
+            {
+              "de": "beiden",
+              "fa": "دو",
+              "en": "two",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "einfachen",
+              "fa": "ساده",
+              "en": "simple"
+            },
+            {
+              "de": "Neurosen",
+              "fa": "روان‌نژندیِ",
+              "en": "neuroses",
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Neurasthenie",
+              "fa": "نوراستنی",
+              "en": "neurasthenia",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Neurasthenie",
+              "fa": "نوراستنی",
+              "en": "neurasthenia",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Neurasthenie",
+              "fa": "نوراستنی",
+              "en": "neurasthenia",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Angstneurose",
+              "fa": "روان‌نژندیِ دلهره",
+              "en": "anxiety neurosis",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Angstneurose",
+              "fa": "روان‌نژندیِ دلهره",
+              "en": "anxiety neurosis",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Angstneurose",
+              "fa": "روان‌نژندیِ دلهره",
+              "en": "anxiety neurosis",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Angstneurose",
+              "fa": "روان‌نژندیِ دلهره",
+              "en": "anxiety neurosis",
+              "deOccurrence": 4,
+              "faOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "letzteren",
+              "fa": "اخیر",
+              "en": "latter"
+            },
+            {
+              "de": "Affektionen",
+              "fa": "عارضه‌ی",
+              "en": "disorders"
+            },
+            {
+              "de": "unmittelbare",
+              "fa": "بی‌واسطه‌ی",
+              "en": "direct"
+            },
+            {
+              "de": "Wirkungen",
+              "fa": "اثرهای",
+              "en": "effects"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی‌اند",
+              "en": "sexual",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Noxen",
+              "fa": "عواملِ زیان‌بارِ",
+              "en": "noxae",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Noxen",
+              "fa": "عواملِ زیان‌بارِ",
+              "en": "noxae",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "selbst",
+              "fa": "خودِ",
+              "en": "themselves"
+            },
+            {
+              "de": "Aufsatze",
+              "fa": "مقاله‌ای",
+              "en": "paper"
+            },
+            {
+              "de": "1895",
+              "fa": "۱۸۹۵",
+              "en": "1895b"
+            },
+            {
+              "de": "dargelegt",
+              "fa": "نشان داده‌ام",
+              "en": "shown"
+            },
+            {
+              "de": "Abwehrneurosen",
+              "fa": "روان‌نژندیِ دفاعی",
+              "en": "defence neuroses",
+              "deOccurrence": 1,
+              "faOccurrence": 2
+            },
+            {
+              "de": "mittelbare",
+              "fa": "باواسطه‌ی",
+              "en": "indirect"
+            },
+            {
+              "de": "Folgen",
+              "fa": "پیامدهای",
+              "en": "consequences",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Folgen",
+              "fa": "پیامدهای",
+              "en": "consequences",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی‌ای",
+              "en": "sexual",
+              "enOccurrence": 3
+            },
+            {
+              "de": "Schädlichkeiten",
+              "fa": "عواملِ زیان‌بارِ",
+              "en": "noxae",
+              "deOccurrence": 1,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "vor",
+              "fa": "پیش از",
+              "en": "before"
+            },
+            {
+              "de": "Eintritt",
+              "fa": "ورود",
+              "en": "advent"
+            },
+            {
+              "de": "Geschlechtsreife",
+              "fa": "پختگیِ جنسی",
+              "en": "sexual maturity"
+            },
+            {
+              "de": "eingewirkt",
+              "fa": "اثر کرده‌اند",
+              "en": "occurred"
+            },
+            {
+              "de": "nämlich",
+              "fa": "یعنی",
+              "en": "that is",
+              "faOccurrence": 1
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "aktuellen",
+              "fa": "کنونی‌ای",
+              "en": "current",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ursachen",
+              "fa": "عللِ",
+              "en": "causes",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ursachen",
+              "fa": "عللِ",
+              "en": "causes",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Ursachen",
+              "fa": "عللِ",
+              "en": "causes",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "erzeugen",
+              "fa": "ایجاد می‌کنند",
+              "en": "produce"
+            },
+            {
+              "de": "häufig",
+              "fa": "غالباً",
+              "en": "often"
+            },
+            {
+              "de": "gleichzeitig",
+              "fa": "هم‌زمان",
+              "en": "at the same time",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "gleichzeitig",
+              "fa": "هم‌زمان",
+              "en": "at the same time",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Rolle",
+              "fa": "نقشِ",
+              "en": "part"
+            },
+            {
+              "de": "spielen",
+              "fa": "ایفا می‌کنند",
+              "en": "play"
+            },
+            {
+              "de": "erweckenden",
+              "fa": "بیدارکننده‌ی",
+              "en": "exciting"
+            },
+            {
+              "de": "Abwehrneurosen",
+              "fa": "روان‌نژندی‌های دفاعی",
+              "en": "neuroses of defence",
+              "deOccurrence": 2
+            },
+            {
+              "de": "anderseits",
+              "fa": "از سویِ دیگر",
+              "en": "on the other hand"
+            },
+            {
+              "de": "spezifischen",
+              "fa": "اختصاصیِ",
+              "en": "specific"
+            },
+            {
+              "de": "Abwehrneurose",
+              "fa": "روان‌نژندیِ دفاعی",
+              "en": "defence neurosis",
+              "faOccurrence": 3
+            },
+            {
+              "de": "Kindertraumen",
+              "fa": "آسیب‌های کودکی",
+              "en": "traumas of childhood",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "Grund",
+              "fa": "شالوده‌ی",
+              "en": "foundations"
+            },
+            {
+              "de": "später",
+              "fa": "بعدتر",
+              "en": "later"
+            },
+            {
+              "de": "entwickelnde",
+              "fa": "رشد خواهد کرد",
+              "en": "development"
+            },
+            {
+              "de": "Neurasthenie",
+              "fa": "نوراستنی‌ای",
+              "en": "neurasthenia",
+              "deOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "legen",
+              "fa": "بگذارند",
+              "en": "lay"
+            },
+            {
+              "de": "Endlich",
+              "fa": "سرانجام",
+              "en": "Finally"
+            },
+            {
+              "de": "Fall",
+              "fa": "مورد",
+              "en": "happens"
+            },
+            {
+              "de": "nicht selten",
+              "fa": "نادر نیست",
+              "en": "not infrequently"
+            },
+            {
+              "de": "anstatt",
+              "fa": "به‌جای",
+              "en": "instead"
+            },
+            {
+              "de": "aktuelle",
+              "fa": "کنونی",
+              "en": "current",
+              "enOccurrence": 2
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسیِ",
+              "en": "sexual",
+              "enOccurrence": 5
+            },
+            {
+              "de": "nur",
+              "fa": "صرفاً",
+              "en": "solely"
+            },
+            {
+              "de": "fortwirkende",
+              "fa": "مداوم‌الاثرِ",
+              "en": "persisting effect"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memory",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Kindertraumen",
+              "fa": "آسیب‌های کودکی",
+              "en": "childhood traumas",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            },
+            {
+              "de": "erhalten",
+              "fa": "پابرجا بماند",
+              "en": "maintained"
+            },
+            {
+              "de": "können",
+              "fa": "می‌توانند",
+              "en": "can"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "über",
+              "fa": "درباره‌ی",
+              "en": "on",
+              "enOccurrence": 1
+            },
+            {
+              "de": "wie",
+              "fa": "چنان‌که",
+              "en": "as",
+              "enOccurrence": 2
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "too",
+              "faOccurrence": 2
+            },
+            {
+              "de": "durch",
+              "fa": "با",
+              "en": "by",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "durch",
+              "fa": "با",
+              "en": "by",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title_fa": "II. ماهیت و سازوکارِ روان‌نژندیِ وسواسی",
+      "title": "Wesen und Mechanismus der Zwangsneurose",
+      "paragraphs": [
+        {
+          "id": "p13",
+          "originalNumber": 13,
+          "de": "In der Ätiologie der Zwangsneurose haben sexuelle Erlebnisse der frühen Kinderzeit dieselbe Bedeutung wie bei Hysterie, doch handelt es sich hier nicht mehr um sexuelle Passivität, sondern um mit Lust ausgeführte Aggressionen und mit Lust empfundene Teilnahme an sexuellen Akten, also um sexuelle Aktivität. Mit dieser Differenz der ätiologischen Verhältnisse hängt es zusammen, daß bei der Zwangsneurose das männliche Geschlecht bevorzugt erscheint.",
+          "fa": "در سبب‌شناسیِ روان‌نژندیِ وسواسی، تجربه‌های جنسیِ اوایلِ کودکی همان اهمیتی را دارند که در هیستری، اما در اینجا دیگر سخن از انفعالِ جنسی نیست، بلکه از پرخاشگری‌هایی است که با لذت انجام گرفته‌اند و مشارکت در اعمالِ جنسی که با لذت احساس شده است، یعنی از فعالیتِ جنسی. با این تفاوتِ شرایطِ سبب‌شناختی مرتبط است که در روان‌نژندیِ وسواسی جنسِ مذکر ارجح به نظر می‌رسد.",
+          "en": "Sexual experiences of early childhood have the same significance in the aetiology of obsessional neurosis [Zwangsneurose] as they have in that of hysteria. Here, however, it is no longer a question of sexual passivity, but of acts of aggression carried out with pleasure and of pleasurable [mit Lust] participation in sexual acts – that is to say, of sexual activity. This difference in the aetiological circumstances is bound up with the fact that obsessional neurosis shows a visible preference for the male sex.",
+          "notes": [],
+          "trilingual": [
+            {
+              "de": "Ätiologie",
+              "fa": "سبب‌شناسیِ",
+              "en": "aetiology"
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی",
+              "en": "obsessional neurosis",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی",
+              "en": "obsessional neurosis",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسیِ",
+              "en": "Sexual",
+              "deOccurrence": 1
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌های",
+              "en": "experiences"
+            },
+            {
+              "de": "frühen",
+              "fa": "اوایلِ",
+              "en": "early"
+            },
+            {
+              "de": "Kinderzeit",
+              "fa": "کودکی",
+              "en": "childhood"
+            },
+            {
+              "de": "dieselbe",
+              "fa": "همان",
+              "en": "same"
+            },
+            {
+              "de": "Bedeutung",
+              "fa": "اهمیتی",
+              "en": "significance"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "doch",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "hier",
+              "fa": "اینجا",
+              "en": "Here"
+            },
+            {
+              "de": "nicht mehr",
+              "fa": "دیگر",
+              "en": "no longer"
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Passivität",
+              "fa": "انفعالِ",
+              "en": "passivity"
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but"
+            },
+            {
+              "de": "Lust",
+              "fa": "لذت",
+              "en": "pleasure",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "ausgeführte",
+              "fa": "انجام گرفته‌اند",
+              "en": "carried out"
+            },
+            {
+              "de": "Aggressionen",
+              "fa": "پرخاشگری‌هایی",
+              "en": "acts of aggression"
+            },
+            {
+              "de": "Teilnahme",
+              "fa": "مشارکت",
+              "en": "participation"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "en": "sexual",
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Akten",
+              "fa": "اعمالِ",
+              "en": "acts",
+              "enOccurrence": 2
+            },
+            {
+              "de": "also",
+              "fa": "یعنی",
+              "en": "that is to say"
+            },
+            {
+              "de": "Aktivität",
+              "fa": "فعالیتِ",
+              "en": "activity"
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "This"
+            },
+            {
+              "de": "Differenz",
+              "fa": "تفاوتِ",
+              "en": "difference"
+            },
+            {
+              "de": "ätiologischen",
+              "fa": "سبب‌شناختی",
+              "en": "aetiological"
+            },
+            {
+              "de": "Verhältnisse",
+              "fa": "شرایطِ",
+              "en": "circumstances"
+            },
+            {
+              "de": "hängt",
+              "fa": "مرتبط است",
+              "en": "bound up"
+            },
+            {
+              "de": "männliche",
+              "fa": "مذکر",
+              "en": "male"
+            },
+            {
+              "de": "Geschlecht",
+              "fa": "جنسِ",
+              "en": "sex"
+            },
+            {
+              "de": "bevorzugt",
+              "fa": "ارجح",
+              "en": "preference"
+            },
+            {
+              "de": "erscheint",
+              "fa": "به نظر می‌رسد",
+              "en": "shows"
+            },
+            {
+              "de": "wie",
+              "fa": "که",
+              "en": "as",
+              "faOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and"
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "originalNumber": 14,
+          "de": "Ich habe übrigens in all meinen Fällen von Zwangsneurose einen Untergrund von hysterischen Symptomen gefunden, die sich auf eine der Lusthandlung vorhergehende Szene sexueller Passivität zurückführen ließen. Ich vermute, daß dieses Zusammentreffen ein gesetzmäßiges ist, und daß vorzeitige sexuelle Aggression stets ein Erlebnis von Verführung voraussetzt. Ich kann aber gerade von der Ätiologie der Zwangsneurose noch keine abgeschlossene Darstellung geben; es macht mir nur den Eindruck, als hinge die Entscheidung darüber, ob auf Grund der Kindertraumen Hysterie oder Zwangsneurose entstehen soll, mit den zeitlichen Verhältnissen der Entwicklung von Libido zusammen.",
+          "fa": "گذشته از این، در همه‌ی مواردِ روان‌نژندیِ وسواسی‌ام زمینه‌ای از نشانه‌های هیستریک² یافته‌ام که می‌شد آن‌ها را به صحنه‌ای از انفعالِ جنسی که مقدم بر عملِ لذت‌بخش بود بازگرداند. گمان می‌کنم این هم‌وقوعی تابعِ قاعده‌ای است و پرخاشگریِ جنسیِ زودهنگام همواره تجربه‌ای از اغوا را پیش‌فرض دارد. اما دقیقاً درباره‌ی سبب‌شناسیِ روان‌نژندیِ وسواسی هنوز نمی‌توانم شرحی کامل بدهم؛ فقط چنین تأثیری بر من می‌گذارد که گویی تصمیم درباره‌ی اینکه بر پایه‌ی آسیب‌های کودکی هیستری یا روان‌نژندیِ وسواسی پدید آید، به شرایطِ زمانیِ رشدِ لیبیدو وابسته است.³",
+          "en": "In all my cases of obsessional neurosis, moreover, I have found a substratum of hysterical symptoms² which could be traced back to a scene of sexual passivity that preceded the pleasurable action. I suspect that this coincidence is no fortuitous one, and that precocious sexual aggressivity always implies a previous experience of being seduced. However, I can as yet give no definitive account of the aetiology of obsessional neurosis; I only have an impression that the decision as to whether hysteria or obsessional neurosis will arise on the basis of traumas in childhood depends on chronological circumstances in the development of the libido.³",
+          "notes": [
+            "[پانویس‌های RSE:] ۲. فروید بعدها در شرح‌حالِ «مردِ گرگی» (RSE، جلدِ ۱۷، ص. ۶۸) نمونه‌ای آورد و بار دیگر در بازداری‌ها، نشانه‌ها و دلهره (جلدِ ۲۰، ص. ۱۰۱) به این نکته اشاره کرد. ۳. بنگرید به پایانِ پانویسِ بلندِ ص. ۱۷۷. • RSE: 2 [Freud gave an example of this much later, in the ‘Wolf Man’ case history (1918b), RSE, 17, 68, and he referred to the point again in Inhibitions, Symptoms and Anxiety (1926d), ibid., 20, 101.] 3 [Cf. end of long footnote, p. 177 above.]"
+          ],
+          "trilingual": [
+            {
+              "de": "übrigens",
+              "fa": "گذشته از این",
+              "en": "moreover"
+            },
+            {
+              "de": "all",
+              "fa": "همه‌ی",
+              "en": "all"
+            },
+            {
+              "de": "Fällen",
+              "fa": "مواردِ",
+              "en": "cases"
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی‌ام",
+              "en": "obsessional neurosis",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Untergrund",
+              "fa": "زمینه‌ای",
+              "en": "substratum"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Symptomen",
+              "fa": "نشانه‌های",
+              "en": "symptoms"
+            },
+            {
+              "de": "gefunden",
+              "fa": "یافته‌ام",
+              "en": "found"
+            },
+            {
+              "de": "Lusthandlung",
+              "fa": "عملِ لذت‌بخش",
+              "en": "pleasurable action"
+            },
+            {
+              "de": "vorhergehende",
+              "fa": "مقدم",
+              "en": "preceded"
+            },
+            {
+              "de": "Szene",
+              "fa": "صحنه‌ای",
+              "en": "scene"
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "en": "sexual",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Passivität",
+              "fa": "انفعالِ",
+              "en": "passivity"
+            },
+            {
+              "de": "zurückführen",
+              "fa": "بازگرداند",
+              "en": "traced back"
+            },
+            {
+              "de": "vermute",
+              "fa": "گمان می‌کنم",
+              "en": "suspect"
+            },
+            {
+              "de": "dieses",
+              "fa": "این",
+              "en": "this",
+              "faOccurrence": 2
+            },
+            {
+              "de": "Zusammentreffen",
+              "fa": "هم‌وقوعی",
+              "en": "coincidence"
+            },
+            {
+              "de": "gesetzmäßiges",
+              "fa": "تابعِ قاعده‌ای",
+              "en": "no fortuitous one"
+            },
+            {
+              "de": "vorzeitige",
+              "fa": "زودهنگام",
+              "en": "precocious"
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسیِ",
+              "en": "sexual",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Aggression",
+              "fa": "پرخاشگریِ",
+              "en": "aggressivity"
+            },
+            {
+              "de": "stets",
+              "fa": "همواره",
+              "en": "always"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ای",
+              "en": "experience"
+            },
+            {
+              "de": "Verführung",
+              "fa": "اغوا",
+              "en": "seduced"
+            },
+            {
+              "de": "voraussetzt",
+              "fa": "پیش‌فرض دارد",
+              "en": "implies"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "However"
+            },
+            {
+              "de": "Ätiologie",
+              "fa": "سبب‌شناسیِ",
+              "en": "aetiology"
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی",
+              "en": "obsessional neurosis",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی",
+              "en": "obsessional neurosis",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "noch",
+              "fa": "هنوز",
+              "en": "as yet"
+            },
+            {
+              "de": "keine",
+              "fa": "نمی‌توانم",
+              "en": "no",
+              "enOccurrence": 2
+            },
+            {
+              "de": "abgeschlossene",
+              "fa": "کامل",
+              "en": "definitive"
+            },
+            {
+              "de": "Darstellung",
+              "fa": "شرحی",
+              "en": "account"
+            },
+            {
+              "de": "geben",
+              "fa": "بدهم",
+              "en": "give"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "Eindruck",
+              "fa": "تأثیری",
+              "en": "impression"
+            },
+            {
+              "de": "Entscheidung",
+              "fa": "تصمیم",
+              "en": "decision"
+            },
+            {
+              "de": "ob",
+              "fa": "اینکه",
+              "en": "whether"
+            },
+            {
+              "de": "Grund",
+              "fa": "پایه‌ی",
+              "en": "basis"
+            },
+            {
+              "de": "Kindertraumen",
+              "fa": "آسیب‌های کودکی",
+              "en": "traumas in childhood"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "entstehen",
+              "fa": "پدید آید",
+              "en": "arise"
+            },
+            {
+              "de": "zeitlichen",
+              "fa": "زمانیِ",
+              "en": "chronological"
+            },
+            {
+              "de": "Verhältnissen",
+              "fa": "شرایطِ",
+              "en": "circumstances"
+            },
+            {
+              "de": "Entwicklung",
+              "fa": "رشدِ",
+              "en": "development"
+            },
+            {
+              "de": "Libido",
+              "fa": "لیبیدو",
+              "en": "libido"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and"
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "In"
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "originalNumber": 15,
+          "de": "Das Wesen der Zwangsneurose läßt sich in einer einfachen Formel aussprechen: Zwangsvorstellungen sind jedesmal verwandelte, aus der Verdrängung wiederkehrende Vorwürfe, die sich immer auf eine sexuelle, mit Lust ausgeführte Aktion der Kinderzeit beziehen. Zur Erläuterung dieses Satzes ist es notwendig, den typischen Verlauf einer Zwangsneurose zu beschreiben.",
+          "fa": "ماهیتِ روان‌نژندیِ وسواسی را می‌توان در فرمولی ساده بیان کرد: بازنمایی‌های وسواسی همواره سرزنش‌هایی دگرگون‌شده و بازگشته از واپس‌رانی‌اند که همواره به کنشی جنسی در کودکی مربوط‌اند که با لذت انجام گرفته است.¹ برای روشن‌کردنِ این گزاره ضروری است که سیرِ تیپیکِ روان‌نژندیِ وسواسی توصیف شود.",
+          "en": "The nature of obsessional neurosis can be expressed in a simple formula. Obsessional ideas are invariably transformed self-reproaches which have re-emerged from repression and which always relate to some sexual act that was performed with pleasure in childhood.¹ In order to elucidate this statement it is necessary to describe the typical course taken by an obsessional neurosis.",
+          "notes": [
+            "[پانویسِ RSE:] ۱. فروید این تعریف را در آغازِ بخشِ دومِ شرح‌حالِ «مردِ موشی» (RSE، جلدِ ۱۰، ص. ۱۶۸) نقادانه بازبینی کرد. • RSE: 1 [Freud re-examined this definition critically at the beginning of Chapter II of his ‘Rat Man’ case history (1909d), RSE, 10, 168.]"
+          ],
+          "trilingual": [
+            {
+              "de": "Wesen",
+              "fa": "ماهیتِ",
+              "en": "nature"
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی",
+              "en": "obsessional neurosis",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Zwangsneurose",
+              "fa": "روان‌نژندیِ وسواسی",
+              "en": "obsessional neurosis",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "einfachen",
+              "fa": "ساده",
+              "en": "simple"
+            },
+            {
+              "de": "Formel",
+              "fa": "فرمولی",
+              "en": "formula"
+            },
+            {
+              "de": "aussprechen",
+              "fa": "بیان کرد",
+              "en": "expressed"
+            },
+            {
+              "de": "Zwangsvorstellungen",
+              "fa": "بازنمایی‌های وسواسی",
+              "en": "Obsessional ideas"
+            },
+            {
+              "de": "jedesmal",
+              "fa": "همواره",
+              "en": "invariably",
+              "faOccurrence": 1
+            },
+            {
+              "de": "verwandelte",
+              "fa": "دگرگون‌شده",
+              "en": "transformed"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانی‌اند",
+              "en": "repression"
+            },
+            {
+              "de": "wiederkehrende",
+              "fa": "بازگشته",
+              "en": "re-emerged"
+            },
+            {
+              "de": "Vorwürfe",
+              "fa": "سرزنش‌هایی",
+              "en": "self-reproaches"
+            },
+            {
+              "de": "immer",
+              "fa": "همواره",
+              "en": "always",
+              "faOccurrence": 2
+            },
+            {
+              "de": "sexuelle",
+              "fa": "جنسی",
+              "en": "sexual"
+            },
+            {
+              "de": "Lust",
+              "fa": "لذت",
+              "en": "pleasure"
+            },
+            {
+              "de": "ausgeführte",
+              "fa": "انجام گرفته",
+              "en": "performed"
+            },
+            {
+              "de": "Aktion",
+              "fa": "کنشی",
+              "en": "act"
+            },
+            {
+              "de": "Kinderzeit",
+              "fa": "کودکی",
+              "en": "childhood"
+            },
+            {
+              "de": "beziehen",
+              "fa": "مربوط‌اند",
+              "en": "relate"
+            },
+            {
+              "de": "Erläuterung",
+              "fa": "روشن‌کردنِ",
+              "en": "elucidate"
+            },
+            {
+              "de": "dieses",
+              "fa": "این",
+              "en": "this"
+            },
+            {
+              "de": "Satzes",
+              "fa": "گزاره",
+              "en": "statement"
+            },
+            {
+              "de": "notwendig",
+              "fa": "ضروری",
+              "en": "necessary"
+            },
+            {
+              "de": "typischen",
+              "fa": "تیپیکِ",
+              "en": "typical"
+            },
+            {
+              "de": "Verlauf",
+              "fa": "سیرِ",
+              "en": "course"
+            },
+            {
+              "de": "beschreiben",
+              "fa": "توصیف",
+              "en": "describe"
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "from"
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "with"
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "originalNumber": 16,
+          "de": "In einer ersten Periode — Periode der kindlichen Immoralität — fallen die Ereignisse vor, welche den Keim der späteren Neurose enthalten. Zuerst in frühester Kindheit die Erlebnisse sexueller Verführung, welche später die Verdrängung ermöglichen, sodann die Aktionen sexueller Aggression gegen das andere Geschlecht, welche später als Vorwurfshandlungen erscheinen.",
+          "fa": "در دوره‌ی نخست ــ دوره‌ی بی‌اخلاقیِ کودکانه ــ رویدادهایی رخ می‌دهند که بذرِ روان‌نژندیِ بعدی را دربر دارند. ابتدا در نخستین سال‌های کودکی تجربه‌های اغوایِ جنسی، که بعدتر واپس‌رانی را ممکن می‌کنند، سپس کنش‌های پرخاشگریِ جنسی نسبت به جنسِ دیگر که بعدتر همچون اعمالِ موجبِ سرزنش نمایان می‌شوند.",
+          "en": "In a first period – the period of childhood immorality – the events occur which contain the germ of the later neurosis. First of all, in earliest childhood, we have the experiences of sexual seduction that will later on make repression possible; and then come the acts of sexual aggression against the other sex, which will later appear in the form of acts involving self-reproach.",
+          "notes": [],
+          "trilingual": [
+            {
+              "de": "ersten",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "kindlichen",
+              "fa": "کودکانه",
+              "en": "childhood",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Immoralität",
+              "fa": "بی‌اخلاقیِ",
+              "en": "immorality"
+            },
+            {
+              "de": "Ereignisse",
+              "fa": "رویدادهایی",
+              "en": "events"
+            },
+            {
+              "de": "vor",
+              "fa": "رخ می‌دهند",
+              "en": "occur"
+            },
+            {
+              "de": "Keim",
+              "fa": "بذرِ",
+              "en": "germ"
+            },
+            {
+              "de": "späteren",
+              "fa": "بعدی",
+              "en": "later",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Neurose",
+              "fa": "روان‌نژندیِ",
+              "en": "neurosis"
+            },
+            {
+              "de": "enthalten",
+              "fa": "دربر دارند",
+              "en": "contain"
+            },
+            {
+              "de": "Zuerst",
+              "fa": "ابتدا",
+              "en": "First of all"
+            },
+            {
+              "de": "frühester",
+              "fa": "نخستین سال‌های",
+              "en": "earliest"
+            },
+            {
+              "de": "Kindheit",
+              "fa": "کودکی",
+              "en": "childhood",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌های",
+              "en": "experiences"
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسی",
+              "en": "sexual",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Verführung",
+              "fa": "اغوایِ",
+              "en": "seduction"
+            },
+            {
+              "de": "später",
+              "fa": "بعدتر",
+              "en": "later",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "später",
+              "fa": "بعدتر",
+              "en": "later",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانی",
+              "en": "repression"
+            },
+            {
+              "de": "sodann",
+              "fa": "سپس",
+              "en": "then"
+            },
+            {
+              "de": "Aktionen",
+              "fa": "کنش‌های",
+              "en": "acts",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Aggression",
+              "fa": "پرخاشگریِ",
+              "en": "aggression"
+            },
+            {
+              "de": "andere",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "Geschlecht",
+              "fa": "جنسِ",
+              "en": "sex"
+            },
+            {
+              "de": "Vorwurfshandlungen",
+              "fa": "اعمالِ موجبِ سرزنش",
+              "en": "acts involving self-reproach"
+            },
+            {
+              "de": "erscheinen",
+              "fa": "نمایان می‌شوند",
+              "en": "appear"
+            },
+            {
+              "de": "gegen",
+              "fa": "نسبت به",
+              "en": "against"
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "originalNumber": 17,
+          "de": "Dieser Periode wird ein Ende bereitet durch den — oft selbst verfrühten — Eintritt der sexuellen „Reifung“. Nun knüpft sich an die Erinnerung jener Lustaktionen ein Vorwurf, und der Zusammenhang mit dem initialen Erlebnisse von Passivität ermöglicht es — oft erst nach bewußter und erinnerter Anstrengung — diesen zu verdrängen und durch ein primäres Abwehrsymptom zu ersetzen. Gewissenhaftigkeit, Scham, Selbstmißtrauen sind solche Symptome, mit denen die dritte Periode, die der scheinbaren Gesundheit, eigentlich der gelungenen Abwehr, beginnt.",
+          "fa": "به این دوره با ورود به «پختگیِ» جنسی ــ که خود اغلب زودرس است ــ پایان داده می‌شود. اکنون سرزنشی به خاطره‌ی آن کنش‌های لذت‌بخش پیوند می‌خورد و پیوند با تجربه‌ی آغازینِ انفعالْ ممکن می‌سازد ــ اغلب تنها پس از کوششی آگاهانه و به‌یادمانده ــ که آن سرزنش واپس رانده و با نشانه‌ی دفاعیِ نخستین جایگزین شود. وظیفه‌شناسی، شرم و بی‌اعتمادی به خود چنین نشانه‌هایی‌اند که با آن‌ها دوره‌ی سوم آغاز می‌شود، دوره‌ی سلامتِ ظاهری، که در واقع دوره‌ی دفاعِ موفق است.",
+          "en": "This period is brought to a close by the advent of sexual ‘maturation’, often itself unduly early. A self-reproach now becomes attached to the memory of these pleasurable actions; and the connection with the initial experience of passivity makes it possible [p. 176 f. above] – often only after conscious and remembered efforts – to repress them and to replace them by a primary symptom of defence. Conscientiousness, shame and self-distrust are symptoms of this kind, with which the third period begins – the period of apparent health, but actually, of successful defence.",
+          "notes": [],
+          "trilingual": [
+            {
+              "de": "Dieser",
+              "fa": "این",
+              "en": "This"
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره",
+              "en": "period",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ende",
+              "fa": "پایان",
+              "en": "close"
+            },
+            {
+              "de": "oft",
+              "fa": "اغلب",
+              "en": "often",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "oft",
+              "fa": "اغلب",
+              "en": "often",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "selbst",
+              "fa": "خود",
+              "en": "itself",
+              "faOccurrence": 1
+            },
+            {
+              "de": "verfrühten",
+              "fa": "زودرس",
+              "en": "unduly early"
+            },
+            {
+              "de": "Eintritt",
+              "fa": "ورود",
+              "en": "advent"
+            },
+            {
+              "de": "sexuellen",
+              "fa": "جنسی",
+              "en": "sexual"
+            },
+            {
+              "de": "Reifung",
+              "fa": "پختگیِ",
+              "en": "maturation"
+            },
+            {
+              "de": "Nun",
+              "fa": "اکنون",
+              "en": "now"
+            },
+            {
+              "de": "knüpft",
+              "fa": "پیوند می‌خورد",
+              "en": "attached"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memory"
+            },
+            {
+              "de": "Lustaktionen",
+              "fa": "کنش‌های لذت‌بخش",
+              "en": "pleasurable actions"
+            },
+            {
+              "de": "Vorwurf",
+              "fa": "سرزنشی",
+              "en": "self-reproach"
+            },
+            {
+              "de": "Zusammenhang",
+              "fa": "پیوند",
+              "en": "connection",
+              "faOccurrence": 2
+            },
+            {
+              "de": "initialen",
+              "fa": "آغازینِ",
+              "en": "initial"
+            },
+            {
+              "de": "Erlebnisse",
+              "fa": "تجربه‌ی",
+              "en": "experience"
+            },
+            {
+              "de": "Passivität",
+              "fa": "انفعالْ",
+              "en": "passivity"
+            },
+            {
+              "de": "ermöglicht",
+              "fa": "ممکن می‌سازد",
+              "en": "makes it possible"
+            },
+            {
+              "de": "erst",
+              "fa": "تنها",
+              "en": "only"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "bewußter",
+              "fa": "آگاهانه",
+              "en": "conscious"
+            },
+            {
+              "de": "erinnerter",
+              "fa": "به‌یادمانده",
+              "en": "remembered"
+            },
+            {
+              "de": "Anstrengung",
+              "fa": "کوششی",
+              "en": "efforts"
+            },
+            {
+              "de": "verdrängen",
+              "fa": "واپس رانده",
+              "en": "repress"
+            },
+            {
+              "de": "primäres",
+              "fa": "نخستین",
+              "en": "primary"
+            },
+            {
+              "de": "Abwehrsymptom",
+              "fa": "نشانه‌ی دفاعیِ",
+              "en": "symptom of defence"
+            },
+            {
+              "de": "ersetzen",
+              "fa": "جایگزین",
+              "en": "replace"
+            },
+            {
+              "de": "Gewissenhaftigkeit",
+              "fa": "وظیفه‌شناسی",
+              "en": "Conscientiousness"
+            },
+            {
+              "de": "Scham",
+              "fa": "شرم",
+              "en": "shame"
+            },
+            {
+              "de": "Selbstmißtrauen",
+              "fa": "بی‌اعتمادی به خود",
+              "en": "self-distrust"
+            },
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌هایی‌اند",
+              "en": "symptoms"
+            },
+            {
+              "de": "dritte",
+              "fa": "سوم",
+              "en": "third"
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "scheinbaren",
+              "fa": "ظاهری",
+              "en": "apparent"
+            },
+            {
+              "de": "Gesundheit",
+              "fa": "سلامتِ",
+              "en": "health"
+            },
+            {
+              "de": "eigentlich",
+              "fa": "در واقع",
+              "en": "actually"
+            },
+            {
+              "de": "gelungenen",
+              "fa": "موفق",
+              "en": "successful"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاعِ",
+              "en": "defence",
+              "enOccurrence": 2
+            },
+            {
+              "de": "beginnt",
+              "fa": "آغاز می‌شود",
+              "en": "begins"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "originalNumber": 18,
+          "de": "Die nächste Periode, die der Krankheit, ist ausgezeichnet durch die Wiederkehr der verdrängten Erinnerungen, also durch das Mißglücken der Abwehr, wobei es unentschieden bleibt, ob die Erweckung derselben häufiger zufällig und spontan oder infolge aktueller sexueller Störungen gleichsam als Nebenwirkung derselben erfolgt. Die wiederbelebten Erinnerungen und die aus ihnen gebildeten Vorwürfe treten aber niemals unverändert ins Bewußtsein ein, sondern was als Zwangsvorstellung und Zwangsaffekt bewußt wird, die pathogene Erinnerung für das bewußte Leben substituiert, sind Kompromißbildungen zwischen den verdrängten und den verdrängenden Vorstellungen.",
+          "fa": "دوره‌ی بعد، یعنی دوره‌ی بیماری، با بازگشتِ خاطراتِ واپس‌رانده²، یعنی با ناکامیِ دفاع، مشخص می‌شود؛ هنوز روشن نیست که بیدارشدنِ آن‌ها بیشتر تصادفی و خودانگیخته رخ می‌دهد یا بر اثرِ اختلال‌های جنسیِ کنونی، گویی به‌مثابه‌ی اثرِ جانبیِ آن‌ها. اما خاطراتِ باززنده‌شده و سرزنش‌هایی که از آن‌ها شکل گرفته‌اند، هرگز بدونِ تغییر واردِ آگاهی نمی‌شوند؛ بلکه آنچه همچون بازنماییِ وسواسی و عاطفه‌ی وسواسی آگاهانه می‌شود و در زندگیِ آگاهانه جایگزینِ خاطره‌ی بیماری‌زا می‌شود، شکل‌بندی‌های مصالحه‌ای میانِ بازنمایی‌های واپس‌رانده و بازنمایی‌های واپس‌راننده‌اند.³",
+          "en": "The next period, that of the illness, is characterized by the return of the repressed² memories – that is, therefore, by the failure of the defence. It is not certain whether the awakening of those memories occurs more often accidentally and spontaneously or as a result of current [aktueller] sexual disturbances, as a kind of by-product of them. The reactivated memories, however, and the self-reproaches formed from them never re-emerge into consciousness unchanged: what become conscious as obsessional ideas and affects, and take the place of the pathogenic memories so far as conscious life is concerned, are structures in the nature of a compromise [Kompromissbildungen] between the repressed ideas and the repressing ones.³",
+          "notes": [
+            "[پانویس‌های RSE:] ۲. نخستین کاربردِ منتشرشده‌ی این عبارت. ۳. همین جمله نیز در پانویسی در شرح‌حالِ «مردِ موشی» یادشده نقل شده است. • RSE: 2 [The first published appearance of the phrase.] 3 [This last sentence, too, was quoted in a footnote to the passage in the ‘Rat Man’ case history referred to in footnote 1 above.]"
+          ],
+          "trilingual": [
+            {
+              "de": "nächste",
+              "fa": "بعد",
+              "en": "next"
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "faOccurrence": 1
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماری",
+              "en": "illness"
+            },
+            {
+              "de": "ausgezeichnet",
+              "fa": "مشخص می‌شود",
+              "en": "characterized"
+            },
+            {
+              "de": "Wiederkehr",
+              "fa": "بازگشتِ",
+              "en": "return"
+            },
+            {
+              "de": "verdrängten",
+              "fa": "واپس‌رانده",
+              "en": "repressed",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "verdrängten",
+              "fa": "واپس‌رانده",
+              "en": "repressed",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطراتِ",
+              "en": "memories",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "خاطراتِ",
+              "en": "memories",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Mißglücken",
+              "fa": "ناکامیِ",
+              "en": "failure"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاع",
+              "en": "defence"
+            },
+            {
+              "de": "unentschieden",
+              "fa": "روشن نیست",
+              "en": "not certain"
+            },
+            {
+              "de": "Erweckung",
+              "fa": "بیدارشدنِ",
+              "en": "awakening"
+            },
+            {
+              "de": "derselben",
+              "fa": "آن‌ها",
+              "en": "those",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "häufiger",
+              "fa": "بیشتر",
+              "en": "more often"
+            },
+            {
+              "de": "zufällig",
+              "fa": "تصادفی",
+              "en": "accidentally"
+            },
+            {
+              "de": "spontan",
+              "fa": "خودانگیخته",
+              "en": "spontaneously"
+            },
+            {
+              "de": "infolge",
+              "fa": "بر اثرِ",
+              "en": "as a result of"
+            },
+            {
+              "de": "aktueller",
+              "fa": "کنونی",
+              "en": "current"
+            },
+            {
+              "de": "sexueller",
+              "fa": "جنسیِ",
+              "en": "sexual"
+            },
+            {
+              "de": "Störungen",
+              "fa": "اختلال‌های",
+              "en": "disturbances"
+            },
+            {
+              "de": "gleichsam",
+              "fa": "گویی",
+              "en": "as a kind"
+            },
+            {
+              "de": "Nebenwirkung",
+              "fa": "اثرِ جانبیِ",
+              "en": "by-product"
+            },
+            {
+              "de": "erfolgt",
+              "fa": "رخ می‌دهد",
+              "en": "occurs"
+            },
+            {
+              "de": "wiederbelebten",
+              "fa": "باززنده‌شده",
+              "en": "reactivated"
+            },
+            {
+              "de": "gebildeten",
+              "fa": "شکل گرفته‌اند",
+              "en": "formed"
+            },
+            {
+              "de": "Vorwürfe",
+              "fa": "سرزنش‌هایی",
+              "en": "self-reproaches"
+            },
+            {
+              "de": "niemals",
+              "fa": "هرگز",
+              "en": "never"
+            },
+            {
+              "de": "unverändert",
+              "fa": "بدونِ تغییر",
+              "en": "unchanged"
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهی",
+              "en": "consciousness"
+            },
+            {
+              "de": "treten",
+              "fa": "واردِ",
+              "en": "re-emerge"
+            },
+            {
+              "de": "Zwangsvorstellung",
+              "fa": "بازنماییِ وسواسی",
+              "en": "obsessional ideas"
+            },
+            {
+              "de": "Zwangsaffekt",
+              "fa": "عاطفه‌ی وسواسی",
+              "en": "affects"
+            },
+            {
+              "de": "bewußt",
+              "fa": "آگاهانه",
+              "en": "conscious",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "pathogene",
+              "fa": "بیماری‌زا",
+              "en": "pathogenic"
+            },
+            {
+              "de": "Erinnerung",
+              "fa": "خاطره‌ی",
+              "en": "memories",
+              "enOccurrence": 3
+            },
+            {
+              "de": "bewußte",
+              "fa": "آگاهانه",
+              "en": "conscious",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Leben",
+              "fa": "زندگیِ",
+              "en": "life"
+            },
+            {
+              "de": "substituiert",
+              "fa": "جایگزینِ",
+              "en": "take the place"
+            },
+            {
+              "de": "Kompromißbildungen",
+              "fa": "شکل‌بندی‌های مصالحه‌ای",
+              "en": "structures in the nature of a compromise"
+            },
+            {
+              "de": "zwischen",
+              "fa": "میانِ",
+              "en": "between"
+            },
+            {
+              "de": "verdrängenden",
+              "fa": "واپس‌راننده‌اند",
+              "en": "repressing"
+            },
+            {
+              "de": "Vorstellungen",
+              "fa": "بازنمایی‌های",
+              "en": "ideas",
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 4,
+              "faOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "from"
+            },
+            {
+              "de": "durch",
+              "fa": "با",
+              "en": "by",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "durch",
+              "fa": "با",
+              "en": "by",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
             }
           ]
         }
