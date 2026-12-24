@@ -43,3 +43,25 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
 .site-header>.toolbar{grid-area:toolbar;min-width:0;align-self:start}
 .site-header>span[role=img]{grid-area:portrait;float:none!important;margin:0!important;justify-self:end}
 @media(max-width:900px){.site-header{grid-template-columns:72px minmax(0,1fr) 44px;grid-template-areas:"emblem heading portrait" "toolbar toolbar toolbar";column-gap:10px;row-gap:10px;padding-bottom:10px}.site-header>.brand-heading{align-self:center}.site-header>span[role=img]{width:44px!important;height:62px!important}.site-header>.site-emblem{align-self:center}.site-header>.toolbar{align-self:start}}
+
+/* Gesammelte Werke: compact, single-open volume catalogue. */
+.gw-volumes{display:grid;gap:7px}
+.gw-volume{border:1px solid var(--rule);border-radius:4px}
+.gw-volume>summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 15px;cursor:pointer;list-style:none;font-size:16px;line-height:1.55}
+.gw-volume>summary::-webkit-details-marker{display:none}
+.gw-volume>summary::before{content:"";width:7px;height:7px;flex:0 0 7px;border-left:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-inline-end:4px}
+.gw-volume[open]>summary::before{transform:rotate(-45deg)}
+.gw-volume>summary:hover,.gw-volume[open]>summary{background:rgba(255,255,255,.13)}
+.gw-volume>summary:focus-visible,.gw-entry a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.gw-volume-name{font-weight:600;flex:1}
+.gw-volume-years,.gw-available{font-size:13px;color:var(--muted);white-space:nowrap;font-weight:400}
+.gw-volume-years{direction:ltr}
+.gw-available{border-inline-start:1px solid var(--rule);padding-inline-start:12px}
+.library-home .gw-entries{list-style:none;padding:0 17px;margin:0}
+.library-home .gw-entry{padding:10px 4px;border-top:1px solid var(--rule);border-bottom:0;font-size:15px;line-height:1.65}
+.library-home .gw-entry a span[lang=fa]{font-weight:600}
+.library-home .gw-entry span:not([lang=fa]){font-size:14px}
+.gw-pending{color:var(--muted);opacity:.68}
+.library-home .gw-subentry{padding-inline-start:calc(var(--gw-depth,1)*18px + 4px);color:var(--muted);font-size:14px;border-top:0;padding-block:4px}
+.gw-extra-label{font-size:14px;margin:14px 20px 4px;color:var(--muted);font-weight:500}
+@media(max-width:600px){.gw-volume>summary{padding:12px 10px;gap:8px;font-size:15px}.gw-available{font-size:11px;padding-inline-start:7px}.gw-volume-years{font-size:12px}.library-home .gw-entries{padding:0 10px}.library-home .gw-entry{font-size:14px}}
