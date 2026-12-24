@@ -101690,6 +101690,3231 @@
           "notes": [
             "۱ (RSE، ص. ۱۴۸). [مقایسه کنید با ص. ۱۰۷ و بعد. اصطلاحِ «همراهیِ جسمانی» (somatic compliance) که در شرحِ حالِ «دورا» (RSE، جلدِ ۷، صص. ۳۷–۳۸) به کار رفته، چه‌بسا به همین آمادگی اشاره داشته باشد.]"
           ]
+        },
+        {
+          "id": "p304",
+          "originalNumber": 304,
+          "de": "Man hat ein Recht, der Theorie näher auf den Leib zu rücken und zu fragen: Was ist es denn, was sich hier in körperlichen Schmerz verwandelt? Die vorsichtige Antwort wird lauten: Etwas, woraus seelischer Schmerz hätte werden können und werden sollen. Will man sich weiter wagen und eine Art von algebraischer Darstellung der Vorstellungsmechanik versuchen, so wird man etwa dem Vorstellungskomplexe dieser unbewußt gebliebenen Neigung einen gewissen Affektbetrag zuschreiben und letztere Quantität als das Konvertierte bezeichnen. Eine direkte Folgerung dieser Auffassung wäre es, daß die „unbewußte Liebe“ durch solche Konversion so sehr an Intensität eingebüßt, daß sie zu einer schwachen Vorstellung herabgesunken wäre; ihre Existenz als abgetrennte psychische Gruppe wäre dann erst durch diese Schwächung ermöglicht. Indes ist der vorliegende Fall nicht geeignet, in dieser so heikeln Materie Anschaulichkeit zu gewähren. Er entspricht wahrscheinlich einer bloß unvollständigen Konversion; aus anderen Fällen kann man wahrscheinlich machen, daß auch vollständige Konversionen vorkommen, und daß bei diesen in der Tat die unverträgliche Vorstellung „verdrängt“ worden ist, wie nur eine sehr wenig intensive Vorstellung verdrängt werden kann. Die Kranken versichern nach vollzogener assoziativer Vereinigung, daß sie sich seit der Entstehung des hysterischen Symptoms in Gedanken nicht mehr mit der unverträglichen Vorstellung beschäftigt haben.",
+          "fa": "حق داریم نظریه را دقیق‌تر وارسی کنیم و بپرسیم: اینجا چه چیزی به دردِ جسمانی تبدیل می‌شود؟ پاسخِ محتاطانه چنین خواهد بود: چیزی که می‌توانست و می‌بایست به دردِ روانی بدل شود. اگر جسورانه‌تر پیش رویم و به‌نوعی بازنماییِ جبریِ سازوکارِ تصورات را بیازماییم، می‌توانیم مقدارِ معینی عاطفه به عقده‌ی تصوراتیِ این میل که ناآگاه مانده است نسبت دهیم و همین کمیت را تبدیل‌شده بنامیم. نتیجه‌ی مستقیمِ این برداشت آن خواهد بود که «عشقِ ناآگاهانه» بر اثرِ چنین تبدیلی چنان از شدتش کاسته شده است که به تصوری ضعیف تنزل یافته؛ آنگاه وجودش به صورتِ گروهِ روانیِ جداشده تنها از رهگذرِ همین تضعیفْ ممکن شده است. اما موردِ حاضر برای روشنگریِ چنین موضوعِ ظریفی مناسب نیست. احتمالاً صرفاً نمونه‌ای از تبدیلِ ناقص است؛ از مواردِ دیگر می‌توان محتمل دانست که تبدیل‌های کامل نیز رخ می‌دهند و در آن‌ها به‌راستی تصورِ ناسازگار «واپس رانده» شده است، چنان‌که فقط تصوری بسیار کم‌شدت می‌تواند واپس رانده شود. بیماران پس از برقراریِ پیوندِ تداعی‌گرانه اطمینان می‌دهند که از زمانِ پیدایشِ نشانه‌ی هیستریک دیگر در اندیشه‌هایشان به تصورِ ناسازگار نپرداخته‌اند.",
+          "en": "This theory calls for closer examination. We may ask: what is it that turns into physical pain here? A cautious reply would be: something that might have become, and should have become, mental pain. If we venture a little further and try to represent the ideational mechanism in a kind of algebraical picture, we may attribute a certain quota of affect to the ideational complex of these erotic feelings which remained unconscious, and say that this quantity (the quota of affect) is what was converted. It would follow directly from this description that the ‘unconscious love’ would have lost so much of its intensity through a conversion of this kind that it would have been reduced to no more than a weak idea. This reduction of strength would then have been the only thing which made possible the existence of these unconscious feelings as a separate psychical group. The present case, however, is not well fitted to give a clear picture of such a delicate matter. For in this case there was probably only partial conversion; in others it can be shown with likelihood that complete conversion also occurs, and that in it the incompatible idea has in fact been ‘repressed’, as only an idea of very slight intensity can be. The patients concerned declare, after associative connection with the incompatible idea has been established, that their thoughts had not been concerned with it since the appearance of the hysterical symptoms.",
+          "trilingual": [
+            {
+              "de": "Vorstellungsmechanik",
+              "fa": "سازوکارِ تصورات",
+              "en": "ideational mechanism"
+            },
+            {
+              "de": "Vorstellungskomplexe",
+              "fa": "عقده‌ی تصوراتیِ",
+              "en": "ideational complex"
+            },
+            {
+              "de": "Anschaulichkeit",
+              "fa": "روشنگریِ",
+              "en": "clear picture"
+            },
+            {
+              "de": "unvollständigen",
+              "fa": "ناقص",
+              "en": "partial"
+            },
+            {
+              "de": "algebraischer",
+              "fa": "جبریِ",
+              "en": "algebraical"
+            },
+            {
+              "de": "herabgesunken",
+              "fa": "تنزل یافته",
+              "en": "reduced"
+            },
+            {
+              "de": "körperlichen",
+              "fa": "جسمانی",
+              "en": "physical"
+            },
+            {
+              "de": "Konvertierte",
+              "fa": "تبدیل‌شده",
+              "en": "converted"
+            },
+            {
+              "de": "vollständige",
+              "fa": "کامل",
+              "en": "complete"
+            },
+            {
+              "de": "assoziativer",
+              "fa": "تداعی‌گرانه",
+              "en": "associative"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "vorsichtige",
+              "fa": "محتاطانه",
+              "en": "cautious"
+            },
+            {
+              "de": "gebliebenen",
+              "fa": "مانده است",
+              "en": "remained"
+            },
+            {
+              "de": "zuschreiben",
+              "fa": "نسبت دهیم",
+              "en": "attribute"
+            },
+            {
+              "de": "abgetrennte",
+              "fa": "جداشده",
+              "en": "separate"
+            },
+            {
+              "de": "vorliegende",
+              "fa": "حاضر",
+              "en": "present"
+            },
+            {
+              "de": "vollzogener",
+              "fa": "برقراریِ",
+              "en": "established"
+            },
+            {
+              "de": "Vereinigung",
+              "fa": "پیوندِ",
+              "en": "connection"
+            },
+            {
+              "de": "verwandelt",
+              "fa": "تبدیل می‌شود",
+              "en": "turns"
+            },
+            {
+              "de": "seelischer",
+              "fa": "روانی",
+              "en": "mental"
+            },
+            {
+              "de": "bezeichnen",
+              "fa": "بنامیم",
+              "en": "say"
+            },
+            {
+              "de": "Auffassung",
+              "fa": "برداشت",
+              "en": "description"
+            },
+            {
+              "de": "psychische",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Schwächung",
+              "fa": "تضعیفْ",
+              "en": "reduction of strength"
+            },
+            {
+              "de": "ermöglicht",
+              "fa": "ممکن شده است",
+              "en": "made possible"
+            },
+            {
+              "de": "in der Tat",
+              "fa": "به‌راستی",
+              "en": "in fact"
+            },
+            {
+              "de": "versichern",
+              "fa": "اطمینان می‌دهند",
+              "en": "declare"
+            },
+            {
+              "de": "Entstehung",
+              "fa": "پیدایشِ",
+              "en": "appearance"
+            },
+            {
+              "de": "versuchen",
+              "fa": "بیازماییم",
+              "en": "try"
+            },
+            {
+              "de": "Quantität",
+              "fa": "کمیت",
+              "en": "quantity"
+            },
+            {
+              "de": "Folgerung",
+              "fa": "نتیجه‌ی",
+              "en": "follow"
+            },
+            {
+              "de": "eingebüßt",
+              "fa": "کاسته شده است",
+              "en": "lost"
+            },
+            {
+              "de": "schwachen",
+              "fa": "ضعیف",
+              "en": "weak"
+            },
+            {
+              "de": "vorkommen",
+              "fa": "رخ می‌دهند",
+              "en": "occurs"
+            },
+            {
+              "de": "intensive",
+              "fa": "کم‌شدت",
+              "en": "slight intensity"
+            },
+            {
+              "de": "gewissen",
+              "fa": "معینی",
+              "en": "certain"
+            },
+            {
+              "de": "Existenz",
+              "fa": "وجودش",
+              "en": "existence"
+            },
+            {
+              "de": "geeignet",
+              "fa": "مناسب",
+              "en": "fitted"
+            },
+            {
+              "de": "Symptoms",
+              "fa": "نشانه‌ی",
+              "en": "symptoms"
+            },
+            {
+              "de": "Gedanken",
+              "fa": "اندیشه‌هایشان",
+              "en": "thoughts"
+            },
+            {
+              "de": "Theorie",
+              "fa": "نظریه",
+              "en": "theory"
+            },
+            {
+              "de": "Antwort",
+              "fa": "پاسخِ",
+              "en": "reply"
+            },
+            {
+              "de": "direkte",
+              "fa": "مستقیمِ",
+              "en": "directly"
+            },
+            {
+              "de": "heikeln",
+              "fa": "ظریفی",
+              "en": "delicate"
+            },
+            {
+              "de": "Materie",
+              "fa": "موضوعِ",
+              "en": "matter"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماران",
+              "en": "patients"
+            },
+            {
+              "de": "fragen",
+              "fa": "بپرسیم",
+              "en": "ask"
+            },
+            {
+              "de": "können",
+              "fa": "می‌توانست",
+              "en": "might"
+            },
+            {
+              "de": "sollen",
+              "fa": "می‌بایست",
+              "en": "should"
+            },
+            {
+              "de": "weiter",
+              "fa": "پیش",
+              "en": "further"
+            },
+            {
+              "de": "Gruppe",
+              "fa": "گروهِ",
+              "en": "group"
+            },
+            {
+              "de": "näher",
+              "fa": "دقیق‌تر",
+              "en": "closer"
+            },
+            {
+              "de": "wagen",
+              "fa": "جسورانه‌تر",
+              "en": "venture"
+            },
+            {
+              "de": "Liebe",
+              "fa": "عشقِ",
+              "en": "love"
+            },
+            {
+              "de": "Indes",
+              "fa": "اما",
+              "en": "however"
+            },
+            {
+              "de": "hier",
+              "fa": "اینجا",
+              "en": "here"
+            },
+            {
+              "de": "dann",
+              "fa": "آنگاه",
+              "en": "then"
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "also"
+            },
+            {
+              "de": "seit",
+              "fa": "از زمانِ",
+              "en": "since"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "احتمالاً",
+              "en": "probably",
+              "deOccurrence": 1
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "محتمل",
+              "en": "likelihood",
+              "deOccurrence": 2
+            },
+            {
+              "de": "Affektbetrag",
+              "fa": "مقدارِ",
+              "en": "quota",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Darstellung",
+              "fa": "بازنماییِ",
+              "en": "picture",
+              "enOccurrence": 1
+            },
+            {
+              "de": "beschäftigt",
+              "fa": "نپرداخته‌اند",
+              "en": "concerned",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Intensität",
+              "fa": "شدتش",
+              "en": "intensity",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Neigung",
+              "fa": "میل",
+              "en": "feelings",
+              "enOccurrence": 1
+            },
+            {
+              "de": "anderen",
+              "fa": "دیگر",
+              "en": "others",
+              "faOccurrence": 1
+            },
+            {
+              "de": "Etwas",
+              "fa": "چیزی",
+              "en": "something",
+              "faOccurrence": 2
+            },
+            {
+              "de": "durch",
+              "fa": "بر اثرِ",
+              "en": "through",
+              "deOccurrence": 1
+            },
+            {
+              "de": "Fall",
+              "fa": "موردِ",
+              "en": "case",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversionen",
+              "fa": "تبدیل‌های",
+              "en": "conversion",
+              "enOccurrence": 2
+            },
+            {
+              "de": "unbewußte",
+              "fa": "ناآگاهانه",
+              "en": "unconscious",
+              "enOccurrence": 2
+            },
+            {
+              "de": "unbewußt",
+              "fa": "ناآگاه",
+              "en": "unconscious",
+              "enOccurrence": 1
+            },
+            {
+              "de": "bloß",
+              "fa": "صرفاً",
+              "en": "only",
+              "enOccurrence": 2
+            },
+            {
+              "de": "unverträglichen",
+              "fa": "ناسازگار",
+              "en": "incompatible",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "unverträgliche",
+              "fa": "ناسازگار",
+              "en": "incompatible",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "verdrängt",
+              "fa": "واپس رانده",
+              "en": "repressed",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "nicht",
+              "fa": "نیست",
+              "en": "not",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "als",
+              "fa": "به صورتِ",
+              "en": "as",
+              "deOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیلی",
+              "en": "conversion",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیلِ",
+              "en": "conversion",
+              "deOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Schmerz",
+              "fa": "دردِ",
+              "en": "pain",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Schmerz",
+              "fa": "دردِ",
+              "en": "pain",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "die",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصوری",
+              "en": "idea",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصورِ",
+              "en": "idea",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصورِ",
+              "en": "idea",
+              "deOccurrence": 4,
+              "faOccurrence": 2,
+              "enOccurrence": 4
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 2,
+              "faOccurrence": 4,
+              "enOccurrence": 5
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "this",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 5,
+              "faOccurrence": 5,
+              "enOccurrence": 4
+            },
+            {
+              "de": "solche",
+              "fa": "چنین",
+              "en": "this kind",
+              "faOccurrence": 2
+            },
+            {
+              "de": "in",
+              "fa": "به",
+              "en": "into",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "sehr",
+              "fa": "بسیار",
+              "en": "very",
+              "deOccurrence": 2
+            },
+            {
+              "de": "Was",
+              "fa": "چه",
+              "en": "what",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصوری",
+              "en": "idea",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 3,
+              "faOccurrence": 5,
+              "enOccurrence": 6
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 1,
+              "faOccurrence": 3,
+              "enOccurrence": 4
+            },
+            {
+              "de": "werden",
+              "fa": "شود",
+              "en": "be",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "so sehr",
+              "fa": "چنان",
+              "en": "so"
+            },
+            {
+              "de": "bei",
+              "fa": "در",
+              "en": "in",
+              "faOccurrence": 1,
+              "enOccurrence": 4
+            },
+            {
+              "de": "an",
+              "fa": "به",
+              "en": "of",
+              "faOccurrence": 4,
+              "enOccurrence": 5
+            },
+            {
+              "de": "wie",
+              "fa": "چنان‌که",
+              "en": "as",
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 4,
+              "faOccurrence": 4,
+              "enOccurrence": 3
+            },
+            {
+              "de": "kann",
+              "fa": "می‌تواند",
+              "en": "can",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only",
+              "enOccurrence": 3
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 1
+            },
+            {
+              "de": "erst",
+              "fa": "تنها",
+              "en": "only",
+              "enOccurrence": 1
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 5,
+              "faOccurrence": 6,
+              "enOccurrence": 8
+            }
+          ]
+        },
+        {
+          "id": "p305",
+          "originalNumber": 305,
+          "de": "Ich habe oben behauptet, daß die Kranke bei gewissen Gelegenheiten, wenngleich nur flüchtig, die Liebe zu ihrem Schwager auch bewußt erkannte. Ein solcher Moment war z. B., als ihr am Bette der Schwester der Gedanke durch den Kopf fuhr: „Jetzt ist er frei und du kannst seine Frau werden.“ Ich muß die Bedeutung dieser Momente für die Auffassung der ganzen Neurose erörtern. Nun, ich meine, in der Annahme einer „Abwehrhysterie“ ist bereits die Forderung enthalten, daß wenigstens ein solcher Moment vorgekommen ist. Das Bewußtsein weiß ja nicht vorher, wann sich eine unverträgliche Vorstellung einstellen wird; die unverträgliche Vorstellung, die später mit ihrem Anhange zur Bildung einer separaten psychischen Gruppe ausgeschlossen wird, muß ja anfänglich im Denkverkehre gestanden sein, sonst hätte sich der Konflikt nicht ergeben, der ihre Ausschließung herbeigeführt hat.¹ Gerade diese Momente sind also als die „traumatischen“ zu bezeichnen; in ihnen hat die Konversion stattgefunden, deren Ergebnisse die Bewußtseinsspaltung und das hysterische Symptom sind. Bei Fräulein Elisabeth v. R. . . deutet alles auf eine Mehrheit von solchen Momenten (die Szenen vom Spaziergange, Morgenmeditation, Bad, am Bette der Schwester); vielleicht kamen sogar neue Momente dieser Art während der Behandlung vor. Die Mehrheit solcher traumatischer Momente wird nämlich dadurch ermöglicht, daß ein ähnliches Erlebnis wie jenes, das die unverträgliche Vorstellung zuerst einführte, der abgetrennten psychischen Gruppe neue Erregung zuführt und so den Erfolg der Konversion vorübergehend aufhebt. Das Ich muß sich mit dieser plötzlich verstärkt aufleuchtenden Vorstellung beschäftigen und muß dann durch neuerliche Konversion den früheren Zustand wieder herstellen. Fräulein Elisabeth, die beständig mit ihrem Schwager verkehrte, mußte dem Auftauchen neuer Traumen besonders ausgesetzt sein. Ein Fall, dessen traumatische Geschichte in der Vergangenheit abgeschlossen lag, wäre mir für diese Darstellung erwünschter gewesen.",
+          "fa": "پیش‌تر ادعا کردم که بیمار در موقعیت‌هایی معین، هرچند فقط گذرا، عشق به شوهرخواهرش را آگاهانه نیز بازشناخته است. برای مثال، هنگامی که کنارِ بسترِ خواهرش این اندیشه از سرش گذشت: «اکنون او آزاد است و تو می‌توانی همسرش شوی.» باید اهمیتِ این لحظه‌ها را برای برداشت از کلِ روان‌نژندی بررسی کنم. باری، به گمانم در مفروض‌داشتنِ «هیستریِ دفاعی» این الزام از پیش نهفته است که دست‌کم یک چنین لحظه‌ای رخ داده باشد. آگاهی از پیش نمی‌داند که چه وقت تصوری ناسازگار پدید خواهد آمد؛ تصورِ ناسازگار که بعدها همراه با ملحقاتش برای تشکیلِ گروهِ روانیِ مجزایی طرد می‌شود، به‌ناگزیر در آغاز در مراوده‌ی اندیشه قرار داشته است، وگرنه تعارضی که به طردِ آن انجامید نمی‌توانست پدید آید.¹ بنابراین درست همین لحظه‌ها را باید «تروماتیک» نامید؛ تبدیل در آن‌ها رخ داده است و نتایجش شکافتگیِ آگاهی و نشانه‌ی هیستریک‌اند. در دوشیزه الیزابت فون ر. همه‌چیز حاکی از تعددِ چنین لحظه‌هایی است (صحنه‌های گردش، تأملِ صبحگاهی، حمام، کنارِ بسترِ خواهر)؛ شاید حتی لحظه‌های تازه‌ای از این دست در طولِ درمان روی داده باشند. تعددِ چنین لحظه‌های تروماتیکی از آن رو ممکن است که تجربه‌ای مشابهِ آنچه نخست تصورِ ناسازگار را وارد کرده بود، برانگیختگیِ تازه‌ای به گروهِ روانیِ جداشده می‌افزاید و بدین‌سان کامیابیِ تبدیل را موقتاً خنثی می‌کند. «من» ناچار است به این تصور که ناگهان با شدتی بیشتر روشن شده بپردازد و سپس باید با تبدیلِ مجددْ حالتِ پیشین را بازگرداند. دوشیزه الیزابت که پیوسته با شوهرخواهرش معاشرت داشت، به‌ویژه در معرضِ ظهورِ تروماهای تازه بود. برای این شرح، موردی که تاریخچه‌ی تروماتیکش در گذشته به پایان رسیده بود برایم مطلوب‌تر می‌بود.",
+          "en": "I have asserted [p. 147 above] that on certain occasions, though only for the moment, the patient recognized her love for her brother-in-law consciously. As an example of this we may recall the moment when she was standing by her sister’s bed and the thought flashed through her mind: ‘Now he is free and you can be his wife’ [p. 139]. I must now consider the significance of these moments in their bearing on our view of the whole neurosis. It seems to me that the concept of a ‘defence hysteria’ in itself implies that at least one moment of this kind must have occurred. Consciousness, plainly, does not know in advance when an incompatible idea is going to crop up. The incompatible idea, which, together with its concomitants, is later excluded and forms a separate psychical group, must originally have been in communication with the main stream of thought. Otherwise the conflict which led to their exclusion could not have taken place.¹ It is these moments, then, that are to be described as ‘traumatic’: it is at these moments that conversion takes place, of which the results are the splitting of consciousness and the hysterical symptom. In the case of Fräulein Elisabeth von R. everything points to there having been several such moments – the scenes of the walk, the morning reverie, the bath, and at her sister’s bedside. It is even possible that new moments of the same kind happened during the treatment. What makes it possible for there to be several of these traumatic moments is that an experience similar to the one which originally introduced the incompatible idea adds fresh excitation to the separated psychical group and so puts a temporary stop to the success of the conversion. The ego is obliged to attend to this sudden flare-up of the idea and to restore the former state of affairs by a further conversion. Fräulein Elisabeth, who was much in her brother-in-law’s company, must have been particularly liable to the occurrence of fresh traumas. From the point of view of my present exposition, I should have preferred a case in which the traumatic history lay wholly in the past.",
+          "notes": [
+            "۱ (GW، ص. ۲۳۵؛ RSE، ص. ۱۴۹). در هیستریِ هیپنوئید وضع متفاوت است؛ اینجا محتوای گروهِ روانیِ مجزا هرگز در آگاهیِ «من» نبوده است. [نک. ص. ۲۵۴ و بعد.]"
+          ],
+          "trilingual": [
+            {
+              "de": "Bewußtseinsspaltung",
+              "fa": "شکافتگیِ آگاهی",
+              "en": "splitting of consciousness"
+            },
+            {
+              "de": "wieder herstellen",
+              "fa": "بازگرداند",
+              "en": "restore"
+            },
+            {
+              "de": "Morgenmeditation",
+              "fa": "تأملِ صبحگاهی",
+              "en": "morning reverie"
+            },
+            {
+              "de": "Abwehrhysterie",
+              "fa": "هیستریِ دفاعی",
+              "en": "defence hysteria"
+            },
+            {
+              "de": "ausgeschlossen",
+              "fa": "طرد می‌شود",
+              "en": "excluded"
+            },
+            {
+              "de": "aufleuchtenden",
+              "fa": "روشن شده",
+              "en": "flare-up"
+            },
+            {
+              "de": "Gelegenheiten",
+              "fa": "موقعیت‌هایی",
+              "en": "occasions"
+            },
+            {
+              "de": "Ausschließung",
+              "fa": "طردِ",
+              "en": "exclusion"
+            },
+            {
+              "de": "herbeigeführt",
+              "fa": "انجامید",
+              "en": "led"
+            },
+            {
+              "de": "stattgefunden",
+              "fa": "رخ داده است",
+              "en": "takes place"
+            },
+            {
+              "de": "vorübergehend",
+              "fa": "موقتاً",
+              "en": "temporary"
+            },
+            {
+              "de": "Vergangenheit",
+              "fa": "گذشته",
+              "en": "past"
+            },
+            {
+              "de": "Denkverkehre",
+              "fa": "مراوده‌ی اندیشه",
+              "en": "communication"
+            },
+            {
+              "de": "Spaziergange",
+              "fa": "گردش",
+              "en": "walk"
+            },
+            {
+              "de": "abgetrennten",
+              "fa": "جداشده",
+              "en": "separated"
+            },
+            {
+              "de": "beschäftigen",
+              "fa": "بپردازد",
+              "en": "attend"
+            },
+            {
+              "de": "vorgekommen",
+              "fa": "رخ داده باشد",
+              "en": "occurred"
+            },
+            {
+              "de": "hysterische",
+              "fa": "هیستریک‌اند",
+              "en": "hysterical"
+            },
+            {
+              "de": "Darstellung",
+              "fa": "شرح",
+              "en": "exposition"
+            },
+            {
+              "de": "erwünschter",
+              "fa": "مطلوب‌تر",
+              "en": "preferred"
+            },
+            {
+              "de": "wenngleich",
+              "fa": "هرچند",
+              "en": "though"
+            },
+            {
+              "de": "wenigstens",
+              "fa": "دست‌کم",
+              "en": "at least"
+            },
+            {
+              "de": "einstellen",
+              "fa": "پدید خواهد آمد",
+              "en": "crop up"
+            },
+            {
+              "de": "bezeichnen",
+              "fa": "نامید",
+              "en": "described"
+            },
+            {
+              "de": "Ergebnisse",
+              "fa": "نتایجش",
+              "en": "results"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمان",
+              "en": "treatment"
+            },
+            {
+              "de": "neuerliche",
+              "fa": "مجددْ",
+              "en": "further"
+            },
+            {
+              "de": "Auftauchen",
+              "fa": "ظهورِ",
+              "en": "occurrence"
+            },
+            {
+              "de": "ausgesetzt",
+              "fa": "در معرضِ",
+              "en": "liable"
+            },
+            {
+              "de": "Geschichte",
+              "fa": "تاریخچه‌ی",
+              "en": "history"
+            },
+            {
+              "de": "behauptet",
+              "fa": "ادعا کردم",
+              "en": "asserted"
+            },
+            {
+              "de": "Bedeutung",
+              "fa": "اهمیتِ",
+              "en": "significance"
+            },
+            {
+              "de": "Forderung",
+              "fa": "الزام",
+              "en": "implies"
+            },
+            {
+              "de": "separaten",
+              "fa": "مجزایی",
+              "en": "separate"
+            },
+            {
+              "de": "ähnliches",
+              "fa": "مشابهِ",
+              "en": "similar"
+            },
+            {
+              "de": "einführte",
+              "fa": "وارد کرده بود",
+              "en": "introduced"
+            },
+            {
+              "de": "plötzlich",
+              "fa": "ناگهان",
+              "en": "sudden"
+            },
+            {
+              "de": "beständig",
+              "fa": "پیوسته",
+              "en": "much"
+            },
+            {
+              "de": "verkehrte",
+              "fa": "معاشرت داشت",
+              "en": "company"
+            },
+            {
+              "de": "besonders",
+              "fa": "به‌ویژه",
+              "en": "particularly"
+            },
+            {
+              "de": "gewissen",
+              "fa": "معین",
+              "en": "certain"
+            },
+            {
+              "de": "flüchtig",
+              "fa": "گذرا",
+              "en": "for the moment"
+            },
+            {
+              "de": "erkannte",
+              "fa": "بازشناخته است",
+              "en": "recognized"
+            },
+            {
+              "de": "erörtern",
+              "fa": "بررسی کنم",
+              "en": "consider"
+            },
+            {
+              "de": "Konflikt",
+              "fa": "تعارضی",
+              "en": "conflict"
+            },
+            {
+              "de": "Erlebnis",
+              "fa": "تجربه‌ای",
+              "en": "experience"
+            },
+            {
+              "de": "Erregung",
+              "fa": "برانگیختگیِ",
+              "en": "excitation"
+            },
+            {
+              "de": "früheren",
+              "fa": "پیشین",
+              "en": "former"
+            },
+            {
+              "de": "Neurose",
+              "fa": "روان‌نژندی",
+              "en": "neurosis"
+            },
+            {
+              "de": "Annahme",
+              "fa": "مفروض‌داشتنِ",
+              "en": "concept"
+            },
+            {
+              "de": "Anhange",
+              "fa": "ملحقاتش",
+              "en": "concomitants"
+            },
+            {
+              "de": "Bildung",
+              "fa": "تشکیلِ",
+              "en": "forms"
+            },
+            {
+              "de": "ergeben",
+              "fa": "پدید آید",
+              "en": "taken place"
+            },
+            {
+              "de": "Symptom",
+              "fa": "نشانه‌ی",
+              "en": "symptom"
+            },
+            {
+              "de": "während",
+              "fa": "در طولِ",
+              "en": "during"
+            },
+            {
+              "de": "zuführt",
+              "fa": "می‌افزاید",
+              "en": "adds"
+            },
+            {
+              "de": "aufhebt",
+              "fa": "خنثی می‌کند",
+              "en": "stop"
+            },
+            {
+              "de": "Zustand",
+              "fa": "حالتِ",
+              "en": "state"
+            },
+            {
+              "de": "Traumen",
+              "fa": "تروماهای",
+              "en": "traumas"
+            },
+            {
+              "de": "Kranke",
+              "fa": "بیمار",
+              "en": "patient"
+            },
+            {
+              "de": "bewußt",
+              "fa": "آگاهانه",
+              "en": "consciously"
+            },
+            {
+              "de": "kannst",
+              "fa": "می‌توانی",
+              "en": "can"
+            },
+            {
+              "de": "ganzen",
+              "fa": "کلِ",
+              "en": "whole"
+            },
+            {
+              "de": "später",
+              "fa": "بعدها",
+              "en": "later"
+            },
+            {
+              "de": "deutet",
+              "fa": "حاکی",
+              "en": "points"
+            },
+            {
+              "de": "Szenen",
+              "fa": "صحنه‌های",
+              "en": "scenes"
+            },
+            {
+              "de": "Erfolg",
+              "fa": "کامیابیِ",
+              "en": "success"
+            },
+            {
+              "de": "Liebe",
+              "fa": "عشق",
+              "en": "love"
+            },
+            {
+              "de": "z. B.",
+              "fa": "برای مثال",
+              "en": "As an example"
+            },
+            {
+              "de": "Jetzt",
+              "fa": "اکنون",
+              "en": "Now"
+            },
+            {
+              "de": "meine",
+              "fa": "گمانم",
+              "en": "seems to me"
+            },
+            {
+              "de": "sonst",
+              "fa": "وگرنه",
+              "en": "Otherwise"
+            },
+            {
+              "de": "alles",
+              "fa": "همه‌چیز",
+              "en": "everything"
+            },
+            {
+              "de": "sogar",
+              "fa": "حتی",
+              "en": "even"
+            },
+            {
+              "de": "oben",
+              "fa": "پیش‌تر",
+              "en": "above"
+            },
+            {
+              "de": "Kopf",
+              "fa": "سرش",
+              "en": "mind"
+            },
+            {
+              "de": "fuhr",
+              "fa": "گذشت",
+              "en": "flashed"
+            },
+            {
+              "de": "frei",
+              "fa": "آزاد",
+              "en": "free"
+            },
+            {
+              "de": "Frau",
+              "fa": "همسرش",
+              "en": "wife"
+            },
+            {
+              "de": "weiß",
+              "fa": "نمی‌داند",
+              "en": "know"
+            },
+            {
+              "de": "also",
+              "fa": "بنابراین",
+              "en": "then"
+            },
+            {
+              "de": "nur",
+              "fa": "فقط",
+              "en": "only"
+            },
+            {
+              "de": "Bad",
+              "fa": "حمام",
+              "en": "bath"
+            },
+            {
+              "de": "du",
+              "fa": "تو",
+              "en": "you"
+            },
+            {
+              "de": "v.",
+              "fa": "فون",
+              "en": "von"
+            },
+            {
+              "de": "Auffassung",
+              "fa": "برداشت",
+              "en": "view",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Bewußtsein",
+              "fa": "آگاهی",
+              "en": "Consciousness",
+              "faOccurrence": 1
+            },
+            {
+              "de": "anfänglich",
+              "fa": "در آغاز",
+              "en": "originally",
+              "enOccurrence": 1
+            },
+            {
+              "de": "vielleicht",
+              "fa": "شاید",
+              "en": "possible",
+              "enOccurrence": 1
+            },
+            {
+              "de": "ermöglicht",
+              "fa": "ممکن است",
+              "en": "possible",
+              "enOccurrence": 2
+            },
+            {
+              "de": "bereits",
+              "fa": "از پیش",
+              "en": "in itself",
+              "faOccurrence": 1
+            },
+            {
+              "de": "vorher",
+              "fa": "از پیش",
+              "en": "in advance",
+              "faOccurrence": 2
+            },
+            {
+              "de": "zuerst",
+              "fa": "نخست",
+              "en": "originally",
+              "enOccurrence": 2
+            },
+            {
+              "de": "neuer",
+              "fa": "تازه",
+              "en": "fresh",
+              "enOccurrence": 2
+            },
+            {
+              "de": "wann",
+              "fa": "چه وقت",
+              "en": "when",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Fall",
+              "fa": "موردی",
+              "en": "case",
+              "enOccurrence": 2
+            },
+            {
+              "de": "traumatischen",
+              "fa": "تروماتیک",
+              "en": "traumatic",
+              "enOccurrence": 1
+            },
+            {
+              "de": "traumatischer",
+              "fa": "تروماتیکی",
+              "en": "traumatic",
+              "enOccurrence": 2
+            },
+            {
+              "de": "traumatische",
+              "fa": "تروماتیکش",
+              "en": "traumatic",
+              "enOccurrence": 3
+            },
+            {
+              "de": "gestanden",
+              "fa": "قرار داشته است",
+              "en": "been",
+              "enOccurrence": 1
+            },
+            {
+              "de": "werden",
+              "fa": "شوی",
+              "en": "be",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Ich",
+              "fa": "من",
+              "en": "ego",
+              "deOccurrence": 3
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهرش",
+              "en": "sister’s",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schwester",
+              "fa": "خواهر",
+              "en": "sister’s",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Schwager",
+              "fa": "شوهرخواهرش",
+              "en": "brother-in-law’s",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            },
+            {
+              "de": "Gedanke",
+              "fa": "اندیشه",
+              "en": "thought",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Gerade",
+              "fa": "درست",
+              "en": "these",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Bette",
+              "fa": "بسترِ",
+              "en": "bed",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "Bette",
+              "fa": "بسترِ",
+              "en": "bedside",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            },
+            {
+              "de": "neue",
+              "fa": "تازه‌ای",
+              "en": "new",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "ein",
+              "fa": "یک",
+              "en": "one",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "muß",
+              "fa": "ناچار است",
+              "en": "obliged",
+              "deOccurrence": 3
+            },
+            {
+              "de": "als",
+              "fa": "هنگامی که",
+              "en": "when",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Momenten",
+              "fa": "لحظه‌هایی",
+              "en": "moments",
+              "enOccurrence": 4
+            },
+            {
+              "de": "Moment",
+              "fa": "لحظه‌ای",
+              "en": "moment",
+              "deOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Elisabeth",
+              "fa": "الیزابت",
+              "en": "Elisabeth",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Elisabeth",
+              "fa": "الیزابت",
+              "en": "Elisabeth",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schwager",
+              "fa": "شوهرخواهرش",
+              "en": "brother-in-law",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Fräulein",
+              "fa": "دوشیزه",
+              "en": "Fräulein",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Mehrheit",
+              "fa": "تعددِ",
+              "en": "several",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Mehrheit",
+              "fa": "تعددِ",
+              "en": "several",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Fräulein",
+              "fa": "دوشیزه",
+              "en": "Fräulein",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Gruppe",
+              "fa": "گروهِ",
+              "en": "group",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Gruppe",
+              "fa": "گروهِ",
+              "en": "group",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "neue",
+              "fa": "تازه‌ای",
+              "en": "fresh",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیلِ",
+              "en": "conversion",
+              "deOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "solcher",
+              "fa": "چنین",
+              "en": "this kind",
+              "deOccurrence": 2,
+              "faOccurrence": 1
+            },
+            {
+              "de": "Moment",
+              "fa": "لحظه‌ها",
+              "en": "moment",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصوری",
+              "en": "idea",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصور",
+              "en": "idea",
+              "deOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیل",
+              "en": "conversion",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیل",
+              "en": "conversion",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "with",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "unverträgliche",
+              "fa": "ناسازگار",
+              "en": "incompatible",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "unverträgliche",
+              "fa": "ناسازگار",
+              "en": "incompatible",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "unverträgliche",
+              "fa": "ناسازگار",
+              "en": "incompatible",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصورِ",
+              "en": "idea",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "تصورِ",
+              "en": "idea",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Momente",
+              "fa": "لحظه‌ها",
+              "en": "moments",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Momente",
+              "fa": "لحظه‌های",
+              "en": "moments",
+              "deOccurrence": 4,
+              "faOccurrence": 2,
+              "enOccurrence": 5
+            },
+            {
+              "de": "Momente",
+              "fa": "لحظه‌های",
+              "en": "moments",
+              "deOccurrence": 3,
+              "faOccurrence": 1,
+              "enOccurrence": 6
+            },
+            {
+              "de": "muß",
+              "fa": "باید",
+              "en": "must",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 4,
+              "faOccurrence": 5,
+              "enOccurrence": 7
+            },
+            {
+              "de": "zu",
+              "fa": "به",
+              "en": "to",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "der",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 6,
+              "faOccurrence": 6,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 4
+            },
+            {
+              "de": "im",
+              "fa": "در",
+              "en": "in",
+              "faOccurrence": 4,
+              "enOccurrence": 5
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "solchen",
+              "fa": "چنین",
+              "en": "such",
+              "faOccurrence": 2
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "in",
+              "deOccurrence": 3,
+              "faOccurrence": 4,
+              "enOccurrence": 6
+            },
+            {
+              "de": "zu",
+              "fa": "به",
+              "en": "for",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "these",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "ist",
+              "fa": "است",
+              "en": "is",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "er",
+              "fa": "او",
+              "en": "he"
+            },
+            {
+              "de": "für",
+              "fa": "از",
+              "en": "of",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "die",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 6,
+              "faOccurrence": 5,
+              "enOccurrence": 1
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "this",
+              "deOccurrence": 3,
+              "faOccurrence": 5,
+              "enOccurrence": 3
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 3,
+              "faOccurrence": 9,
+              "enOccurrence": 9
+            },
+            {
+              "de": "durch",
+              "fa": "از",
+              "en": "through",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "durch",
+              "fa": "با",
+              "en": "by",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 2
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "to",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 11
+            },
+            {
+              "de": "der",
+              "fa": "که",
+              "en": "which",
+              "deOccurrence": 11,
+              "faOccurrence": 10,
+              "enOccurrence": 5
+            },
+            {
+              "de": "von",
+              "fa": "از",
+              "en": "of",
+              "faOccurrence": 5,
+              "enOccurrence": 10
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "at",
+              "deOccurrence": 2,
+              "faOccurrence": 5,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 4,
+              "enOccurrence": 6
+            }
+          ]
+        },
+        {
+          "id": "p306",
+          "originalNumber": 306,
+          "de": "Ich muß mich nun mit einem Punkte beschäftigen, den ich als eine Schwierigkeit für das Verständnis der vorstehenden Krankengeschichte bezeichnet habe. Auf Grund der Analyse nahm ich an, daß eine erste Konversion bei der Kranken während der Pflege ihres Vaters stattgefunden, und zwar damals, als ihre Pflichten als Pflegerin in Widerstreit mit ihrem erotischen Sehnen gerieten, und daß dieser Vorgang das Vorbild jenes späteren war, der im Alpenkurorte zum Ausbruch der Krankheit führte. Nun ergibt sich aber aus den Mitteilungen der Kranken, daß sie zur Zeit der Krankenpflege und in dem darauffolgenden Zeitabschnitte, den ich als „erste Periode“ bezeichnet habe, überhaupt nicht an Schmerzen und Gehschwäche gelitten hat. Sie war zwar während der Krankheit des Vaters einmal durch wenige Tage mit Schmerzen in den Füßen bettlägerig, aber es ist zweifelhaft geblieben, ob dieser Anfall bereits der Hysterie zugeschrieben werden muß. Eine kausale Beziehung zwischen diesen ersten Schmerzen und irgendwelchem psychischen Eindrucke ließ sich bei der Analyse nicht erweisen; es ist möglich, ja sogar wahrscheinlich, daß es sich damals um gemeine, rheumatische Muskelschmerzen gehandelt hat. Wollte man selbst annehmen, daß dieser erste Schmerzanfall das Ergebnis einer hysterischen Konversion infolge der Ablehnung ihrer damaligen erotischen Gedanken war, so bleibt doch die Tatsache übrig, daß die Schmerzen nach wenigen Tagen verschwanden, so daß die Kranke sich also in der Wirklichkeit anders verhalten hatte, als sie während der Analyse zu zeigen schien. Während der Reproduktion der sogenannten ersten Periode begleitete sie alle Erzählungen von der Krankheit und dem Tode des Vaters, von den Eindrücken aus dem Verkehre mit dem ersten Schwager u. dgl. mit Schmerzensäußerungen, während sie zur Zeit, da sie diese Eindrücke erlebte, keine Schmerzen verspürte. Ist das nicht ein Widerspruch, der geeignet ist, das Vertrauen in den aufklärenden Wert einer solchen Analyse recht herabzusetzen?",
+          "fa": "اکنون باید به نکته‌ای بپردازم که آن را دشواری‌ای برای فهمِ شرح‌حالِ پیش‌گفته نامیدم. بر پایه‌ی تحلیل فرض کردم که نخستین تبدیل در بیمار حینِ پرستاری از پدرش روی داده بود، یعنی هنگامی که وظایفش به‌عنوانِ پرستار با اشتیاقِ اروتیکش به تعارض افتادند؛ و این فرایند الگوی فرایندِ بعدی بود که در تفرجگاهِ درمانیِ آلپ به طغیانِ بیماری انجامید. اما از گفته‌های بیمار برمی‌آید که در زمانِ پرستاری از بیمار و در دوره‌ی پس از آن که «دوره‌ی نخست» نامیدم، ابداً از درد و ضعفِ راه‌رفتن رنج نبرده است. البته در طولِ بیماریِ پدرش یک‌بار چند روزی با دردِ پاها بستری بود، اما این‌که آیا این حمله را باید به هیستری نسبت داد یا نه محلِ تردید باقی ماند. رابطه‌ای علّی میانِ این نخستین دردها و هرگونه تأثرِ روانی در تحلیل قابلِ اثبات نبود؛ ممکن، بلکه حتی محتمل است که در آن زمان دردهای عضلانیِ معمولیِ روماتیسمی در کار بوده‌اند. حتی اگر فرض کنیم که این نخستین حمله‌ی دردْ نتیجه‌ی تبدیلی هیستریک بر اثرِ ردِ اندیشه‌های اروتیکِ آن‌هنگامش بوده است، با این همه این واقعیت باقی می‌ماند که دردها پس از چند روز ناپدید شدند، به‌گونه‌ای که بیمار در واقعیت به نحوی متفاوت از آنچه در تحلیل می‌نمود رفتار کرده بود. در هنگامِ بازتولیدِ به‌اصطلاح دوره‌ی نخست همه‌ی روایت‌هایش از بیماری و مرگِ پدر، از تأثراتِ حاصل از معاشرت با نخستین شوهرخواهر و نظایرِ آن را با ابرازِ درد همراه می‌کرد، حال‌آنکه در زمانی که این تأثرات را تجربه کرده بود هیچ دردی حس نمی‌کرد. آیا این تناقضی نیست که می‌تواند اعتماد به ارزشِ روشنگرانه‌ی چنین تحلیلی را به‌راستی کاهش دهد؟",
+          "en": "I must now turn to a point which I have described [p. 131 above] as offering a difficulty to the understanding of this case history. On the evidence of the analysis, I assumed that a first conversion took place while the patient was nursing her father, at the time when her duties as a nurse came into conflict with her erotic desires, and that what happened then was the prototype of the later events in the Alpine health resort which led to the outbreak of the illness. But it appeared from the patient’s account that while she was nursing her father and during the time that followed – what I have described as the ‘first period’ – she had no pains whatever and no locomotor weakness. It is true that once during her father’s illness she was laid up for a few days with pains in her legs, but it remained a question whether this attack was already to be ascribed to hysteria. No causal connection between these first pains and any psychical impression could be traced in the analysis. It is possible, and indeed probable, that what she was suffering from at that time were common rheumatic muscular pains. Moreover, even if we were inclined to suppose that this first attack of pains was the effect of a hysterical conversion as a result of the repudiation of her erotic thoughts at the time, the fact remains that the pains disappeared after only a few days, so that the patient had behaved differently in reality from what she seemed to indicate in the analysis. During her reproduction of what I have called the first period she accompanied all her stories about her father’s illness and death, about her impressions of her dealings with her first brother-in-law, and so on, with manifestations of pain, whereas at the time of actually experiencing these impressions she had felt none. Is not this a contradiction which is calculated to reduce very considerably our belief in the explanatory value of an analysis such as this?",
+          "trilingual": [
+            {
+              "de": "Schmerzensäußerungen",
+              "fa": "ابرازِ درد",
+              "en": "manifestations of pain"
+            },
+            {
+              "de": "Krankengeschichte",
+              "fa": "شرح‌حالِ",
+              "en": "case history"
+            },
+            {
+              "de": "darauffolgenden",
+              "fa": "پس از آن",
+              "en": "followed"
+            },
+            {
+              "de": "Muskelschmerzen",
+              "fa": "دردهای عضلانیِ",
+              "en": "muscular pains"
+            },
+            {
+              "de": "wahrscheinlich",
+              "fa": "محتمل",
+              "en": "probable"
+            },
+            {
+              "de": "Schwierigkeit",
+              "fa": "دشواری‌ای",
+              "en": "difficulty"
+            },
+            {
+              "de": "stattgefunden",
+              "fa": "روی داده بود",
+              "en": "took place"
+            },
+            {
+              "de": "zugeschrieben",
+              "fa": "نسبت داد",
+              "en": "ascribed"
+            },
+            {
+              "de": "irgendwelchem",
+              "fa": "هرگونه",
+              "en": "any"
+            },
+            {
+              "de": "Schmerzanfall",
+              "fa": "حمله‌ی دردْ",
+              "en": "attack of pains"
+            },
+            {
+              "de": "herabzusetzen",
+              "fa": "کاهش دهد",
+              "en": "reduce"
+            },
+            {
+              "de": "beschäftigen",
+              "fa": "بپردازم",
+              "en": "turn"
+            },
+            {
+              "de": "Alpenkurorte",
+              "fa": "آلپ",
+              "en": "Alpine"
+            },
+            {
+              "de": "Mitteilungen",
+              "fa": "گفته‌های",
+              "en": "account"
+            },
+            {
+              "de": "rheumatische",
+              "fa": "روماتیسمی",
+              "en": "rheumatic"
+            },
+            {
+              "de": "hysterischen",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "verschwanden",
+              "fa": "ناپدید شدند",
+              "en": "disappeared"
+            },
+            {
+              "de": "Reproduktion",
+              "fa": "بازتولیدِ",
+              "en": "reproduction"
+            },
+            {
+              "de": "aufklärenden",
+              "fa": "روشنگرانه‌ی",
+              "en": "explanatory"
+            },
+            {
+              "de": "Verständnis",
+              "fa": "فهمِ",
+              "en": "understanding"
+            },
+            {
+              "de": "Widerstreit",
+              "fa": "تعارض",
+              "en": "conflict"
+            },
+            {
+              "de": "Gehschwäche",
+              "fa": "ضعفِ راه‌رفتن",
+              "en": "locomotor weakness"
+            },
+            {
+              "de": "bettlägerig",
+              "fa": "بستری",
+              "en": "laid up"
+            },
+            {
+              "de": "zweifelhaft",
+              "fa": "محلِ تردید",
+              "en": "question"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانی",
+              "en": "psychical"
+            },
+            {
+              "de": "Erzählungen",
+              "fa": "روایت‌هایش",
+              "en": "stories"
+            },
+            {
+              "de": "Widerspruch",
+              "fa": "تناقضی",
+              "en": "contradiction"
+            },
+            {
+              "de": "begleitete",
+              "fa": "همراه می‌کرد",
+              "en": "accompanied"
+            },
+            {
+              "de": "Pflichten",
+              "fa": "وظایفش",
+              "en": "duties"
+            },
+            {
+              "de": "Pflegerin",
+              "fa": "پرستار",
+              "en": "nurse"
+            },
+            {
+              "de": "überhaupt",
+              "fa": "ابداً",
+              "en": "whatever"
+            },
+            {
+              "de": "geblieben",
+              "fa": "باقی ماند",
+              "en": "remained"
+            },
+            {
+              "de": "Beziehung",
+              "fa": "رابطه‌ای",
+              "en": "connection"
+            },
+            {
+              "de": "Eindrucke",
+              "fa": "تأثرِ",
+              "en": "impression"
+            },
+            {
+              "de": "Ablehnung",
+              "fa": "ردِ",
+              "en": "repudiation"
+            },
+            {
+              "de": "verhalten",
+              "fa": "رفتار کرده بود",
+              "en": "behaved"
+            },
+            {
+              "de": "verspürte",
+              "fa": "حس نمی‌کرد",
+              "en": "felt"
+            },
+            {
+              "de": "Vertrauen",
+              "fa": "اعتماد",
+              "en": "belief"
+            },
+            {
+              "de": "gerieten",
+              "fa": "افتادند",
+              "en": "came"
+            },
+            {
+              "de": "späteren",
+              "fa": "بعدی",
+              "en": "later"
+            },
+            {
+              "de": "Ausbruch",
+              "fa": "طغیانِ",
+              "en": "outbreak"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "zwischen",
+              "fa": "میانِ",
+              "en": "between"
+            },
+            {
+              "de": "erweisen",
+              "fa": "اثبات",
+              "en": "traced"
+            },
+            {
+              "de": "annehmen",
+              "fa": "فرض کنیم",
+              "en": "suppose"
+            },
+            {
+              "de": "Ergebnis",
+              "fa": "نتیجه‌ی",
+              "en": "effect"
+            },
+            {
+              "de": "Gedanken",
+              "fa": "اندیشه‌های",
+              "en": "thoughts"
+            },
+            {
+              "de": "Verkehre",
+              "fa": "معاشرت",
+              "en": "dealings"
+            },
+            {
+              "de": "Schwager",
+              "fa": "شوهرخواهر",
+              "en": "brother-in-law"
+            },
+            {
+              "de": "Vorgang",
+              "fa": "فرایند",
+              "en": "what happened"
+            },
+            {
+              "de": "Vorbild",
+              "fa": "الگوی",
+              "en": "prototype"
+            },
+            {
+              "de": "kausale",
+              "fa": "علّی",
+              "en": "causal"
+            },
+            {
+              "de": "möglich",
+              "fa": "ممکن",
+              "en": "possible"
+            },
+            {
+              "de": "gemeine",
+              "fa": "معمولیِ",
+              "en": "common"
+            },
+            {
+              "de": "infolge",
+              "fa": "بر اثرِ",
+              "en": "as a result"
+            },
+            {
+              "de": "erlebte",
+              "fa": "تجربه کرده بود",
+              "en": "experiencing"
+            },
+            {
+              "de": "solchen",
+              "fa": "چنین",
+              "en": "such"
+            },
+            {
+              "de": "Punkte",
+              "fa": "نکته‌ای",
+              "en": "point"
+            },
+            {
+              "de": "Sehnen",
+              "fa": "اشتیاقِ",
+              "en": "desires"
+            },
+            {
+              "de": "führte",
+              "fa": "انجامید",
+              "en": "led"
+            },
+            {
+              "de": "ergibt",
+              "fa": "برمی‌آید",
+              "en": "appeared"
+            },
+            {
+              "de": "einmal",
+              "fa": "یک‌بار",
+              "en": "once"
+            },
+            {
+              "de": "bleibt",
+              "fa": "باقی می‌ماند",
+              "en": "remains"
+            },
+            {
+              "de": "anders",
+              "fa": "متفاوت",
+              "en": "differently"
+            },
+            {
+              "de": "schien",
+              "fa": "می‌نمود",
+              "en": "seemed"
+            },
+            {
+              "de": "Grund",
+              "fa": "پایه‌ی",
+              "en": "evidence"
+            },
+            {
+              "de": "Füßen",
+              "fa": "پاها",
+              "en": "legs"
+            },
+            {
+              "de": "keine",
+              "fa": "هیچ",
+              "en": "none"
+            },
+            {
+              "de": "recht",
+              "fa": "به‌راستی",
+              "en": "considerably"
+            },
+            {
+              "de": "nahm",
+              "fa": "فرض کردم",
+              "en": "assumed"
+            },
+            {
+              "de": "alle",
+              "fa": "همه‌ی",
+              "en": "all"
+            },
+            {
+              "de": "Tode",
+              "fa": "مرگِ",
+              "en": "death"
+            },
+            {
+              "de": "Wert",
+              "fa": "ارزشِ",
+              "en": "value"
+            },
+            {
+              "de": "nun",
+              "fa": "اکنون",
+              "en": "now"
+            },
+            {
+              "de": "Krankenpflege",
+              "fa": "پرستاری از بیمار",
+              "en": "nursing",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Wirklichkeit",
+              "fa": "واقعیت",
+              "en": "reality",
+              "faOccurrence": 2
+            },
+            {
+              "de": "Eindrücken",
+              "fa": "تأثراتِ",
+              "en": "impressions",
+              "enOccurrence": 1
+            },
+            {
+              "de": "Eindrücke",
+              "fa": "تأثرات",
+              "en": "impressions",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Tatsache",
+              "fa": "واقعیت",
+              "en": "fact",
+              "faOccurrence": 1
+            },
+            {
+              "de": "Anfall",
+              "fa": "حمله",
+              "en": "attack",
+              "enOccurrence": 1
+            },
+            {
+              "de": "damals",
+              "fa": "در آن زمان",
+              "en": "at that time",
+              "deOccurrence": 2
+            },
+            {
+              "de": "Tagen",
+              "fa": "روز",
+              "en": "days",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Tage",
+              "fa": "روزی",
+              "en": "days",
+              "enOccurrence": 1
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after",
+              "faOccurrence": 2
+            },
+            {
+              "de": "ob",
+              "fa": "آیا",
+              "en": "whether",
+              "faOccurrence": 1
+            },
+            {
+              "de": "damaligen",
+              "fa": "آن‌هنگامش",
+              "en": "at the time",
+              "enOccurrence": 2
+            },
+            {
+              "de": "gelitten",
+              "fa": "رنج نبرده است",
+              "en": "had",
+              "enOccurrence": 1
+            },
+            {
+              "de": "nicht",
+              "fa": "نبود",
+              "en": "No",
+              "deOccurrence": 2
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیل",
+              "en": "conversion",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "erotischen",
+              "fa": "اروتیکش",
+              "en": "erotic",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیلی",
+              "en": "conversion",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "erotischen",
+              "fa": "اروتیکِ",
+              "en": "erotic",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "wenigen",
+              "fa": "چند",
+              "en": "few",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "während",
+              "fa": "حال‌آنکه",
+              "en": "whereas",
+              "deOccurrence": 4
+            },
+            {
+              "de": "Pflege",
+              "fa": "پرستاری",
+              "en": "nursing",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "wenige",
+              "fa": "چند",
+              "en": "few",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "But",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "muß",
+              "fa": "باید",
+              "en": "must",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "vorstehenden",
+              "fa": "پیش‌گفته",
+              "en": "this",
+              "enOccurrence": 1
+            },
+            {
+              "de": "damals",
+              "fa": "هنگامی که",
+              "en": "at the time",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vaters",
+              "fa": "پدر",
+              "en": "father’s",
+              "deOccurrence": 3,
+              "enOccurrence": 2
+            },
+            {
+              "de": "bezeichnet",
+              "fa": "نامیدم",
+              "en": "described",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "bezeichnet",
+              "fa": "نامیدم",
+              "en": "described",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "während",
+              "fa": "حینِ",
+              "en": "while",
+              "deOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "en": "patient’s",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            },
+            {
+              "de": "während",
+              "fa": "در طولِ",
+              "en": "during",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماریِ",
+              "en": "illness",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Zeit",
+              "fa": "زمانِ",
+              "en": "time",
+              "deOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Zeit",
+              "fa": "زمانی",
+              "en": "time",
+              "deOccurrence": 2,
+              "enOccurrence": 5
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vaters",
+              "fa": "پدرش",
+              "en": "father’s",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Kranke",
+              "fa": "بیمار",
+              "en": "patient",
+              "faOccurrence": 4,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیلی",
+              "en": "analysis",
+              "deOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "diesen",
+              "fa": "این",
+              "en": "these",
+              "faOccurrence": 3,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماری",
+              "en": "illness",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Krankheit",
+              "fa": "بیماری",
+              "en": "illness",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیمار",
+              "en": "patient",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Vaters",
+              "fa": "پدرش",
+              "en": "father",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "als",
+              "fa": "به‌عنوانِ",
+              "en": "as",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردِ",
+              "en": "pains",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "ersten",
+              "fa": "نخست",
+              "en": "first",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 5
+            },
+            {
+              "de": "erste",
+              "fa": "نخست",
+              "en": "first",
+              "deOccurrence": 2,
+              "faOccurrence": 1,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیل",
+              "en": "analysis",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیل",
+              "en": "analysis",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Analyse",
+              "fa": "تحلیل",
+              "en": "analysis",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "درد",
+              "en": "pains",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردها",
+              "en": "pains",
+              "deOccurrence": 4,
+              "faOccurrence": 2,
+              "enOccurrence": 6
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردها",
+              "en": "pains",
+              "deOccurrence": 3,
+              "faOccurrence": 1,
+              "enOccurrence": 3
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "from",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "ersten",
+              "fa": "نخستین",
+              "en": "first",
+              "deOccurrence": 3,
+              "faOccurrence": 4,
+              "enOccurrence": 6
+            },
+            {
+              "de": "erste",
+              "fa": "نخستین",
+              "en": "first",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "erste",
+              "fa": "نخستین",
+              "en": "first",
+              "deOccurrence": 3,
+              "faOccurrence": 3,
+              "enOccurrence": 4
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "with",
+              "deOccurrence": 4,
+              "faOccurrence": 5,
+              "enOccurrence": 4
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 4,
+              "faOccurrence": 10,
+              "enOccurrence": 4
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 3,
+              "faOccurrence": 5,
+              "enOccurrence": 3
+            },
+            {
+              "de": "mit",
+              "fa": "با",
+              "en": "with",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "this",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "this",
+              "deOccurrence": 3,
+              "faOccurrence": 4,
+              "enOccurrence": 3
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "these",
+              "faOccurrence": 7,
+              "enOccurrence": 2
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 5,
+              "faOccurrence": 4,
+              "enOccurrence": 4
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 6,
+              "faOccurrence": 5,
+              "enOccurrence": 6
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "during",
+              "deOccurrence": 2,
+              "faOccurrence": 4,
+              "enOccurrence": 1
+            },
+            {
+              "de": "in",
+              "fa": "به",
+              "en": "into",
+              "deOccurrence": 1,
+              "faOccurrence": 2
+            },
+            {
+              "de": "aus",
+              "fa": "از",
+              "en": "of",
+              "deOccurrence": 2,
+              "faOccurrence": 9,
+              "enOccurrence": 10
+            },
+            {
+              "de": "in",
+              "fa": "به",
+              "en": "in",
+              "deOccurrence": 5,
+              "faOccurrence": 6,
+              "enOccurrence": 7
+            },
+            {
+              "de": "für",
+              "fa": "برای",
+              "en": "to",
+              "enOccurrence": 2
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 5,
+              "faOccurrence": 8,
+              "enOccurrence": 8
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and",
+              "deOccurrence": 4,
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "zum",
+              "fa": "به",
+              "en": "to",
+              "faOccurrence": 3,
+              "enOccurrence": 3
+            },
+            {
+              "de": "zur",
+              "fa": "در",
+              "en": "at",
+              "deOccurrence": 2,
+              "faOccurrence": 12,
+              "enOccurrence": 4
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 4,
+              "faOccurrence": 7,
+              "enOccurrence": 6
+            },
+            {
+              "de": "ja",
+              "fa": "حتی",
+              "en": "indeed",
+              "faOccurrence": 1
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Während",
+              "fa": "هنگامِ",
+              "en": "During"
+            },
+            {
+              "de": "bei",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 2,
+              "faOccurrence": 6,
+              "enOccurrence": 3
+            },
+            {
+              "de": "war",
+              "fa": "بود",
+              "en": "was",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "im",
+              "fa": "در",
+              "en": "in",
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but",
+              "deOccurrence": 2,
+              "faOccurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "p307",
+          "originalNumber": 307,
+          "de": "Ich glaube, den Widerspruch lösen zu können, indem ich annehme, die Schmerzen — das Produkt der Konversion — seien nicht entstanden, während die Kranke die Eindrücke der ersten Periode erlebte, sondern nachträglich, also in der zweiten Periode, als die Kranke diese Eindrücke in ihren Gedanken reproduzierte. Die Konversion sei erfolgt nicht an den frischen Eindrücken, sondern an den Erinnerungen derselben. Ich meine sogar, ein solcher Vorgang sei nichts Außergewöhnliches bei der Hysterie, habe einen regelmäßigen Anteil an der Entstehung hysterischer Symptome. Da aber eine solche Behauptung gewiß nicht einleuchtet, werde ich versuchen, sie durch andere Erfahrungen glaubwürdiger zu machen.",
+          "fa": "گمان می‌کنم می‌توانم تناقض را با این فرض برطرف کنم که دردها ـ محصولِ تبدیل ـ نه در زمانی که بیمار تأثراتِ دوره‌ی نخست را تجربه می‌کرد، بلکه پسین‌هنگام، یعنی در دوره‌ی دوم، هنگامی که بیمار این تأثرات را در اندیشه‌هایش بازتولید می‌کرد، پدید آمده بودند. تبدیل نه بر تأثراتِ تازه، بلکه بر یادهای آن‌ها صورت گرفته بود. حتی برآنم که چنین فرایندی در هیستری امری نامتعارف نیست و در پیدایشِ نشانه‌های هیستریک سهمی منظم دارد. اما چون چنین ادعایی یقیناً بدیهی نیست، خواهم کوشید آن را با تجاربِ دیگر باورپذیرتر سازم.",
+          "en": "I believe I can solve this contradiction by assuming that the pains – the products of conversion – did not occur while the patient was experiencing the impressions of the first period, but only after the event [nachträglich], that is, in the second period, while she was reproducing those impressions in her thoughts. That is to say, the conversion did not take place in connection with her impressions when they were fresh, but in connection with her memories of them. I even believe that such a course of events is nothing unusual in hysteria and indeed plays a regular part in the genesis of hysterical symptoms. But since an assertion like this is not self-evident, I will try to make it more plausible by bringing forward some other instances.",
+          "trilingual": [
+            {
+              "de": "Außergewöhnliches",
+              "fa": "نامتعارف",
+              "en": "unusual"
+            },
+            {
+              "de": "reproduzierte",
+              "fa": "بازتولید می‌کرد",
+              "en": "reproducing"
+            },
+            {
+              "de": "glaubwürdiger",
+              "fa": "باورپذیرتر",
+              "en": "more plausible"
+            },
+            {
+              "de": "nachträglich",
+              "fa": "پسین‌هنگام",
+              "en": "after the event"
+            },
+            {
+              "de": "Erinnerungen",
+              "fa": "یادهای",
+              "en": "memories"
+            },
+            {
+              "de": "regelmäßigen",
+              "fa": "منظم",
+              "en": "regular"
+            },
+            {
+              "de": "hysterischer",
+              "fa": "هیستریک",
+              "en": "hysterical"
+            },
+            {
+              "de": "Widerspruch",
+              "fa": "تناقض",
+              "en": "contradiction"
+            },
+            {
+              "de": "einleuchtet",
+              "fa": "بدیهی",
+              "en": "self-evident"
+            },
+            {
+              "de": "Erfahrungen",
+              "fa": "تجاربِ",
+              "en": "instances"
+            },
+            {
+              "de": "Entstehung",
+              "fa": "پیدایشِ",
+              "en": "genesis"
+            },
+            {
+              "de": "Behauptung",
+              "fa": "ادعایی",
+              "en": "assertion"
+            },
+            {
+              "de": "Schmerzen",
+              "fa": "دردها",
+              "en": "pains"
+            },
+            {
+              "de": "versuchen",
+              "fa": "خواهم کوشید",
+              "en": "try"
+            },
+            {
+              "de": "derselben",
+              "fa": "آن‌ها",
+              "en": "them"
+            },
+            {
+              "de": "Gedanken",
+              "fa": "اندیشه‌هایش",
+              "en": "thoughts"
+            },
+            {
+              "de": "frischen",
+              "fa": "تازه",
+              "en": "fresh"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌های",
+              "en": "symptoms"
+            },
+            {
+              "de": "annehme",
+              "fa": "فرض",
+              "en": "assuming"
+            },
+            {
+              "de": "Produkt",
+              "fa": "محصولِ",
+              "en": "products"
+            },
+            {
+              "de": "erlebte",
+              "fa": "تجربه می‌کرد",
+              "en": "experiencing"
+            },
+            {
+              "de": "zweiten",
+              "fa": "دوم",
+              "en": "second"
+            },
+            {
+              "de": "erfolgt",
+              "fa": "صورت گرفته بود",
+              "en": "take place"
+            },
+            {
+              "de": "Vorgang",
+              "fa": "فرایندی",
+              "en": "course of events"
+            },
+            {
+              "de": "ersten",
+              "fa": "نخست",
+              "en": "first"
+            },
+            {
+              "de": "Anteil",
+              "fa": "سهمی",
+              "en": "part"
+            },
+            {
+              "de": "andere",
+              "fa": "دیگر",
+              "en": "other"
+            },
+            {
+              "de": "lösen",
+              "fa": "برطرف کنم",
+              "en": "solve"
+            },
+            {
+              "de": "sogar",
+              "fa": "حتی",
+              "en": "even"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "But"
+            },
+            {
+              "de": "also",
+              "fa": "یعنی",
+              "en": "that is"
+            },
+            {
+              "de": "während",
+              "fa": "در زمانی که",
+              "en": "while",
+              "enOccurrence": 1
+            },
+            {
+              "de": "glaube",
+              "fa": "گمان می‌کنم",
+              "en": "believe",
+              "enOccurrence": 1
+            },
+            {
+              "de": "meine",
+              "fa": "برآنم",
+              "en": "believe",
+              "enOccurrence": 2
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "those",
+              "faOccurrence": 2
+            },
+            {
+              "de": "als",
+              "fa": "هنگامی که",
+              "en": "while",
+              "enOccurrence": 2
+            },
+            {
+              "de": "Kranke",
+              "fa": "بیمار",
+              "en": "patient",
+              "deOccurrence": 1,
+              "faOccurrence": 1
+            },
+            {
+              "de": "durch",
+              "fa": "با",
+              "en": "by",
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Eindrücken",
+              "fa": "تأثراتِ",
+              "en": "impressions",
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "Eindrücke",
+              "fa": "تأثرات",
+              "en": "impressions",
+              "deOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیل",
+              "en": "conversion",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Konversion",
+              "fa": "تبدیل",
+              "en": "conversion",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            },
+            {
+              "de": "Periode",
+              "fa": "دوره‌ی",
+              "en": "period",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Eindrücke",
+              "fa": "تأثراتِ",
+              "en": "impressions",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "nicht",
+              "fa": "نیست",
+              "en": "not",
+              "deOccurrence": 3,
+              "faOccurrence": 2,
+              "enOccurrence": 3
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 2,
+              "faOccurrence": 3,
+              "enOccurrence": 2
+            },
+            {
+              "de": "in",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 1,
+              "faOccurrence": 2,
+              "enOccurrence": 1
+            },
+            {
+              "de": "solcher",
+              "fa": "چنین",
+              "en": "such",
+              "faOccurrence": 1
+            },
+            {
+              "de": "bei",
+              "fa": "در",
+              "en": "in",
+              "faOccurrence": 4,
+              "enOccurrence": 5
+            },
+            {
+              "de": "sondern",
+              "fa": "بلکه",
+              "en": "but",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "indem",
+              "fa": "با",
+              "en": "by",
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "an",
+              "fa": "در",
+              "en": "in",
+              "deOccurrence": 3,
+              "faOccurrence": 5,
+              "enOccurrence": 6
+            },
+            {
+              "de": "nicht",
+              "fa": "نه",
+              "en": "not",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "nicht",
+              "fa": "نه",
+              "en": "not",
+              "deOccurrence": 2,
+              "faOccurrence": 2,
+              "enOccurrence": 2
+            }
+          ]
+        },
+        {
+          "id": "p308",
+          "originalNumber": 308,
+          "de": "Es geschah mir einmal, daß sich während einer derartigen analytischen Behandlung bei einer Kranken ein neues hysterisches Symptom ausbildete, so daß ich dessen Wegräumung am Tage nach seinem Entstehen in Angriff nehmen konnte.",
+          "fa": "یک‌بار برایم پیش آمد که در جریانِ چنین درمانِ تحلیلی‌ای در بیماری نشانه‌ی هیستریکِ تازه‌ای شکل گرفت، به‌گونه‌ای که روزِ پس از پیدایشش توانستم به رفعِ آن بپردازم.",
+          "en": "It once happened to me that a new hysterical symptom developed in a patient during the actual course of an analytic treatment of this kind so that I was able to set about getting rid of it on the day after its appearance.",
+          "trilingual": [
+            {
+              "de": "geschah",
+              "fa": "پیش آمد",
+              "en": "happened"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماری",
+              "en": "patient"
+            },
+            {
+              "de": "einmal",
+              "fa": "یک‌بار",
+              "en": "once"
+            },
+            {
+              "de": "mir",
+              "fa": "برایم",
+              "en": "to me"
+            },
+            {
+              "de": "bei",
+              "fa": "در",
+              "en": "during",
+              "faOccurrence": 2
+            },
+            {
+              "de": "daß",
+              "fa": "که",
+              "en": "that",
+              "deOccurrence": 1,
+              "faOccurrence": 1,
+              "enOccurrence": 1
+            },
+            {
+              "de": "Symptom",
+              "fa": "نشانه‌ی",
+              "en": "symptom"
+            },
+            {
+              "de": "derartigen",
+              "fa": "چنین",
+              "en": "of this kind"
+            },
+            {
+              "de": "analytischen",
+              "fa": "تحلیلی‌ای",
+              "en": "analytic"
+            },
+            {
+              "de": "Behandlung",
+              "fa": "درمانِ",
+              "en": "treatment"
+            },
+            {
+              "de": "neues",
+              "fa": "تازه‌ای",
+              "en": "new"
+            },
+            {
+              "de": "hysterisches",
+              "fa": "هیستریکِ",
+              "en": "hysterical"
+            },
+            {
+              "de": "ausbildete",
+              "fa": "شکل گرفت",
+              "en": "developed"
+            },
+            {
+              "de": "Wegräumung",
+              "fa": "رفعِ",
+              "en": "getting rid"
+            },
+            {
+              "de": "Tage",
+              "fa": "روزِ",
+              "en": "day"
+            },
+            {
+              "de": "nach",
+              "fa": "پس از",
+              "en": "after"
+            },
+            {
+              "de": "Entstehen",
+              "fa": "پیدایشش",
+              "en": "appearance"
+            },
+            {
+              "de": "in Angriff nehmen",
+              "fa": "بپردازم",
+              "en": "set about"
+            },
+            {
+              "de": "konnte",
+              "fa": "توانستم",
+              "en": "was able"
+            }
+          ]
+        },
+        {
+          "id": "p309",
+          "originalNumber": 309,
+          "de": "Ich will die Geschichte dieser Kranken in ihren wesentlichen Zügen hier einschieben; sie ist ziemlich einfach und doch nicht ohne Interesse.",
+          "fa": "می‌خواهم تاریخچه‌ی این بیمار را در خطوطِ اساسی‌اش اینجا بگنجانم؛ نسبتاً ساده است و با این حال خالی از جاذبه نیست.",
+          "en": "I will interpolate the main features of the case at this point. It was a fairly simple one, yet not without interest.",
+          "trilingual": [
+            {
+              "de": "Interesse",
+              "fa": "جاذبه",
+              "en": "interest"
+            },
+            {
+              "de": "ziemlich",
+              "fa": "نسبتاً",
+              "en": "fairly"
+            },
+            {
+              "de": "einfach",
+              "fa": "ساده",
+              "en": "simple"
+            },
+            {
+              "de": "will",
+              "fa": "می‌خواهم",
+              "en": "will"
+            },
+            {
+              "de": "hier",
+              "fa": "اینجا",
+              "en": "at this point"
+            },
+            {
+              "de": "doch",
+              "fa": "با این حال",
+              "en": "yet"
+            },
+            {
+              "de": "ohne",
+              "fa": "خالی از",
+              "en": "without"
+            },
+            {
+              "de": "nicht",
+              "fa": "نیست",
+              "en": "not"
+            }
+          ]
         }
       ]
     }
