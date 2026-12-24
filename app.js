@@ -146,12 +146,67 @@ function syncReaderUrl(replace=false){const url=new URL(window.location.href);ur
 async function loadWork(page=0,replace=false,chapter=""){activeWork=null;configureChapters(null);const id=++loadId;currentPage=page;nav.replaceChildren();try{const r=await fetch("data/"+workSelect.value+".json");if(!r.ok)throw Error();const a=await r.json();if(id===loadId){activeWork=a;const c=configureChapters(a,chapter);renderArticle(chapterView(a,c));syncReaderUrl(replace);const hit=new URLSearchParams(location.search).get("hit");if(hit){const target=document.getElementById(hit);if(target){target.style.outline="2px solid var(--rule)";target.scrollIntoView({block:"start"});}const u=new URL(location.href);u.searchParams.delete("hit");history.replaceState(null,"",u);}}}catch{if(id===loadId)document.getElementById("article-status").textContent="بارگذاری متن با خطا روبه‌رو شد.";}}
 const reader=document.querySelector(".reader");
 const home=document.createElement("section");home.className="library-home";home.hidden=true;reader.before(home);
-const homeHeading=document.createElement("h2");homeHeading.textContent="فهرست نوشتارها";home.append(homeHeading);
-const homeList=document.createElement("ol");home.append(homeList);
+const homeHeading=document.createElement("h2");homeHeading.textContent="مجلدهای آثارِ زیگموند فروید";home.append(homeHeading);
+const homeList=document.createElement("div");homeList.className="gw-volumes";home.append(homeList);
 const homeNote=document.createElement("p");homeNote.className="source-note";home.append(homeNote);
 const siteTitle=document.querySelector(".site-header h1");const homeLink=document.createElement("a");homeLink.href="./";homeLink.textContent=siteTitle.textContent;homeLink.style.cssText="color:inherit;text-decoration:none";siteTitle.replaceChildren(homeLink);
 const placeholder=document.createElement("option");placeholder.value="";placeholder.textContent="انتخاب نوشتار";placeholder.disabled=true;workSelect.prepend(placeholder);
-async function showHome(){updateSearchMetadata();const id=++loadId;reader.hidden=true;home.hidden=false;workSelect.value="";activeWork=null;configureChapters(null);homeList.replaceChildren();homeNote.textContent="در حال بارگذاری فهرست…";const results=await Promise.allSettled(works.map(async ([key])=>{const r=await fetch("data/"+key+".json");if(!r.ok)throw Error(key);return {key,...await r.json()};}));if(id!==loadId)return;const entries=results.filter(r=>r.status==="fulfilled").map(r=>r.value);entries.sort((a,b)=>parseInt(a.year,10)-parseInt(b.year,10)||String(a.year).localeCompare(String(b.year)));for(const a of entries){const li=document.createElement("li");const link=document.createElement("a");link.href="?article="+encodeURIComponent(a.key);for(const [label,lang,dir] of [[a.title_fa,"fa","rtl"],[a.title,a.source_lang||"de","ltr"],[a.title_en,"en","ltr"]]){if(!label)continue;const line=document.createElement("span");line.lang=lang;line.dir=dir;const year=lang==="fa"?String(a.year||"").replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[Number(d)]):String(a.year||"");line.textContent=label+(year?" ("+year+")":"");link.append(line);}li.append(link);homeList.append(li);}homeNote.textContent=results.some(r=>r.status==="rejected")?"برخی نوشتارها بارگذاری نشدند.":"";}
+let catalogPromise;
+const faDigits=value=>String(value??"").replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[Number(d)]);
+function catalogRow(entry,available){
+  const li=document.createElement("li");li.className="gw-entry";
+  const published=entry.key&&available.has(entry.key);
+  li.classList.toggle("gw-pending",!published&&!entry.depth);
+  li.classList.toggle("gw-subentry",!!entry.depth);
+  if(entry.depth)li.style.setProperty("--gw-depth",String(entry.depth));
+  const row=document.createElement(published?"a":"div");
+  if(published)row.href="?article="+encodeURIComponent(entry.key);
+  for(const [label,lang,dir] of [[entry.fa,"fa","rtl"],[entry.original,entry.lang||"de","ltr"],[entry.en,"en","ltr"]]){
+    if(!label)continue;
+    const line=document.createElement("span");line.lang=lang;line.dir=dir;
+    const year=entry.year?(lang==="fa"?faDigits(entry.year):String(entry.year)):"";
+    line.textContent=label+(year?" ("+year+")":"");row.append(line);
+  }
+  li.append(row);return li;
+}
+function catalogVolume(title,years,entries,available,additional=[]){
+  const details=document.createElement("details");details.className="gw-volume";details.setAttribute("name","gw-volumes");
+  const summary=document.createElement("summary");
+  const name=document.createElement("span");name.className="gw-volume-name";name.textContent=title;
+  summary.append(name);
+  if(years){const date=document.createElement("span");date.className="gw-volume-years";date.textContent=faDigits(years);summary.append(date);}
+  const count=entries.concat(additional).filter(e=>e.key&&available.has(e.key)).length;
+  if(count){const badge=document.createElement("span");badge.className="gw-available";badge.textContent=fmt.format(count)+" نوشتارِ در دسترس";summary.append(badge);}
+  details.append(summary);
+  const list=document.createElement("ul");list.className="gw-entries";for(const e of entries)list.append(catalogRow(e,available));
+  details.append(list);
+  if(additional.length){const label=document.createElement("h3");label.className="gw-extra-label";label.textContent="نوشتارهای تکمیلی (خارج از فهرستِ این مجلد)";details.append(label);const extra=document.createElement("ul");extra.className="gw-entries";for(const e of additional)extra.append(catalogRow(e,available));details.append(extra);}
+  details.addEventListener("toggle",()=>{if(details.open)for(const other of homeList.querySelectorAll("details[open]"))if(other!==details)other.open=false;});
+  homeList.append(details);
+}
+async function showHome(){
+  updateSearchMetadata();const id=++loadId;reader.hidden=true;home.hidden=false;workSelect.value="";activeWork=null;configureChapters(null);
+  homeList.replaceChildren();homeNote.textContent="در حال بارگذاری فهرست…";
+  const available=new Map(works);
+  try{
+    if(!catalogPromise)catalogPromise=fetch("data/gw-catalog.json?v=1").then(r=>{if(!r.ok)throw Error("catalog");return r.json();}).catch(error=>{catalogPromise=null;throw error;});
+    const catalog=await catalogPromise;if(id!==loadId)return;
+    const mapped=new Set();
+    for(const v of catalog.volumes){
+      const extra=v.volume==="1"?catalog.additional||[]:[];
+      for(const entry of v.entries.concat(extra))if(entry.key)mapped.add(entry.key);
+      const volumeName="جلد "+faDigits(v.volume).replace("–"," و ")+(v.label?" — "+v.label:"");
+      catalogVolume(volumeName,v.years,v.entries,available,extra);
+    }
+    const unmatched=works.filter(([key])=>!mapped.has(key)).map(([key,fa])=>({key,fa}));
+    if(unmatched.length)catalogVolume("نوشتارهای هنوز دسته‌بندی‌نشده","",unmatched,available);
+    homeNote.textContent="عنوان‌های کم‌رنگ هنوز به‌صورت نوشتارِ مستقل در دسترس نیستند. مأخذِ فهرست: "+catalog.source+".";
+  }catch{
+    if(id!==loadId)return;
+    catalogVolume("نوشتارهای در دسترس","",works.map(([key,fa])=>({key,fa})),available);
+    homeNote.textContent="فهرستِ مجلدها بارگذاری نشد؛ نوشتارهای در دسترس همچنان قابل مطالعه‌اند.";
+  }
+}
 function restoreReader(){const params=new URLSearchParams(location.search);const article=params.get("article");if(!works.some(([id])=>id===article)){showHome();return;}home.hidden=true;reader.hidden=false;workSelect.value=article;const p=Number(params.get("page"));loadWork(Number.isSafeInteger(p)&&p>0?p-1:0,true,params.get("section")||params.get("chapter")||"");}
 workSelect.addEventListener("change",()=>{home.hidden=true;reader.hidden=false;loadWork(0);});window.addEventListener("popstate",restoreReader);restoreReader();
 const paperBrightness=document.getElementById("paper-brightness"),paperBrightnessValue=document.getElementById("paper-brightness-value");function setPaperBrightness(value){const v=Math.max(35,Math.min(100,Number(value)));const l=v<=85?48+(v-35)*35.14/50:83.14+(v-85)*8.86/15;const paper=v===85?"#DDD8CB":"hsl(43,21%,"+l+"%)";root.style.setProperty("--paper",paper);root.style.setProperty("--ink",l<62?"#151410":"#292722");root.style.setProperty("--muted",l<70?"#201e19":"#514c43");root.style.setProperty("--rule","hsl(43,12%,"+(l-13)+"%)");paperBrightness.value=v;paperBrightnessValue.value=new Intl.NumberFormat("fa-IR").format(v)+"٪";}let savedBrightness=85;try{savedBrightness=localStorage.getItem("paper-brightness")??85;}catch{}setPaperBrightness(savedBrightness);paperBrightness.addEventListener("input",()=>{setPaperBrightness(paperBrightness.value);try{localStorage.setItem("paper-brightness",paperBrightness.value);}catch{}});
