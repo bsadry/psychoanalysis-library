@@ -34,3 +34,12 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
  .language{padding:10px 6px;min-width:0}.column-headings h3{padding:8px 3px;font-size:12px;overflow-wrap:anywhere}
  .paragraph-number{padding:10px 2px}
 }
+
+/* Three-column masthead: emblem spans title and controls. */
+.site-header{display:grid;grid-template-columns:108px minmax(0,1fr) 64px;grid-template-areas:"emblem heading portrait" "emblem toolbar portrait";column-gap:18px;row-gap:12px;align-items:center;padding-bottom:8px}
+.site-header>.site-emblem{grid-area:emblem;display:block;width:100%;height:auto;align-self:stretch;object-fit:contain}
+.site-header>.brand-heading{grid-area:heading;min-width:0;align-self:end}
+.site-header>.brand-heading h1{margin:0}
+.site-header>.toolbar{grid-area:toolbar;min-width:0;align-self:start}
+.site-header>span[role=img]{grid-area:portrait;float:none!important;margin:0!important;justify-self:end}
+@media(max-width:900px){.site-header{grid-template-columns:72px minmax(0,1fr) 44px;grid-template-areas:"emblem heading portrait" "toolbar toolbar toolbar";column-gap:10px;row-gap:10px;padding-bottom:10px}.site-header>.brand-heading{align-self:center}.site-header>span[role=img]{width:44px!important;height:62px!important}.site-header>.site-emblem{align-self:center}.site-header>.toolbar{align-self:start}}
