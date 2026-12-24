@@ -1,0 +1,1090 @@
+{
+  "source": "Gesammelte Werke، جلد ۱، صفحات ۵۸۵ تا ۵۹۰ فایل PDF (فهرستِ مجلدها)",
+  "volumes": [
+    {
+      "volume": "1",
+      "years": "1892–1899",
+      "entries": [
+        {
+          "fa": "پیشگفتارِ ویراستاران",
+          "original": "Vorwort der Herausgeber"
+        },
+        {
+          "fa": "موردی از درمانِ هیپنوتیزمی، همراه با ملاحظاتی درباره‌ی پیدایشِ نشانه‌های هیستریک بر اثر «ضداراده»",
+          "original": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
+          "key": "hypnotic-cure",
+          "year": "1892–1893",
+          "lang": "de"
+        },
+        {
+          "fa": "شارکو",
+          "original": "Charcot",
+          "key": "charcot",
+          "en": "Charcot",
+          "year": 1893,
+          "lang": "de"
+        },
+        {
+          "fa": "ملاحظاتی برای مطالعه‌ی تطبیقیِ فلج‌های حرکتیِ ارگانیک و هیستریک",
+          "original": "Quelques considérations pour une étude comparative des paralysies motrices organiques et hystériques",
+          "key": "motor-paralyses",
+          "en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
+          "year": "1893",
+          "lang": "fr"
+        },
+        {
+          "fa": "روان‌نژندی‌های دفاعی: کوششی برای نظریه‌ای روان‌شناختی درباره‌ی هیستریِ اکتسابی، بسیاری از فوبی‌ها و تصوراتِ وسواسی و برخی روان‌پریشی‌های توهمی",
+          "original": "Die Abwehr-Neuropsychosen. Versuch einer psychologischen Theorie der akquirierten Hysterie, vieler Phobien und Zwangsvorstellungen und gewisser halluzinatorischer Psychosen",
+          "key": "defence-neuropsychoses",
+          "en": "The Neuro-Psychoses of Defence",
+          "year": 1894,
+          "lang": "de"
+        },
+        {
+          "fa": "مطالعاتی درباره‌ی هیستری",
+          "original": "Studien über Hysterie",
+          "key": "studies-on-hysteria",
+          "en": "Studies on Hysteria",
+          "year": "1895",
+          "lang": "de"
+        },
+        {
+          "fa": "درباره‌ی سازوکارِ روانیِ پدیده‌های هیستریک",
+          "original": "Über den psychischen Mechanismus hysterischer Phänomene",
+          "depth": 1
+        },
+        {
+          "fa": "شرح‌حال‌ها",
+          "original": "Krankengeschichten",
+          "depth": 1
+        },
+        {
+          "fa": "خانم اِمی فون ن.، چهل‌ساله، اهل لیوونی",
+          "original": "Frau Emmy v. N., vierzig Jahre, aus Livland",
+          "depth": 2
+        },
+        {
+          "fa": "دوشیزه لوسی ر.، سی‌ساله",
+          "original": "Miss Lucy R., dreißig Jahre",
+          "depth": 2
+        },
+        {
+          "fa": "کاتارینا",
+          "original": "Katharina",
+          "depth": 2
+        },
+        {
+          "fa": "دوشیزه الیزابت فون ر.",
+          "original": "Fräulein Elisabeth v. R.",
+          "depth": 2
+        },
+        {
+          "fa": "درباره‌ی روان‌درمانیِ هیستری",
+          "original": "Zur Psychotherapie der Hysterie",
+          "depth": 1
+        },
+        {
+          "fa": "درباره‌ی موجه‌بودنِ جداسازیِ مجموعه‌نشانه‌ای معین از نوراستنی با عنوان «روان‌نژندیِ دلهره»",
+          "original": "Über die Berechtigung, von der Neurasthenie einen bestimmten Symptomenkomplex als „Angstneurose“ abzutrennen",
+          "key": "anxiety-neurosis",
+          "en": "On the Grounds for Detaching a Particular Syndrome from Neurasthenia under the Description ‘Anxiety Neurosis’",
+          "year": 1895,
+          "lang": "de"
+        },
+        {
+          "fa": "نشانه‌شناسیِ بالینیِ روان‌نژندیِ دلهره",
+          "original": "Klinische Symptomatologie der Angstneurose",
+          "depth": 1
+        },
+        {
+          "fa": "وقوع و سبب‌شناسیِ روان‌نژندیِ دلهره",
+          "original": "Vorkommen und Ätiologie der Angstneurose",
+          "depth": 1
+        },
+        {
+          "fa": "طرح‌هایی برای نظریه‌ی روان‌نژندیِ دلهره",
+          "original": "Ansätze zu einer Theorie der Angstneurose",
+          "depth": 1
+        },
+        {
+          "fa": "نسبت با دیگر روان‌نژندی‌ها",
+          "original": "Beziehungen zu anderen Neurosen",
+          "depth": 1
+        },
+        {
+          "fa": "وسواس‌ها و فوبی‌ها: سازوکارِ روانی و سبب‌شناسیِ آن‌ها",
+          "original": "Obsessions et phobies. Leur mécanisme psychique et leur étiologie",
+          "key": "obsessions-and-phobias",
+          "en": "Obsessions and Phobias: Their Psychical Mechanism and Their Aetiology",
+          "year": 1895,
+          "lang": "fr"
+        },
+        {
+          "fa": "در نقدِ روان‌نژندیِ دلهره",
+          "original": "Zur Kritik der „Angstneurose“",
+          "key": "anxiety-neurosis-critique",
+          "en": "A Reply to Criticisms of my Paper on Anxiety Neurosis",
+          "year": 1895,
+          "lang": "de"
+        },
+        {
+          "fa": "ملاحظاتِ بیشتر درباره‌ی روان‌نژندی‌های دفاعی",
+          "original": "Weitere Bemerkungen über die Abwehr-Neuropsychosen",
+          "key": "further-defence-neuropsychoses",
+          "en": "Further Remarks on the Neuropsychoses of Defence",
+          "year": 1896,
+          "lang": "de"
+        },
+        {
+          "fa": "سبب‌شناسیِ «اختصاصی» هیستری",
+          "original": "Die „spezifische“ Ätiologie der Hysterie",
+          "depth": 1
+        },
+        {
+          "fa": "ماهیت و سازوکارِ روان‌نژندیِ وسواسی",
+          "original": "Wesen und Mechanismus der Zwangsneurose",
+          "depth": 1
+        },
+        {
+          "fa": "تحلیلِ موردی از پارانویای مزمن",
+          "original": "Analyse eines Falles von chronischer Paranoia",
+          "depth": 1
+        },
+        {
+          "fa": "وراثت و سبب‌شناسیِ روان‌نژندی‌ها",
+          "original": "L’Hérédité et l’Étiologie des Névroses",
+          "lang": "fr"
+        },
+        {
+          "fa": "درباره‌ی سبب‌شناسیِ هیستری",
+          "original": "Zur Ätiologie der Hysterie"
+        },
+        {
+          "fa": "خلاصه‌ی آثارِ علمیِ دکتر زیگموند فروید (۱۸۷۷–۱۸۹۷)",
+          "original": "Inhaltsangaben der wissenschaftlichen Arbeiten des Privatdocenten Dr. Sigm. Freud (1877–1897)"
+        },
+        {
+          "fa": "پیش از احرازِ مقامِ تدریس",
+          "original": "Vor Erlangung der Docentur",
+          "depth": 1
+        },
+        {
+          "fa": "پس از احرازِ مقامِ تدریس",
+          "original": "Seit Erlangung der Docentur",
+          "depth": 1
+        },
+        {
+          "fa": "جنسیت در سبب‌شناسیِ روان‌نژندی‌ها",
+          "original": "Die Sexualität in der Ätiologie der Neurosen"
+        },
+        {
+          "fa": "درباره‌ی جنسیت در سبب‌شناسیِ روان‌نژندی‌ها",
+          "original": "Über Sexualität in der Ätiologie der Neurosen"
+        },
+        {
+          "fa": "درباره‌ی سازوکارِ روانیِ فراموشکاری",
+          "original": "Zum psychischen Mechanismus der Vergeßlichkeit"
+        },
+        {
+          "fa": "درباره‌ی خاطراتِ پوشاننده",
+          "original": "Über Deckerinnerungen"
+        },
+        {
+          "fa": "ضمیمه‌ی جلد هفتم: پیشگفتارِ چاپِ نخستِ «مجموعه‌ی نوشته‌های کوتاه درباره‌ی نظریه‌ی روان‌نژندی‌ها، ۱۸۹۵–۱۹۰۶»",
+          "original": "Zusatz zum VII. Bande: Vorwort zur ersten Auflage der „Sammlung kleiner Schriften zur Neurosenlehre aus den Jahren 1895–1906“"
+        },
+        {
+          "fa": "ضمیمه‌ی جلد چهاردهم: چند افزوده به کلیتِ تعبیرِ رؤیا",
+          "original": "Zusatz zum XIV. Bande: Einige Nachträge zum Ganzen der Traumdeutung"
+        },
+        {
+          "fa": "حدودِ تعبیرپذیری",
+          "original": "Die Grenzen der Deutbarkeit",
+          "depth": 1
+        },
+        {
+          "fa": "مسئولیتِ اخلاقی در قبالِ محتوای رؤیاها",
+          "original": "Die sittliche Verantwortung für den Inhalt der Träume",
+          "depth": 1
+        },
+        {
+          "fa": "معنای غیبیِ رؤیا",
+          "original": "Die okkulte Bedeutung des Traumes",
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "volume": "2–3",
+      "years": "1900–1901",
+      "entries": [
+        {
+          "fa": "تعبیرِ رؤیا (همراه با افزوده‌ها تا ۱۹۳۵)",
+          "original": "Die Traumdeutung (mit den Zusätzen bis 1935)"
+        },
+        {
+          "fa": "درباره‌ی رؤیا",
+          "original": "Über den Traum"
+        }
+      ]
+    },
+    {
+      "volume": "4",
+      "years": "1904",
+      "entries": [
+        {
+          "fa": "آسیب‌شناسیِ روانیِ زندگیِ روزمره",
+          "original": "Zur Psychopathologie des Alltagslebens"
+        }
+      ]
+    },
+    {
+      "volume": "5",
+      "years": "1904–1905",
+      "entries": [
+        {
+          "fa": "روشِ روان‌کاوانه‌ی فروید",
+          "original": "Die Freudsche psychoanalytische Methode"
+        },
+        {
+          "fa": "درباره‌ی روان‌درمانی",
+          "original": "Über Psychotherapie"
+        },
+        {
+          "fa": "سه رساله درباره‌ی نظریه‌ی جنسیت",
+          "original": "Drei Abhandlungen zur Sexualtheorie"
+        },
+        {
+          "fa": "دیدگاه‌های من درباره‌ی نقشِ جنسیت در سبب‌شناسیِ روان‌نژندی‌ها",
+          "original": "Meine Ansichten über die Rolle der Sexualität in der Ätiologie der Neurosen"
+        },
+        {
+          "fa": "قطعه‌ای از تحلیلِ هیستری",
+          "original": "Bruchstück einer Hysterie-Analyse"
+        },
+        {
+          "fa": "درمانِ روانی (درمانِ نفس)",
+          "original": "Psychische Behandlung (Seelenbehandlung)"
+        }
+      ]
+    },
+    {
+      "volume": "6",
+      "years": "1905",
+      "entries": [
+        {
+          "fa": "لطیفه و رابطه‌ی آن با ناخودآگاه",
+          "original": "Der Witz und seine Beziehung zum Unbewußten"
+        }
+      ]
+    },
+    {
+      "volume": "7",
+      "years": "1906–1909",
+      "entries": [
+        {
+          "fa": "تشخیصِ واقعیتِ جرم و روان‌کاوی",
+          "original": "Tatbestandsdiagnostik und Psychoanalyse"
+        },
+        {
+          "fa": "درباره‌ی آگاهی‌بخشیِ جنسی به کودکان",
+          "original": "Zur sexuellen Aufklärung der Kinder"
+        },
+        {
+          "fa": "هذیان و رؤیاها در «گرادیوا»ی ویلهلم ینسن",
+          "original": "Der Wahn und die Träume in W. Jensens „Gradiva“"
+        },
+        {
+          "fa": "کنش‌های وسواسی و مناسکِ دینی",
+          "original": "Zwangshandlungen und Religionsübungen"
+        },
+        {
+          "fa": "اخلاقِ جنسیِ «فرهنگی» و عصبیّتِ مدرن",
+          "original": "Die „kulturelle“ Sexualmoral und die moderne Nervosität"
+        },
+        {
+          "fa": "درباره‌ی نظریه‌های جنسیِ کودکانه",
+          "original": "Über infantile Sexualtheorien"
+        },
+        {
+          "fa": "فانتزی‌های هیستریک و رابطه‌ی آن‌ها با دوجنس‌گرایی",
+          "original": "Hysterische Phantasien und ihre Beziehung zur Bisexualität"
+        },
+        {
+          "fa": "منش و اروتیسمِ مقعدی",
+          "original": "Charakter und Analerotik"
+        },
+        {
+          "fa": "شاعر و فانتزی‌پردازی",
+          "original": "Der Dichter und das Phantasieren"
+        },
+        {
+          "fa": "رمانِ خانوادگیِ روان‌نژندان",
+          "original": "Der Familienroman der Neurotiker"
+        },
+        {
+          "fa": "ملاحظاتِ کلی درباره‌ی حمله‌ی هیستریک",
+          "original": "Allgemeines über den hysterischen Anfall"
+        },
+        {
+          "fa": "تحلیلِ فوبیای پسربچه‌ای پنج‌ساله",
+          "original": "Analyse der Phobie eines fünfjährigen Knaben"
+        },
+        {
+          "fa": "ملاحظاتی درباره‌ی موردی از روان‌نژندیِ وسواسی",
+          "original": "Bemerkungen über einen Fall von Zwangsneurose"
+        },
+        {
+          "fa": "پیشگفتارِ «حالت‌های دلهره‌ی عصبی و درمانِ آن‌ها» اثر ویلهلم اشتکل",
+          "original": "Vorwort zu „Nervöse Angstzustände und ihre Behandlung“ von Dr. Wilhelm Stekel"
+        },
+        {
+          "fa": "پیشگفتارِ مجموعه‌ی رساله‌های روان‌کاویِ شاندور فرنزی",
+          "original": "Vorwort zu „Lélekelemzés, értekezések a pszichoanalízis köréből, írta Dr. Ferenczi Sándor“"
+        },
+        {
+          "fa": "مندرج در جلد اول: پیشگفتارِ چاپِ نخستِ مجموعه‌ی نوشته‌های کوتاه درباره‌ی نظریه‌ی روان‌نژندی‌ها",
+          "original": "Enthalten im I. Bande: Vorwort zur ersten Auflage der „Sammlung kleiner Schriften zur Neurosenlehre“"
+        }
+      ]
+    },
+    {
+      "volume": "8",
+      "years": "1909–1913",
+      "entries": [
+        {
+          "fa": "درباره‌ی روان‌کاوی",
+          "original": "Über Psychoanalyse"
+        },
+        {
+          "fa": "در گشایشِ بحثِ خودکشی؛ سخنِ پایانی",
+          "original": "Zur Einleitung der Selbstmord-Diskussion. Schlußwort"
+        },
+        {
+          "fa": "سهم‌هایی در روان‌شناسیِ زندگیِ عاشقانه",
+          "original": "Beiträge zur Psychologie des Liebeslebens"
+        },
+        {
+          "fa": "درباره‌ی نوعِ خاصی از ابژه‌گزینی در مردان",
+          "original": "I. Über einen besonderen Typus der Objektwahl beim Manne",
+          "depth": 1
+        },
+        {
+          "fa": "درباره‌ی عام‌ترین فروکاستِ زندگیِ عاشقانه",
+          "original": "II. Über die allgemeinste Erniedrigung des Liebeslebens",
+          "depth": 1
+        },
+        {
+          "fa": "اختلالِ بیناییِ روان‌زاد از منظرِ روان‌کاوی",
+          "original": "Die psychogene Sehstörung in psychoanalytischer Auffassung"
+        },
+        {
+          "fa": "چشم‌اندازهای آینده‌ی درمانِ روان‌کاوانه",
+          "original": "Die zukünftigen Chancen der psychoanalytischen Therapie"
+        },
+        {
+          "fa": "درباره‌ی روان‌کاویِ «وحشی»",
+          "original": "Über „wilde“ Psychoanalyse"
+        },
+        {
+          "fa": "خاطره‌ای از کودکیِ لئوناردو داوینچی",
+          "original": "Eine Kindheitserinnerung des Leonardo da Vinci"
+        },
+        {
+          "fa": "درباره‌ی معنای متضادِ واژه‌های آغازین",
+          "original": "Über den Gegensinn der Urworte"
+        },
+        {
+          "fa": "نامه به دکتر فریدریش اس. کراوس درباره‌ی «آنتروپوفیتیا»",
+          "original": "Brief an Dr. Friedrich S. Krauss über die „Anthropophyteia“"
+        },
+        {
+          "fa": "نمونه‌هایی از افشای فانتزی‌های بیماری‌زا در روان‌نژندان",
+          "original": "Beispiele des Verrats pathogener Phantasien bei Neurotikern"
+        },
+        {
+          "fa": "صورت‌بندی‌هایی درباره‌ی دو اصلِ رخدادِ روانی",
+          "original": "Formulierungen über die zwei Prinzipien des psychischen Geschehens"
+        },
+        {
+          "fa": "ملاحظاتِ روان‌کاوانه درباره‌ی موردی از پارانویا که به‌صورت خودزندگی‌نامه توصیف شده است",
+          "original": "Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia (Dementia paranoides)"
+        },
+        {
+          "fa": "درباره‌ی انواعِ ابتلا به روان‌نژندی",
+          "original": "Über neurotische Erkrankungstypen"
+        },
+        {
+          "fa": "در گشایشِ بحثِ خودارضایی؛ سخنِ پایانی",
+          "original": "Zur Einleitung der Onanie-Diskussion. Schlußwort"
+        },
+        {
+          "fa": "معنای توالیِ مصوت‌ها",
+          "original": "Die Bedeutung der Vokalfolge"
+        },
+        {
+          "fa": "کاربردِ تعبیرِ رؤیا در روان‌کاوی",
+          "original": "Die Handhabung der Traumdeutung in der Psychoanalyse"
+        },
+        {
+          "fa": "«بزرگ است دیانای افسسیان»",
+          "original": "„Groß ist die Diana der Epheser“"
+        },
+        {
+          "fa": "درباره‌ی پویاییِ انتقال",
+          "original": "Zur Dynamik der Übertragung"
+        },
+        {
+          "fa": "توصیه‌هایی به پزشک در درمانِ روان‌کاوانه",
+          "original": "Ratschläge für den Arzt bei der psychoanalytischen Behandlung"
+        },
+        {
+          "fa": "علاقه به روان‌کاوی",
+          "original": "Das Interesse an der Psychoanalyse"
+        },
+        {
+          "fa": "دو دروغِ کودکانه",
+          "original": "Zwei Kinderlügen"
+        },
+        {
+          "fa": "چند ملاحظه درباره‌ی مفهومِ ناخودآگاه در روان‌کاوی",
+          "original": "Einige Bemerkungen über den Begriff des Unbewußten in der Psychoanalyse"
+        },
+        {
+          "fa": "آمادگی برای روان‌نژندیِ وسواسی",
+          "original": "Die Disposition zur Zwangsneurose"
+        },
+        {
+          "fa": "درباره‌ی آغازِ درمان",
+          "original": "Zur Einleitung der Behandlung"
+        }
+      ]
+    },
+    {
+      "volume": "9",
+      "years": "1912",
+      "entries": [
+        {
+          "fa": "توتم و تابو",
+          "original": "Totem und Tabu"
+        }
+      ]
+    },
+    {
+      "volume": "10",
+      "years": "1913–1917",
+      "entries": [
+        {
+          "fa": "درون‌مایه‌های افسانه‌ای در رؤیاها",
+          "original": "Märchenstoffe in Träumen"
+        },
+        {
+          "fa": "رؤیا به‌مثابه‌ی مدرک",
+          "original": "Ein Traum als Beweismittel"
+        },
+        {
+          "fa": "موتیفِ انتخابِ جعبه‌ها",
+          "original": "Das Motiv der Kästchenwahl"
+        },
+        {
+          "fa": "تجربه‌ها و نمونه‌هایی از کارِ روان‌کاوانه",
+          "original": "Erfahrungen und Beispiele aus der analytischen Praxis"
+        },
+        {
+          "fa": "درباره‌ی تاریخِ جنبشِ روان‌کاوی",
+          "original": "Zur Geschichte der psychoanalytischen Bewegung"
+        },
+        {
+          "fa": "درباره‌ی بازشناسیِ کاذب («پیش‌تر روایت‌شده») در جریانِ کارِ روان‌کاوانه",
+          "original": "Über Fausse Reconnaissance („Déjà raconté“) während der psychoanalytischen Arbeit"
+        },
+        {
+          "fa": "به‌یادآوردن، تکرارکردن و کارکردنِ از خلالِ آن",
+          "original": "Erinnern, Wiederholen und Durcharbeiten"
+        },
+        {
+          "fa": "درآمدی بر خودشیفتگی",
+          "original": "Zur Einführung des Narzißmus"
+        },
+        {
+          "fa": "موسای میکل‌آنژ",
+          "original": "Der Moses des Michelangelo"
+        },
+        {
+          "fa": "درباره‌ی روان‌شناسیِ دانش‌آموزِ دبیرستانی",
+          "original": "Zur Psychologie des Gymnasiasten"
+        },
+        {
+          "fa": "رانه‌ها و سرنوشت‌های رانه‌ها",
+          "original": "Triebe und Triebschicksale"
+        },
+        {
+          "fa": "گزارشِ موردی از پارانویا که با نظریه‌ی روان‌کاوی ناسازگار است",
+          "original": "Mitteilung eines der psychoanalytischen Theorie widersprechenden Falles von Paranoia"
+        },
+        {
+          "fa": "واپس‌رانی",
+          "original": "Die Verdrängung"
+        },
+        {
+          "fa": "ناخودآگاه",
+          "original": "Das Unbewußte"
+        },
+        {
+          "fa": "ملاحظاتی درباره‌ی عشقِ انتقالی",
+          "original": "Bemerkungen über die Übertragungsliebe"
+        },
+        {
+          "fa": "ملاحظاتی بهنگام درباره‌ی جنگ و مرگ",
+          "original": "Zeitgemäßes über Krieg und Tod"
+        },
+        {
+          "fa": "گذرا بودن",
+          "original": "Vergänglichkeit"
+        },
+        {
+          "fa": "چند سنخِ منشی از کارِ روان‌کاوانه",
+          "original": "Einige Charaktertypen aus der psychoanalytischen Arbeit"
+        },
+        {
+          "fa": "رابطه‌ای میانِ یک نماد و یک نشانه",
+          "original": "Eine Beziehung zwischen einem Symbol und einem Symptom"
+        },
+        {
+          "fa": "همتاییِ اسطوره‌ای برای یک تصورِ وسواسیِ تجسمی",
+          "original": "Mythologische Parallele zu einer plastischen Zwangsvorstellung"
+        },
+        {
+          "fa": "درباره‌ی دگرگونی‌های رانه‌ای، به‌ویژه در اروتیسمِ مقعدی",
+          "original": "Über Triebumsetzungen, insbesondere der Analerotik"
+        },
+        {
+          "fa": "تکمله‌ی فراروان‌شناختی بر نظریه‌ی رؤیا",
+          "original": "Metapsychologische Ergänzung zur Traumlehre"
+        },
+        {
+          "fa": "سوگ و مالیخولیا",
+          "original": "Trauer und Melancholie"
+        },
+        {
+          "fa": "دیباچه‌ی «روشِ روان‌کاوانه» اثر اسکار فیستر",
+          "original": "Geleitwort zu „Die psychanalytische Methode“ von Dr. Oskar Pfister"
+        },
+        {
+          "fa": "پیشگفتارِ «اختلالاتِ روانیِ تواناییِ جنسیِ مردان» اثر ماکسیم اشتاینر",
+          "original": "Vorwort zu „Die psychischen Störungen der männlichen Potenz“ von Dr. Maxim. Steiner"
+        },
+        {
+          "fa": "دیباچه‌ی «فضولات در آداب، رسوم، باورها و حقوقِ عرفیِ اقوام» اثر جان گرگوری بورک",
+          "original": "Geleitwort zu „Der Unrat in Sitte, Brauch, Glauben und Gewohnheitsrecht der Völker“ von John Gregory Bourke"
+        },
+        {
+          "fa": "نامه به دکتر هرمینه فون هوگ‌ـ‌هلموت",
+          "original": "Brief an Frau Dr. Hermine von Hug-Hellmuth"
+        }
+      ]
+    },
+    {
+      "volume": "11",
+      "years": "1916–1917",
+      "entries": [
+        {
+          "fa": "درس‌گفتارهای درآمدی بر روان‌کاوی",
+          "original": "Vorlesungen zur Einführung in die Psychoanalyse"
+        },
+        {
+          "fa": "کنش‌پریشی‌ها",
+          "original": "I. Die Fehlleistungen",
+          "depth": 1
+        },
+        {
+          "fa": "رؤیا",
+          "original": "II. Der Traum",
+          "depth": 1
+        },
+        {
+          "fa": "نظریه‌ی عمومیِ روان‌نژندی‌ها",
+          "original": "III. Allgemeine Neurosenlehre",
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "volume": "12",
+      "years": "1917–1920",
+      "entries": [
+        {
+          "fa": "یکی از دشواری‌های روان‌کاوی",
+          "original": "Eine Schwierigkeit der Psychoanalyse"
+        },
+        {
+          "fa": "خاطره‌ای از کودکی در «شعر و حقیقت»",
+          "original": "Eine Kindheitserinnerung aus „Dichtung und Wahrheit“"
+        },
+        {
+          "fa": "از تاریخچه‌ی یک روان‌نژندیِ کودکانه",
+          "original": "Aus der Geschichte einer infantilen Neurose"
+        },
+        {
+          "fa": "سهم‌هایی در روان‌شناسیِ زندگیِ عاشقانه",
+          "original": "Beiträge zur Psychologie des Liebeslebens"
+        },
+        {
+          "fa": "تابوی بکارت",
+          "original": "III. Das Tabu der Virginität",
+          "depth": 1
+        },
+        {
+          "fa": "راه‌های درمانِ روان‌کاوانه",
+          "original": "Wege der psychoanalytischen Therapie"
+        },
+        {
+          "fa": "«کودکی کتک می‌خورد»",
+          "original": "„Ein Kind wird geschlagen“"
+        },
+        {
+          "fa": "امرِ غریب‌آشنا",
+          "original": "Das Unheimliche"
+        },
+        {
+          "fa": "درباره‌ی روان‌زاییِ موردی از همجنس‌گراییِ زنانه",
+          "original": "Über die Psychogenese eines Falles von weiblicher Homosexualität"
+        },
+        {
+          "fa": "تداعیِ اندیشه‌ی کودکی چهارساله",
+          "original": "Gedankenassoziation eines vierjährigen Kindes"
+        },
+        {
+          "fa": "درباره‌ی پیش‌تاریخِ فنِ روان‌کاوی",
+          "original": "Zur Vorgeschichte der analytischen Technik"
+        },
+        {
+          "fa": "جیمز جی. پاتنم (یادبود)",
+          "original": "James J. Putnam †"
+        },
+        {
+          "fa": "ویکتور تاوسک (یادبود)",
+          "original": "Victor Tausk †"
+        },
+        {
+          "fa": "مقدمه‌ی «درباره‌ی روان‌کاویِ روان‌نژندی‌های جنگی»",
+          "original": "Einleitung zu „Zur Psychoanalyse der Kriegsneurosen“"
+        },
+        {
+          "fa": "پیشگفتارِ «مسائلِ روان‌شناسیِ دین» اثر تئودور رایک",
+          "original": "Vorrede zu „Probleme der Religionspsychologie“ von Dr. Theodor Reik"
+        },
+        {
+          "fa": "انتشاراتِ روان‌کاوی و اعطای جوایز به آثارِ روان‌کاوانه",
+          "original": "Psychoanalytischer Verlag u. Preiszuteilungen für psychoanalytische Arbeiten"
+        }
+      ]
+    },
+    {
+      "volume": "13",
+      "years": "1920–1924",
+      "entries": [
+        {
+          "fa": "فراسوی اصلِ لذت",
+          "original": "Jenseits des Lustprinzips"
+        },
+        {
+          "fa": "روان‌شناسیِ توده‌ها و تحلیلِ «من»",
+          "original": "Massenpsychologie und Ich-Analyse"
+        },
+        {
+          "fa": "رؤیا و تله‌پاتی",
+          "original": "Traum und Telepathie"
+        },
+        {
+          "fa": "درباره‌ی چند سازوکارِ روان‌نژندانه در حسادت، پارانویا و همجنس‌گرایی",
+          "original": "Über einige neurotische Mechanismen bei Eifersucht, Paranoia und Homosexualität"
+        },
+        {
+          "fa": "«روان‌کاوی» و «نظریه‌ی لیبیدو»",
+          "original": "„Psychoanalyse“ und „Libidotheorie“"
+        },
+        {
+          "fa": "«من» و «نهاد»",
+          "original": "Das Ich und das Es"
+        },
+        {
+          "fa": "سازمانِ تناسلیِ کودکانه",
+          "original": "Die infantile Genitalorganisation"
+        },
+        {
+          "fa": "ملاحظاتی درباره‌ی نظریه و عملِ تعبیرِ رؤیا",
+          "original": "Bemerkungen zur Theorie und Praxis der Traumdeutung"
+        },
+        {
+          "fa": "روان‌نژندیِ شیطانی در سده‌ی هفدهم",
+          "original": "Eine Teufelsneurose im siebzehnten Jahrhundert"
+        },
+        {
+          "fa": "یوزف پوپر-لینکئوس و نظریه‌ی رؤیا",
+          "original": "Josef Popper-Lynkeus und die Theorie des Traumes"
+        },
+        {
+          "fa": "فقدانِ واقعیت در روان‌نژندی و روان‌پریشی",
+          "original": "Der Realitätsverlust bei Neurose und Psychose"
+        },
+        {
+          "fa": "مسئله‌ی اقتصادیِ مازوخیسم",
+          "original": "Das ökonomische Problem des Masochismus"
+        },
+        {
+          "fa": "روان‌نژندی و روان‌پریشی",
+          "original": "Neurose und Psychose"
+        },
+        {
+          "fa": "زوالِ عقده‌ی ادیپ",
+          "original": "Der Untergang des Ödipuskomplexes"
+        },
+        {
+          "fa": "طرحی کوتاه از روان‌کاوی",
+          "original": "Kurzer Abriß der Psychoanalyse"
+        },
+        {
+          "fa": "پس‌نوشت بر تحلیلِ هانسِ کوچک",
+          "original": "Nachschrift zur Analyse des kleinen Hans"
+        },
+        {
+          "fa": "دکتر آنتون فون فرویند",
+          "original": "Dr. Anton v. Freund"
+        },
+        {
+          "fa": "پیشگفتارِ «سخنرانی‌هایی درباره‌ی روان‌کاوی» اثر جی. جی. پاتنم",
+          "original": "Preface to Addresses on Psycho-Analysis by J. J. Putnam",
+          "lang": "en"
+        },
+        {
+          "fa": "دیباچه‌ی «تفکرِ فانتزی‌پردازانه‌ی پیش‌آگاه» اثر ژ. وارندونک",
+          "original": "Geleitwort zu J. Varendonck, Über das vorbewußte phantasierende Denken"
+        },
+        {
+          "fa": "پیشگفتارِ گزارشِ درمانگاهِ روان‌کاویِ برلین اثر ماکس آیتینگون",
+          "original": "Vorwort zu Max Eitingon, Bericht über die Berliner psychoanalytische Poliklinik"
+        },
+        {
+          "fa": "نامه به لوئیس لوپس بایستروس ای دِ تورس",
+          "original": "Brief an Luis Lopez-Ballesteros y de Torres"
+        },
+        {
+          "fa": "دکتر شاندور فرنزی (به مناسبتِ پنجاهمین سالروزِ تولد)",
+          "original": "Dr. Ferenczi Sandor (Zum 50. Geburtstag)"
+        },
+        {
+          "fa": "نامه به نشریه‌ی «لو دیسک ور»",
+          "original": "Zuschrift an die Zeitschrift Le Disque Vert"
+        }
+      ]
+    },
+    {
+      "volume": "14",
+      "years": "1925–1931",
+      "entries": [
+        {
+          "fa": "یادداشتی درباره‌ی «لوحِ جادویی»",
+          "original": "Notiz über den „Wunderblock“"
+        },
+        {
+          "fa": "نفی",
+          "original": "Die Verneinung"
+        },
+        {
+          "fa": "برخی پیامدهای روانیِ تفاوتِ تشریحیِ جنسی",
+          "original": "Einige psychische Folgen des anatomischen Geschlechtsunterschieds"
+        },
+        {
+          "fa": "خودزندگی‌نامه",
+          "original": "Selbstdarstellung"
+        },
+        {
+          "fa": "مقاومت‌ها در برابرِ روان‌کاوی",
+          "original": "Die Widerstände gegen die Psychoanalyse"
+        },
+        {
+          "fa": "بازداری، نشانه و دلهره",
+          "original": "Hemmung, Symptom und Angst"
+        },
+        {
+          "fa": "مسئله‌ی روان‌کاویِ غیرپزشکان",
+          "original": "Die Frage der Laienanalyse"
+        },
+        {
+          "fa": "روان‌کاوی",
+          "original": "Psycho-Analysis",
+          "lang": "en"
+        },
+        {
+          "fa": "فتیشیسم",
+          "original": "Fetischismus"
+        },
+        {
+          "fa": "افزوده‌ای به نوشتارِ موسای میکل‌آنژ",
+          "original": "Nachtrag zur Arbeit über den Moses des Michelangelo"
+        },
+        {
+          "fa": "آینده‌ی یک پندار",
+          "original": "Die Zukunft einer Illusion"
+        },
+        {
+          "fa": "شوخ‌طبعی",
+          "original": "Der Humor"
+        },
+        {
+          "fa": "تجربه‌ای دینی",
+          "original": "Ein religiöses Erlebnis"
+        },
+        {
+          "fa": "داستایفسکی و پدرکُشی",
+          "original": "Dostojewski und die Vatertötung"
+        },
+        {
+          "fa": "ناخرسندی در فرهنگ",
+          "original": "Das Unbehagen in der Kultur"
+        },
+        {
+          "fa": "درباره‌ی سنخ‌های لیبیدویی",
+          "original": "Über libidinöse Typen"
+        },
+        {
+          "fa": "نظرِ کارشناسیِ دانشکده در محاکمه‌ی هالسمان",
+          "original": "Das Fakultätsgutachten im Prozess Halsmann"
+        },
+        {
+          "fa": "جایزه‌ی گوته، ۱۹۳۰: نامه به آلفونس پاکه و سخنرانی در خانه‌ی گوته در فرانکفورت",
+          "original": "Goethe-Preis 1930 — Brief an Dr. Alfons Paquet. Ansprache im Frankfurter Goethe-Haus"
+        },
+        {
+          "fa": "به رومن رولان",
+          "original": "An Romain Rolland"
+        },
+        {
+          "fa": "ارنست جونز به مناسبتِ پنجاهمین سالروزِ تولد",
+          "original": "Ernest Jones zum 50. Geburtstag"
+        },
+        {
+          "fa": "نامه به سردبیرِ «مرکزِ مطبوعاتِ یهودیِ زوریخ»",
+          "original": "Brief an den Herausgeber der „Jüdischen Preßzentrale Zürich“"
+        },
+        {
+          "fa": "به مناسبتِ گشایشِ دانشگاهِ عبری",
+          "original": "To the Opening of the Hebrew University",
+          "lang": "en"
+        },
+        {
+          "fa": "نامه به ماکسیم لوروا درباره‌ی رؤیایی از دکارت",
+          "original": "Brief an Maxim Leroy über einen Traum des Cartesius"
+        },
+        {
+          "fa": "نامه به شهردارِ پریبور",
+          "original": "Brief an den Bürgermeister der Stadt Pribor"
+        },
+        {
+          "fa": "یوزف بروئر (یادبود)",
+          "original": "Josef Breuer †"
+        },
+        {
+          "fa": "کارل آبراهام (یادبود)",
+          "original": "Karl Abraham †"
+        },
+        {
+          "fa": "دیباچه‌ی «جوانانِ رهاشده» اثر آگوست آیشهورن",
+          "original": "Geleitwort zu „Verwahrloste Jugend“ von August Aichhorn"
+        },
+        {
+          "fa": "ملاحظه‌ای درباره‌ی «خاطره‌ای از کودکی در شش‌ماهگی» اثر ای. پیک‌ورث فارو",
+          "original": "Bemerkung zu E. Pickworth Farrow’s „Eine Kindheitserinnerung aus dem 6. Lebensmonat“"
+        },
+        {
+          "fa": "پیشگفتارِ چاپِ عبریِ «توتم و تابو»",
+          "original": "Vorrede zur hebräischen Ausgabe von „Totem und Tabu“"
+        },
+        {
+          "fa": "دیباچه‌ی مجله‌ی Medical Review of Reviews، جلد ۳۶، ۱۹۳۰",
+          "original": "Geleitwort zu „Medical Review of Reviews“, Vol. XXXVI, 1930"
+        },
+        {
+          "fa": "پیشگفتارِ «ده سال مؤسسه‌ی روان‌کاویِ برلین»",
+          "original": "Vorwort zu „Zehn Jahre Berliner Psychoanalytisches Institut“"
+        },
+        {
+          "fa": "دیباچه‌ی «مبانیِ روان‌کاوی» اثر ادواردو وایس",
+          "original": "Geleitwort zu „Elementi di Psicoanalisi“ von Edoardo Weiss"
+        },
+        {
+          "fa": "مندرج در جلد اول: چند افزوده به کلیتِ تعبیرِ رؤیا",
+          "original": "Enthalten im I. Bande: Einige Nachträge zum Ganzen der Traumdeutung"
+        },
+        {
+          "fa": "حدودِ تعبیرپذیری",
+          "original": "Die Grenzen der Deutbarkeit",
+          "depth": 1
+        },
+        {
+          "fa": "مسئولیتِ اخلاقی در قبالِ محتوای رؤیاها",
+          "original": "Die sittliche Verantwortung für den Inhalt der Träume",
+          "depth": 1
+        },
+        {
+          "fa": "معنای غیبیِ رؤیا",
+          "original": "Die okkulte Bedeutung des Traumes",
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "volume": "15",
+      "years": "1932",
+      "entries": [
+        {
+          "fa": "سلسله‌ی تازه‌ی درس‌گفتارهای درآمدی بر روان‌کاوی",
+          "original": "Neue Folge der Vorlesungen zur Einführung in die Psychoanalyse"
+        }
+      ]
+    },
+    {
+      "volume": "16",
+      "years": "1932–1939",
+      "entries": [
+        {
+          "fa": "درباره‌ی دستیابی به آتش",
+          "original": "Zur Gewinnung des Feuers"
+        },
+        {
+          "fa": "چرا جنگ؟",
+          "original": "Warum Krieg?"
+        },
+        {
+          "fa": "پس‌نوشت بر خودزندگی‌نامه",
+          "original": "Nachschrift zur Selbstdarstellung"
+        },
+        {
+          "fa": "ظرافتِ یک کنش‌پریشی",
+          "original": "Die Feinheit einer Fehlhandlung"
+        },
+        {
+          "fa": "برساخت‌ها در روان‌کاوی",
+          "original": "Konstruktionen in der Analyse"
+        },
+        {
+          "fa": "روان‌کاویِ پایان‌پذیر و پایان‌ناپذیر",
+          "original": "Die endliche und die unendliche Analyse"
+        },
+        {
+          "fa": "مردی به نام موسی و دینِ یکتاپرستی",
+          "original": "Der Mann Moses und die monotheistische Religion"
+        },
+        {
+          "fa": "توماس مان به مناسبتِ شصتمین سالروزِ تولد",
+          "original": "Thomas Mann zum 60. Geburtstag"
+        },
+        {
+          "fa": "نامه به رومن رولان (اختلالی در یادآوری بر فرازِ آکروپولیس)",
+          "original": "Brief an Romain Rolland (Eine Erinnerungsstörung auf der Akropolis)"
+        },
+        {
+          "fa": "آشناییِ من با یوزف پوپر-لینکئوس",
+          "original": "Meine Berührung mit Josef Popper-Lynkeus"
+        },
+        {
+          "fa": "شاندور فرنزی (یادبود)",
+          "original": "Sandor Ferenczi †"
+        },
+        {
+          "fa": "لو آندریاس سالومه (یادبود)",
+          "original": "Lou Andreas Salome †"
+        },
+        {
+          "fa": "دیباچه‌ی «نظریه‌ی عمومیِ روان‌نژندی‌ها بر مبنای روان‌کاوی» اثر هرمان نونبرگ",
+          "original": "Geleitwort zu „Allgemeine Neurosenlehre auf psychoanalytischer Grundlage“ von Hermann Nunberg"
+        },
+        {
+          "fa": "پیشگفتارِ چاپِ عبریِ درس‌گفتارهای درآمدی بر روان‌کاوی",
+          "original": "Vorrede zur hebräischen Ausgabe der „Vorlesungen zur Einführung in die Psychoanalyse“"
+        },
+        {
+          "fa": "پیشگفتارِ «ادگار پو، مطالعه‌ای روان‌کاوانه» اثر ماری بناپارت",
+          "original": "Vorwort zu „Edgar Poe, étude psychanalytique“ par Marie Bonaparte"
+        }
+      ]
+    },
+    {
+      "volume": "17",
+      "years": "1892–1939",
+      "label": "نوشته‌های به‌جامانده",
+      "entries": [
+        {
+          "fa": "پیشگفتار",
+          "original": "Vorwort"
+        },
+        {
+          "fa": "نامه به یوزف بروئر",
+          "original": "Brief an Josef Breuer"
+        },
+        {
+          "fa": "درباره‌ی نظریه‌ی حمله‌ی هیستریک (با همکاریِ یوزف بروئر)",
+          "original": "Zur Theorie des hysterischen Anfalles (gemeinsam mit Josef Breuer)"
+        },
+        {
+          "fa": "یادداشتِ «III»",
+          "original": "Notiz „III“"
+        },
+        {
+          "fa": "پیش‌آگاهیِ رؤیاییِ تحقق‌یافته",
+          "original": "Eine erfüllte Traumahnung"
+        },
+        {
+          "fa": "روان‌کاوی و تله‌پاتی",
+          "original": "Psychoanalyse und Telepathie"
+        },
+        {
+          "fa": "سرِ مدوسا",
+          "original": "Das Medusenhaupt"
+        },
+        {
+          "fa": "سخنرانی خطاب به اعضای انجمنِ بنی‌بریت (۱۹۲۶)",
+          "original": "Ansprache an die Mitglieder des Vereins B’nai B’rith (1926)"
+        },
+        {
+          "fa": "شکافتِ «من» در فرایندِ دفاع",
+          "original": "Die Ichspaltung im Abwehrvorgang"
+        },
+        {
+          "fa": "طرحِ کلیِ روان‌کاوی",
+          "original": "Abriss der Psychoanalyse"
+        },
+        {
+          "fa": "چند درسِ مقدماتی در روان‌کاوی",
+          "original": "Some Elementary Lessons in Psycho-Analysis",
+          "lang": "en"
+        },
+        {
+          "fa": "نتایج، ایده‌ها، مسائل",
+          "original": "Ergebnisse, Ideen, Probleme"
+        }
+      ]
+    },
+    {
+      "volume": "18",
+      "years": "",
+      "label": "نمایه‌ی جلدهای اول تا هفدهم",
+      "entries": [
+        {
+          "fa": "نمایه‌ی جلدهای ۱ تا ۱۷",
+          "original": "Index der Bände 1–17"
+        }
+      ]
+    }
+  ],
+  "additional": [
+    {
+      "fa": "گزارش سفر مطالعاتی من به پاریس و برلین",
+      "original": "Bericht über meine mit Universitäts-Jubiläums-Reisestipendium unternommene Studienreise nach Paris und Berlin",
+      "key": "report-paris-berlin",
+      "year": 1886,
+      "lang": "de"
+    }
+  ]
+}
