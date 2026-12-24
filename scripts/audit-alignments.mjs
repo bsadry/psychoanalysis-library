@@ -10,9 +10,7 @@ const start = app.indexOf('function trilingualRanges(p)');
 const end = app.indexOf('function linkThreeLanguages', start);
 if (start < 0 || end <= start) throw Error('Cannot locate trilingualRanges in reader');
 const ranges = vm.runInNewContext('(' + app.slice(start, end).trim() + ')');
-const works = JSON.parse(read("data/index.json")).map(a=>[a.key,a.menu_title]);
-const target=process.argv.find(x=>x.startsWith("--article="))?.slice(10);
-if(target&&!works.some(([id])=>id===target))throw Error("Unknown article: "+target);
+const works = JSON.parse(app.match(/const works=(\[.*?\]);/s)[1]);
 const pageSize = Number(app.match(/const pageSize=(\d+)/)[1]);
 if (!Number.isSafeInteger(pageSize) || pageSize < 1) throw Error('Invalid reader page size');
 const words = s => (s.match(/[\p{L}\p{M}\p{N}\u200c]+/gu) || []).length;
@@ -30,7 +28,7 @@ function sections(a) {
   return groups.length > 1 || (a.paragraphs || []).some(p => p.section || /^\s*[IVX]+\s*\n/.test(p.de || '')) ? groups : [{id:'',paragraphs:a.paragraphs || []}];
 }
 const rows = [];
-for (const [id] of works.filter(([id])=>!target||id===target)) {
+for (const [id] of works) {
   const a = JSON.parse(read('data/' + id + '.json'));
   let page = 0;
   for (const section of sections(a)) {
