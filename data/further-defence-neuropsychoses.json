@@ -1,0 +1,687 @@
+{
+  "title_fa": "ملاحظاتِ بیشتر درباره‌ی روان‌نژندی‌های دفاعی",
+  "title": "Weitere Bemerkungen über die Abwehr-Neuropsychosen",
+  "title_en": "Further Remarks on the Neuropsychoses of Defence",
+  "year": 1896,
+  "source_lang": "de",
+  "source": "Gesammelte Werke, Bd. 1, S. 379–380; RSE, vol. 3, p. 173",
+  "english_reference": "Revised Standard Edition, vol. 3, p. 173",
+  "status": "در حال تکمیل — مقدمه، بندهای ۱ تا ۲",
+  "chapters": [
+    {
+      "id": "intro",
+      "title_fa": "مقدمه",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "originalNumber": 1,
+          "de": "Als „Abwehr-Neuropsychosen“ habe ich 1894 in einem kleinen Aufsatze (Neurologisches Zentralblatt, Nr. 10 und 11) Hysterie, Zwangsvorstellungen, sowie gewisse Fälle von akuter halluzinatorischer Verworrenheit zusammengefaßt, weil sich für diese Affektionen der gemeinsame Gesichtspunkt ergeben hatte, ihre Symptome entstünden durch den psychischen Mechanismus der (unbewußten) Abwehr, d. h. bei dem Versuche, eine unverträgliche Vorstellung zu verdrängen, die in peinlichen Gegensatz zum Ich der Kranken getreten war. An einzelnen Stellen eines seither erschienenen Buches „Studien über Hysterie“ von Dr. J. Breuer und mir, habe ich dann erläutern und an Krankenbeobachtungen darlegen können, in welchem Sinne dieser psychische Vorgang der „Abwehr“ oder „Verdrängung“ zu verstehen ist. Ebendaselbst finden sich auch Angaben über die mühselige, aber vollkommen verläßliche Methode der Psychoanalyse, deren ich mich bei diesen Untersuchungen, die gleichzeitig eine Therapie darstellen, bediene.",
+          "fa": "در سالِ ۱۸۹۴ در مقاله‌ی کوتاهی (Neurologisches Zentralblatt، شماره‌های ۱۰ و ۱۱)، هیستری، بازنمایی‌های وسواسی و همچنین برخی مواردِ آشفتگیِ توهمیِ حاد را تحتِ نامِ «روان‌نژندی‌های دفاعی» گرد آوردم، زیرا برای این عارضه‌ها وجهِ مشترکی آشکار شده بود: نشانه‌هایشان از طریقِ سازوکارِ روانیِ دفاعِ (ناخودآگاه) پدید می‌آیند؛ یعنی در کوشش برای واپس‌راندنِ بازنماییِ ناسازگاری که با «من» بیماران در تضادّی دردناک قرار گرفته بود. سپس در برخی مواضعِ کتابِ «مطالعاتی درباره‌ی هیستری»، اثرِ دکتر ی. بروئر و من، که از آن زمان منتشر شده است، توانستم روشن سازم و با مشاهداتِ بالینی نشان دهم که این فرایندِ روانیِ «دفاع» یا «واپس‌رانی» به چه معنایی باید فهمیده شود. در همان‌جا نیز اطلاعاتی درباره‌ی روشِ پرزحمت اما کاملاً قابل‌اعتمادِ روان‌کاوی¹ یافت می‌شود که در این پژوهش‌ها، که هم‌زمان نوعی درمان به شمار می‌آیند، به کار می‌برم.",
+          "en": "In a short paper published in 1894, I grouped together hysteria, obsessions [Zwangsvorstellungen] and certain cases of acute hallucinatory confusion under the name of ‘neuropsychoses of defence’ [Abwehr-Neuropsychosen] [Freud, 1894a], because those affections turned out to have one aspect in common. This was that their symptoms arose through the psychical mechanism of (unconscious) defence [Abwehr] – that is, in an attempt to repress [verdrängen] an incompatible idea [Vorstellung] which had come into distressing opposition to the patient’s ego [Ich]. In some passages in a book which has since appeared by Dr J. Breuer and myself (Studies on Hysteria [1895d]) I have been able to elucidate, and to illustrate from clinical observations, the sense in which this psychical process of ‘defence’ or ‘repression’ is to be understood. There, too, some information is to be found about the laborious but completely reliable method of psychoanalysis¹ used by me in making those investigations – investigations which also constitute a therapeutic procedure.",
+          "notes": [
+            "¹ [یادداشتِ ویراستارانِ RSE:] نخستین کاربردِ واژه‌ی روان‌کاوی در زبانِ آلمانی. بنگرید به ص. ۱۵۱ همان جلد. • [The first appearance of the term in German. Cf. above, p. 151.]"
+          ],
+          "trilingual": [
+            {
+              "de": "Abwehr-Neuropsychosen",
+              "fa": "روان‌نژندی‌های دفاعی",
+              "en": "neuropsychoses of defence"
+            },
+            {
+              "de": "1894",
+              "fa": "۱۸۹۴",
+              "en": "1894"
+            },
+            {
+              "de": "kleinen",
+              "fa": "کوتاهی",
+              "en": "short"
+            },
+            {
+              "de": "Aufsatze",
+              "fa": "مقاله‌ی",
+              "en": "paper"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "hysteria"
+            },
+            {
+              "de": "Zwangsvorstellungen",
+              "fa": "بازنمایی‌های وسواسی",
+              "en": "obsessions"
+            },
+            {
+              "de": "sowie",
+              "fa": "همچنین",
+              "en": "and"
+            },
+            {
+              "de": "gewisse",
+              "fa": "برخی",
+              "en": "certain"
+            },
+            {
+              "de": "Fälle",
+              "fa": "مواردِ",
+              "en": "cases"
+            },
+            {
+              "de": "akuter",
+              "fa": "حاد",
+              "en": "acute"
+            },
+            {
+              "de": "halluzinatorischer",
+              "fa": "توهمیِ",
+              "en": "hallucinatory"
+            },
+            {
+              "de": "Verworrenheit",
+              "fa": "آشفتگیِ",
+              "en": "confusion"
+            },
+            {
+              "de": "zusammengefaßt",
+              "fa": "گرد آوردم",
+              "en": "grouped together"
+            },
+            {
+              "de": "weil",
+              "fa": "زیرا",
+              "en": "because"
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "those"
+            },
+            {
+              "de": "Affektionen",
+              "fa": "عارضه‌ها",
+              "en": "affections"
+            },
+            {
+              "de": "gemeinsame",
+              "fa": "مشترکی",
+              "en": "in common"
+            },
+            {
+              "de": "Gesichtspunkt",
+              "fa": "وجهِ",
+              "en": "aspect"
+            },
+            {
+              "de": "ergeben",
+              "fa": "آشکار شده",
+              "en": "turned out"
+            },
+            {
+              "de": "Symptome",
+              "fa": "نشانه‌هایشان",
+              "en": "symptoms"
+            },
+            {
+              "de": "entstünden",
+              "fa": "پدید می‌آیند",
+              "en": "arose"
+            },
+            {
+              "de": "durch",
+              "fa": "از طریقِ",
+              "en": "through"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Mechanismus",
+              "fa": "سازوکارِ",
+              "en": "mechanism"
+            },
+            {
+              "de": "unbewußten",
+              "fa": "ناخودآگاه",
+              "en": "unconscious"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاعِ",
+              "en": "defence"
+            },
+            {
+              "de": "Versuche",
+              "fa": "کوشش",
+              "en": "attempt"
+            },
+            {
+              "de": "unverträgliche",
+              "fa": "ناسازگاری",
+              "en": "incompatible"
+            },
+            {
+              "de": "Vorstellung",
+              "fa": "بازنماییِ",
+              "en": "idea"
+            },
+            {
+              "de": "verdrängen",
+              "fa": "واپس‌راندنِ",
+              "en": "repress"
+            },
+            {
+              "de": "peinlichen",
+              "fa": "دردناک",
+              "en": "distressing"
+            },
+            {
+              "de": "Gegensatz",
+              "fa": "تضادّی",
+              "en": "opposition"
+            },
+            {
+              "de": "Ich",
+              "fa": "من",
+              "en": "ego"
+            },
+            {
+              "de": "Kranken",
+              "fa": "بیماران",
+              "en": "patient’s"
+            },
+            {
+              "de": "getreten",
+              "fa": "قرار گرفته",
+              "en": "come"
+            },
+            {
+              "de": "einzelnen",
+              "fa": "برخی",
+              "en": "some"
+            },
+            {
+              "de": "Stellen",
+              "fa": "مواضعِ",
+              "en": "passages"
+            },
+            {
+              "de": "seither",
+              "fa": "از آن زمان",
+              "en": "since"
+            },
+            {
+              "de": "erschienenen",
+              "fa": "منتشر شده",
+              "en": "appeared"
+            },
+            {
+              "de": "Buches",
+              "fa": "کتابِ",
+              "en": "book"
+            },
+            {
+              "de": "Studien",
+              "fa": "مطالعاتی",
+              "en": "Studies"
+            },
+            {
+              "de": "Hysterie",
+              "fa": "هیستری",
+              "en": "Hysteria"
+            },
+            {
+              "de": "Dr.",
+              "fa": "دکتر",
+              "en": "Dr"
+            },
+            {
+              "de": "Breuer",
+              "fa": "بروئر",
+              "en": "Breuer"
+            },
+            {
+              "de": "mir",
+              "fa": "من",
+              "en": "myself"
+            },
+            {
+              "de": "erläutern",
+              "fa": "روشن سازم",
+              "en": "elucidate"
+            },
+            {
+              "de": "Krankenbeobachtungen",
+              "fa": "مشاهداتِ بالینی",
+              "en": "clinical observations"
+            },
+            {
+              "de": "darlegen",
+              "fa": "نشان دهم",
+              "en": "illustrate"
+            },
+            {
+              "de": "können",
+              "fa": "توانستم",
+              "en": "able"
+            },
+            {
+              "de": "welchem",
+              "fa": "چه",
+              "en": "which"
+            },
+            {
+              "de": "Sinne",
+              "fa": "معنایی",
+              "en": "sense"
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "this"
+            },
+            {
+              "de": "psychische",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Vorgang",
+              "fa": "فرایندِ",
+              "en": "process"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاع",
+              "en": "defence"
+            },
+            {
+              "de": "oder",
+              "fa": "یا",
+              "en": "or"
+            },
+            {
+              "de": "Verdrängung",
+              "fa": "واپس‌رانی",
+              "en": "repression"
+            },
+            {
+              "de": "verstehen",
+              "fa": "فهمیده",
+              "en": "understood"
+            },
+            {
+              "de": "Ebendaselbst",
+              "fa": "در همان‌جا",
+              "en": "There"
+            },
+            {
+              "de": "auch",
+              "fa": "نیز",
+              "en": "too"
+            },
+            {
+              "de": "Angaben",
+              "fa": "اطلاعاتی",
+              "en": "information"
+            },
+            {
+              "de": "finden",
+              "fa": "یافت می‌شود",
+              "en": "found"
+            },
+            {
+              "de": "mühselige",
+              "fa": "پرزحمت",
+              "en": "laborious"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but"
+            },
+            {
+              "de": "vollkommen",
+              "fa": "کاملاً",
+              "en": "completely"
+            },
+            {
+              "de": "verläßliche",
+              "fa": "قابل‌اعتمادِ",
+              "en": "reliable"
+            },
+            {
+              "de": "Methode",
+              "fa": "روشِ",
+              "en": "method"
+            },
+            {
+              "de": "Psychoanalyse",
+              "fa": "روان‌کاوی",
+              "en": "psychoanalysis"
+            },
+            {
+              "de": "diesen",
+              "fa": "این",
+              "en": "those"
+            },
+            {
+              "de": "Untersuchungen",
+              "fa": "پژوهش‌ها",
+              "en": "investigations"
+            },
+            {
+              "de": "gleichzeitig",
+              "fa": "هم‌زمان",
+              "en": "also"
+            },
+            {
+              "de": "Therapie",
+              "fa": "درمان",
+              "en": "therapeutic procedure"
+            },
+            {
+              "de": "darstellen",
+              "fa": "به شمار می‌آیند",
+              "en": "constitute"
+            },
+            {
+              "de": "bediene",
+              "fa": "به کار می‌برم",
+              "en": "used"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "originalNumber": 2,
+          "de": "Meine Erfahrungen in den beiden letzten Arbeitsjahren haben mich nun in der Neigung bestärkt, die Abwehr zum Kernpunkt im psychischen Mechanismus der erwähnten Neurosen zu machen, und haben mir anderseits gestattet, der psychologischen Theorie eine klinische Grundlage zu geben. Ich bin zu meiner eigenen Überraschung auf einige einfache, aber eng umschriebene Lösungen der Neurosenprobleme gestoßen, über die ich auf den nachfolgenden Seiten vorläufig und in Kürze berichten will. Ich kann es mit dieser Art der Mitteilung nicht vereinen, den Behauptungen die Beweise anzufügen, deren sie bedürfen, hoffe aber, diese Verpflichtung in einer ausführlichen Darstellung einlösen zu können.",
+          "fa": "تجربه‌هایم در دو سالِ کاریِ اخیر، مرا در گرایشم به قرار دادنِ دفاع در جایگاهِ نقطه‌ی کانونیِ سازوکارِ روانیِ روان‌نژندی‌های یادشده استوارتر ساخته‌اند و از سویِ دیگر به من امکان داده‌اند که به نظریه‌ی روان‌شناختیْ شالوده‌ای بالینی ببخشم. در کمالِ شگفتیِ خود، به چند راه‌حلِ ساده اما به‌دقّت محدودشده برای مسائلِ روان‌نژندی‌ها برخورده‌ام که می‌خواهم در صفحاتِ بعد، موقتاً و به‌اختصار درباره‌ی آن‌ها گزارش دهم. نمی‌توانم در این شیوه‌ی اطلاع‌رسانی، شواهدی را که ادعاها بدان‌ها نیاز دارند به آن‌ها بیفزایم؛ اما امیدوارم بتوانم این تعهد را در شرحی مفصّل ادا کنم.²",
+          "en": "My observations during my last two years of work have strengthened me in the inclination to look on defence as the nuclear point in the psychical mechanism of the neuroses in question; and they have also enabled me to give this psychological theory a clinical foundation. To my own surprise, I have come upon a few simple, though narrowly circumscribed, solutions to the problems of neurosis, and in the following pages I shall give a preliminary and brief account of them. In this kind of communication it is not possible to bring forward the evidence needful to support my assertions, but I hope to be able to fulfil this obligation later in a detailed presentation.²",
+          "notes": [
+            "² [یادداشتِ ویراستارانِ RSE:] اندکی پس از نگارشِ این متن، در ۱۶ مارسِ ۱۸۹۶، فروید به فلیس گزارش داد (فروید، ۱۹۵۰a، نامه‌ی ۴۳): «کارِ علمی‌ام به‌تدریج پیش می‌رود. امروز، همچون شاعری نوپا، در بالای برگی کاغذ نوشتم: سخنرانی‌هایی درباره‌ی روان‌نژندی‌های عمده (نوراستنی، روان‌نژندیِ دلهره، هیستری، روان‌نژندیِ وسواسی) ... در پسِ این، اثری دیگر و والاتر نمایان می‌شود: روان‌شناسی و روان‌درمانیِ روان‌نژندی‌های دفاعی.» اما جز چند سخنرانیِ منتشرنشده و دو یا سه مقاله‌ی بعدیِ همین جلد، در آن هنگام نتیجه‌ی فوری‌ای از این طرح حاصل نشد. مسائلِ دیگر، خودکاویِ فروید و مسئله‌ی رؤیاها، به‌زودی علاقه‌ی او را به خود معطوف کردند. • [Very soon after writing this, on March 16, 1896, Freud reported to Fliess (Freud, 1950a, Letter 43): “My scientific work is going forward gradually. Today, like a budding poet, I wrote at the top of a sheet of paper: Lectures on the Major Neuroses (Neurasthenia, Anxiety Neurosis, Hysteria, Obsessional Neurosis) . . . Behind this there looms another and finer work: Psychology and Psychotherapy of the Neuroses of Defence.” But, apart from a few unpublished lectures and the two or three papers that follow in the present volume, nothing immediate was to come of this. Other matters, Freud’s self-analysis and the problem of dreams, were soon to absorb his interest.]"
+          ],
+          "trilingual": [
+            {
+              "de": "Erfahrungen",
+              "fa": "تجربه‌هایم",
+              "en": "My observations"
+            },
+            {
+              "de": "beiden",
+              "fa": "دو",
+              "en": "two"
+            },
+            {
+              "de": "letzten",
+              "fa": "اخیر",
+              "en": "last"
+            },
+            {
+              "de": "bestärkt",
+              "fa": "استوارتر ساخته‌اند",
+              "en": "strengthened"
+            },
+            {
+              "de": "mich",
+              "fa": "مرا",
+              "en": "me"
+            },
+            {
+              "de": "Neigung",
+              "fa": "گرایشم",
+              "en": "inclination"
+            },
+            {
+              "de": "Abwehr",
+              "fa": "دفاع",
+              "en": "defence"
+            },
+            {
+              "de": "Kernpunkt",
+              "fa": "نقطه‌ی کانونیِ",
+              "en": "nuclear point"
+            },
+            {
+              "de": "psychischen",
+              "fa": "روانیِ",
+              "en": "psychical"
+            },
+            {
+              "de": "Mechanismus",
+              "fa": "سازوکارِ",
+              "en": "mechanism"
+            },
+            {
+              "de": "erwähnten",
+              "fa": "یادشده",
+              "en": "in question"
+            },
+            {
+              "de": "Neurosen",
+              "fa": "روان‌نژندی‌های",
+              "en": "neuroses"
+            },
+            {
+              "de": "machen",
+              "fa": "قرار دادنِ",
+              "en": "look on"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and"
+            },
+            {
+              "de": "gestattet",
+              "fa": "امکان داده‌اند",
+              "en": "enabled"
+            },
+            {
+              "de": "mir",
+              "fa": "به من",
+              "en": "me"
+            },
+            {
+              "de": "psychologischen",
+              "fa": "روان‌شناختیْ",
+              "en": "psychological"
+            },
+            {
+              "de": "Theorie",
+              "fa": "نظریه‌ی",
+              "en": "theory"
+            },
+            {
+              "de": "klinische",
+              "fa": "بالینی",
+              "en": "clinical"
+            },
+            {
+              "de": "Grundlage",
+              "fa": "شالوده‌ای",
+              "en": "foundation"
+            },
+            {
+              "de": "geben",
+              "fa": "ببخشم",
+              "en": "give"
+            },
+            {
+              "de": "eigenen",
+              "fa": "خود",
+              "en": "own"
+            },
+            {
+              "de": "Überraschung",
+              "fa": "شگفتیِ",
+              "en": "surprise"
+            },
+            {
+              "de": "einige",
+              "fa": "چند",
+              "en": "a few"
+            },
+            {
+              "de": "einfache",
+              "fa": "ساده",
+              "en": "simple"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "though"
+            },
+            {
+              "de": "eng",
+              "fa": "به‌دقّت",
+              "en": "narrowly"
+            },
+            {
+              "de": "umschriebene",
+              "fa": "محدودشده",
+              "en": "circumscribed"
+            },
+            {
+              "de": "Lösungen",
+              "fa": "راه‌حلِ",
+              "en": "solutions"
+            },
+            {
+              "de": "Neurosenprobleme",
+              "fa": "مسائلِ روان‌نژندی‌ها",
+              "en": "problems of neurosis"
+            },
+            {
+              "de": "gestoßen",
+              "fa": "برخورده‌ام",
+              "en": "come upon"
+            },
+            {
+              "de": "nachfolgenden",
+              "fa": "بعد",
+              "en": "following"
+            },
+            {
+              "de": "Seiten",
+              "fa": "صفحاتِ",
+              "en": "pages"
+            },
+            {
+              "de": "vorläufig",
+              "fa": "موقتاً",
+              "en": "preliminary"
+            },
+            {
+              "de": "und",
+              "fa": "و",
+              "en": "and"
+            },
+            {
+              "de": "Kürze",
+              "fa": "به‌اختصار",
+              "en": "brief"
+            },
+            {
+              "de": "berichten",
+              "fa": "گزارش دهم",
+              "en": "account"
+            },
+            {
+              "de": "will",
+              "fa": "می‌خواهم",
+              "en": "shall"
+            },
+            {
+              "de": "dieser",
+              "fa": "این",
+              "en": "this"
+            },
+            {
+              "de": "Art",
+              "fa": "شیوه‌ی",
+              "en": "kind"
+            },
+            {
+              "de": "Mitteilung",
+              "fa": "اطلاع‌رسانی",
+              "en": "communication"
+            },
+            {
+              "de": "nicht",
+              "fa": "نمی‌توانم",
+              "en": "not possible"
+            },
+            {
+              "de": "Behauptungen",
+              "fa": "ادعاها",
+              "en": "assertions"
+            },
+            {
+              "de": "Beweise",
+              "fa": "شواهدی",
+              "en": "evidence"
+            },
+            {
+              "de": "anzufügen",
+              "fa": "بیفزایم",
+              "en": "bring forward"
+            },
+            {
+              "de": "bedürfen",
+              "fa": "نیاز دارند",
+              "en": "needful"
+            },
+            {
+              "de": "hoffe",
+              "fa": "امیدوارم",
+              "en": "hope"
+            },
+            {
+              "de": "aber",
+              "fa": "اما",
+              "en": "but"
+            },
+            {
+              "de": "diese",
+              "fa": "این",
+              "en": "this"
+            },
+            {
+              "de": "Verpflichtung",
+              "fa": "تعهد",
+              "en": "obligation"
+            },
+            {
+              "de": "ausführlichen",
+              "fa": "مفصّل",
+              "en": "detailed"
+            },
+            {
+              "de": "Darstellung",
+              "fa": "شرحی",
+              "en": "presentation"
+            },
+            {
+              "de": "einlösen",
+              "fa": "ادا کنم",
+              "en": "fulfil"
+            },
+            {
+              "de": "können",
+              "fa": "بتوانم",
+              "en": "able"
+            },
+            {
+              "de": "Arbeitsjahren",
+              "fa": "سالِ کاریِ",
+              "en": "years of work"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
