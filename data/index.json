@@ -1,0 +1,74 @@
+[
+  {
+    "key": "hypnotic-cure",
+    "menu_title": "موردی از درمان هیپنوتیزمی",
+    "title": "Ein Fall von hypnotischer Heilung, nebst Bemerkungen über die Entstehung hysterischer Symptome durch den „Gegenwillen“",
+    "title_fa": "موردی از درمان هیپنوتیزمی، همراه با ملاحظاتی درباره‌ی پیدایش نشانه‌های هیستریک بر اثر «ضداراده»"
+  },
+  {
+    "key": "charcot",
+    "menu_title": "شارکو",
+    "title": "Charcot",
+    "title_fa": "شارکو",
+    "title_en": "Charcot",
+    "year": 1893
+  },
+  {
+    "key": "motor-paralyses",
+    "menu_title": "ملاحظاتی برای مطالعه‌ی تطبیقیِ فلج‌های حرکتیِ ارگانیک و هیستریک",
+    "title": "Quelques considérations pour une étude comparative des paralysies motrices organiques et hystériques",
+    "title_fa": "ملاحظاتی برای مطالعه‌ی تطبیقیِ فلج‌های حرکتیِ ارگانیک و هیستریک",
+    "title_en": "Some Points for a Comparative Study of Organic and Hysterical Motor Paralyses",
+    "year": "1893",
+    "source_lang": "fr"
+  },
+  {
+    "key": "defence-neuropsychoses",
+    "menu_title": "روان‌نژندی‌های دفاعی",
+    "title": "Die Abwehr-Neuropsychosen",
+    "title_fa": "روان‌نژندی‌های دفاعی",
+    "title_en": "The Neuro-Psychoses of Defence",
+    "year": 1894
+  },
+  {
+    "key": "report-paris-berlin",
+    "menu_title": "گزارش سفر مطالعاتی من به پاریس و برلین",
+    "title": "Bericht über meine mit Universitäts-Jubiläums-Reisestipendium unternommene Studienreise nach Paris und Berlin",
+    "title_fa": "گزارش سفر مطالعاتی من به پاریس و برلین"
+  },
+  {
+    "key": "studies-on-hysteria",
+    "menu_title": "مطالعاتی درباره‌ی هیستری",
+    "title": "Studien über Hysterie",
+    "title_fa": "مطالعاتی درباره‌ی هیستری",
+    "title_en": "Studies on Hysteria",
+    "year": "1895"
+  },
+  {
+    "key": "anxiety-neurosis",
+    "menu_title": "«روان‌نژندیِ دلهره»",
+    "title": "Über die Berechtigung, von der Neurasthenie einen bestimmten Symptomenkomplex als „Angstneurose“ abzutrennen",
+    "title_fa": "«روان‌نژندیِ دلهره»",
+    "title_en": "On the Grounds for Detaching a Particular Syndrome from Neurasthenia under the Description ‘Anxiety Neurosis’",
+    "year": 1895,
+    "source_lang": "de"
+  },
+  {
+    "key": "obsessions-and-phobias",
+    "menu_title": "وسواس‌ها و فوبی‌ها: سازوکارِ روانی و سبب‌شناسیِ آن‌ها",
+    "title": "Obsessions et phobies. Leur mécanisme psychique et leur étiologie",
+    "title_fa": "وسواس‌ها و فوبی‌ها: سازوکارِ روانی و سبب‌شناسیِ آن‌ها",
+    "title_en": "Obsessions and Phobias: Their Psychical Mechanism and Their Aetiology",
+    "year": 1895,
+    "source_lang": "fr"
+  },
+  {
+    "key": "anxiety-neurosis-critique",
+    "menu_title": "در نقدِ روان‌نژندیِ دلهره",
+    "title": "Zur Kritik der »Angstneurose«",
+    "title_fa": "در نقدِ روان‌نژندیِ دلهره",
+    "title_en": "A Reply to Criticisms of my Paper on Anxiety Neurosis",
+    "year": 1895,
+    "source_lang": "de"
+  }
+]
