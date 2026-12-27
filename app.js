@@ -169,6 +169,56 @@ function catalogRow(entry,available){
   }
   li.append(row);return li;
 }
+
+// Catalogue section links use the same section identifiers as the reader.
+function homeSections(a){
+ if(Array.isArray(a.chapters))return a.chapters.filter(c=>c.id&&c.paragraphs?.length);
+ const groups=[];let g;
+ for(const p of a.paragraphs||[]){
+  const marker=p.section||String(p.de||"").match(/^\s*(I{1,3}|IV|V|VI{0,3}|IX|X)\s*\n/)?.[1];
+  if(!g||marker&&marker!==g.id){g={id:marker||"I",title_fa:"بخش "+(marker||"I"),paragraphs:[]};groups.push(g);}
+  g.paragraphs.push(p);
+ }
+ return groups.length>1?groups:[];
+}
+function catalogEntries(list,entries,available){
+ for(let i=0;i<entries.length;){
+  const entry=entries[i++],children=[];
+  while(i<entries.length&&(entries[i].depth||0)>(entry.depth||0))children.push(entries[i++]);
+  const li=catalogRow(entry,available);list.append(li);
+  const published=entry.key&&available.has(entry.key);
+  const build=(sections)=>{
+   if(!children.length&&!sections.length)return;
+   const details=document.createElement("details");details.className="gw-work";
+   const summary=document.createElement("summary");const original=li.firstElementChild;
+   const title=document.createElement("div");title.append(...original.childNodes);summary.append(title);details.append(summary);
+   const sub=document.createElement("ul");sub.className="gw-sections";
+   if(published){const start=document.createElement("li");const a=document.createElement("a");a.href=original.href;a.textContent="آغازِ نوشتار";start.append(a);sub.append(start);}
+   for(const c of sections){
+    const item=document.createElement("li"),a=document.createElement("a");
+    a.href="?"+new URLSearchParams({article:entry.key,section:c.id});
+    const heading=c.paragraphs?.find(p=>p.section===c.id||String(p.fa||"").startsWith(c.id+"\n"));
+    const lines=String(heading?.fa||"").split("\n");
+    a.textContent=c.title_fa==="بخش "+c.id&&lines[0]===c.id&&lines[1]?.trim()?c.id+". "+lines[1]:c.title_fa||c.title||c.id;
+    item.append(a);sub.append(item);
+   }
+   if(!published||!sections.length)catalogEntries(sub,children,available);
+   if(published&&entry.key==="further-defence-neuropsychoses"&&!sections.some(c=>c.id==="III")){
+    const pending=document.createElement("li");pending.className="gw-pending";pending.textContent="تحلیلِ موردی از پارانویای مزمن";sub.append(pending);
+   }
+   if(published&&entry.key==="studies-on-hysteria"&&!sections.some(c=>/روان‌درمانی/.test(c.title_fa||""))){
+    const pending=document.createElement("li");pending.className="gw-pending";pending.textContent="درباره‌ی روان‌درمانیِ هیستری";sub.append(pending);
+   }
+   details.append(sub);li.replaceChildren(details);
+  };
+  if(published){
+   const volume=list.closest(".gw-volume");
+   const load=()=>{if(!volume.open)return;volume.removeEventListener("toggle",load);fetch("data/"+entry.key+".json").then(r=>{if(!r.ok)throw Error();return r.json();}).then(a=>build(homeSections(a))).catch(()=>build([]));};
+   if(volume){volume.addEventListener("toggle",load);if(volume.open)load();}else build([]);
+  }else build([]);
+ }
+}
+
 function catalogVolume(title,years,entries,available,additional=[]){
   const details=document.createElement("details");details.className="gw-volume";details.setAttribute("name","gw-volumes");
   const summary=document.createElement("summary");
@@ -178,10 +228,9 @@ function catalogVolume(title,years,entries,available,additional=[]){
   const count=entries.concat(additional).filter(e=>e.key&&available.has(e.key)).length;
   if(count){const badge=document.createElement("span");badge.className="gw-available";badge.textContent=fmt.format(count)+" نوشتارِ در دسترس";summary.append(badge);}
   details.append(summary);
-  const list=document.createElement("ul");list.className="gw-entries";for(const e of entries)list.append(catalogRow(e,available));
-  details.append(list);
-  if(additional.length){const label=document.createElement("h3");label.className="gw-extra-label";label.textContent="نوشتارهای تکمیلی (خارج از فهرستِ این مجلد)";details.append(label);const extra=document.createElement("ul");extra.className="gw-entries";for(const e of additional)extra.append(catalogRow(e,available));details.append(extra);}
-  details.addEventListener("toggle",()=>{if(details.open)for(const other of homeList.querySelectorAll("details[open]"))if(other!==details)other.open=false;});
+  const list=document.createElement("ul");list.className="gw-entries";details.append(list);catalogEntries(list,entries,available);
+  if(additional.length){const label=document.createElement("h3");label.className="gw-extra-label";label.textContent="نوشتارهای تکمیلی (خارج از فهرستِ این مجلد)";details.append(label);const extra=document.createElement("ul");extra.className="gw-entries";details.append(extra);catalogEntries(extra,additional,available);}
+  details.addEventListener("toggle",()=>{if(details.open)for(const other of homeList.querySelectorAll(".gw-volume[open]"))if(other!==details)other.open=false;});
   homeList.append(details);
 }
 async function showHome(){
