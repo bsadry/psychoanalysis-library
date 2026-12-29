@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>گزارش انتشار در سایت | کتابخانه مجازی روانکاوی</title>
+<meta name="description" content="گزارش تاریخ انتشار و اصلاح بندهای نوشتارهای کتابخانه مجازی روانکاوی">
+<link rel="canonical" href="https://psychelib.ir/publication-report.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=gw-catalog-3">
+<style>
+body{--paper:#DDD8CB;--ink:#292722;--muted:#514c43;--rule:#bab5a9;font-size:16px}
+.report{max-width:1120px;margin:auto;padding:28px 20px 50px;min-height:60vh}
+.report h1{font-size:1.35rem;font-weight:400;margin:0 0 12px}
+.report a,footer a{color:var(--ink);text-underline-offset:3px}
+.report p{line-height:1.8}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.filters label{display:grid;gap:5px;font-size:14px;color:var(--muted)}
+.filters select{max-width:min(100%,340px);min-width:100px}
+.table-scroll{overflow:auto}
+.report table{border-collapse:collapse;width:100%;text-align:right;font-size:15px;line-height:1.7}
+.report th,.report td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+.report th{font-weight:400;color:var(--muted);white-space:nowrap;background:rgba(255,255,255,.13)}
+.report td:nth-child(1),.report td:nth-child(2),.report td:nth-child(3){white-space:nowrap}
+.report summary{cursor:pointer}
+.paragraph-links{display:flex;flex-wrap:wrap;gap:4px 10px;padding-block:6px;max-width:310px}
+.meta{color:var(--muted);font-size:13px}
+@media(max-width:600px){.report{padding:20px 12px}.report td,.report th{padding:8px 7px}.filters label{flex:1 1 120px}.filters select{width:100%;min-width:0}.report table{min-width:620px}}
+</style>
+</head>
+<body>
+<header class="site-header"><a href="./" style="color:inherit;text-decoration:none"><img src="favicon.svg" alt="" width="42" height="42" style="vertical-align:middle;margin-left:10px">کتابخانه مجازی روانکاوی</a></header>
+<main class="report">
+<a href="./">بازگشت به صفحه‌ی خانه</a>
+<h1 style="margin-top:20px">گزارش انتشار در سایت</h1>
+<p class="meta">تاریخ‌ها به هجری شمسی و ساعت‌ها به وقت تهران‌اند. زمان ثبت تغییرات در مخزنِ سایت مبنای گزارش است؛ زمان نمایش واقعی ممکن است کمی دیرتر باشد.</p>
+<div class="filters">
+<label>جلد<select id="volume"><option value="">همه‌ی مجلدها</option></select></label>
+<label>نوشتار<select id="work"><option value="">همه‌ی نوشتارها</option></select></label>
+<label>تاریخ<select id="date"><option value="">همه‌ی تاریخ‌ها</option></select></label>
+<label>نوع تغییر<select id="kind"><option value="">همه</option><option value="publish">انتشار اولیه</option><option value="edit">اصلاح متن</option></select></label>
+</div>
+<p id="status" role="status" class="meta">در حال بارگذاری گزارش…</p>
+<div class="table-scroll"><table id="report-table" hidden><thead><tr><th>تاریخ</th><th>ساعت تهران</th><th>جلد</th><th>نوشتار</th><th>نوع تغییر</th><th>بندها</th></tr></thead><tbody id="rows"></tbody></table></div>
+</main>
+<footer>ایده‌پرداز: بابک صدری نجفی، اجرا: <bdi lang="en">ChatGPT</bdi></footer>
+<script>
+try{const v=Math.max(35,Math.min(100,Number(localStorage.getItem('paper-brightness')??85)));const l=v<=85?48+(v-35)*35.14/50:83.14+(v-85)*8.86/15;document.body.style.setProperty('--paper',v===85?'#DDD8CB':'hsl(43,21%,'+l+'%)');document.body.style.setProperty('--rule','hsl(43,12%,'+(l-13)+'%)');}catch{}
+const $=id=>document.getElementById(id);
+const fmt=new Intl.NumberFormat('fa-IR',{useGrouping:false});
+const dateFmt=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{timeZone:'Asia/Tehran',year:'numeric',month:'2-digit',day:'2-digit'});
+const timeFmt=new Intl.DateTimeFormat('fa-IR',{timeZone:'Asia/Tehran',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+const day=t=>dateFmt.format(new Date(t));
+const num=n=>fmt.format(n);
+function el(tag,text){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node}
+function ranges(items){const ns=[...new Set(items.map(p=>Number(p.number)))].filter(Number.isFinite).sort((a,b)=>a-b);const result=[];for(let i=0;i<ns.length;){let j=i;while(j+1<ns.length&&ns[j+1]===ns[j]+1)j++;result.push(i===j?num(ns[i]):num(ns[i])+' تا '+num(ns[j]));i=j+1}return result.join('، ')}
+function option(select,val,label){select.append(new Option(label,val))}
+let data;
+function workOptions(){const old=$('work').value;$('work').replaceChildren(new Option('همه‌ی نوشتارها',''));for(const [key,w] of Object.entries(data.works))if(!$('volume').value||w.volume===$('volume').value)option($('work'),key,w.title);if([...$('work').options].some(o=>o.value===old))$('work').value=old}
+function render(){
+  const rows=$('rows');rows.replaceChildren();
+  const filtered=data.events.filter(e=>{const w=data.works[e.key];return w&&(!$('volume').value||w.volume===$('volume').value)&&(!$('work').value||e.key===$('work').value)&&(!$('date').value||day(e.time)===$('date').value)&&(!$('kind').value||e.type===$('kind').value)});
+  for(const e of filtered){
+    const w=data.works[e.key],tr=el('tr');
+    const t=el('td',day(e.time));t.title=e.time;tr.append(t,el('td',timeFmt.format(new Date(e.time))),el('td',w.volume?num(w.volume):'—'),el('td',w.title),el('td',e.type==='publish'?'انتشار اولیه':'اصلاح متن'));
+    const td=el('td'), details=el('details'), summary=el('summary',ranges(e.items)), list=el('div');list.className='paragraph-links';
+    for(const p of e.items){
+      if(!p.link){list.append(el('span',num(p.number)));continue}
+      const q=new URLSearchParams({article:e.key,hit:p.id});if(p.link.section)q.set('section',p.link.section);if(p.link.page>1)q.set('page',p.link.page);
+      const a=el('a',num(p.number));a.href='./?'+q;a.title='بند '+num(p.link.number)+' در نسخه‌ی فعلی';list.append(a);
+    }
+    details.append(summary,list);td.append(details);tr.append(td);rows.append(tr);
+  }
+  $('report-table').hidden=!filtered.length;$('status').textContent=filtered.length?num(filtered.length)+' گزارش؛ برای مشاهده‌ی پیوند هر بند، بازه‌ی بندها را باز کنید.':'گزارشی با این فیلترها یافت نشد.';
+}
+async function load(){try{
+  const r=await fetch('data/publication-report.json',{cache:'no-store'});if(!r.ok)throw Error('report');data=await r.json();if(!Array.isArray(data.events)||!data.works)throw Error('invalid');
+  data.events.sort((a,b)=>new Date(b.time)-new Date(a.time));
+  for(const v of [...new Set(Object.values(data.works).map(w=>w.volume).filter(Boolean))].sort((a,b)=>Number(a)-Number(b)))option($('volume'),v,'جلد '+num(v));
+  workOptions();for(const d of new Set(data.events.map(e=>day(e.time))))option($('date'),d,d);
+  $('volume').onchange=()=>{workOptions();render()};for(const id of ['work','date','kind'])$(id).onchange=render;render();
+}catch{$('status').textContent='گزارش هنوز آماده نشده یا بارگذاری آن با خطا روبه‌رو شده است. لطفاً بعداً دوباره بررسی کنید.'}}
+load();
+</script>
+</body></html>
