@@ -9,7 +9,7 @@ const pageSize=Number(app.match(/const pageSize=(\d+)/)?.[1]);
 if(!Array.isArray(works)||!Number.isSafeInteger(pageSize)||pageSize<1)throw Error("Reader work list or page size not found");
 function sections(a){if(a.chapters)return a.chapters.filter(c=>c.id&&Array.isArray(c.paragraphs));if(!Array.isArray(a.paragraphs))return [];let groups=[],group=null;for(const p of a.paragraphs){const marker=p.section||String(p.de||"").match(/^\s*(I{1,3}|IV|V|VI{0,3}|IX|X)\s*\n/)?.[1];if(!group||marker&&marker!==group.id){group={id:marker||"I",paragraphs:[]};groups.push(group);}group.paragraphs.push(p);}return groups.length>1||a.paragraphs.some(p=>p.section||/^\s*[IVX]+\s*\n/.test(p.de||""))?groups:[{id:"",paragraphs:a.paragraphs}];}
 const base="https://psychelib.ir/";
-const urls=[base];
+const urls=[base,base+"publication-report.html"];
 for(const [id] of works){
   const data=JSON.parse(readFileSync(resolve(dir,"data",id+".json"),"utf8"));
   for(const section of sections(data)){
