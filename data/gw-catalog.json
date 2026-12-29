@@ -153,12 +153,14 @@
         {
           "fa": "وراثت و سبب‌شناسیِ روان‌نژندی‌ها",
           "original": "L’Hérédité et l’Étiologie des Névroses",
-          "lang": "fr"
+          "lang": "fr",
+          "year": 1896
         },
         {
           "fa": "درباره‌ی سبب‌شناسیِ هیستری",
           "original": "Zur Ätiologie der Hysterie",
-          "key": "aetiology-hysteria"
+          "key": "aetiology-hysteria",
+          "year": 1896
         },
         {
           "fa": "خلاصه‌ی آثارِ علمیِ دکتر زیگموند فروید (۱۸۷۷–۱۸۹۷)",
