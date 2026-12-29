@@ -167,6 +167,7 @@ function catalogRow(entry,available){
     const year=entry.year?(lang==="fa"?faDigits(entry.year):String(entry.year)):"";
     line.textContent=label+(year?" ("+year+")":"");row.append(line);
   }
+  if(entry.supplementary){const note=document.createElement("span");note.className="gw-supplementary";note.lang="fa";note.textContent="نوشتارِ تکمیلی (خارج از فهرستِ اصلیِ مجلد)";row.append(note);}
   li.append(row);return li;
 }
 
@@ -219,6 +220,27 @@ function catalogEntries(list,entries,available){
  }
 }
 
+// Sort dated works as units, retaining their nested sections and undated catalogue positions.
+function chronologicalEntries(entries,additional=[]){
+  const groups=[];
+  for(const entry of entries){
+    if(entry.depth&&groups.length)groups[groups.length-1].push(entry);
+    else groups.push([entry]);
+  }
+  const year=g=>{const m=String(g[0].year||"").match(/\b\d{4}\b/);return m?Number(m[0]):null;};
+  const dated=groups.filter(g=>year(g)!==null).concat(additional.filter(e=>year([e])!==null).map(e=>[{...e,supplementary:true}])).sort((a,b)=>year(a)-year(b));
+  const result=[];
+  let i=0;
+  for(const g of groups){
+    if(year(g)===null)result.push(g);
+    else {
+      while(i<dated.length&&year(dated[i])<year(g)&&dated[i][0].supplementary)result.push(dated[i++]);
+      if(i<dated.length)result.push(dated[i++]);
+    }
+  }
+  result.push(...dated.slice(i),...additional.filter(e=>year([e])===null).map(e=>[{...e,supplementary:true}]));
+  return result.flat();
+}
 function catalogVolume(title,years,entries,available,additional=[]){
   const details=document.createElement("details");details.className="gw-volume";details.setAttribute("name","gw-volumes");
   const summary=document.createElement("summary");
@@ -228,8 +250,7 @@ function catalogVolume(title,years,entries,available,additional=[]){
   const count=entries.concat(additional).filter(e=>e.key&&available.has(e.key)).length;
   if(count){const badge=document.createElement("span");badge.className="gw-available";badge.textContent=fmt.format(count)+" نوشتارِ در دسترس";summary.append(badge);}
   details.append(summary);
-  const list=document.createElement("ul");list.className="gw-entries";details.append(list);catalogEntries(list,entries,available);
-  if(additional.length){const label=document.createElement("h3");label.className="gw-extra-label";label.textContent="نوشتارهای تکمیلی (خارج از فهرستِ این مجلد)";details.append(label);const extra=document.createElement("ul");extra.className="gw-entries";details.append(extra);catalogEntries(extra,additional,available);}
+  const list=document.createElement("ul");list.className="gw-entries";details.append(list);catalogEntries(list,chronologicalEntries(entries,additional),available);
   details.addEventListener("toggle",()=>{if(details.open)for(const other of homeList.querySelectorAll(".gw-volume[open]"))if(other!==details)other.open=false;});
   homeList.append(details);
 }
@@ -238,7 +259,7 @@ async function showHome(){
   homeList.replaceChildren();homeNote.textContent="در حال بارگذاری فهرست…";
   const available=new Map(works);
   try{
-    if(!catalogPromise)catalogPromise=fetch("data/gw-catalog.json?v=1").then(r=>{if(!r.ok)throw Error("catalog");return r.json();}).catch(error=>{catalogPromise=null;throw error;});
+    if(!catalogPromise)catalogPromise=fetch("data/gw-catalog.json?v=2").then(r=>{if(!r.ok)throw Error("catalog");return r.json();}).catch(error=>{catalogPromise=null;throw error;});
     const catalog=await catalogPromise;if(id!==loadId)return;
     const mapped=new Set();
     for(const v of catalog.volumes){
