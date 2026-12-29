@@ -73,7 +73,13 @@ function render(){
   $('report-table').hidden=!filtered.length;$('status').textContent=filtered.length?num(filtered.length)+' گزارش؛ برای مشاهده‌ی پیوند هر بند، بازه‌ی بندها را باز کنید.':'گزارشی با این فیلترها یافت نشد.';
 }
 async function load(){try{
-  const r=await fetch('data/publication-report.json',{cache:'no-store'});if(!r.ok)throw Error('report');data=await r.json();if(!Array.isArray(data.events)||!data.works)throw Error('invalid');
+  async function getReport(url){const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(6000)});if(!r.ok)throw Error('report');const d=await r.json();if(!Array.isArray(d.events)||!d.works)throw Error('invalid');return d}
+  // GitHub Pages may not rebuild after a bot-generated commit. Prefer the newer public report.
+  const [site,latest]=await Promise.allSettled([getReport('data/publication-report.json'),getReport('https://raw.githubusercontent.com/bsadry/psychoanalysis-library/main/data/publication-report.json')]);
+  const available=[site,latest].filter(x=>x.status==='fulfilled').map(x=>x.value);
+  if(!available.length)throw Error('report');
+  data=available.sort((a,b)=>Math.max(0,...b.events.map(e=>Date.parse(e.time)))-Math.max(0,...a.events.map(e=>Date.parse(e.time)))||b.events.length-a.events.length)[0];
+  if(latest.status==='rejected')$('status').title='نسخه‌ی موجود در سایت؛ بررسی نسخه‌ی تازه‌تر ممکن نشد.';
   data.events.sort((a,b)=>new Date(b.time)-new Date(a.time));
   for(const v of [...new Set(Object.values(data.works).map(w=>w.volume).filter(Boolean))].sort((a,b)=>Number(a)-Number(b)))option($('volume'),v,'جلد '+num(v));
   workOptions();for(const d of new Set(data.events.map(e=>day(e.time))))option($('date'),d,d);
