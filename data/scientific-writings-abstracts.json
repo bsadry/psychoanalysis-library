@@ -1,0 +1,173 @@
+{
+  "title_fa": "خلاصه‌ی آثار علمیِ دکتر زیگموند فروید",
+  "title": "Inhaltsangaben der wissenschaftlichen Arbeiten des Privatdocenten Dr. Sigm. Freud",
+  "title_en": "Abstracts of the Scientific Writings of Dr Sigm. Freud",
+  "year": "1877–1897",
+  "source_lang": "de",
+  "source": "Gesammelte Werke, Bd. 1, S. 463–468 (PDF 469–474)",
+  "english_reference": "Revised Standard Edition, vol. 3, pp. 231–236",
+  "status": "در دستِ تکمیل — ۱۴ بند، ۳ صفحه؛ بخشِ نخست کامل است. تطبیقِ واژگانی به تعویق افتاده است.",
+  "chapters": [
+    {
+      "id": "A",
+      "title_fa": "پیش از احرازِ مقامِ تدریس",
+      "title": "Vor Erlangung der Docentur",
+      "title_en": "Before Appointment as Privatdozent",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "originalNumber": 1,
+          "de": "I. 1877\nBeobachtungen über Gestaltung und feineren Bau der als Hoden beschriebenen Lappenorgane des Aals\n(Aus dem LXXV. Bd. der Sitzb. der k. Akad. d. Wissensch. I. Abt. März-Heft 1877.)\n\nDr. Syrski hatte kurz vorher in einem paarigen, lappenartig eingekerbten Organ in der Bauchhöhle des Aals die lange gesuchten männlichen Geschlechtsorgane des Tieres erkannt. Auf Anregung des Prof. Claus untersuchte ich in der zoologischen Station zu Triest das Vorkommen und die gewebliche Zusammensetzung dieser Lappenorgane.",
+          "fa": "I. ۱۸۷۷\nمشاهداتی درباره‌ی شکل و ساختارِ ظریف‌ترِ اندام‌های لوب‌دارِ مارماهی که به‌عنوانِ بیضه توصیف شده‌اند¹\n(از جلدِ ۷۵ گزارش‌های جلساتِ فرهنگستانِ سلطنتیِ علوم، بخشِ اول، شماره‌ی مارسِ ۱۸۷۷.)\n\nدکتر سیرسکی اندکی پیش از آن، در اندامی جفت و دارای فرورفتگی‌های لوب‌مانند در حفره‌ی شکمیِ مارماهی، اندام‌های جنسیِ نرینه‌ی این جانور را که دیرزمانی در جست‌وجویشان بودند، بازشناخته بود. به پیشنهادِ پروفسور کلاوس، در ایستگاهِ جانورشناسیِ تریسته، وجود و ترکیبِ بافتیِ این اندام‌های لوب‌دار را بررسی کردم.",
+          "en": "I\n‘Observations on the configuration and finer structure of the lobulated organs of the eel described as testicles.’ [1877b.]¹\n\nDr Syrski had recently recognized a paired, lobulated, grooved organ occurring in the abdominal cavity of the eel as the animal’s male sexual organ which had long been looked for. At Professor Claus’s suggestion I investigated the occurrence and tissue components of these lobulated organs at the zoological station in Trieste.",
+          "notes": [
+            "۱. [RSE: این مقاله، مندرج در NSW، جلدِ ۱، گزارشِ نخستین پژوهشِ علمیِ فروید بود که هنوز دانشجوی دانشگاه بود و طی دو سفر به تریسته در ۱۸۷۶، حدود ۴۰۰ مارماهی را تشریح کرد. این مقاله در واقع سه ماه پس از مقاله‌ی بعدی (۱۸۷۷a، II) منتشر شد، هرچند پیش‌تر نوشته شده بود. پروفسور کلاوس رئیسِ مؤسسه‌ی کالبدشناسیِ تطبیقی در وین بود.]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p2",
+          "originalNumber": 2,
+          "de": "II. 1877\nÜber den Ursprung der hinteren Nervenwurzeln im Rückenmarke von Ammocoetes (Petromyzon Planeri)\n(Aus dem physiologischen Institute der Wiener Universität.) (Mit 1 Tafel.)\n(Aus dem LXXV. Bd. der Sitzb. der k. Akad. der Wissensch. III. Abt. Jänner-Heft 1877.)\n\nIm Rückenmarke des Petromyzon ließ sich nachweisen, daß die von Reissner beschriebenen großen Nervenzellen der hinteren grauen Substanz (Hinterzellen) Wurzelfasern der hinteren Wurzeln den Ursprung geben. — Die vorderen und hinteren Spinalwurzeln des Petromyzon sind wenigstens in der Caudalregion in ihren Ursprüngen gegen einander verschoben und bleiben in ihrem peripherischen Verlaufe von einander gesondert.",
+          "fa": "II. ۱۸۷۷\nدرباره‌ی منشأ ریشه‌های عصبیِ خلفی در نخاعِ آموستس² (Petromyzon Planeri)³\n(از مؤسسه‌ی فیزیولوژیِ دانشگاهِ وین؛ با یک لوح.)\n(از جلدِ ۷۵ گزارش‌های جلساتِ فرهنگستانِ سلطنتیِ علوم، بخشِ سوم، شماره‌ی ژانویه‌ی ۱۸۷۷.)\n\nدر نخاعِ پترومیزون می‌شد نشان داد که سلول‌های عصبیِ بزرگِ ماده‌ی خاکستریِ خلفی (سلول‌های خلفی)، که رایسنر توصیف کرده بود، منشأ رشته‌های ریشه‌ایِ ریشه‌های خلفی‌اند. ــ ریشه‌های نخاعیِ قدامی و خلفیِ پترومیزون، دست‌کم در ناحیه‌ی دُمی، از حیثِ منشأ نسبت به یکدیگر جابه‌جا شده‌اند و در مسیرِ محیطیِ خود از هم جدا می‌مانند.",
+          "en": "II\n‘On the origin of the posterior nerve roots in the spinal cord of Ammocoetes² (Petromyzon planeri).’ [1877a.]³\n(From the Institute of Physiology of the University of Vienna. With one plate.)\n\nInvestigation of the spinal cord of Ammocoetes showed that the large nerve cells described by Reissner as occurring in the posterior grey matter (posterior cells) give rise to the root fibres of the posterior roots. – The anterior and posterior spinal roots of the Petromyzon, at all events in the caudal region, are displaced relatively to each other in their origins and remain distinct from each other in their peripheral course.",
+          "notes": [
+            "۲. [RSE: شکلِ لارویِ لامپریِ جویباری.]",
+            "۳. [RSE: این نخستین اثرِ منتشرشده‌ی فروید بود. این مقاله و مقاله‌ی بعدی (۱۸۷۸a، III)، هر دو مندرج در NSW، جلدِ ۱، حاصلِ پژوهشی بودند که بروکه، رئیسِ مؤسسه‌ی فیزیولوژی که فروید در پاییزِ ۱۸۷۶ در آن پذیرفته شده بود، به او پیشنهاد کرد. حدودِ چهل سال بعد فروید در درس‌گفتارِ بیست‌ودومِ درس‌گفتارهای مقدماتیِ خود (۱۹۱۶–۱۷a)، در کوشش برای یافتنِ قیاسی برای فرایندهای روانیِ تثبیت و واپس‌روی، این دو مقاله را خلاصه کرد.]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p3",
+          "originalNumber": 3,
+          "de": "III. 1878\nÜber Spinalganglien und Rückenmark des Petromyzon\n(Aus dem physiologischen Institute der Wiener Universität.) (Mit 4 Tafeln und 2 Holzschnitten.)\n(Aus dem LXXVIII. Bd. der Sitzb. der k. Akad. d. Wissensch. III. Abt. Juli-Heft 1878.)\n\nDie Spinalganglienzellen der Fische waren seit langem als bipolar erkannt, jene der höheren Tiere galten als unipolar. Ranvier hatte von den letzteren Elementen nachgewiesen, dass ihr einziger Fortsatz sich nach kurzem Verlaufe T-förmig teilt. — Die Spinalganglien des Petromyzon ließen sich nach Anwendung einer Gold-Maceration vollständig überschauen; ihre Nervenzellen zeigen alle Übergänge von der Bipolarität zur Unipolarität mit T-förmiger Faserteilung; die Faseranzahl der hinteren Wurzel übersteigt regelmäßig die Anzahl der Nervenzellen im Ganglion; es gibt also „durchziehende“ und auch „angelehnte“ Nervenfasern, welch letztere sich den Wurzelelementen bloß beimengen. — Eine Verknüpfung zwischen den Spinalganglienzellen und den im Rückenmarke beschriebenen Hinterzellen wird bei Petromyzon durch zellige Elemente hergestellt, welche zwischen hinterer Wurzel und Ganglion an der Oberfläche des Rückenmarkes freiliegen. Diese versprengten Zellen bezeichnen den Weg, den die Spinalganglienzellen entwicklungsgeschichtlich zurückgelegt haben. — Aus dem Rückenmarke des Petromyzon werden ferner beschrieben Faserteilungen im zentralen Verlaufe der hinteren Wurzelfasern und gabelige Verästelung von Fasern der vorderen Commissur, Einschaltung von Nervenzellen in die spinalen Stücke der vorderen Wurzeln, und ein durch Goldchlorid zu färbendes feinstes Nervennetz der Pia mater.",
+          "fa": "III. ۱۸۷۸\nدرباره‌ی گانگلیون‌های نخاعی و نخاعِ پترومیزون¹\n(از مؤسسه‌ی فیزیولوژیِ دانشگاهِ وین؛ با چهار لوح و دو تصویرِ چوب‌چاپ.)\n(از جلدِ ۷۸ گزارش‌های جلساتِ فرهنگستانِ سلطنتیِ علوم، بخشِ سوم، شماره‌ی ژوئیه‌ی ۱۸۷۸.)\n\nسلول‌های گانگلیونیِ نخاعیِ ماهی‌ها از دیرباز دوقطبی شناخته شده بودند، حال‌آن‌که سلول‌های جانورانِ عالی‌تر تک‌قطبی به شمار می‌رفتند. رانویه درباره‌ی عناصرِ اخیر نشان داده بود که تنها زائده‌ی آن‌ها پس از مسیری کوتاه به‌شکلِ T منشعب می‌شود. ــ پس از به‌کارگیریِ روشِ خیساندن در طلا، گانگلیون‌های نخاعیِ پترومیزون را می‌شد به‌طورِ کامل بررسی کرد؛ سلول‌های عصبیِ آن‌ها همه‌ی صورت‌های گذار از دوقطبی‌بودن به تک‌قطبی‌بودن با انشعابِ Tشکلِ رشته‌ها را نشان می‌دهند؛ شمارِ رشته‌های ریشه‌ی خلفی به‌قاعده از شمارِ سلول‌های عصبیِ گانگلیون بیشتر است؛ پس هم رشته‌های عصبیِ «عبوری» و هم رشته‌های «تکیه‌کرده» وجود دارند که گروهِ اخیر صرفاً با عناصرِ ریشه درهم می‌آمیزند. ــ در پترومیزون، پیوندی میانِ سلول‌های گانگلیونیِ نخاعی و سلول‌های خلفیِ توصیف‌شده در نخاع به‌واسطه‌ی عناصرِ سلولی‌ای برقرار می‌شود که میانِ ریشه‌ی خلفی و گانگلیون، بر سطحِ نخاع آشکارند. این سلول‌های پراکنده نشان‌دهنده‌ی مسیری‌اند که سلول‌های گانگلیونیِ نخاعی در تاریخِ تکوینِ خود پیموده‌اند. ــ همچنین درباره‌ی نخاعِ پترومیزون، انشعابِ رشته‌ها در مسیرِ مرکزیِ رشته‌های ریشه‌ی خلفی، انشعابِ دوشاخه‌ی رشته‌های رابطِ قدامی، جای‌گیریِ سلول‌های عصبی در بخش‌های نخاعیِ ریشه‌های قدامی و شبکه‌ی عصبیِ بسیار ظریفی از نرم‌شامه که با کلریدِ طلا رنگ می‌گیرد، توصیف می‌شود.",
+          "en": "III\n‘On the spinal ganglia and spinal cord of Petromyzon.’ [1878a.]¹\n(From the Institute of Physiology of the University of Vienna. With four plates and two woodcuts.)\n\nThe spinal ganglion cells of fish were long regarded as bipolar and those of the higher animals were considered to be unipolar. As regards the latter elements Ranvier had shown that their single process branched in a T-shape after a short course. – By the use of a gold maceration technique it was possible to make a complete survey of the spinal ganglia of Petromyzon; their nerve cells exhibit every transition between bipolarity and unipolarity with T-shaped branching of the fibres; the number of fibres of the posterior root is regularly greater than the number of nerve cells in the ganglion; thus there are ‘fibres of passage’ and ‘anaclitic’ [‘angelehnte’]ᵀ nerve fibres, of which the latter merely mingle with the elements of the roots. – A link between the spinal ganglion cells and the posterior cells in the spinal cord which have been described [by Reissner, see II above] is provided in Petromyzon by cellular elements which are exposed on the surface of the spinal cord between the posterior root and ganglion. These scattered cells indicate the path taken by the spinal ganglion cells in the course of evolution. – In relation to the spinal cord of Petromyzon, the paper further describes the branching of the fibres in the central pathway of the posterior root fibres, and the forked ramification of the anterior commissural fibres, the intercalation of nerve cells in the spinal portions of the anterior roots, and a very fine nerve net (which can be stained by gold chloride) in the pia mater.",
+          "notes": [
+            "۱. [RSE: این پژوهش بسیار مفصل‌تر از پژوهشِ پیشین بود: ۸۶ صفحه، شاملِ ۱۸ صفحه کتاب‌شناسی، در برابرِ ۱۳ صفحه‌ی مقاله‌ی قبلی. آبراهام در نامه‌ای به فروید به تاریخِ ۱۷ سپتامبرِ ۱۹۲۴ گزارش داد که نسخه‌ای دست‌دوم از این اثر (۱۸۷۸a) یافته است. فروید در ۲۱ سپتامبرِ ۱۹۲۴ پاسخ داد: «از وحدتِ شخصیت توقعِ نامعقولی است که گمان رود من باید خود را با نویسنده‌ی اثرِ مربوط به گانگلیون‌های نخاعیِ پترومیزون یکی احساس کنم. و بااین‌حال باید چنین باشد و گمان می‌کنم از آن کشف بیش از کشف‌های بعدی خرسند بودم.» (Freud, 1965a)]",
+            "یادداشتِ اصطلاح‌شناختیِ RSE: Anlehnung."
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p4",
+          "originalNumber": 4,
+          "de": "IV. 1879\nNotiz über eine Methode zur anatomischen Präparation des Nervensystems\n(Aus: Centralbl. für d. med. Wissensch. 1879, Nr. 26.)\n\nModifikation einer von Reichert empfohlenen Methode. — Eine Mischung aus 1 Teil conc. Salpetersäure, 3 Teilen Wasser und 1 Teil conc. Glycerin eignet sich, indem sie Bindegewebe zerstört, Knochen und Muskeln leicht entfernbar macht, zur Darstellung des centralen Nervensystems mit seinen peripherischen Verzweigungen, insbesondere bei kleineren Säugetieren.",
+          "fa": "IV. ۱۸۷۹\nیادداشتی درباره‌ی روشی برای آماده‌سازیِ کالبدشناختیِ دستگاهِ عصبی¹\n(از Centralbl. für d. med. Wissensch.، ۱۸۷۹، شماره‌ی ۲۶.)\n\nتعدیلِ روشی که رایشرت توصیه کرده بود. ــ آمیزه‌ای از یک سهم اسیدِ نیتریکِ غلیظ، سه سهم آب و یک سهم گلیسیرینِ غلیظ، با از میان بردنِ بافتِ پیوندی و آسان‌کردنِ جداسازیِ استخوان‌ها و عضلات، برای نمایان‌ساختنِ دستگاهِ عصبیِ مرکزی و شاخه‌های محیطیِ آن، به‌ویژه در پستاندارانِ کوچک‌تر، مناسب است.",
+          "en": "IV\n‘Note on a method for the anatomical preparation of the nervous system.’ [1879a.]¹\n\nA modification of a method recommended by Reichert. – A mixture of 1 part concentrated nitric acid, 3 parts water, and 1 part concentrated glycerine, since it destroys connective tissue and makes it easy to remove bones and muscles, is useful for laying bare the central nervous system with its peripheral branches, particularly in small mammals.",
+          "notes": [
+            "۱. [RSE: مندرج در NSW، جلدِ ۱.]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p5",
+          "originalNumber": 5,
+          "de": "V. 1882\nÜber den Bau der Nervenfasern und Nervenzellen beim Flußkrebs\n(Aus dem LXXXV. Bd. der Sitzb. d. Akad. d. Wissensch. III. Abt. Jänner-Heft 1882.)\n\nDie Nervenfasern des Flußkrebses zeigen, lebensfrisch untersucht, durchwegs fibrilläre Struktur. Die Nervenzellen, deren überlebender Zustand an den Inhaltskörperchen des Kernes erkannt wird, scheinen aus zwei Substanzen zusammengesetzt, von denen die eine, netzförmig angeordnete, sich in die Fibrillen der Nervenfasern, die andere, homogene, in die Zwischensubstanz derselben fortsetzt.",
+          "fa": "V. ۱۸۸۲\nدرباره‌ی ساختارِ رشته‌های عصبی و سلول‌های عصبیِ سخت‌پوستِ رودخانه‌ای\n(از جلدِ ۸۵ گزارش‌های جلساتِ فرهنگستانِ علوم، بخشِ سوم، شماره‌ی ژانویه‌ی ۱۸۸۲.)\n\nرشته‌های عصبیِ خرچنگِ رودخانه‌ای، هنگامی که در حالتِ تازه و زنده بررسی شوند، همگی ساختاری رشته‌چه‌ای نشان می‌دهند. به نظر می‌رسد سلول‌های عصبی، که زنده‌ماندنشان از هستک‌های هسته بازشناخته می‌شود، از دو ماده تشکیل شده‌اند: یکی با آرایشی شبکه‌ای که در رشته‌چه‌های رشته‌های عصبی امتداد می‌یابد، و دیگری همگن که در ماده‌ی میان‌رشته‌ایِ آن‌ها ادامه پیدا می‌کند.",
+          "en": "V\n‘On the structure of the nerve fibres and nerve cells of the river crayfish.’ [1882a.]\n\nThe nerve fibres of the river crayfish, when the tissues are examined live, exhibit without exception a fibrillary structure. The nerve cells, whose survival can be recognized from the nucleoli in their nucleus, seem to be composed of two substances. One of these is reticular and is continued into the fibrils of the nerve fibres, and the other is homogeneous and is continued in their ground substance.",
+          "notes": [],
+          "trilingual": []
+        },
+        {
+          "id": "p6",
+          "originalNumber": 6,
+          "de": "VI. 1882\nDie Struktur der Elemente des Nervensystems\n(Vortrag im psychiatrischen Verein. 1882.)\n\nWie V",
+          "fa": "VI. ۱۸۸۲\nساختارِ عناصرِ دستگاهِ عصبی\n(سخنرانی در انجمنِ روان‌پزشکی، ۱۸۸۲.)²\n\nهمانندِ V.",
+          "en": "VI\n‘The structure of the elements of the nervous system.’ [1884f.]\n(Lecture delivered before the Psychiatric Society, 1882.)²\n\nContents as in V.",
+          "notes": [
+            "۲. [RSE: درباره‌ی تاریخِ ایرادِ سخنرانی تردیدی هست، اما به احتمالِ زیاد در همان مناسبتی ایراد شد که فروید در نامه‌ای به نامزدش در همان روز، ۱۴ فوریه‌ی ۱۸۸۴، به‌تفصیل شرح داده است (Freud, 1960a). در این صورت تاریخِ ۱۸۸۲ که فروید آورده، باید لغزش یا اشتباهِ چاپی باشد. بااین‌حال، فروید در نامه‌اش می‌گوید سخنرانی بر یکی از آثارِ پیشینش مبتنی بود که می‌توانست شماره‌ی V باشد، نوشته‌شده در ۱۸۸۲. هرچند فروید در اینجا به‌اختصار به آن پرداخته، سخنرانی اهمیتِ بسیار داشت: پژوهش‌های بافت‌شناختیِ او درباره‌ی دستگاهِ عصبی (شماره‌های I، II، III و V؛ همگی در NSW، جلدِ ۱) را خلاصه می‌کرد و به نظریه‌ی نورون نزدیک می‌شد که والدایر در ۱۸۹۱ بیان کرد. نک. Jones (1953، ص. ۵۳–۵۶) و Shepherd (1991).]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p7",
+          "originalNumber": 7,
+          "de": "VII. 1884\nEine neue Methode zum Studium des Faserverlaufes im Zentralnervensystem\n(Aus: Archiv f. Anat. u. Physiologie, Anat. Abt. 1884.)\n\nDurch Behandlung von feinen Schnitten des in Chromsalzen gehärteten Zentralorganes mit Goldchlorid, starker Natronlauge und 10% Jodkaliumlösung erhält man eine Rot- bis Blaufärbung, welche entweder die Markscheiden oder bloß die Achsencylinder betrifft. Die Methode ist nicht verläßlicher als andere Goldfärbungen.",
+          "fa": "VII. ۱۸۸۴\nروشی نو برای مطالعه‌ی مسیرِ رشته‌ها در دستگاهِ عصبیِ مرکزی¹\n(از Archiv f. Anat. u. Physiologie، بخشِ کالبدشناسی، ۱۸۸۴.)\n\nبا تیمارِ برش‌های ظریفِ اندامِ مرکزی که در نمک‌های کروم سخت شده‌اند، با کلریدِ طلا، محلولِ غلیظِ هیدروکسیدِ سدیم و محلولِ ده‌درصدیِ یدیدِ پتاسیم، رنگ‌آمیزی‌ای از قرمز تا آبی به دست می‌آید که یا غلاف‌های میلین یا صرفاً استوانه‌های محوری را در بر می‌گیرد. این روش مطمئن‌تر از دیگر روش‌های رنگ‌آمیزی با طلا نیست.",
+          "en": "VII\n‘A new method for the study of the course of fibres in the central nervous system.’ [1884d.]¹\n\nIf fine sections of the central organ, hardened in chromate, are treated with gold chloride, a strong solution of soda and a 10% solution of calcium iodide, a red to blue stain is obtained which affects either the medullary sheaths or only the axis cylinders. The method is no more reliable than other methods of gold staining.",
+          "notes": [
+            "۱. [RSE: فروید پیش‌تر توصیفی بسیار کوتاه‌تر از این روش (۱۸۸۴b، که در این فهرست نیامده، اما همراه با VII و VIIa در NSW، جلدِ ۱، درج شده است) با همین عنوان در Zbl. med. Wiss. (۱۸۸۴b) منتشر کرده بود؛ نگارشِ آن در ۶ فوریه‌ی ۱۸۸۴ به پایان رسید. روزِ بعد، با یاریِ برنارد ساکسِ آمریکایی، که بعدها عصب‌شناسی نامدار در نیویورک شد، ترجمه‌ی انگلیسیِ آن نسخه‌ی کوتاه‌تر (۱۸۸۴c، VIIa در ادامه) را به پایان رساند. این نخستین اثرِ فروید بود که به انگلیسی منتشر شد. نسخه‌ی حاضر و مفصل‌تر (VII) بعدتر نوشته شد و تا آوریل منتشر نشد.]",
+            "یادداشتِ تطبیقی: در متنِ آلمانی Jodkalium (یدیدِ پتاسیم) آمده، اما RSE در اینجا calcium iodide (یدیدِ کلسیم) دارد. ترجمه‌ی فارسی از متنِ آلمانی پیروی می‌کند."
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p8",
+          "originalNumber": 8,
+          "de": "VIIa. 1884\nA new histological method for the study of nerve-tracts in the brain and spinal chord\n(Aus: Brain, part XXV. 1884.)\n\nWie VII",
+          "fa": "VIIa. ۱۸۸۴\nروشی نو در بافت‌شناسی برای مطالعه‌ی مسیرهای عصبی در مغز و نخاع²\n(از Brain، بخشِ ۲۵، ۱۸۸۴.)\n\nهمانندِ VII.",
+          "en": "VIIa\n‘A new histological method for the study of nerve-tracts in the brain and spinal chord.’ [1884c.]²\n\nContents as in VII.",
+          "notes": [
+            "۲. [RSE: این مقاله به زبانِ انگلیسی بود. نک. پانویسِ ۱ در بالا.]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p9",
+          "originalNumber": 9,
+          "de": "VIII. 1884\nEin Fall von Hirnblutung mit indirekten basalen Herdsymptomen bei Scorbut\n(Aus: Wiener med. Wochenschr. 1884, Nr. 9 u. 10.)\n\nMitteilung eines unter kontinuierlicher Beobachtung rapid verlaufenden Falles von Hirnblutung bei Scorbut und Erklärung von dessen Symptomen mit Bezug auf die Wernicke'sche Lehre von der indirekten Wirkung der Herdläsionen.",
+          "fa": "VIII. ۱۸۸۴\nموردی از خون‌ریزیِ مغزی با نشانه‌های کانونیِ غیرمستقیمِ قاعده‌ای در اسکوروی³\n(از Wiener med. Wochenschr.، ۱۸۸۴، شماره‌های ۹ و ۱۰.)\n\nگزارشِ موردی از خون‌ریزیِ مغزی در اسکوروی که تحتِ مشاهده‌ی مستمر سیری شتابان داشت، و تبیینِ نشانه‌های آن با ارجاع به نظریه‌ی ورنیکه درباره‌ی تأثیرِ غیرمستقیمِ ضایعاتِ کانونی.",
+          "en": "VIII\n‘A case of brain haemorrhage with indirect basal focal symptoms in scurvy.’ [1884a.]³\n\nA report of a case of brain haemorrhage in a patient suffering from scurvy, which ran a rapid course under continuous observation. The symptoms are explained with reference to Wernicke’s theory of the indirect effect of focal lesions.",
+          "notes": [
+            "۳. [RSE: مندرج در NSW، جلدِ ۱. شاگردِ کفاشی شانزده‌ساله در ۱۷ ژانویه‌ی ۱۸۸۴ در بیمارستان بستری شد و روزِ بعد درگذشت. کالبدگشایی تشخیصِ فروید را در همه‌ی جزئیات تأیید کرد. او نگارشِ گزارش را در ۲۸ ژانویه به پایان رساند. این پژوهش و دو پژوهشِ بالینیِ دیگر که بعدتر منتشر شدند (XII و XIII در ادامه)، همگی به سالِ ۱۸۸۴ تعلق دارند، هنگامی که فروید زیرِ نظرِ فرانتس شولتس در بخشِ بیماری‌های عصبیِ بیمارستانِ عمومیِ وین کار می‌کرد. بی‌گمان این نوشته‌ها عمدتاً با نظر به انتصابِ فروید به مقامِ مدرسِ خصوصی نوشته شده بودند؛ انتصابی که در سپتامبرِ ۱۸۸۵، درست پیش از عزیمتش به پاریس، صورت گرفت.]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p10",
+          "originalNumber": 10,
+          "de": "IX. 1884\nÜber Coca\n(Aus Heitler's Centralblatt für Therapie 1884.)\n\nDas von Niemann dargestellte Alkaloïd der Cocapflanze hatte damals noch wenig Beachtung für ärztliche Zwecke gefunden. Meine Arbeit brachte botanische und historische Notizen über die Cocapflanze nach den Angaben der Autoren, bestätigte durch Versuche an normalen Menschen die merkwürdige, stimulierende, Hunger, Durst und Schlaf aufhebende Wirkung des Cocains und bemühte sich, Indikationen für die therapeutische Anwendung des Mittels aufzustellen.",
+          "fa": "IX. ۱۸۸۴\nدرباره‌ی کوکا¹\n(از نشریه‌ی Centralblatt für Therapie هایتلر، ۱۸۸۴.)\n\nآلکالوئیدِ گیاهِ کوکا که نیمن به دست آورده بود، در آن زمان هنوز برای مقاصدِ پزشکی توجهِ اندکی برانگیخته بود. نوشته‌ی من، بر پایه‌ی گزارش‌های نویسندگان، یادداشت‌هایی گیاه‌شناختی و تاریخی درباره‌ی گیاهِ کوکا ارائه کرد، با آزمایش بر افرادِ بهنجار، اثرِ شگفت‌انگیز و محرکِ کوکائین در از میان بردنِ گرسنگی، تشنگی و خواب را تأیید کرد و کوشید مواردِ تجویزِ این ماده برای مصارفِ درمانی را تعیین کند.",
+          "en": "IX\n‘On Coca.’ [1884e.]¹\n\nThe alkaloid of the coca plant which was described by Niemann [in 1860] received little attention for medical purposes at the time. My work included botanical and historical notes on the coca plant based on statements in the literature; it confirmed by experiments on normal subjects the remarkable stimulating effects of cocaine and its action in preventing hunger, thirst and sleep; and it endeavoured to lay down indications for the therapeutic use of the drug.",
+          "notes": [
+            "۱. [RSE: مندرج در NSW، جلدِ ۱. فروید این تک‌نگاری را در ۱۸ ژوئنِ ۱۸۸۴ به پایان رساند و در ژوئیه منتشر کرد. ترجمه‌ای مختصرشده به انگلیسی (۱۸۸۴h) در دسامبر در St Louis Medical and Surgical Journal (۴۷، ۵۰۲) منتشر شد. در ژانویه‌ی ۱۸۸۵، فروید مقاله‌ای (۱۸۸۵a، X در ادامه) درباره‌ی اثرِ کوکائین بر نیروی عضلانی منتشر کرد. در میانه‌ی فوریه، تک‌نگاریِ اصلی با افزوده‌هایی در قالبِ جزوه تجدید چاپ شد. سپس سخنرانیِ «درباره‌ی اثرِ عمومیِ کوکائین» در ۵ مارس در انجمنِ روان‌پزشکی ایراد و در ۷ اوت منتشر شد (۱۸۸۵b). این نوشته در فهرستِ حاضر نیست؛ همچنان‌که «نظر درباره‌ی کوکائینِ پارک» (مقایسه‌ی فرآورده‌ای آمریکایی با فرآورده‌ی آلمانیِ مرک که فروید پیش‌تر به کار می‌برد)، منتشرشده در ژوئن (۱۸۸۵e)، نیز در آن نیست. اندکی بعد در ژوئیه، انتقادها از نگرشِ مساعدِ فروید به این ماده، به‌ویژه از سوی ارلنمایر (۱۸۸۵، ۱۸۸۶ و ۱۸۸۷)، پدیدار شدند. سرانجام در ژوئیه‌ی ۱۸۸۷، فروید پاسخی به انتقادها منتشر کرد (۱۸۸۷d، XVII در ادامه). ارنست جونز شرحِ بسیار مفصلی از علاقه‌ی فروید به کوکائین در فصلِ ششمِ جلدِ اولِ زندگی‌نامه‌اش آورده است (Jones, 1953).]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p11",
+          "originalNumber": 11,
+          "de": "Von diesen Indikationen ist der Hinweis auf die Brauchbarkeit des Cocains bei der Morphinentziehung späterhin bedeutungsvoll geworden. Die am Schlusse der Arbeit ausgesprochene Erwartung, daß sich aus der local anästhesierenden Eigenschaft des Cocains weitere Anwendungen ergeben dürften, wurde bald darauf durch die Versuche von K. Koller zur Anästhesierung der Cornea erfüllt.",
+          "fa": "از میانِ این مواردِ تجویز، اشاره به کارآمدیِ کوکائین در ترکِ مورفین بعدها اهمیت یافت. انتظاری که در پایانِ نوشته بیان شده بود، مبنی بر این‌که احتمالاً کاربردهای دیگری از خاصیتِ بی‌حس‌کننده‌ی موضعیِ کوکائین حاصل خواهد شد، اندکی بعد با آزمایش‌های ک. کولر برای بی‌حس‌کردنِ قرنیه تحقق یافت.",
+          "en": "Among these indications the reference to the possible employment of cocaine during withdrawal of morphine became of importance later. The expectation voiced at the end of the work that the property of cocaine for producing local anaesthesia would find further applications was soon afterwards fulfilled by K. Koller’s experiments in anaesthetizing the cornea.",
+          "notes": [],
+          "trilingual": []
+        },
+        {
+          "id": "p12",
+          "originalNumber": 12,
+          "de": "X. 1885\nBeitrag zur Kenntnis der Cocawirkung\n(Aus: Wiener med. Wochenschr. 1885, Nr. 5.)\n\nDynamometrischer Nachweis der Steigerung der motorischen Kraft während der Cocain-Euphorie. Die motorische Kraft (gemessen durch die Druckkraft der Hand) läßt eine regelmäßige tägliche Schwankung erkennen (ähnlich wie die Körpertemperatur).",
+          "fa": "X. ۱۸۸۵\nسهمی در شناختِ اثرِ کوکا²\n(از Wiener med. Wochenschr.، ۱۸۸۵، شماره‌ی ۵.)\n\nاثباتِ افزایشِ نیروی حرکتی در خلالِ سرخوشیِ ناشی از کوکائین به‌واسطه‌ی نیروسنجی. نیروی حرکتی (که با نیروی فشردنِ دست اندازه‌گیری می‌شود) نوسانی منظم و روزانه را نشان می‌دهد (همانندِ دمای بدن).",
+          "en": "X\n‘Contribution to knowledge of the effects of cocaine.’ [1885a.]²\n\nDynamometric demonstration of the increase in motor strength during cocaine euphoria. Motor strength (measured by the strength of the grip) shows a regular daily oscillation (similar to that of body temperature).",
+          "notes": [
+            "۲. [RSE: مندرج در NSW، جلدِ ۱. نک. پانویسِ ۱ در بالا. آزمایش‌هایی که در اینجا گزارش شده‌اند، در نوامبرِ ۱۸۸۴ به دستِ فروید آغاز شدند.]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p13",
+          "originalNumber": 13,
+          "de": "XI. 1885\nZur Kenntnis der Olivenzwischenschicht\n(Aus: Neurolog. Centralbl. 1885, Nr. 12.)\n\nKurze Angaben über den Verlauf der Acusticuswurzeln und den Zusammenhang der Olivenzwischenschicht mit dem gekreuzten Corpus trapezoides nach markunfertigen Präparaten vom Menschen.",
+          "fa": "XI. ۱۸۸۵\nدرباره‌ی شناختِ لایه‌ی میان‌زیتونی¹\n(از Neurolog. Centralbl.، ۱۸۸۵، شماره‌ی ۱۲.)\n\nگزارشی مختصر درباره‌ی مسیرِ ریشه‌های عصبِ شنوایی و ارتباطِ لایه‌ی میان‌زیتونی با جسمِ ذوزنقه‌ایِ متقاطع، بر پایه‌ی نمونه‌های انسانی که میلین‌دارشدنشان کامل نشده است.",
+          "en": "XI\n‘Concerning knowledge of the inter-olivary tract.’ [1885d.]¹\n\nShort notes on the connections of the roots of the auditory nerve and the connection between the inter-olivary tract and the decussated trapezoid body, based upon incompletely myelinated human preparations.",
+          "notes": [
+            "۱. [RSE: مندرج در NSW، جلدِ ۱. این مقاله در ۱۷ مهِ ۱۸۸۵ به پایان رسید. نخستین مقاله از سه مقاله درباره‌ی بصل‌النخاع است (دو مقاله‌ی دیگر XIV و XV هستند). تاریخِ دست‌نوشته‌ی مقاله «وین، میانه‌ی مهِ ۱۸۸۵» است. فروید درباره‌ی این علاقه‌ی اولیه به بصل‌النخاع در مطالعه‌ی خودزندگی‌نامه‌ایِ خود (۱۹۲۵d)، RSE، جلدِ ۲۰، ص. ۸، سخن گفته است. همچنین در درس‌گفتارِ بیست‌وپنجمِ درس‌گفتارهای مقدماتیِ خود (۱۹۱۶–۱۷a)، در گفتار درباره‌ی روشنایی‌ای که پزشکیِ دانشگاهی بر مسئله‌ی دلهره انداخته بود، نوشت: «به نظر می‌رسد علاقه در آنجا عمدتاً بر ردیابیِ مسیرهای کالبدشناختی‌ای متمرکز است که حالتِ دلهره از طریقِ آن‌ها پدید می‌آید. به ما می‌گویند بصل‌النخاع تحریک شده است و بیمار درمی‌یابد که به روان‌نژندیِ عصبِ واگ مبتلاست. بصل‌النخاع ابژه‌ای بسیار جدی و زیباست. به‌روشنی به یاد دارم که سال‌ها پیش چه اندازه وقت و زحمت به مطالعه‌ی آن اختصاص دادم. اما امروز باید بگویم برای فهمِ روان‌شناختیِ دلهره چیزی کم‌اهمیت‌تر از شناختِ مسیرِ اعصابی که تحریکاتِ آن از آن‌ها عبور می‌کند، نمی‌شناسم.» (همان، جلدِ ۱۶، ص. ۳۴۷.)]"
+          ],
+          "trilingual": []
+        },
+        {
+          "id": "p14",
+          "originalNumber": 14,
+          "de": "XII. 1885\nEin Fall von Muskelatrophie mit ausgebreiteten Sensibilitäts-Störungen (Syringomyelie)\n(Aus: Wiener med. Wochenschr. 1885, Nr. 13 u. 14.)\n\nDie Kombination von bilateraler Muskelatrophie, eben solcher Sensibilitätsstörung vom Charakter einer „partiellen“, dissociirten Empfindungslähmung, und von trophischen Störungen an der linken Hand, welche auch die intensivste Anästhesie aufwies, im Zusammenhalt mit der Beschränkung der krankhaften Symptome auf den oberen Körperabschnitt, gestattete, bei einem 36jährigen Manne die Diagnose in vivo auf Syringomyelie zu stellen, welche Affektion damals für selten und schwer erkennbar gehalten wurde.",
+          "fa": "XII. ۱۸۸۵\nموردی از تحلیل‌رفتگیِ عضلانی با اختلالاتِ گسترده‌ی حسّی (سیرنگومیلی)²\n(از Wiener med. Wochenschr.، ۱۸۸۵، شماره‌های ۱۳ و ۱۴.)\n\nترکیبِ تحلیل‌رفتگیِ دوطرفه‌ی عضلانی، اختلالِ حسّیِ دوطرفه به‌صورتِ فلجِ حسّیِ «جزئی» و تفکیک‌شده، و اختلالاتِ تغذیه‌ایِ بافتِ دستِ چپ، که شدیدترین بی‌حسی را نیز نشان می‌داد، همراه با محدودبودنِ نشانه‌های بیمارگون به بخشِ فوقانیِ بدن، امکان داد که در مردی ۳۶ساله، در زمانِ حیاتش، سیرنگومیلی تشخیص داده شود؛ عارضه‌ای که در آن زمان نادر و دشوارشناخت به شمار می‌رفت.",
+          "en": "XII\n‘A case of muscular atrophy with widespread disturbances of sensibility (syringomyelia).’ [1885c.]²\n\nThe combination of bilateral muscular atrophy, of bilateral disturbance of sensibility in the nature of a ‘partial’, dissociated paralysis of sensation, and of trophic disturbances in the left hand (which also exhibited the most intense anaesthesia), taken together with the restriction of the pathological symptoms to the upper part of the body, permitted a diagnosis in vivo in a 36-year-old man of syringomyelia, an affection which at that time was regarded as rare and hard to recognize.",
+          "notes": [
+            "۲. [RSE: مندرج در NSW، جلدِ ۱. بیمار بافنده‌ای بود که از ۱۰ نوامبرِ ۱۸۸۴ به‌مدتِ شش هفته تحتِ مشاهده و درمانِ فروید قرار داشت و سپس از بیمارستان مرخص شد. مقایسه کنید با پانویسِ ۳، ص. ۲۳۴.]"
+          ],
+          "trilingual": []
+        }
+      ]
+    }
+  ]
+}

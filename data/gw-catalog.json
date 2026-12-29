@@ -163,8 +163,12 @@
           "year": 1896
         },
         {
-          "fa": "خلاصه‌ی آثارِ علمیِ دکتر زیگموند فروید (۱۸۷۷–۱۸۹۷)",
-          "original": "Inhaltsangaben der wissenschaftlichen Arbeiten des Privatdocenten Dr. Sigm. Freud (1877–1897)"
+          "fa": "خلاصه‌ی آثار علمیِ دکتر زیگموند فروید (۱۸۷۷–۱۸۹۷)",
+          "original": "Inhaltsangaben der wissenschaftlichen Arbeiten des Privatdocenten Dr. Sigm. Freud (1877–1897)",
+          "key": "scientific-writings-abstracts",
+          "en": "Abstracts of the Scientific Writings of Dr Sigm. Freud",
+          "lang": "de",
+          "year": 1897
         },
         {
           "fa": "پیش از احرازِ مقامِ تدریس",
