@@ -77,3 +77,7 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
 .library-home .gw-sections>li{padding:3px 4px;border:0;font-size:14px;line-height:1.4}
 .library-home .gw-sections a{display:block}
 .gw-work>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* Regular-weight titles throughout the home catalogue. */
+.library-home h2,.library-home h3,.library-home summary,.library-home .gw-volume-name,.library-home .gw-entry span,.library-home .gw-entry a span[lang=fa],.library-home .gw-sections a{font-weight:400}
+.library-home .gw-supplementary{font-size:12px;color:var(--muted)}
