@@ -200,7 +200,11 @@
         },
         {
           "fa": "درباره‌ی خاطراتِ پوشاننده",
-          "original": "Über Deckerinnerungen"
+          "original": "Über Deckerinnerungen",
+          "key": "screen-memories",
+          "en": "Screen Memories",
+          "year": 1899,
+          "lang": "de"
         },
         {
           "fa": "ضمیمه‌ی جلد هفتم: پیشگفتارِ چاپِ نخستِ «مجموعه‌ی نوشته‌های کوتاه درباره‌ی نظریه‌ی روان‌نژندی‌ها، ۱۸۹۵–۱۹۰۶»",
