@@ -5,8 +5,8 @@
   "year": 1896,
   "source_lang": "fr",
   "source": "Gesammelte Werke, Bd. 1, S. 407–422 (PDF 413–428); نخستین انتشار: Revue neurologique, 4 (1896), pp. 161–169",
-  "english_reference": "Revised Standard Edition, vol. 3, pp. 153–156 (PDF 1048–1051)",
-  "status": "در دستِ تکمیل — ۱۶ بند، ۳ صفحه؛ تطبیقِ واژگانی به تعویق افتاده است.",
+  "english_reference": "Revised Standard Edition, vol. 3, pp. 153–161 (PDF 1048–1056)",
+  "status": "در دستِ تکمیل — ۳۴ بند، ۶ صفحه؛ تطبیقِ واژگانی به تعویق افتاده است.",
   "paragraphs": [
     {
       "id": "p1",
@@ -161,6 +161,184 @@
       "en": "As regards the aetiology of the neuroses, I think it should be recognized in theory that aetiological influences, differing among themselves in their importance and in the manner in which they are related to the effect they produce, can be grouped in three classes:³ (1) Preconditions, which are indispensable for producing the disorder concerned but which are of a general nature and are equally met with in the aetiology of many other disorders; (2) Concurrent Causes, which share the character of preconditions in that they function in the causation of other disorders as well as in that of the disorder under consideration, but which are not indispensable for the production of the latter; and (3) Specific Causes, which are as indispensable as the preconditions, but are of a limited nature and appear only in the aetiology of the disorder for which they are specific.",
       "notes": [
         "۳. پانویسِ ویراستارانِ RSE: بسیاری از مطالبِ چند صفحه‌ی بعد، تکرارِ نزدیکِ بخشِ پایانیِ دومین مقاله درباره‌ی روان‌نژندیِ دلهره (۱۸۹۵f)، ص. ۱۲۰ به بعد، است."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p17",
+      "originalNumber": 17,
+      "de": "Eh bien, dans la pathogenèse des grandes névroses l'hérédité remplit le rôle d'une condition, puissante dans tous les cas et même indispensable dans la plupart des cas. Elle ne saurait se passer de la collaboration des causes spécifiques, mais l'importance de la disposition héréditaire se trouve démontrée par le fait que les mêmes causes spécifiques agissant sur un individu sain ne produiraient aucun effet pathologique manifeste pendant que chez une personne prédisposée leur action fera éclore la névrose, de laquelle le développement en intensité et étendue sera conforme au degré de cette condition héréditaire.",
+      "fa": "پس در بیماری‌زاییِ روان‌نژندی‌های بزرگ، وراثتْ نقشِ شرطی را ایفا می‌کند که در همه‌ی موارد نیرومند و حتی در بیشترِ موارد ضروری است. وراثت نمی‌تواند از همکاریِ عللِ اختصاصی بی‌نیاز باشد، اما اهمیتِ آمادگیِ ارثی را این واقعیت اثبات می‌کند که همان عللِ اختصاصی، اگر بر فردی سالم اثر بگذارند، هیچ اثرِ آسیب‌شناختیِ آشکاری پدید نمی‌آورند، حال‌آنکه تأثیرشان بر شخصِ دارای پیش‌آمادگیْ روان‌نژندی را به ظهور می‌رساند و رشدِ آن از حیثِ شدت و گستره با درجه‌ی این شرطِ ارثی متناسب خواهد بود.",
+      "en": "In the pathogenesis of the major neuroses, then, heredity fulfils the role of a precondition, powerful in every case and even indispensable in most cases. It could not do without the collaboration of the specific causes; but the importance of hereditary disposition is proved by the fact that the same specific causes acting on a healthy individual produce no manifest pathological effect, whereas in a predisposed person their action causes the neurosis to come to light, whose development will be proportionate in intensity and extent to the degree of the hereditary precondition.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p18",
+      "originalNumber": 18,
+      "de": "L'action de l'hérédité est donc comparable à celle du fil multiplicateur dans le circuit électrique, qui exagère la déviation visible de l'aiguille, mais qui ne pourra pas en déterminer la direction.",
+      "fa": "بنابراین تأثیرِ وراثت با تأثیرِ سیمِ تقویت‌کننده در مدارِ الکتریکی قیاس‌پذیر است که انحرافِ مشهودِ عقربه را بیشتر می‌کند، اما نمی‌تواند جهتِ آن را تعیین کند.",
+      "en": "Thus the action of heredity is comparable to that of a multiplier in an electric circuit, which exaggerates the visible deviation of the needle, but which cannot determine its direction.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p19",
+      "originalNumber": 19,
+      "de": "Dans les relations qui existent entre la condition héréditaire et les causes spécifiques des névroses il y a encore autre chose à noter. L'expérience montre, ce qu'on aurait pu supposer d'avance, qu'on ne devrait pas négliger dans ces questions d'étiologie les quantités relatives pour ainsi dire des influences étiologiques. Mais on n'aurait pas deviné le fait suivant, qui semble découler de mes observations, que l'hérédité et les causes spécifiques peuvent se remplacer par le côté quantitatif, que le même effet pathologique sera produit par la concurrence d'une étiologie spécifique très sérieuse avec une disposition médiocre ou d'une hérédité nerveuse chargée avec une influence spécifique légère. Alors ce n'est qu'un extrême bien plausible de cette série, qu'on rencontre aussi des cas de névroses où on cherchera en vain un degré appréciable de disposition héréditaire, pourvu que ce manque soit compensé par une puissante influence spécifique.",
+      "fa": "در روابطِ میانِ شرطِ ارثی و عللِ اختصاصیِ روان‌نژندی‌ها نکته‌ی دیگری نیز شایانِ توجه است. تجربه نشان می‌دهد ــ چنان‌که از پیش نیز می‌شد فرض کرد ــ که در این مسائلِ سبب‌شناختی نباید از کمیت‌های نسبیِ تأثیراتِ سبب‌شناختی غافل شد. اما نمی‌شد واقعیتِ زیر را از پیش حدس زد که به نظر می‌رسد از مشاهداتِ من برمی‌آید: وراثت و عللِ اختصاصی می‌توانند از حیثِ کمّی جایگزینِ یکدیگر شوند؛ همان اثرِ آسیب‌شناختی از همراهیِ سبب‌شناسیِ اختصاصیِ بسیار شدید با آمادگیِ متوسط، یا وراثتِ عصبیِ سنگین‌بار با تأثیرِ اختصاصیِ خفیف پدید خواهد آمد. بنابراین، یافتنِ مواردی از روان‌نژندی که در آن‌ها به‌عبث در پیِ درجه‌ای محسوس از آمادگیِ ارثی باشیم، تنها یکی از مواردِ حدیِ کاملاً پذیرفتنیِ این سلسله خواهد بود، مشروط بر اینکه این فقدان با تأثیرِ اختصاصیِ نیرومندی جبران شود.",
+      "en": "There is yet another thing to be noted in the relations between the hereditary precondition and the specific causes of neuroses. Experience shows – what one might have guessed in advance – that in these questions of aetiology one should not neglect the relative quantities, so to speak, of the aetiological influences. But one could not have guessed the following fact, which seems to arise from my observations: namely that heredity and the specific causes can replace each other as regards quantity, that the same pathological effect will be produced by the coincidence of a very serious specific aetiology with a moderate disposition or of a severely loaded nervous heredity with a slight specific influence. And we shall simply be meeting not unexpected extreme instances in this series if we come upon cases of neurosis in which we shall look in vain for any appreciable degree of hereditary disposition, provided that what is lacking is made up for by a powerful specific influence.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p20",
+      "originalNumber": 20,
+      "de": "Comme causes concurrentes ou accessoires des névroses, on peut énumérer tous les agents banals rencontrés ailleurs: émotions morales, épuisement somatique, maladies aiguës, intoxications, accidents traumatiques, surmenage intellectuel, etc. Je tiens à la proposition qu'aucun d'eux, ni même le dernier, n'entre régulièrement ou nécessairement dans l'étiologie des névroses, et je sais bien qu'énoncer cette opinion c'est se mettre en opposition directe à une théorie considérée comme universelle et irréprochable. Depuis que Beard avait déclaré la neurasthénie être le fruit de notre civilisation moderne, il n'a trouvé que des croyants; mais il m'est impossible à moi d'accepter cette opinion. Une étude laborieuse des névroses m'a appris que l'étiologie spécifique des névroses s'est soustraite à la connaissance de Beard.",
+      "fa": "به‌عنوانِ عللِ هم‌دست یا فرعیِ روان‌نژندی‌ها، می‌توان همه‌ی عواملِ معمولی را که در مواردِ دیگر نیز یافت می‌شوند برشمرد: هیجان‌های روانی، فرسودگیِ جسمانی، بیماری‌های حاد، مسمومیت‌ها، حوادثِ آسیب‌زا، کارِ فکریِ بیش‌ازحد و غیره. بر این گزاره پای می‌فشارم که هیچ‌یک از آن‌ها، حتی آخری، به‌طورِ منظم یا ضروری در سبب‌شناسیِ روان‌نژندی‌ها دخالت ندارد، و خوب می‌دانم که بیانِ این نظر به‌معنایِ قرارگرفتن در مخالفتِ مستقیم با نظریه‌ای است که عام و بی‌نقص شمرده می‌شود. از زمانی که بیرد اعلام کرد نوراستنی ثمره‌ی تمدنِ مدرنِ ماست، جز باورمندان نیافته است؛ اما برای من پذیرفتنِ این نظر ناممکن است. مطالعه‌ی پرزحمتِ روان‌نژندی‌ها به من آموخته است که سبب‌شناسیِ اختصاصیِ روان‌نژندی‌ها از شناختِ بیرد دور مانده است.¹",
+      "en": "As concurrent (or auxiliary) causes of neuroses may be enumerated all the stock agents met with elsewhere: emotional disturbance, physical exhaustion, acute illnesses, intoxications, traumatic accidents, intellectual overwork, etc. I maintain that none of these, not even the last, enters into the aetiology of the neuroses regularly or necessarily, and I am aware that to declare this opinion is to put oneself in direct opposition to a theory which is looked upon as universally accepted and irreproachable. Since Beard declared that neurasthenia was the fruit of our modern civilization, he has only met with believers; but I find it impossible to accept this view. A laborious study of the neuroses has taught me that the specific aetiology of the neuroses has escaped Beard’s notice.¹",
+      "notes": [
+        "۱. ویراستارانِ RSE: فروید ده سال بعد در مقاله‌ی «اخلاقِ جنسیِ فرهنگی و بیماریِ عصبیِ مدرن» (۱۹۰۸d)، RSE، ج ۹، ص ۱۵۹ به بعد، و البته در بسیاری نوشته‌های بعدی، این موضوع را به‌تفصیل بیشتری بررسی کرد."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p21",
+      "originalNumber": 21,
+      "de": "Je ne veux pas déprécier l'importance étiologique de ces agents banals. Ils sont très variés, d'une occurrence fréquente, et accusés le plus souvent par les malades mêmes, ils se rendent plus évidents que les causes spécifiques des névroses, étiologie ou cachée ou ignorée. Ils remplissent assez souvent la fonction des agents provocateurs qui rendent manifeste la névrose jusque là latente, et un intérêt pratique se rattache à eux, parce que la considération de ces causes banales peut prêter des points d'appui à une thérapie qui ne vise pas la guérison radicale, et qui se contente de refouler l'affection à son état antérieur de latence.",
+      "fa": "نمی‌خواهم از اهمیتِ سبب‌شناختیِ این عواملِ معمولی بکاهم. آن‌ها بسیار متنوع و دارای وقوعی مکررند و چون بیشتر اوقات خودِ بیماران به آن‌ها اشاره می‌کنند، آشکارتر از عللِ اختصاصیِ روان‌نژندی‌ها به نظر می‌آیند؛ سبب‌شناسی‌ای که یا پنهان یا ناشناخته است. آن‌ها غالباً کارکردِ عواملِ برانگیزاننده‌ای را ایفا می‌کنند که روان‌نژندیِ تا آن زمان نهفته را آشکار می‌سازند، و از حیثِ عملی نیز حائزِ اهمیت‌اند، زیرا ملاحظه‌ی این عللِ معمولی می‌تواند نقاطِ اتکایی برای درمانی فراهم کند که در پیِ شفایِ ریشه‌ای نیست و به واپس‌راندنِ عارضه به حالتِ پیشینِ نهفتگی‌اش بسنده می‌کند.",
+      "en": "I have no desire to depreciate the aetiological importance of these stock agents. Since they are very various, occur very frequently and are most often named by patients themselves, they become more prominent than the specific causes of the neuroses – an aetiology which is either hidden or unknown. Fairly frequently they fulfil the function of agents provocateurs which render manifest a neurosis that has previously been latent; and a practical interest attaches to them, for a consideration of these stock causes may offer lines of approach to a therapy which does not aim at a radical cure and is content with repressing [refouler] the illness to its former state of latency.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p22",
+      "originalNumber": 22,
+      "de": "Mais on n'arrive pas à constater une relation constante et étroite entre une de ces causes banales et telle ou autre affection nerveuse; l'émotion morale, par exemple, se trouve aussi bien dans l'étiologie de l'hystérie, des obsessions, de la neurasthénie, comme dans celle de l'épilepsie, de la maladie de Parkinson, du diabète, et nombre d'autres.",
+      "fa": "اما نمی‌توان رابطه‌ای ثابت و تنگاتنگ میانِ یکی از این عللِ معمولی و این یا آن عارضه‌ی عصبی احراز کرد؛ برای مثال، هیجانِ روانی همان‌قدر در سبب‌شناسیِ هیستری، وسواس‌ها و نوراستنی یافت می‌شود که در سبب‌شناسیِ صرع، بیماریِ پارکینسون، دیابت و بسیاری بیماری‌های دیگر.",
+      "en": "But it is not possible to establish any constant and close relation between one of these stock causes and one or other form of nervous affection. Emotional disturbance, for instance, is found equally in the aetiology of hysteria, obsessions and neurasthenia, as well as in that of epilepsy, Parkinson’s disease, diabetes and many others.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p23",
+      "originalNumber": 23,
+      "de": "Les causes concurrentes banales pourront aussi remplacer l'étiologie spécifique en rapport de quantité, mais jamais la substituer complètement. Il y a nombre de cas où toutes les influences étiologiques sont représentées par la condition héréditaire et la cause spécifique, les causes banales faisant défaut. Dans les autres cas, les facteurs étiologiques indispensables ne suffisent pas par leur quantité à eux pour faire éclater la névrose, un état de santé apparente peut être maintenu pour longtemps, qui est en vérité un état de prédisposition névrosique; il suffit alors qu'une cause banale surajoute son action, la névrose devient manifeste. Mais il faut bien remarquer, dans de telles conditions, que la nature de l'agent banal survenant est tout à fait indifférente, émotion, traumatisme, maladie infectieuse ou autre; l'effet pathologique ne sera pas modifié selon cette variation, la nature de la névrose sera toujours dominée par la cause spécifique préexistante.",
+      "fa": "عللِ هم‌دستِ معمولی نیز می‌توانند از حیثِ کمّی جایگزینِ سبب‌شناسیِ اختصاصی شوند، اما هرگز نمی‌توانند به‌تمامی جایِ آن را بگیرند. مواردِ بسیاری وجود دارند که در آن‌ها همه‌ی تأثیراتِ سبب‌شناختی را شرطِ ارثی و علتِ اختصاصی تشکیل می‌دهند و عللِ معمولی غایب‌اند. در مواردِ دیگر، عواملِ ضروریِ سبب‌شناختی به‌لحاظِ کمیت به‌تنهایی برای بروزِ روان‌نژندی کفایت نمی‌کنند؛ حالتِ سلامتِ ظاهری می‌تواند مدتِ درازی برقرار بماند که در حقیقتْ حالتِ پیش‌آمادگی برای روان‌نژندی است؛ آن‌گاه کافی است علتِ معمولی‌ای نیز تأثیرِ خود را بر آن بیفزاید تا روان‌نژندی آشکار شود. اما باید به‌خوبی توجه داشت که در چنین شرایطی ماهیتِ عاملِ معمولیِ حادث‌شده کاملاً بی‌اهمیت است، خواه هیجان باشد، خواه تروما، بیماریِ عفونی یا چیزی دیگر؛ اثرِ آسیب‌شناختی با این تغییر دگرگون نخواهد شد و ماهیتِ روان‌نژندی همواره تحتِ سیطره‌ی علتِ اختصاصیِ ازپیش‌موجود خواهد بود.",
+      "en": "Stock concurrent causes can also replace the specific aetiology in respect of quantity, but can never take its place entirely. There are numerous cases in which all the aetiological influences are represented by the hereditary precondition and the specific cause, stock causes being absent. In the other cases the indispensable aetiological factors are not in themselves sufficient in quantity to bring about an outbreak of neurosis; a state of apparent health may be maintained for a long time, though it is in reality a state of predisposition to neurosis. It is then enough for a stock cause to come into action as well, and the neurosis becomes manifest. But it must be clearly pointed out that under these conditions the nature of the stock cause which supervenes is a matter of complete indifference – whether it is an emotion, a trauma, an infectious illness or anything else. The pathological effect will not be modified according to this variation; the nature of the neurosis will always be dominated by the pre-existing specific cause.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p24",
+      "originalNumber": 24,
+      "de": "Quelles sont donc ces causes spécifiques des névroses? Est-ce une seule ou y en a-t-il plusieurs? Et peut-on constater une relation étiologique constante entre telle cause et tel effet névrosique, de manière que chacune des grandes névroses puisse être ramenée à une étiologie particulière?",
+      "fa": "پس این عللِ اختصاصیِ روان‌نژندی‌ها کدام‌اند؟ آیا یک علت‌اند یا چند علت وجود دارد؟ و آیا می‌توان رابطه‌ای سبب‌شناختی و ثابت میانِ فلان علت و فلان اثرِ روان‌نژندانه احراز کرد، به‌گونه‌ای که هر یک از روان‌نژندی‌های بزرگ به سبب‌شناسیِ خاصی بازگردانده شود؟",
+      "en": "What, then, are the specific causes of neuroses? Is there a single one or are there several? And is it possible to establish a constant aetiological relation between a particular cause and a particular neurotic effect, in such a way that each of the major neuroses can be attributed to a special aetiology?",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p25",
+      "originalNumber": 25,
+      "de": "Je veux maintenir, appuyé sur un examen laborieux des faits, que cette dernière supposition correspond bien à la réalité, que chacune des grandes névroses énumérées a pour cause immédiate un trouble particulier de l'économie nerveuse, et que ces modifications pathologiques fonctionnelles reconnaissent comme source commune la vie sexuelle de l'individu, soit désordre de la vie sexuelle actuelle, soit événements importants de la vie passée.",
+      "fa": "می‌خواهم، با اتکا به بررسیِ پرزحمتِ واقعیت‌ها، بر این نظر پای بفشارم که فرضِ اخیر به‌خوبی با واقعیت مطابقت دارد، که علتِ بی‌واسطه‌ی هر یک از روان‌نژندی‌های بزرگِ برشمرده‌شده اختلالِ خاصی در اقتصادِ عصبی¹ است، و اینکه این دگرگونی‌های آسیب‌شناختیِ کارکردیْ زندگیِ جنسیِ فرد را منشأ مشترکِ خود دارند، خواه اختلالی در زندگیِ جنسیِ کنونی باشد، خواه رویدادهای مهمِ زندگیِ گذشته.",
+      "en": "On the basis of a laborious examination of the facts, I shall maintain that this last supposition is quite in agreement with reality, that each of the major neuroses which I have enumerated has as its immediate cause one particular disturbance of the economics of the nervous system [l’économie nerveuse],¹ and that these functional pathological modifications have as their common source the subject’s sexual life, whether they lie in a disorder of his contemporary sexual life or in important events in his past life.",
+      "notes": [
+        "۱. ویراستارانِ RSE: این مفهوم پیش‌درآمدِ «دیدگاهِ اقتصادی» در فراروان‌شناسی است. نک. ص ۵۸ به بعدِ همین جلد."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p26",
+      "originalNumber": 26,
+      "de": "Ce n'est pas, à vrai dire, une proposition nouvelle, inouïe. On a toujours admis les désordres sexuels parmi les causes de la nervosité, mais on les a subordonnés à l'hérédité, coordonnés aux autres agents provocateurs; on a restreint leur influence étiologique à un nombre limité des cas observés. Les médecins avaient même pris l'habitude de ne pas les rechercher si le malade ne les accusait lui-même. Les caractères distinctifs de ma manière de voir sont que j'élève ces influences sexuelles au rang de causes spécifiques, que je reconnais leur action dans tous les cas de névrose, enfin que je trouve un parallélisme régulier, preuve de relation étiologique particulière entre la nature de l'influence sexuelle et l'espèce morbide de la névrose.",
+      "fa": "راستش را بخواهیم، این گزاره‌ای نو و هرگزناشنیده نیست. همواره اختلالاتِ جنسی را در شمارِ عللِ عصبیّت پذیرفته‌اند، اما آن‌ها را تابعِ وراثت و هم‌ردیفِ دیگر عواملِ برانگیزاننده قرار داده‌اند؛ تأثیرِ سبب‌شناختیِ آن‌ها را به شمارِ محدودی از مواردِ مشاهده‌شده منحصر کرده‌اند. پزشکان حتی عادت کرده بودند که اگر خودِ بیمار به آن‌ها اشاره نمی‌کرد، در پیِ یافتنشان برنیایند. ویژگی‌های متمایزکننده‌ی شیوه‌ی نگرشِ من این است که این تأثیراتِ جنسی را به مرتبه‌ی عللِ اختصاصی ارتقا می‌دهم، تأثیرِ آن‌ها را در همه‌ی مواردِ روان‌نژندی بازمی‌شناسم، و سرانجام، توازی‌ای منظم می‌یابم که گواهِ رابطه‌ی سبب‌شناختیِ خاصی میانِ ماهیتِ تأثیرِ جنسی و نوعِ مرضیِ روان‌نژندی است.",
+      "en": "This, to tell the truth, is no new, unheard-of proposition. Sexual disorders have always been admitted among the causes of nervous illness, but they have been subordinated to heredity and coordinated with the other agents provocateurs; their aetiological influence has been restricted to a limited number of observed cases. Physicians had even fallen into the habit of not investigating them unless the patient brought them up himself. What gives its distinctive character to my line of approach is that I elevate these sexual influences to the rank of specific causes, that I recognize their action in every case of neurosis, and finally that I trace a regular parallelism, a proof of a special aetiological relation between the nature of the sexual influence and the pathological species of the neurosis.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p27",
+      "originalNumber": 27,
+      "de": "Je suis bien sûr que cette théorie évoquera un orage de contradictions de la part des médecins contemporains. Mais ce n'est pas ici le lieu de donner les documents et les expériences qui m'ont imposé ma conviction, ni d'expliquer le vrai sens de l'expression un peu vague «désordres de l'économie nerveuse». Ce sera fait, j'espère le plus amplement, dans un ouvrage que je prépare sur la matière. Dans le mémoire présent je me borne à énoncer mes résultats.",
+      "fa": "کاملاً یقین دارم که این نظریه توفانی از مخالفت‌های پزشکانِ معاصر برخواهد انگیخت. اما اینجا جایِ عرضه‌ی اسناد و تجربه‌هایی نیست که این اعتقاد را بر من تحمیل کرده‌اند، و نه جایِ توضیحِ معنایِ حقیقیِ عبارتِ تا اندازه‌ای مبهمِ «اختلالاتِ اقتصادِ عصبی». امیدوارم این کار به‌تفصیل در اثری که درباره‌ی این موضوع در دستِ تهیه دارم انجام گیرد.¹ در رساله‌ی حاضر به بیانِ یافته‌هایم بسنده می‌کنم.",
+      "en": "I am quite sure that this theory will call up a storm of contradictions from contemporary physicians. But this is not the place in which to present the documents and the experiences which have forced me to my conviction, nor to explain the true meaning of the rather vague expression ‘disorders of the economics of the nervous system’. This will be done, most fully, I hope, in a work on the subject which I have in preparation.¹ In the present paper I limit myself to reporting my findings.",
+      "notes": [
+        "۱. ویراستارانِ RSE: نک. پانویسِ ۲، ص ۱۷۳ همین جلد."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p28",
+      "originalNumber": 28,
+      "de": "La neurasthénie propre, d'un aspect clinique très monotone, si l'on a mis à part la névrose d'angoisse (fatigue, sensation de casque, dyspepsie flatulente, constipation, paresthésies spinales, faiblesse sexuelle, etc.), ne reconnaît comme étiologie spécifique que l'onanisme (immodéré) ou les pollutions spontanées.",
+      "fa": "نوراستنیِ به‌معنای خاص، اگر روان‌نژندیِ دلهره را از آن جدا کرده باشیم، سیمای بالینیِ بسیار یکنواختی دارد (خستگی، احساسِ کلاه‌خود بر سر، سوءهاضمه‌ی نفخی، یبوست، پارستزی‌های نخاعی، ضعفِ جنسی و غیره) و تنها خودارضاییِ (بی‌رویه) یا انزال‌های خودبه‌خودی را به‌عنوانِ سبب‌شناسیِ اختصاصیِ خود می‌شناسد.",
+      "en": "Neurasthenia proper, if we detach anxiety neurosis from it, has a very monotonous clinical appearance: fatigue, intracranial pressure, flatulent dyspepsia, constipation, spinal paraesthesias, sexual weakness, etc. The only specific aetiology it allows of is (immoderate) masturbation or spontaneous emissions.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p29",
+      "originalNumber": 29,
+      "de": "C'est l'action prolongée et intensive de cette satisfaction sexuelle pernicieuse qui suffit en elle-même à provoquer la névrose neurasthénique ou qui impose au sujet le cachet névrasthénique spécial manifesté plus tard sous l'influence d'une cause occasionelle accessoire. J'ai rencontré aussi des personnes qui présentaient les signes de la constitution neurasthénique chez lesquels je n'ai pas réussi à mettre en évidence l'étiologie nommée, mais j'ai constaté au moins que chez ces malades la fonction sexuelle n'était jamais développée au niveau normal; ils semblaient doués par héritage d'une constitution sexuelle analogue à celle qui chez le neurasthénique est produite en conséquence de l'onanisme.",
+      "fa": "این تأثیرِ طولانی و شدیدِ ارضایِ جنسیِ زیان‌بار است که به‌خودی‌خود برای برانگیختنِ روان‌نژندیِ نوراستنیک کفایت می‌کند یا مُهرِ خاصِ نوراستنیک را بر سوژه می‌زند که بعدها تحتِ تأثیرِ علتی موقعیتی و فرعی آشکار می‌شود. به اشخاصی نیز برخورده‌ام که نشانه‌های ساختِ نوراستنیک را داشتند و نتوانستم سبب‌شناسیِ نام‌برده را در آنان آشکار کنم، اما دست‌کم احراز کردم که در این بیمارانْ کارکردِ جنسی هرگز تا سطحِ بهنجار رشد نکرده بود؛ به نظر می‌رسید به‌طورِ ارثی از ساختِ جنسی‌ای برخوردارند که مشابهِ ساختی است که در فردِ نوراستنیک در نتیجه‌ی خودارضایی پدید می‌آید.²",
+      "en": "It is the prolonged and intense action of this pernicious sexual satisfaction which is enough on its own account to provoke a neurasthenic neurosis or which imposes on the subject the special neurasthenic stamp that is manifested later under the influence of an incidental accessory cause. I have also come across people presenting the indications of a neurasthenic constitution in whom I have not succeeded in bringing to light the aetiology I have mentioned; but I have at least shown that the sexual function has never developed to its normal level in these patients; they seemed to have been endowed by heredity with a sexual constitution analogous to what is brought about in a neurasthenic as a result of masturbation.²",
+      "notes": [
+        "۲. ویراستارانِ RSE: برای بحثِ مفصل‌تر درباره‌ی خودارضایی نک. «جنسیت در سبب‌شناسیِ روان‌نژندی‌ها» (۱۸۹۸a)، ص ۲۶۹ و بعد."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p30",
+      "originalNumber": 30,
+      "de": "La névrose d'angoisse, de laquelle le tableau clinique est beaucoup plus riche (irritabilité, état d'attente anxieuse, phobies, attaques d'angoisse complètes ou rudimentaires, de peur, de vertige, tremblements, sueurs, congestion, dyspnée, tachycardie etc.; diarrhée chronique, vertige chronique de locomotion, hyperesthésie, insomnies etc.)¹, est facilement dévoilée comme l'effet spécifique de divers désordres de la vie sexuelle, qui ne manquent pas d'un caractère commun à eux tous. L'abstinence forcée, l'irritation génitale fruste (qui n'est pas assouvie par l'acte sexuel), le coït imparfait ou interrompu (qui n'aboutit pas à la jouissance), les efforts sexuels qui surpassent la capacité psychique du sujet etc., tous ces agents, qui sont d'une occurrence trop fréquente dans la vie moderne, semblent convenir en ce qu'ils troublent l'équilibre des fonctions psychiques et somatiques dans les actes sexuels, et qu'ils empêchent la participation psychique nécessaire pour délivrer l'économie nerveuse de la tension génésique.",
+      "fa": "روان‌نژندیِ دلهره، که تصویرِ بالینی‌اش بسیار غنی‌تر است (تحریک‌پذیری، حالتِ انتظارِ دلواپسانه، فوبی‌ها، حمله‌های کامل یا ابتداییِ دلهره، حمله‌های ترس و سرگیجه، لرزش‌ها، تعریق، احتقان، تنگیِ نفس، تاکی‌کاردی و غیره؛ اسهالِ مزمن، سرگیجه‌ی مزمنِ هنگامِ حرکت، بیش‌حسی، بی‌خوابی و غیره)¹ به‌سهولت به‌عنوانِ اثرِ اختصاصیِ اختلالاتِ گوناگونِ زندگیِ جنسی آشکار می‌شود که همگی دارای ویژگی‌ای مشترک‌اند. پرهیزِ اجباری، تحریکِ ناکامِ² تناسلی (که با کنشِ جنسی ارضا نمی‌شود)، آمیزشِ ناکامل یا منقطع (که به کام‌یابی نمی‌انجامد)، کوشش‌های جنسی‌ای که از توانِ روانیِ سوژه فراتر می‌روند و غیره؛ به نظر می‌رسد همه‌ی این عوامل، که وقوعشان در زندگیِ مدرن بیش‌ازحد شایع است، از این حیث اشتراک دارند که تعادلِ کارکردهای روانی و جسمانی در کنش‌های جنسی را مختل می‌کنند و مانعِ مشارکتِ روانی‌ای می‌شوند که برای رهانیدنِ اقتصادِ عصبی از تنشِ جنسی ضروری است.",
+      "en": "The anxiety neurosis exhibits a much richer clinical picture: irritability, states of anxious expectation, phobias, anxiety attacks, complete or rudimentary, attacks of fear and of vertigo, tremors, sweating, congestion, dyspnoea, tachycardia, etc., chronic diarrhoea, chronic locomotor vertigo, hyperaesthesia, insomnia, etc.¹ It is easily revealed as being the specific effect of various disorders of sexual life which possess a characteristic common to all of them. Enforced abstinence, unconsummated² genital excitation [l’irritation] (excitation which is not relieved by a sexual act), coitus which is imperfect or interrupted (which does not end in gratification), sexual efforts which exceed the subject’s psychical capacity, etc. – all these agents, which occur only too frequently in modern life, seem to agree in the fact that they disturb the equilibrium of the psychical and somatic functions in sexual acts, and that they prevent the psychical participation necessary in order to free the nervous economy from sexual tension.",
+      "notes": [
+        "۱. پانویسِ فروید: برای نشانه‌شناسی و نیز سبب‌شناسیِ روان‌نژندیِ دلهره بنگرید به رساله‌ی پیش‌گفته‌ی من، Neurologisches Zentralblatt، ۱۸۹۵، شماره‌های ۱۰–۱۱. RSE به Freud, 1895b ارجاع می‌دهد.",
+        "۲. ویراستارانِ RSE: در اصلِ فرانسوی واژه‌ی fruste آمده است. نک. پانویسِ ۱، ص ۷۴ همین جلد."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p31",
+      "originalNumber": 31,
+      "de": "Ces remarques, qui contiennent peut-être le germe d'une explication théorique du mécanisme fonctionnel de la névrose en question, laissent déjà soupçonner qu'une exposition complète et vraiment scientifique de la matière ne soit pas possible actuellement et qu'il faudrait avant tout aborder le problème physiologique de la vie sexuelle sous un point de vue nouveau.",
+      "fa": "این ملاحظات، که چه‌بسا نطفه‌ی تبیینی نظری از سازوکارِ کارکردیِ روان‌نژندیِ موردِ نظر را در خود داشته باشند، از همین اکنون این گمان را برمی‌انگیزند که در حالِ حاضر عرضه‌ی شرحی کامل و به‌راستی علمی از موضوع ممکن نیست و پیش از هر چیز باید از دیدگاهی تازه به مسئله‌ی فیزیولوژیکِ زندگیِ جنسی پرداخت.",
+      "en": "These remarks, which perhaps contain the germ of a theoretical explanation of the functional mechanism of the neurosis in question, give rise already to a suspicion that a complete and truly scientific exposition of the subject is not possible at the present time, and that it would be necessary to start off by approaching the physiological problem of sexual life from a fresh angle.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p32",
+      "originalNumber": 32,
+      "de": "Je finis par dire que la pathogénèse de la neurasthénie et de la névrose d'angoisse peut bien se passer de la concurrence d'une disposition héréditaire. C'est le résultat de l'observation de tous les jours; mais si l'hérédité est présente, le développement de la névrose en subira l'influence formidable.",
+      "fa": "در پایان می‌گویم که بیماری‌زاییِ نوراستنی و روان‌نژندیِ دلهره به‌خوبی می‌تواند از همراهیِ آمادگیِ ارثی بی‌نیاز باشد. این حاصلِ مشاهده‌ی روزمره است؛ اما اگر وراثت حاضر باشد، رشدِ روان‌نژندی تحتِ تأثیرِ نیرومندِ آن قرار خواهد گرفت.",
+      "en": "I will say finally that the pathogenesis of neurasthenia and anxiety neurosis can easily do without the cooperation of a hereditary disposition. That is the outcome of daily observation. But if heredity is present, the development of the neurosis will be affected by its powerful influence.",
+      "notes": [],
+      "trilingual": []
+    },
+    {
+      "id": "p33",
+      "originalNumber": 33,
+      "de": "Pour la deuxième classe des grandes névroses, hystérie et névrose d'obsessions, la solution de la question étiologique est d'une simplicité et uniformité surprenante. Je dois mes résultats à l'emploi d'une nouvelle méthode de psychoanalyse, au procédé explorateur de J. Breuer, un peu subtil, mais qu'on ne saurait remplacer, tant il s'est montré fertile pour éclaircir les voies obscures de l'idéation inconsciente. Au moyen de ce procédé — qu'il ne faut pas décrire à cet endroit¹ — on poursuit les symptômes hystériques jusqu'à leur origine qu'on trouve toutes les fois dans un événement de la vie sexuelle du sujet bien propre à produire une émotion pénible. Remontant en arrière dans le passé du malade, de pas en pas et toujours dirigé par l'enchaînement organique des symptômes, des souvenirs et des pensées éveillés, je suis arrivé enfin au point de départ du processus pathologique et il m'a fallu voir qu'il y avait au fond la même chose dans tous les cas soumis à l'analyse, l'action d'un agent, qu'il faut accepter comme cause spécifique de l'hystérie.",
+      "fa": "در بابِ دومین دسته از روان‌نژندی‌های بزرگ، یعنی هیستری و روان‌نژندیِ وسواسی، راه‌حلِ مسئله‌ی سبب‌شناختی از سادگی و یکنواختیِ شگفت‌آوری برخوردار است. یافته‌هایم را مدیونِ به‌کارگیریِ روشِ نوینی از روان‌کاوی³ هستم، یعنی شیوه‌ی کاوشیِ یوزف بروئر که تا اندازه‌ای ظریف است، اما نمی‌توان جایگزینی برایش یافت، چنان در روشن‌ساختنِ راه‌های تاریکِ تصورپردازیِ ناآگاه ثمربخش بوده است. به‌وسیله‌ی این شیوه ــ که جایِ وصفِ آن در اینجا نیست¹ ــ نشانه‌های هیستریک را تا منشأشان پی می‌گیریم که هر بار آن را در رویدادی از زندگیِ جنسیِ سوژه می‌یابیم که به‌خوبی می‌تواند هیجانی دردناک پدید آورد. با بازگشتِ گام‌به‌گام به گذشته‌ی بیمار، که همواره زنجیره‌ی ارگانیکِ نشانه‌ها، خاطرات و اندیشه‌های بیدارشده راهنمایم بود، سرانجام به نقطه‌ی آغازِ فرایندِ آسیب‌شناختی رسیدم و ناگزیر دیدم که در عمقِ همه‌ی مواردِ موردِ روان‌کاویْ همان چیز وجود داشت: تأثیرِ عاملی که باید آن را علتِ اختصاصیِ هیستری پذیرفت.",
+      "en": "As regards the second class of major neuroses, hysteria and obsessional neurosis, the solution to the aetiological problem is of surprising simplicity and uniformity. I owe my results to a new method of psychoanalysis [psychoanalyse],³ Josef Breuer’s exploratory procedure; it is a little intricate, but it is irreplaceable, so fertile has it shown itself to be in throwing light upon the obscure paths of unconscious ideation [l’ideation inconsciente]. By means of that procedure – this is not the place in which to describe it⁴ – hysterical symptoms are traced back to their origin, which is always found in some event of the subject’s sexual life appropriate for the production of a distressing emotion [émotion]. Travelling backwards into the patient’s past, step by step, and always guided by the organic train of symptoms and of memories and thoughts aroused, I finally reached the starting point of the pathological process; and I was obliged to see that at bottom the same thing was present in all the cases submitted to analysis – the action of an agent which must be accepted as the specific cause of hysteria.",
+      "notes": [
+        "۱. پانویسِ فروید (شماره‌ی ۴ در RSE): نک. ی. بروئر و زیگموند فروید، مطالعاتی درباره‌ی هیستری، وین، ۱۸۹۵.",
+        "۳. ویراستارانِ RSE: این نخستین ظهورِ چاپیِ واژه‌ی psychoanalyse بود (نک. ص ۴۴، پانویسِ ۲)."
+      ],
+      "trilingual": []
+    },
+    {
+      "id": "p34",
+      "originalNumber": 34,
+      "de": "C'est bien un souvenir qui se rapporte à la vie sexuelle, mais qui offre deux caractères de la dernière importance. L'événement duquel le sujet a gardé le souvenir inconscient est une expérience précoce de rapports sexuels avec irritation véritable des parties génitales, suite d'abus sexuel pratiqué par une autre personne et la période de la vie qui renferme cet événement funeste est la première jeunesse, les années jusqu'à l'âge de huit à dix ans, avant que l'enfant soit arrivé à la maturité sexuelle.",
+      "fa": "این در حقیقت خاطره‌ای است مربوط به زندگیِ جنسی، اما دارای دو ویژگیِ بسیار مهم. رویدادی که سوژه خاطره‌ی ناآگاهش را حفظ کرده است، تجربه‌ی زودرسِ روابطِ جنسی با تحریکِ واقعیِ اندام‌های تناسلی است که در پیِ سوءاستفاده‌ی جنسیِ شخصی دیگر روی داده است؛ و دوره‌ای از زندگی که این رویدادِ شوم در آن رخ داده است نخستین سال‌های کودکی، یعنی سال‌های تا سنِ هشت تا ده‌سالگی است، پیش از آنکه کودک به بلوغِ جنسی رسیده باشد.¹",
+      "en": "This agent is indeed a memory relating to sexual life; but it is one which presents two characteristics of the first importance. The event of which the subject has retained an unconscious memory is a precocious experience of sexual relations with actual excitement of the genitals, resulting from sexual abuse committed by another person; and the period of life at which this fatal event takes place is earliest youth – the years up to the age of eight to ten, before the child has reached sexual maturity.¹",
+      "notes": [
+        "۱. ویراستارانِ RSE: درباره‌ی این مطلب و مباحثِ بعدی، نک. شرحِ مفصل‌تر همراه با ملاحظاتِ انتقادیِ بعدیِ فروید در دومین مقاله‌ی او درباره‌ی روان‌نژندی‌های دفاعی (۱۸۹۶b)، ص ۱۷۳ به بعد. این نخستین بار بود که «نظریه‌ی اغوا»ی فروید به چاپ رسید. نک. یادداشتِ ویراستاران، ص ۱۶۹."
       ],
       "trilingual": []
     }
