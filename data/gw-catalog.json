@@ -192,7 +192,11 @@
         },
         {
           "fa": "درباره‌ی سازوکارِ روانیِ فراموشکاری",
-          "original": "Zum psychischen Mechanismus der Vergeßlichkeit"
+          "original": "Zum psychischen Mechanismus der Vergeßlichkeit",
+          "key": "psychical-mechanism-forgetfulness",
+          "en": "The Psychical Mechanism of Forgetfulness",
+          "year": 1898,
+          "lang": "de"
         },
         {
           "fa": "درباره‌ی خاطراتِ پوشاننده",
