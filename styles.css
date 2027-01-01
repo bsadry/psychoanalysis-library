@@ -81,3 +81,20 @@ h1{font-size:20px}.article-title{font-size:17px}.article-title span[lang=fa]{tex
 /* Regular-weight titles throughout the home catalogue. */
 .library-home h2,.library-home h3,.library-home summary,.library-home .gw-volume-name,.library-home .gw-entry span,.library-home .gw-entry a span[lang=fa],.library-home .gw-sections a{font-weight:400}
 .library-home .gw-supplementary{font-size:12px;color:var(--muted)}
+
+.mark{display:block;margin:4px auto;padding:4px;border:none;background:none;color:inherit;fill:none;cursor:pointer}
+.mark:hover,.mark[aria-pressed=true]{color:var(--ink);fill:currentColor}
+#bookmarks,#mark-message{font-family:var(--fa-font);background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:8px;box-shadow:0 10px 40px #0003;padding:1.3rem}
+#bookmarks{width:min(28rem,85vw);line-height:1.9}
+#bookmarks::backdrop{background:#19161066}
+#bookmarks .close{float:left;font-size:1.3em}
+#bookmarks h2{margin:0}
+#bookmarks ul{padding:0}
+#bookmarks li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--rule);padding:8px 0}
+#bookmarks a{color:inherit;text-underline-offset:4px}
+#bookmarks button,#bookmarks input{background:#ffffff36;border:1px solid var(--rule);border-radius:4px;color:inherit;padding:5px 10px;font:inherit}
+#bookmarks button{cursor:pointer}
+#bookmarks input{width:100%;box-sizing:border-box;font:14px monospace;margin:6px 0}
+#bookmarks form{margin-top:12px}
+#mark-message{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:99;pointer-events:none;padding:8px 16px}
+#mark-message:empty{display:none}
